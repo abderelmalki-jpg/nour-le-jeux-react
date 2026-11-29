@@ -1,5 +1,6 @@
-import { collection, getDocs, addDoc, query, orderBy, limit, serverTimestamp } from 'firebase/firestore';
-import { db } from '../firebase';
+// Records conservés uniquement sur l'appareil : rien de ce que saisit le joueur (pseudo, scores) n'est
+// envoyé en ligne. Public familial : ne pas réintroduire d'envoi sans consentement parental, modération
+// et mise à jour de la page de confidentialité et des déclarations des boutiques.
 
 export interface LeaderboardEntry {
   id: string;
@@ -24,9 +25,6 @@ const STATS_KEY = 'nour_quiz_stats_v1';
 const LOCAL_BOARD_KEY = 'nour_quiz_local_board_v1';
 const COMPLETED_KEY = 'nour_quiz_completed_v1';
 const STREAK_KEY = 'nour_quiz_streak_v1';
-const COLLECTION_NAME = 'quiz_leaderboard';
-const FEEDBACK_COLLECTION = 'quiz_feedback';
-const XP_BOARD_COLLECTION = 'story_xp_leaderboard';
 const XP_BOARD_LOCAL_KEY = 'nour_story_xp_local_v1';
 
 export interface StoryXpEntry {
@@ -36,15 +34,6 @@ export interface StoryXpEntry {
   level: number;
   isCurrentUser?: boolean;
 }
-
-const SEED_XP_ENTRIES: StoryXpEntry[] = [
-  { id: 'xp_1', pseudo: 'Bilal', xp: 1840, level: 9 },
-  { id: 'xp_2', pseudo: 'Maryam', xp: 1590, level: 8 },
-  { id: 'xp_3', pseudo: 'Youssef', xp: 1320, level: 7 },
-  { id: 'xp_4', pseudo: 'Amina', xp: 1080, level: 6 },
-  { id: 'xp_5', pseudo: 'Hamza', xp: 840, level: 5 },
-  { id: 'xp_6', pseudo: 'Inès', xp: 610, level: 4 },
-];
 
 function loadLocalXpEntries(): StoryXpEntry[] {
   try {
@@ -84,22 +73,12 @@ export async function submitStoryXpScore(params: {
     // ignore
   }
 
-  try {
-    await addDoc(collection(db, XP_BOARD_COLLECTION), {
-      pseudo: entry.pseudo,
-      xp: entry.xp,
-      level: entry.level,
-      createdAt: serverTimestamp(),
-    });
-  } catch {
-    // Fallback local déjà sauvegardé
-  }
 }
 
 export async function fetchStoryXpLeaderboard(
   currentPseudo = '',
   currentPlayer?: { xp: number; level: number }
-): Promise<{ entries: StoryXpEntry[]; isOnline: boolean }> {
+): Promise<{ entries: StoryXpEntry[] }> {
   const local = loadLocalXpEntries();
   if (currentPlayer && currentPlayer.xp > 0) {
     local.push({
@@ -111,47 +90,21 @@ export async function fetchStoryXpLeaderboard(
     });
   }
 
-  const mergeEntries = (remote: StoryXpEntry[]) => {
-    const combined = [...remote, ...local];
-    const source = combined.length >= 4 ? combined : [...combined, ...SEED_XP_ENTRIES];
-    const byPseudo = new Map<string, StoryXpEntry>();
-    const activeKey = (currentPseudo || 'Toi').trim().toLowerCase();
-
-    for (const item of source) {
-      const key = item.pseudo.trim().toLowerCase();
-      if (!key) continue;
-      const prev = byPseudo.get(key);
-      if (!prev || item.xp > prev.xp) {
-        byPseudo.set(key, {
-          ...item,
-          isCurrentUser: Boolean(item.isCurrentUser) || (Boolean(activeKey) && key === activeKey),
-        });
-      }
+  const activeKey = (currentPseudo || 'Toi').trim().toLowerCase();
+  const byPseudo = new Map<string, StoryXpEntry>();
+  for (const item of local) {
+    const key = item.pseudo.trim().toLowerCase();
+    if (!key) continue;
+    const prev = byPseudo.get(key);
+    if (!prev || item.xp > prev.xp) {
+      byPseudo.set(key, { ...item, isCurrentUser: Boolean(item.isCurrentUser) || key === activeKey });
     }
-    return Array.from(byPseudo.values())
-      .sort((a, b) => b.xp - a.xp)
-      .slice(0, 50);
-  };
-
-  try {
-    const q = query(collection(db, XP_BOARD_COLLECTION), orderBy('xp', 'desc'), limit(50));
-    const snap = await getDocs(q);
-    const remote: StoryXpEntry[] = [];
-    snap.forEach((doc) => {
-      const d = doc.data();
-      if (typeof d.pseudo === 'string' && typeof d.xp === 'number' && d.xp > 0) {
-        remote.push({
-          id: doc.id,
-          pseudo: d.pseudo,
-          xp: d.xp,
-          level: Number(d.level) || 1,
-        });
-      }
-    });
-    return { entries: mergeEntries(remote), isOnline: true };
-  } catch {
-    return { entries: mergeEntries([]), isOnline: false };
   }
+  return {
+    entries: Array.from(byPseudo.values())
+      .sort((a, b) => b.xp - a.xp)
+      .slice(0, 50),
+  };
 }
 
 export interface QuizStreak {
@@ -267,18 +220,6 @@ export function getPlayerMasteryRank(completedCount: number, lang: string): Mast
   return { title, badge: chosen.badge, nextAt: chosen.nextAt };
 }
 
-// Quelques scores repères initiaux pour stimuler le joueur même hors-ligne dès le premier jour
-const SEED_ENTRIES: LeaderboardEntry[] = [
-  { id: 'seed_1', pseudo: 'Bilal', score: 9420, correct: 14, total: 15 },
-  { id: 'seed_2', pseudo: 'Maryam', score: 8350, correct: 13, total: 15 },
-  { id: 'seed_3', pseudo: 'Youssef', score: 7180, correct: 11, total: 13 },
-  { id: 'seed_4', pseudo: 'Amina', score: 6240, correct: 10, total: 12 },
-  { id: 'seed_5', pseudo: 'Hamza', score: 5120, correct: 9, total: 11 },
-  { id: 'seed_6', pseudo: 'Inès', score: 4290, correct: 8, total: 10 },
-  { id: 'seed_7', pseudo: 'Adam', score: 3150, correct: 6, total: 8 },
-  { id: 'seed_8', pseudo: 'Safa', score: 2200, correct: 5, total: 7 },
-];
-
 export function loadSavedPseudo(): string {
   try {
     return localStorage.getItem(PSEUDO_KEY) || '';
@@ -364,51 +305,22 @@ function saveLocalEntry(entry: LeaderboardEntry): void {
   }
 }
 
-function mergeAndRank(remote: LeaderboardEntry[], local: LeaderboardEntry[], currentPseudo: string): LeaderboardEntry[] {
-  const combined = [...remote, ...local];
-  const source = combined.length >= 5 ? combined : [...combined, ...SEED_ENTRIES];
+export async function fetchLeaderboard(currentPseudo = ''): Promise<{ entries: LeaderboardEntry[] }> {
+  const activeKey = currentPseudo.trim().toLowerCase();
   const byPseudo = new Map<string, LeaderboardEntry>();
-
-  for (const item of source) {
+  for (const item of loadLocalEntries()) {
     const key = item.pseudo.trim().toLowerCase();
     if (!key) continue;
     const prev = byPseudo.get(key);
     if (!prev || item.score > prev.score) {
-      byPseudo.set(key, {
-        ...item,
-        isCurrentUser: Boolean(currentPseudo) && key === currentPseudo.trim().toLowerCase(),
-      });
+      byPseudo.set(key, { ...item, isCurrentUser: Boolean(activeKey) && key === activeKey });
     }
   }
-
-  return Array.from(byPseudo.values())
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 500);
-}
-
-export async function fetchLeaderboard(currentPseudo = ''): Promise<{ entries: LeaderboardEntry[]; isOnline: boolean }> {
-  const local = loadLocalEntries();
-  try {
-    const q = query(collection(db, COLLECTION_NAME), orderBy('score', 'desc'), limit(500));
-    const snap = await getDocs(q);
-    const remote: LeaderboardEntry[] = [];
-    snap.forEach((doc) => {
-      const d = doc.data();
-      if (typeof d.pseudo === 'string' && typeof d.score === 'number') {
-        remote.push({
-          id: doc.id,
-          pseudo: d.pseudo,
-          score: d.score,
-          correct: Number(d.correct) || 0,
-          total: Number(d.total) || 0,
-          lang: typeof d.lang === 'string' ? d.lang : undefined,
-        });
-      }
-    });
-    return { entries: mergeAndRank(remote, local, currentPseudo), isOnline: true };
-  } catch {
-    return { entries: mergeAndRank([], local, currentPseudo), isOnline: false };
-  }
+  return {
+    entries: Array.from(byPseudo.values())
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 50),
+  };
 }
 
 export async function submitLeaderboardScore(params: {
@@ -430,39 +342,4 @@ export async function submitLeaderboardScore(params: {
     lang: params.lang,
   };
   saveLocalEntry(entry);
-
-  try {
-    await addDoc(collection(db, COLLECTION_NAME), {
-      pseudo: entry.pseudo,
-      score: entry.score,
-      correct: entry.correct,
-      total: entry.total,
-      lang: entry.lang,
-      createdAt: serverTimestamp(),
-    });
-  } catch {
-    // Fallback local déjà sauvegardé
-  }
-}
-
-export async function submitQuizFeedback(params: {
-  type: 'suggestion' | 'error';
-  message: string;
-  pseudo?: string;
-  lang: string;
-}): Promise<boolean> {
-  const cleanMsg = params.message.trim();
-  if (!cleanMsg) return false;
-  try {
-    await addDoc(collection(db, FEEDBACK_COLLECTION), {
-      type: params.type,
-      message: cleanMsg.slice(0, 600),
-      pseudo: (params.pseudo || '').trim().slice(0, 20),
-      lang: params.lang,
-      createdAt: serverTimestamp(),
-    });
-    return true;
-  } catch {
-    return false;
-  }
 }

@@ -1,6 +1,7 @@
 import { doc, setDoc, increment, serverTimestamp } from 'firebase/firestore';
 import { db } from '../firebase';
 import { isBotOrCrawler } from './analytics';
+import { isNativeApp } from './platform';
 
 const STATS_COLLECTION = 'site_stats';
 const SESSION_VISIT_KEY = 'nour_stats_visit_counted';
@@ -16,12 +17,13 @@ function getTodayKey(): string {
 }
 
 /**
+ * Web uniquement (rien n'est envoyé depuis les applications iOS/Android).
  * Compteur anonyme sans cookies dans Firestore (site_stats/global + site_stats/day_YYYY-MM-DD).
  * - Filtre les bots/crawlers.
  * - Compte 1 visite par session et 1 utilisateur unique par navigateur.
  */
 export async function recordSiteVisit(): Promise<void> {
-  if (typeof window === 'undefined' || isBotOrCrawler()) return;
+  if (typeof window === 'undefined' || isNativeApp || isBotOrCrawler()) return;
 
   let alreadyCountedSession = false;
   let isNewUniqueUser = false;
@@ -69,7 +71,7 @@ export async function recordSiteVisit(): Promise<void> {
  * Incrémente le compteur de lancements du jeu (1 fois par session).
  */
 export async function recordGameStart(): Promise<void> {
-  if (typeof window === 'undefined' || isBotOrCrawler()) return;
+  if (typeof window === 'undefined' || isNativeApp || isBotOrCrawler()) return;
 
   try {
     if (sessionStorage.getItem(SESSION_GAME_KEY) === '1') return;

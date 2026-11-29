@@ -59,7 +59,6 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
   const [showNewGameConfirm, setShowNewGameConfirm] = useState(false);
   const [xpBoard, setXpBoard] = useState<StoryXpEntry[]>([]);
   const [xpBoardLoading, setXpBoardLoading] = useState(false);
-  const [xpBoardOnline, setXpBoardOnline] = useState(true);
 
   useEffect(() => {
     if (screenMode !== 'achievements') return;
@@ -71,7 +70,6 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
     ).then((res) => {
       if (cancelled) return;
       setXpBoard(res.entries);
-      setXpBoardOnline(res.isOnline);
       setXpBoardLoading(false);
     });
     return () => {
@@ -551,31 +549,33 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                     <Award className="w-4 h-4 text-[#d97c27]" />
                     <span>
                       {uiLang === 'ar'
-                        ? 'تَرْتِيبُ نِقَاطِ الْخِبْرَةِ (XP)'
+                        ? 'نِقَاطُ خِبْرَتِي (XP)'
                         : uiLang === 'en'
-                          ? 'XP Leaderboard'
-                          : 'Classement XP'}
+                          ? 'My XP records'
+                          : 'Mes records XP'}
                     </span>
                   </span>
                   <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-[#ebdfc8] border border-[#3c2311]/40 text-[#5c3a21]">
-                    {xpBoardOnline
-                      ? uiLang === 'ar' ? 'مُبَاشِرٌ' : uiLang === 'en' ? 'Live' : 'En ligne'
-                      : uiLang === 'ar' ? 'مَحَلِّيٌّ' : uiLang === 'en' ? 'Local' : 'Local'}
+                    {uiLang === 'ar' ? 'عَلَى هَذَا الْجِهَازِ' : uiLang === 'en' ? 'On this device' : 'Sur cet appareil'}
                   </span>
                 </div>
 
                 <p className="text-[11px] text-[#6b4728] text-center font-medium leading-snug">
                   {uiLang === 'ar'
-                    ? 'أَعْلَى اللَّاعِبِينَ رَصِيدًا مِنْ نِقَاطِ الْخِبْرَةِ فِي مُغَامَرَةِ نُور'
+                    ? 'أَفْضَلُ نَتَائِجِكَ، مَحْفُوظَةٌ عَلَى هَذَا الْجِهَازِ فَقَطْ'
                     : uiLang === 'en'
-                      ? 'Top players with the highest XP in the NOUR adventure'
-                      : 'Les voyageurs ayant accumulé le plus d’XP dans NOUR'}
+                      ? 'Your best results, kept on this device only'
+                      : 'Tes meilleurs résultats, conservés uniquement sur cet appareil'}
                 </p>
 
                 <div className="max-h-52 overflow-y-auto flex flex-col gap-1.5 pr-0.5">
                   {xpBoardLoading ? (
                     <div className="py-6 text-center text-xs font-bold text-[#6b4728]">
                       {uiLang === 'ar' ? 'جَارِي التَّحْمِيلُ…' : uiLang === 'en' ? 'Loading…' : 'Chargement…'}
+                    </div>
+                  ) : xpBoard.length === 0 ? (
+                    <div className="py-6 text-center text-xs font-bold text-[#6b4728]">
+                      {uiLang === 'ar' ? 'لَا أَرْقَامَ بَعْدُ' : uiLang === 'en' ? 'No record yet' : 'Pas encore de record'}
                     </div>
                   ) : (
                     xpBoard.slice(0, 10).map((entry, idx) => {

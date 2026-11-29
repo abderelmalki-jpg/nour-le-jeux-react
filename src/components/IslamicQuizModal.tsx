@@ -24,12 +24,12 @@ import {
 import { soundManager } from '../utils/audio';
 import { speechManager } from '../utils/speech';
 import { useLanguage } from '../context/LanguageContext';
+import { WEB_ONLY_FEATURES_ENABLED } from '../utils/platform';
 import { Quiz } from '../types';
 import { getLocalizedQuiz } from '../utils/narrativeI18n';
 import {
   fetchLeaderboard,
   submitLeaderboardScore,
-  submitQuizFeedback,
   loadPlayerStats,
   recordPlayerGame,
   savePseudo,
@@ -133,14 +133,14 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         tabHome: 'الرَّئِيسِيَّةُ',
         tabTrain: 'تَعَلُّمٌ',
         tabComp: 'مُنَافَسَةٌ',
-        tabRank: 'أَفْضَلُ 500',
+        tabRank: 'سِجِلِّي',
         tabInfo: 'إِعْدَادَاتٌ',
         homeTrainTitle: 'التَّعَلُّمُ وَالتَّدْرِيبُ',
         homeTrainDesc: 'تَدَرَّبْ بِحَسَبِ الْمَوْضُوعِ وَالْمُسْتَوَى مَعَ الشَّرْحِ وَالْمَصَادِرِ',
         homeCompTitle: 'وَضْعُ الْمُنَافَسَةِ',
-        homeCompDesc: 'تَحَدِّي دَقِيقَتَيْنِ • نِقَاطٌ بِالسُّرْعَةِ وَتَرْتِيبٌ عَالَمِيٌّ',
+        homeCompDesc: 'تَحَدِّي دَقِيقَتَيْنِ • نِقَاطٌ بِالسُّرْعَةِ وَأَرْقَامُكَ الْقِيَاسِيَّةُ',
         bestScoreLabel: 'أَفْضَلُ نَتِيجَةٍ لَكَ',
-        seeRanking: 'عَرْضُ التَّرْتِيبِ',
+        seeRanking: 'عَرْضُ أَرْقَامِي',
         allThemes: 'كُلُّ الْأَسْئِلَةِ',
         chooseTheme: 'اخْتَرْ مَوْضُوعًا لِلتَّدْرِيبِ',
         chooseLevel: 'اخْتَرِ الْمُسْتَوَى',
@@ -169,7 +169,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         rule1: 'أَجِبْ عَنْ أَكْبَرِ عَدَدٍ مِنَ الْأَسْئِلَةِ فِي دَقِيقَتَيْنِ (2:00).',
         rule2: 'إِجَابَةٌ صَحِيحَةٌ: بَيْنَ +200 وَ +1000 نُقْطَةٍ حَسَبَ السُّرْعَةِ.',
         rule3: 'انْتَبِهْ! الْخَطَأُ يُنْقِصُ 400 نُقْطَةٍ.',
-        rule4: 'تَحَدَّ نَفْسَكَ وَادْخُلْ قَائِمَةَ أَفْضَلِ 500 لَاعِبٍ!',
+        rule4: 'تَحَدَّ نَفْسَكَ وَحَطِّمْ رَقْمَكَ الْقِيَاسِيَّ!',
         pseudoRequired: 'الْمَرْجُو إِدْخَالُ اسْمٍ مُسْتَعَارٍ (حَرْفَانِ عَلَى الْأَقَلِّ)',
         scoreLabel: 'النِّقَاطُ',
         noteLabel: 'النَّتِيجَةُ',
@@ -177,23 +177,20 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         timeUp: 'انْتَهَى الْوَقْتُ!',
         newRecord: 'رَقْمٌ قِيَاسِيٌّ جَدِيدٌ!',
         playAgain: 'الْعَبْ مُجَدَّدًا لِتَحْطِيمِ رَقْمِكَ',
-        topTitle: 'أَفْضَلُ 500 لَاعِبٍ',
+        topTitle: 'أَرْقَامِي',
         colRank: 'الرُّتْبَةُ',
         colPseudo: 'الِاسْمُ',
         colScore: 'النِّقَاطُ',
         colNote: 'النَّتِيجَةُ',
-        onlineBadge: 'تَرْتِيبٌ مُبَاشِرٌ',
-        localBadge: 'تَرْتِيبٌ مَحَلِّيٌّ',
-        beatScoreCta: 'تَحَدَّ التَّرْتِيبَ الْآنَ',
+        localBadge: 'عَلَى هَذَا الْجِهَازِ',
+        beatScoreCta: 'حَطِّمْ رَقْمَكَ',
         infoTitle: 'إِحْصَائِيَّاتُكَ وَالْقَوَاعِدُ',
         gamesPlayed: 'الْمُبَارَيَاتُ',
         learnedQuizzes: 'أَسْئِلَةٌ مُكْتَمِلَةٌ',
-        yourPseudo: 'اسْمُكَ فِي التَّرْتِيبِ',
+        yourPseudo: 'اسْمُكَ عَلَى هَذَا الْجِهَازِ',
         savePseudoBtn: 'حِفْظٌ',
         proposeTitle: 'اقْتَرِحْ سُؤَالًا أَوْ بَلِّغْ عَنْ خَطَإٍ',
-        proposePlaceholder: 'اكْتُبِ اقْتِرَاحَكَ أَوِ التَّصْحِيحَ هُنَا...',
-        sendBtn: 'إِرْسَالٌ',
-        sentThanks: 'جَزَاكَ اللَّهُ خَيْرًا! تَمَّ الْإِرْسَالُ.',
+        emptyBoard: 'لَا أَرْقَامَ بَعْدُ. جَرِّبْ تَحَدِّيًا!',
         backToGame: 'الْعَوْدَةُ إِلَى الْمُغَامَرَةِ'
       };
     }
@@ -204,14 +201,14 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         tabHome: 'Home',
         tabTrain: 'Learn',
         tabComp: 'Compete',
-        tabRank: 'Top 500',
+        tabRank: 'My records',
         tabInfo: 'Stats',
         homeTrainTitle: 'Learning Mode',
         homeTrainDesc: 'Practice by topic & level at your own pace with cited sources',
         homeCompTitle: 'Competition Mode',
-        homeCompDesc: '2:00 timed challenge • Speed points & leaderboard',
+        homeCompDesc: '2:00 timed challenge • Speed points & personal records',
         bestScoreLabel: 'Your Best Score',
-        seeRanking: 'View Leaderboard',
+        seeRanking: 'See my records',
         allThemes: 'All Questions',
         chooseTheme: 'Choose a topic to practice',
         chooseLevel: 'Choose Difficulty',
@@ -240,7 +237,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         rule1: 'Answer as many questions as possible in 2 minutes (2:00).',
         rule2: 'A correct answer earns between +200 and +1,000 pts based on speed.',
         rule3: 'Watch out! A wrong answer costs -400 points.',
-        rule4: 'Beat your personal record and climb the TOP 500!',
+        rule4: 'Beat your own personal record!',
         pseudoRequired: 'Please enter a nickname (at least 2 characters)',
         scoreLabel: 'Score',
         noteLabel: 'Accuracy',
@@ -248,23 +245,20 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         timeUp: "Time's Up!",
         newRecord: 'NEW PERSONAL RECORD!',
         playAgain: 'Play Again to Beat Your Score',
-        topTitle: 'TOP 500',
+        topTitle: 'RECORDS',
         colRank: 'Rank',
         colPseudo: 'Player',
         colScore: 'Score',
         colNote: 'Accuracy',
-        onlineBadge: 'Live Ranking',
-        localBadge: 'Local Ranking',
-        beatScoreCta: 'Challenge the Leaderboard',
+        localBadge: 'On this device',
+        beatScoreCta: 'Beat my record',
         infoTitle: 'Your Stats & Rules',
         gamesPlayed: 'Challenges',
         learnedQuizzes: 'Quizzes Learned',
-        yourPseudo: 'Your Leaderboard Nickname',
+        yourPseudo: 'Your nickname (on this device)',
         savePseudoBtn: 'Save',
         proposeTitle: 'Suggest a Question or Report an Issue',
-        proposePlaceholder: 'Write your question suggestion or feedback here...',
-        sendBtn: 'Send',
-        sentThanks: 'Thank you! Your message has been sent.',
+        emptyBoard: 'No record yet. Play a challenge!',
         backToGame: 'Back to Adventure'
       };
     }
@@ -274,14 +268,14 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
       tabHome: 'Accueil',
       tabTrain: 'Apprendre',
       tabComp: 'Défi',
-      tabRank: 'Top 500',
+      tabRank: 'Mes records',
       tabInfo: 'Infos',
       homeTrainTitle: 'Apprentissage',
       homeTrainDesc: 'Entraîne-toi par thème et par niveau, avec explications et sources',
       homeCompTitle: 'Compétition',
-      homeCompDesc: 'Défi 2:00 • Points de rapidité & TOP 500',
+      homeCompDesc: 'Défi 2:00 • Points de rapidité & records personnels',
       bestScoreLabel: 'Ton Meilleur Score',
-      seeRanking: 'Voir le Classement',
+      seeRanking: 'Voir mes records',
       allThemes: 'Toutes les Questions',
       chooseTheme: 'Choisis un thème pour t’entraîner',
       chooseLevel: 'Choisis ton niveau',
@@ -310,7 +304,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
       rule1: 'Réponds à un maximum de questions en 2 minutes (2:00).',
       rule2: 'Une bonne réponse vaut entre +200 et +1 000 pts selon ta rapidité.',
       rule3: 'Attention ! Une mauvaise réponse fait perdre -400 points.',
-      rule4: 'Bats ton record et entre dans le TOP 500 !',
+      rule4: 'Bats ton propre record !',
       pseudoRequired: 'Choisis un pseudo (2 caractères minimum)',
       scoreLabel: 'Score',
       noteLabel: 'Note',
@@ -318,23 +312,20 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
       timeUp: 'Temps écoulé !',
       newRecord: 'NOUVEAU RECORD !',
       playAgain: 'Rejouer pour battre mon score',
-      topTitle: 'TOP 500',
+      topTitle: 'RECORDS',
       colRank: 'Rang',
       colPseudo: 'Pseudo',
       colScore: 'Score',
       colNote: 'Note',
-      onlineBadge: 'Classement en direct',
-      localBadge: 'Classement local',
-      beatScoreCta: 'Tenter de battre le Top',
+      localBadge: 'Sur cet appareil',
+      beatScoreCta: 'Battre mon record',
       infoTitle: 'Mes Statistiques & Règles',
       gamesPlayed: 'Défis joués',
       learnedQuizzes: 'Quiz appris',
-      yourPseudo: 'Ton pseudo dans le classement',
+      yourPseudo: 'Ton pseudo (sur cet appareil)',
       savePseudoBtn: 'Enregistrer',
       proposeTitle: 'Proposer une question ou signaler une erreur',
-      proposePlaceholder: 'Écris ta question ou remarque ici...',
-      sendBtn: 'Envoyer',
-      sentThanks: 'Merci ! Ton message a bien été envoyé.',
+      emptyBoard: 'Pas encore de record. Joue un défi !',
       backToGame: 'Retour à l’aventure'
     };
   }, [language]);
@@ -351,13 +342,11 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   // Leaderboard state
   const [leaderboard, setLeaderboard] = useState<LeaderboardEntry[]>([]);
   const [isBoardLoading, setIsBoardLoading] = useState(false);
-  const [isBoardOnline, setIsBoardOnline] = useState(true);
 
   const refreshLeaderboard = async (pseudoOverride?: string) => {
     setIsBoardLoading(true);
     const res = await fetchLeaderboard(pseudoOverride ?? stats.pseudo);
     setLeaderboard(res.entries);
-    setIsBoardOnline(res.isOnline);
     setIsBoardLoading(false);
   };
 
@@ -621,8 +610,6 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   }, [leaderboard, stats.pseudo]);
 
   const [isQuizMuted, setIsQuizMuted] = useState(false);
-  const [feedbackMsg, setFeedbackMsg] = useState('');
-  const [feedbackSent, setFeedbackSent] = useState(false);
 
   const toggleQuizMute = () => {
     const next = !isQuizMuted;
@@ -1293,7 +1280,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
                     {ui.topTitle}
                   </span>
                   <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#ebdfc8] text-[#6b4724] border border-[#d2be9f]">
-                    {isBoardOnline ? ui.onlineBadge : ui.localBadge}
+                    {ui.localBadge}
                   </span>
                 </div>
                 <button
@@ -1315,6 +1302,9 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
                 </div>
 
                 <div className="divide-y divide-[#e2d4bc]">
+                  {leaderboard.length === 0 && (
+                    <p className="py-6 px-3 text-center text-xs font-bold text-[#6b4724]">{ui.emptyBoard}</p>
+                  )}
                   {leaderboard.map((entry, idx) => {
                     const rank = idx + 1;
                     const isTop1 = rank === 1;
@@ -1423,42 +1413,16 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
                 <p>• {ui.rule3}</p>
               </div>
 
-              {/* Proposer une question / Signaler une erreur (Firestore quiz_feedback) */}
-              <div className="bg-[#f3ebd9]/95 border-2 border-[#3a2312] rounded-2xl p-4 flex flex-col gap-2">
-                <label className="text-xs font-black text-[#3a2312] font-cinzel">{ui.proposeTitle}</label>
-                <div className="flex gap-2">
-                  <input
-                    type="text"
-                    maxLength={400}
-                    value={feedbackMsg}
-                    onChange={(e) => setFeedbackMsg(e.target.value)}
-                    placeholder={ui.proposePlaceholder}
-                    className="flex-1 px-3 py-2 rounded-xl bg-white border-2 border-[#3a2312] text-xs sm:text-sm font-medium text-[#3a2312]"
-                  />
-                  <button
-                    onClick={async () => {
-                      if (!feedbackMsg.trim()) return;
-                      soundManager.playSelect();
-                      await submitQuizFeedback({
-                        type: 'suggestion',
-                        message: feedbackMsg,
-                        pseudo: stats.pseudo,
-                        lang: language,
-                      });
-                      setFeedbackMsg('');
-                      setFeedbackSent(true);
-                      setTimeout(() => setFeedbackSent(false), 3000);
-                    }}
-                    className="px-3.5 py-2 rounded-xl bg-[#d97c27] hover:bg-[#b45309] text-white font-cinzel font-black text-xs cursor-pointer flex items-center gap-1 shrink-0"
-                  >
-                    <Send className="w-3.5 h-3.5" />
-                    <span>{ui.sendBtn}</span>
-                  </button>
-                </div>
-                {feedbackSent && (
-                  <p className="text-xs font-bold text-[#2d6a4f]">{ui.sentThanks}</p>
-                )}
-              </div>
+              {/* Proposer une question / signaler une erreur : par e-mail, sur le web uniquement */}
+              {WEB_ONLY_FEATURES_ENABLED && (
+                <a
+                  href="mailto:contact@playnour.online?subject=NOUR%20-%20Quiz"
+                  className="bg-[#f3ebd9]/95 border-2 border-[#3a2312] rounded-2xl p-4 flex items-center justify-between gap-2 text-xs font-black text-[#3a2312] font-cinzel"
+                >
+                  <span>{ui.proposeTitle}</span>
+                  <Send className="w-3.5 h-3.5 shrink-0" />
+                </a>
+              )}
 
               <button
                 onClick={() => {
