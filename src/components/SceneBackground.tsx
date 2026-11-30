@@ -30,33 +30,32 @@ interface StoryboardShot {
 const SCENE_1_SHOTS: StoryboardShot[] = [
   {
     id: 'shot_fenetre',
-    src: '/game-assets/scene1/01_chambre_othman_fenetre.png',
+    src: '/game-assets/scene1/01_chambre_othman_fenetre.jpg',
     alt: 'Othmân à l’aube assis sur son lit face à la fenêtre moucharabieh'
   },
   {
     id: 'shot_noura',
-    src: '/game-assets/scene1/02_noura_entree_chambre.png',
+    src: '/game-assets/scene1/02_noura_entree_chambre.jpg',
     alt: 'Noura apparaissant dans l’embrasure de la porte baignée de soleil'
   },
   {
     id: 'shot_lit',
-    src: '/game-assets/scene1/03_othman_refait_lit.png',
+    src: '/game-assets/scene1/03_othman_refait_lit.jpg',
     alt: 'Othmân repliant sa couverture et ordonnant son lit'
   },
   {
     id: 'shot_eau_sandales',
-    src: '/game-assets/scene1/04_choix_eau_sandales.png',
+    src: '/game-assets/scene1/04_choix_eau_sandales.jpg',
     alt: 'La carafe d’eau fraîche et les sandales prêtes au départ'
   },
   {
     id: 'shot_loquet',
-    src: '/game-assets/scene1/06_main_sur_porte.png',
+    src: '/game-assets/scene1/06_main_sur_porte.jpg',
     alt: 'Main résolue d’Othmân posée sur le loquet de fer de la porte'
   },
   {
     id: 'shot_poteau',
-    src: '/game-assets/scene1/08_chemin_vers_poteau.png',
-    videoSrc: '/game-assets/scene1/08_chemin_vers_poteau.mp4',
+    src: '/game-assets/scene1/08_chemin_vers_poteau.jpg',
     alt: 'Vue panoramique sur le sentier et le Poteau aux Chemins au loin'
   }
 ];
@@ -806,16 +805,13 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
       return (
         <div className="absolute inset-0 overflow-hidden pointer-events-none select-none flex items-center justify-center bg-[#181422]">
           <img src={bgVallee} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110 pointer-events-none" alt="" referrerPolicy="no-referrer" />
-          <SafeVideo
-            src="/game-assets/vallee_belvedere.mp4"
-            poster={bgVallee}
-            autoPlay
-            loop
-            muted
-            playsInline
+          <img
+            src={bgVallee}
+            alt="La vallée et le village au loin"
             className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
               isContemplating ? 'scale-105' : 'scale-100'
             }`}
+            referrerPolicy="no-referrer"
           />
           <div
             className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${

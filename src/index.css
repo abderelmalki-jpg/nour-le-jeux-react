@@ -1300,6 +1300,8 @@ html.theme-parchment select,
     object-position: 50% 62%;
   }
 }
+.scene-art[src*="s1_sac."] { --cadre-x: 66%; }
+.scene-art[src*="s1_chambre_claire"] { --cadre-x: 66%; }
 .scene-art[src*="bg_halte_the_apaisement"] { --cadre-x: 28%; }
 .scene-art[src*="bg_cour_familiale_parents"] { --cadre-x: 61%; }
 .scene-art[src*="bg_arbre_racines_anciennes"] { --cadre-x: 13%; }
