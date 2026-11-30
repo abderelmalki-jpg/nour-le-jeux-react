@@ -1277,39 +1277,50 @@ html.theme-parchment select,
   }
 }
 
-/* Décors en plein écran : l'image couvre tout le téléphone. Comme elle est plus large (16:9)
-   ou plus haute (3:4) que l'écran, elle glisse lentement pour que tout finisse par être vu. */
+/* Décors : l'image couvre toute sa zone et reste fixe. Quand elle est plus large que l'écran
+   (16:9), --cadre-x place le cadre sur les personnages ou le sujet de chaque décor. */
 .scene-art {
   object-fit: cover;
-  object-position: 50% 50%;
-  animation: scene-art-pan-x 32s ease-in-out infinite;
-}
-@keyframes scene-art-pan-x {
-  0%, 100% { object-position: 50% 50%; }
-  25% { object-position: 12% 50%; }
-  75% { object-position: 88% 50%; }
+  object-position: var(--cadre-x, 50%) 50%;
 }
 @media (orientation: landscape) {
+  /* cadrage bas : les personnages restent au-dessus de la boîte de dialogue */
   .scene-art {
-    /* cadrage bas : les personnages restent au-dessus de la boîte de dialogue */
     object-position: 50% 62%;
-    animation-name: scene-art-pan-y;
   }
 }
-@keyframes scene-art-pan-y {
-  0%, 100% { object-position: 50% 62%; }
-  25% { object-position: 50% 40%; }
-  75% { object-position: 50% 80%; }
-}
-/* Un plan masqué ne bouge pas : il repart du centre quand il apparaît */
-.opacity-0 .scene-art {
-  animation: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  .scene-art {
-    animation: none;
-  }
-}
+.scene-art[src*="bg_halte_the_apaisement"] { --cadre-x: 28%; }
+.scene-art[src*="bg_cour_familiale_parents"] { --cadre-x: 61%; }
+.scene-art[src*="bg_arbre_racines_anciennes"] { --cadre-x: 13%; }
+.scene-art[src*="bg_chambre_1788"] { --cadre-x: 17%; }
+.scene-art[src*="bg_chambre_lit_defait"] { --cadre-x: 17%; }
+.scene-art[src*="bg_carrefour_poteau"] { --cadre-x: 39%; }
+.scene-art[src*="bg_carrefour_sac_pose"] { --cadre-x: 76%; }
+.scene-art[src*="bg_village_accueillant"] { --cadre-x: 61%; }
+.scene-art[src*="bg_vallee_village_approach"] { --cadre-x: 67%; }
+.scene-art[src*="bg_scene_refus_ruelle"] { --cadre-x: 39%; }
+.scene-art[src*="bg_scene_refus_jeune_corde"] { --cadre-x: 7%; }
+.scene-art[src*="bg_scene_geste_oliviers"] { --cadre-x: 93%; }
+.scene-art[src*="bg_scene_geste_paniers_ranges"] { --cadre-x: 89%; }
+.scene-art[src*="bg_scene_jardin_encombre"] { --cadre-x: 61%; }
+.scene-art[src*="bg_climax_apaise"] { --cadre-x: 15%; }
+.scene-art[src*="bg_chapter_end_dawn"] { --cadre-x: 93%; }
+.scene-art[src*="bg_mosquee_marches_attelle"] { --cadre-x: 39%; }
+.scene-art[src*="bg_maison_soins_apothicaire"] { --cadre-x: 17%; }
+.scene-art[src*="bg_verger_fleur_lanterne"] { --cadre-x: 28%; }
+.scene-art[src*="bg_montagne_interieure_climax"] { --cadre-x: 72%; }
+.scene-art[src*="bg_marche_fruits_renverses"] { --cadre-x: 72%; }
+.scene-art[src*="bg_marche_fruits_reconcilie"] { --cadre-x: 83%; }
+.scene-art[src*="bg_cuisine_bouillon"] { --cadre-x: 28%; }
+.scene-art[src*="bg_atelier_sculpture_sac"] { --cadre-x: 61%; }
+.scene-art[src*="bg_epilogue_coucher_soleil"] { --cadre-x: 7%; }
+.scene-art[src*="scene41_sentier_oliviers"] { --cadre-x: 85%; }
+.scene-art[src*="noura_guide_quetes"] { --cadre-x: 7%; }
+.scene-art[src*="noura_guide_savoir"] { --cadre-x: 43%; }
+.scene-art[src*="climax_pavillon_sunset.mp4"] { --cadre-x: 43%; }
+.scene-art[src*="jardin_encombre.mp4"] { --cadre-x: 61%; }
+.scene-art[src*="vallee_belvedere.mp4"] { --cadre-x: 7%; }
+.scene-art[src*="village_sunlight.mp4"] { --cadre-x: 61%; }
 
 /* Disposition « B » en vertical : le décor entier en haut, le texte et les choix en bas.
    (À l'horizontale, le décor reste en plein écran derrière la boîte.) */
