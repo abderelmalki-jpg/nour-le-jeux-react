@@ -5,6 +5,7 @@ import { speechManager } from '../utils/speech';
 import { useLanguage } from '../context/LanguageContext';
 import { UI_EXTRAS, CHAPTER_LABELS } from '../i18n/uiExtras';
 import { SupportModal } from './SupportModal';
+import { SplashAmbience } from './SplashAmbience';
 import { PixelFlag } from './PixelFlag';
 import {
   fetchStoryXpLeaderboard,
@@ -208,13 +209,15 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
       >
         {/* Décor de jeu clair et lumineux en pixel art */}
         <div
-          className="absolute inset-0 w-full h-full pointer-events-none bg-cover bg-center bg-no-repeat"
+          className="splash-bg absolute inset-0 w-full h-full pointer-events-none bg-cover bg-no-repeat"
           style={{
             backgroundImage: `url('/game-assets/title_screen_bg.jpg')`,
             filter: 'brightness(1.06) saturate(1.12)',
             imageRendering: 'auto'
           }}
         />
+
+        <SplashAmbience />
 
         {/* Voile de clarté très léger pour faire ressortir les tuiles sans assombrir le paysage */}
         <div className="absolute inset-0 pointer-events-none bg-gradient-to-b from-sky-400/10 via-transparent to-amber-950/20" />
@@ -286,7 +289,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                   soundManager.playSelect();
                   setScreenMode('story_menu');
                 }}
-                className="pixel-tile-btn pixel-tile-btn-primary pixel-tile-menu-item py-3.5 px-8 text-center text-base sm:text-lg font-black flex items-center justify-center"
+                className="wood-plank pixel-tile-btn pixel-tile-btn-primary pixel-tile-menu-item py-3.5 px-8 text-center text-base sm:text-lg font-black flex items-center justify-center"
               >
                 <span>{ux.storyMode}</span>
               </button>
@@ -299,7 +302,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                     speechManager.unlock();
                     onOpenQuiz();
                   }}
-                  className="pixel-tile-btn pixel-tile-btn-quiz pixel-tile-menu-item py-3.5 px-8 text-center text-base sm:text-lg font-black flex items-center justify-center"
+                  className="wood-plank pixel-tile-btn pixel-tile-btn-quiz pixel-tile-menu-item py-3.5 px-8 text-center text-base sm:text-lg font-black flex items-center justify-center"
                 >
                   <span>{ux.quizMode}</span>
                 </button>
@@ -311,7 +314,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                   soundManager.playSelect();
                   setScreenMode('options');
                 }}
-                className="pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold"
+                className="wood-plank pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold"
               >
                 {ux.options}
               </button>
@@ -322,7 +325,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                   soundManager.playSelect();
                   setScreenMode('achievements');
                 }}
-                className="pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center"
+                className="wood-plank pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center"
               >
                 <span>{ux.achievements}</span>
               </button>
@@ -333,7 +336,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                   soundManager.playSelect();
                   setShowSupportModal(true);
                 }}
-                className="pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center"
+                className="wood-plank pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center"
               >
                 <span>{uiLang === 'ar' ? 'حَوْلَ اللُّعْبَةِ' : uiLang === 'en' ? 'About' : 'À propos'}</span>
               </button>
@@ -354,7 +357,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                     handleAction('new');
                   }
                 }}
-                className="pixel-tile-btn pixel-tile-btn-primary pixel-tile-menu-item py-3.5 px-8 text-center text-base sm:text-lg font-black"
+                className="wood-plank pixel-tile-btn pixel-tile-btn-primary pixel-tile-menu-item py-3.5 px-8 text-center text-base sm:text-lg font-black"
               >
                 {ux.newGame}
               </button>
@@ -365,9 +368,9 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                   soundManager.playSelect();
                   setScreenMode('continue_slots');
                 }}
-                className="pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center gap-2"
+                className="wood-plank pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center gap-2"
               >
-                <Clock className="w-4 h-4 text-[#9a5b1a] shrink-0" />
+                <Clock className="w-4 h-4 shrink-0" />
                 <span>{ux.continueGame}</span>
               </button>
 
@@ -377,9 +380,9 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                   soundManager.playSelect();
                   setScreenMode('chapters');
                 }}
-                className="pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center gap-2"
+                className="wood-plank pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center gap-2"
               >
-                <BookOpen className="w-4 h-4 text-[#9a5b1a] shrink-0" />
+                <BookOpen className="w-4 h-4 shrink-0" />
                 <span>{ux.chapterSelect}</span>
               </button>
 
@@ -389,7 +392,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                   soundManager.playSelect();
                   setScreenMode('title');
                 }}
-                className="pixel-tile-btn py-2.5 px-6 text-center text-base font-bold text-[#8c2b2b] flex items-center justify-center gap-1.5"
+                className="wood-plank pixel-tile-btn py-2.5 px-6 text-center text-base font-bold flex items-center justify-center gap-1.5"
               >
                 <ArrowLeft className="w-4 h-4 shrink-0" />
                 <span>{ux.back}</span>

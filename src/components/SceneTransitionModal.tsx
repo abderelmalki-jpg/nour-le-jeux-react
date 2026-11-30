@@ -15,8 +15,8 @@ import { soundManager } from '../utils/audio';
 import { CustomAssetsConfig, DEFAULT_ASSETS, PIXEL_ASSETS } from '../utils/assets';
 
 // Character Avatars for the Journey Line
-import avatarOthman from '../assets/images/pixel_othman_child_portrait.png';
-import avatarNoura from '../assets/images/pixel_noura_maternal_guide.png';
+import avatarOthman from '../assets/images/perso_othman.webp';
+import avatarNoura from '../assets/images/perso_noura.webp';
 
 // Scene Background Illustrations for Transitions (Extracted from Master Art Sheet)
 import trans1 from '../assets/images/transitions/transition_scene_1.jpg';

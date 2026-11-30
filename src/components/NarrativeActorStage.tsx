@@ -51,6 +51,7 @@ export const NarrativeActorStage: React.FC<NarrativeActorStageProps> = ({
     else if (speaker === 'narration') spriteImg = DEFAULT_ASSETS.characters.narrateur;
     else if (speaker === 'waswas') spriteImg = DEFAULT_ASSETS.characters.waswas;
     else if (speaker === 'grand_waswas') spriteImg = DEFAULT_ASSETS.characters.grand_waswas;
+    else spriteImg = DEFAULT_ASSETS.characters[speaker];
   }
 
   // Waswas & Grand Waswas case: ominous shadowy aura & mist
@@ -60,7 +61,7 @@ export const NarrativeActorStage: React.FC<NarrativeActorStageProps> = ({
       <div className="w-full flex flex-col items-center justify-end h-20 sm:h-28 md:h-36 pointer-events-none select-none relative -mb-2 sm:-mb-3 z-10">
         {spriteImg ? (
           <div className="relative flex flex-col items-center animate-pulse">
-            <div className="relative h-18 sm:h-24 md:h-32 w-18 sm:w-24 md:w-32 overflow-hidden filter drop-shadow-[0_0_15px_rgba(168,85,247,0.7)]">
+            <div className="actor-waswas relative h-18 sm:h-24 md:h-32 w-18 sm:w-24 md:w-32 overflow-hidden filter drop-shadow-[0_0_15px_rgba(168,85,247,0.7)]">
               <img
                 src={spriteImg}
                 alt={isGrand ? 'Le Grand Waswas' : 'Waswas'}
@@ -121,7 +122,7 @@ export const NarrativeActorStage: React.FC<NarrativeActorStageProps> = ({
     <div className={`w-full flex ${alignClass} items-end pointer-events-none select-none relative -mb-2 sm:-mb-3 md:-mb-4 z-10`}>
       <div className={`relative transition-all duration-300 ${animationClass} flex flex-col items-center`}>
         {spriteImg && (
-          <div className={`relative ${sizeClasses} flex flex-col justify-end items-center ${auraClass}`}>
+          <div data-qui={speaker} className={`actor-sprite relative ${sizeClasses} flex flex-col justify-end items-center ${auraClass}`}>
             <img
               src={spriteImg}
               alt={speaker}

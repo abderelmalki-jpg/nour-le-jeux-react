@@ -274,6 +274,14 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
         return gameUI.dialogue.speakerChild.toUpperCase();
       case 'marchand':
         return gameUI.dialogue.speakerMerchant.toUpperCase();
+      case 'apothicaire':
+        return language === 'ar' ? 'العَشَّابَةُ' : language === 'en' ? 'HERBALIST' : 'L’HERBORISTE';
+      case 'attelle':
+        return language === 'ar' ? 'الرَّفِيقُ' : language === 'en' ? 'COMPANION' : 'LE COMPAGNON';
+      case 'artisan':
+        return language === 'ar' ? 'الحِرَفِيُّ' : language === 'en' ? 'CRAFTSMAN' : 'L’ARTISAN';
+      case 'villageoise':
+        return language === 'ar' ? 'القَرَوِيَّةُ' : language === 'en' ? 'VILLAGE WOMAN' : 'LA VILLAGEOISE';
       case 'pere':
         return language === 'ar' ? 'الْأَبُ' : language === 'en' ? 'FATHER' : 'LE PÈRE';
       case 'grand_pere':
@@ -659,8 +667,8 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
               dir={isRtl ? 'rtl' : 'ltr'}
               className={`dialogue-text shrink-0 whitespace-pre-line break-words text-[#3c2311] ${
                 beat.choices && beat.choices.length > 0
-                  ? 'bg-[#fdf7e7] border-2 border-[#c89238] rounded-2xl px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_2px_10px_rgba(180,120,30,0.12)] font-cinzel font-black'
-                  : 'min-h-[32px] sm:min-h-[44px] font-pixel font-bold'
+                  ? `bg-[#fdf7e7] border-2 border-[#c89238] rounded-2xl px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_2px_10px_rgba(180,120,30,0.12)] font-black ${isRtl ? 'font-cinzel' : 'font-read'}`
+                  : `min-h-[32px] sm:min-h-[44px] ${isRtl ? 'font-pixel font-bold' : 'font-read font-semibold'}`
               } ${
                 isRtl
                   ? 'font-amiri text-base sm:text-lg md:text-xl leading-[1.9] text-right'
@@ -677,7 +685,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
 
             {/* Click to continue prompt - Style Evoland indicateur ▶ */}
             {!isTyping && (!beat.choices || beat.choices.length === 0) && (
-              <div className="dialogue-next shrink-0 flex justify-end items-center gap-1.5 text-xs font-pixel font-bold pt-1 select-none text-[#3c2311] animate-pulse">
+              <div className="dialogue-next shrink-0 flex justify-end items-center gap-1.5 text-xs font-read font-bold pt-1 select-none text-[#3c2311] animate-pulse">
                 <span>{(UI_EXTRAS[language] || UI_EXTRAS.fr).next}</span>
                 <span className="text-sm font-black text-[#3c2311]">▶</span>
               </div>
@@ -776,7 +784,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
                           className={`leading-snug flex-1 ${
                             isRtl
                               ? 'font-amiri text-base sm:text-lg font-bold text-right'
-                              : 'font-serif text-xs sm:text-sm md:text-[15px] font-bold'
+                              : 'font-read text-xs sm:text-sm md:text-[15px] font-semibold'
                           }`}
                         >
                           {cleanLabel}
