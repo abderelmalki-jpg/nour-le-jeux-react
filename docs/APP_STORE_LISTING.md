@@ -9,8 +9,8 @@ Les longueurs respectent les limites d'Apple (vérifiées).
 | Champ | Valeur | Limite |
 |---|---|---|
 | Nom | `Nour : Jeu Islamique & Quiz` (27) | 30 |
-| Sous-titre | `Aventure, Adab, Coran Enfant` (28) | 30 |
-| Mots-clés | `hadith,musulman,ramadan,priere,ablution,sagesse,famille,educatif,histoire,prophete,halal,rpg,arabe` (98) | 100 |
+| Sous-titre | `À la découverte de ta lumière` (29) | 30 |
+| Mots-clés | `livre,interactif,adab,coran,enfant,hadith,musulman,sagesse,famille,educatif,histoire,valeurs` (92) | 100 |
 
 ### 🇸🇦 Arabe (`ar-SA`)
 | Champ | Valeur | Limite |
@@ -38,31 +38,51 @@ Les longueurs respectent les limites d'Apple (vérifiées).
 > ⚠️ `public/privacy.html` a été mise à jour (iOS, PostHog, paiements web uniquement). **Redéploie le site**
 > (`firebase deploy --only hosting`) pour que l'URL affiche la nouvelle version avant la soumission.
 
-## Texte promotionnel (modifiable sans nouvelle version, 170 max)
+## Positionnement
 
-> Un RPG poétique et sans violence où chaque choix cultive la patience, la douceur et la sagesse. 100 % gratuit, sans publicité.
+Nour est un **livre interactif**, pas un jeu de rôle : on lit (ou on écoute), on touche pour avancer,
+on choisit. On ne dirige pas un personnage librement. **Règle : ne jamais vendre ce que l'app ne fait pas.**
 
-## Description (4000 max)
+## Texte promotionnel (iOS, modifiable sans nouvelle version, 170 max)
 
-> **Nour : retrouve ta lumière.**
-> Une aventure illustrée aux personnages en pixel-art, inspirée des contes d'Orient, où chaque dialogue est une occasion de grandir.
+> Un livre interactif : suis Othmân et sa maman Noura, fais tes choix et découvre l'adab au fil de 5 chapitres. Gratuit, sans publicité.
+
+## Description courte (Google Play, 80 max)
+
+> Un livre interactif où tes choix t'apprennent l'adab. Découvre ta lumière.
+
+## Description (iOS et Google Play, 4000 max)
+
+> Un livre interactif où tes choix t'apprennent l'adab et les valeurs de l'islam.
 >
-> ✨ **Une aventure en 3 chapitres**
-> Du premier Salām au jardin réhabilité, de la colère maîtrisée par le Hilm jusqu'à la montagne intérieure : suis Othmân dans son village et fais grandir sa lumière à chacun de tes choix.
+> Suis le jeune Othmân, guidé par sa maman Noura. Tout commence dans un petit coin de sa chambre. Puis vient le village, ses rencontres, la mosquée, et enfin les chemins les plus reculés de sa région.
 >
-> 🌱 **Des actions dans la vraie vie**
-> Ranger son lit, boire avec Adab, pardonner, rendre visite aux malades… Chaque chapitre propose de petites actions concrètes pour que le jeu transforme vraiment le quotidien.
+> À chaque rencontre, une histoire. À chaque histoire, un choix : que ferais-tu à sa place ?
 >
-> 📖 **Des savoirs sourcés**
-> Quiz de sagesse, hadiths et versets avec leurs références citées, en français, anglais et arabe.
+> Ici, pas de magie, pas d'épée. Ce qu'Othmân affronte, ce sont ses doutes, que le Waswâs lui souffle tout bas.
 >
-> 👨‍👩‍👧 **Fait pour toute la famille**
-> Sans violence, sans publicité, sans achat intégré, sans création de compte. Votre progression reste sur votre appareil.
+> ★ CINQ CHAPITRES
+> • Le premier pas : sortir de sa chambre et aller vers les autres
+> • La colère : apprendre la douceur (hilm)
+> • L'épreuve : ne pas abandonner et faire confiance à Allah (tawakkul)
+> • La reconnaissance : la bonté envers ceux qui t'aiment, tes parents
+> • La persévérance : continuer jusqu'au sommet (sabr)
 >
-> 🔔 **Rappel quotidien facultatif**
-> Une douce notification pour poursuivre l'aventure, désactivable à tout moment.
+> ★ COMMENT ÇA SE JOUE
+> Tu lis l'histoire à ton rythme, tu touches pour avancer et tu choisis les réponses. La plupart des répliques peuvent aussi être écoutées.
 >
-> « Ce jeu n'a de valeur que s'il transforme la vie réelle du joueur. »
+> ★ AUTOUR DE L'HISTOIRE
+> • Des quiz : plus de 130 questions, avec explications et sources
+> • De petits gestes à faire dans la vraie vie, comme ranger son lit ou remercier ses parents
+>
+> POUR TOUTE LA FAMILLE
+> Sans violence, sans publicité, sans achat intégré et sans création de compte. En français, en arabe et en anglais.
+>
+> Le premier pas est le plus difficile. Viens découvrir ta lumière.
+
+> ⚠️ Les formulations religieuses sont à faire relire par une personne de science avant publication.
+> La lecture à voix haute ne couvre pas toutes les répliques (vérifiée surtout en français).
+> Les versions anglaise et arabe de cette description restent à écrire.
 
 ## Nouveautés de la version 1.0.4
 

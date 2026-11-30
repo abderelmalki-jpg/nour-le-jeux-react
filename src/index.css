@@ -1277,6 +1277,40 @@ html.theme-parchment select,
   }
 }
 
+/* Décors en plein écran : l'image couvre tout le téléphone. Comme elle est plus large (16:9)
+   ou plus haute (3:4) que l'écran, elle glisse lentement pour que tout finisse par être vu. */
+.scene-art {
+  object-fit: cover;
+  object-position: 50% 50%;
+  animation: scene-art-pan-x 32s ease-in-out infinite;
+}
+@keyframes scene-art-pan-x {
+  0%, 100% { object-position: 50% 50%; }
+  25% { object-position: 12% 50%; }
+  75% { object-position: 88% 50%; }
+}
+@media (orientation: landscape) {
+  .scene-art {
+    /* cadrage bas : les personnages restent au-dessus de la boîte de dialogue */
+    object-position: 50% 62%;
+    animation-name: scene-art-pan-y;
+  }
+}
+@keyframes scene-art-pan-y {
+  0%, 100% { object-position: 50% 62%; }
+  25% { object-position: 50% 40%; }
+  75% { object-position: 50% 80%; }
+}
+/* Un plan masqué ne bouge pas : il repart du centre quand il apparaît */
+.opacity-0 .scene-art {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-art {
+    animation: none;
+  }
+}
+
 /* Cinematic Grand Finale Rolling Credits (Season 1 End) */
 @keyframes nourCreditsRoll {
   0% {

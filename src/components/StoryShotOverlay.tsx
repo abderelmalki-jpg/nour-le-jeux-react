@@ -50,7 +50,7 @@ export const StoryShotOverlay: React.FC<StoryShotOverlayProps> = ({ scene, curre
             <img
               src={src}
               alt=""
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
               onLoad={() => setLoaded((l) => ({ ...l, [shot.id]: true }))}

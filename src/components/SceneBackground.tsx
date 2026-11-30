@@ -191,7 +191,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               <img
                 src={bgDefait}
                 alt="Chambre au réveil — Lit défait"
-                className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+                className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                   isContemplating ? 'scale-105' : 'scale-100'
                 }`}
                 referrerPolicy="no-referrer"
@@ -214,7 +214,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               <img
                 src={bgFait}
                 alt="Chambre rangée — Lit fait"
-                className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+                className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                   isContemplating ? 'scale-105' : 'scale-100'
                 }`}
                 referrerPolicy="no-referrer"
@@ -274,7 +274,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
                   loop
                   muted
                   playsInline
-                  className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+                  className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                     isContemplating ? 'scale-105' : 'scale-100'
                   }`}
                 />
@@ -282,7 +282,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
                 <img
                   src={shot.src}
                   alt={shot.alt}
-                  className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+                  className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                     isContemplating ? 'scale-105' : 'scale-100'
                   }`}
                   referrerPolicy="no-referrer"
@@ -340,7 +340,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
           <img
             src={shot.src}
             alt={shot.alt}
-            className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+            className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
               isContemplating ? 'scale-105' : 'scale-100'
             }`}
             referrerPolicy="no-referrer"
@@ -371,7 +371,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
           <img
             src={bgDepart}
             alt="Le grand poteau aux chemins, au coucher du soleil"
-            className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+            className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
               isContemplating ? 'scale-105' : 'scale-100'
             }`}
             referrerPolicy="no-referrer"
@@ -405,7 +405,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             }`}
           >
             <img src={bgRenverse} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgRenverse} alt="Place du marché — Étal renversé et fruits au sol" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgRenverse} alt="Place du marché — Étal renversé et fruits au sol" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {bgVillage && (
@@ -415,7 +415,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             }`}
           >
             <img src={bgVillage} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgVillage} alt="Place du marché — Le calme préservé par le silence" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgVillage} alt="Place du marché — Le calme préservé par le silence" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
       </div>
@@ -431,7 +431,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgMefiant && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgMefiant} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgMefiant} alt="Ruelle du village sous la tension" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgMefiant} alt="Ruelle du village sous la tension" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -449,7 +449,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgPatio && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgPatio} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgPatio} alt="Patio ombragé aux vignes et fontaine en pierre claire" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgPatio} alt="Patio ombragé aux vignes et fontaine en pierre claire" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {/* Effet d'eau cristalline et lumière fraîche après les ablutions */}
@@ -476,7 +476,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             }`}
           >
             <img src={bgRenverse} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgRenverse} alt="Le Marchand ramasse péniblement ses grenades au sol" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgRenverse} alt="Le Marchand ramasse péniblement ses grenades au sol" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {bgReconcilie && (
@@ -486,7 +486,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             }`}
           >
             <img src={bgReconcilie} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgReconcilie} alt="Le Marchand réconcilié — Offrande de la grenade de paix" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgReconcilie} alt="Le Marchand réconcilié — Offrande de la grenade de paix" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -509,7 +509,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             }`}
           >
             <img src={bgClimaxFeu} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgClimaxFeu} alt="Combat intérieur — Waswas de la colère et brume ardente" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgClimaxFeu} alt="Combat intérieur — Waswas de la colère et brume ardente" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {bgClimaxApaise && (
@@ -519,7 +519,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             }`}
           >
             <img src={bgClimaxApaise} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgClimaxApaise} alt="Lumière retrouvée — Paix et douceur victorieuses" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgClimaxApaise} alt="Lumière retrouvée — Paix et douceur victorieuses" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -543,7 +543,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -571,13 +571,13 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgDefait && (
           <div className={`absolute inset-0 flex items-center justify-center transition-opacity duration-1000 ease-in-out ${isEcouteDone ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
             <img src={bgDefait} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgDefait} alt="Chambre d'Othmân — Fièvre et corps ralenti" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgDefait} alt="Chambre d'Othmân — Fièvre et corps ralenti" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {bgChambre && (
           <div className={`absolute inset-0 flex items-center justify-center transition-opacity duration-1000 ease-in-out ${isEcouteDone ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
             <img src={bgChambre} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgChambre} alt="Chambre d'Othmân — Accueil doux et verre d'eau fraîche" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgChambre} alt="Chambre d'Othmân — Accueil doux et verre d'eau fraîche" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -593,7 +593,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgMaison && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgMaison} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgMaison} alt="Dispensaire de l'apothicaire — Le Tawakkul des soins" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgMaison} alt="Dispensaire de l'apothicaire — Le Tawakkul des soins" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -609,7 +609,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgMosquee && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgMosquee} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgMosquee} alt="Marches de la mosquée — Celui qui prie avec une attelle" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgMosquee} alt="Marches de la mosquée — Celui qui prie avec une attelle" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -625,7 +625,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgPatio && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgPatio} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgPatio} alt="Patio de la mosquée — Miel, Talbîna et Nigelle" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgPatio} alt="Patio de la mosquée — Miel, Talbîna et Nigelle" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -643,7 +643,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgVerger && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgVerger} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgVerger} alt="Verger au crépuscule — La petite lanterne et la fleur blanche" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgVerger} alt="Verger au crépuscule — La petite lanterne et la fleur blanche" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {/* Glow effect on the lantern and flower when action validated */}
@@ -663,7 +663,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgAmandiers && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgAmandiers} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgAmandiers} alt="Verger d'amandiers en fleurs — La cueillette fraternelle" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgAmandiers} alt="Verger d'amandiers en fleurs — La cueillette fraternelle" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {/* Soft spring sunlight shimmer */}
@@ -691,7 +691,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             <img
               src={bgAtelier}
               alt="Atelier d'Othmân sous la treille de figuiers — Sac de voyageur et outils de sculpture"
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
               referrerPolicy="no-referrer"
@@ -722,7 +722,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgCuisine && (
           <div className="absolute inset-0 flex items-center justify-center">
             <img src={bgCuisine} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgCuisine} alt="Cuisine d'Othmân — La soupière de bouillon chaud et les grenades" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgCuisine} alt="Cuisine d'Othmân — La soupière de bouillon chaud et les grenades" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {/* Warm hearth glow when gratitude action is completed */}
@@ -745,13 +745,13 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         {bgClimaxMontagne && (
           <div className={`absolute inset-0 flex items-center justify-center transition-opacity duration-1000 ease-in-out ${isResolved ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
             <img src={bgClimaxMontagne} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgClimaxMontagne} alt="Sommet de la Montagne Intérieure — Le brouillard violet du découragement" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgClimaxMontagne} alt="Sommet de la Montagne Intérieure — Le brouillard violet du découragement" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         {bgClimaxApaise && (
           <div className={`absolute inset-0 flex items-center justify-center transition-opacity duration-1000 ease-in-out ${isResolved ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
             <img src={bgClimaxApaise} className="absolute inset-0 w-full h-full object-cover opacity-40 blur-2xl transform scale-110" alt="" referrerPolicy="no-referrer" />
-            <img src={bgClimaxApaise} alt="L'Aube sur la Montagne Intérieure — La persévérance triomphante" className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
+            <img src={bgClimaxApaise} alt="L'Aube sur la Montagne Intérieure — La persévérance triomphante" className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${isContemplating ? 'scale-105' : 'scale-100'}`} referrerPolicy="no-referrer" />
           </div>
         )}
         <div className={`absolute inset-0 transition-all duration-1000 pointer-events-none z-10 ${isContemplating ? 'bg-gradient-to-t from-black/40 via-transparent to-black/20' : 'bg-gradient-to-t from-black/20 via-transparent to-black/10'}`} />
@@ -779,7 +779,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             <img
               src={bgClair}
               alt="Sentier lumineux sur la voie de la sagesse"
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
               referrerPolicy="no-referrer"
@@ -813,7 +813,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             loop
             muted
             playsInline
-            className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+            className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
               isContemplating ? 'scale-105' : 'scale-100'
             }`}
           />
@@ -857,7 +857,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             <img
               src={bgMefiant}
               alt="Place du village — Habitants méfiants et distants"
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
               referrerPolicy="no-referrer"
@@ -880,7 +880,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -926,7 +926,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             <img
               src={bgJeuneCorde}
               alt="Ruelle du village — Jeune villageois réparant sa corde"
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
               referrerPolicy="no-referrer"
@@ -949,7 +949,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -994,7 +994,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -1016,7 +1016,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -1062,7 +1062,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -1084,7 +1084,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -1147,7 +1147,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
           <img
             src={bgFin}
             alt="L'aube dorée sur la vallée — Chapitre 1 achevé"
-            className={`relative w-full h-full object-contain object-bottom transition-transform duration-[4000ms] ease-out ${
+            className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
               isContemplating ? 'scale-105' : 'scale-100'
             }`}
             referrerPolicy="no-referrer"
@@ -1179,7 +1179,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
             <SafeVideo
               src="/game-assets/waswas_tornado.mp4"
               poster={bgVortex}
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -1202,7 +1202,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
               loop
               muted
               playsInline
-              className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out pointer-events-none ${
+              className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out pointer-events-none ${
                 isContemplating ? 'scale-105' : 'scale-100'
               }`}
             />
@@ -1234,7 +1234,7 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
         <img
           src={customBg}
           alt={scene.title}
-          className={`relative w-full h-full object-contain object-center transition-transform duration-[4000ms] ease-out ${
+          className={`relative w-full h-full scene-art object-cover transition-transform duration-[4000ms] ease-out ${
             isContemplating ? 'scale-105' : 'scale-100'
           }`}
           referrerPolicy="no-referrer"
