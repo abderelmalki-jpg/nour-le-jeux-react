@@ -175,7 +175,7 @@ export const CharacterAvatar: React.FC<CharacterAvatarProps> = ({
 
   return (
     <div
-      className={`relative ${sizeClasses[size]} rounded-2xl border-2 ${style.bg} flex items-center justify-center shadow-lg transition-all duration-300 overflow-hidden shrink-0`}
+      className={`avatar-frame relative ${sizeClasses[size]} rounded-2xl border-2 ${style.bg} flex items-center justify-center shadow-lg transition-all duration-300 overflow-hidden shrink-0`}
     >
       {/* If avatar image available (custom or default pixel asset), render image */}
       {avatarImg ? (

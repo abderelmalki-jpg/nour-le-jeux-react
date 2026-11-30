@@ -1475,9 +1475,15 @@ export default function App() {
                 advanceBeat();
               }
             }}
-            className="relative w-full h-full flex flex-col justify-between overflow-hidden bg-[#181422] cursor-pointer"
+            className={`relative w-full h-full flex flex-col justify-between overflow-hidden bg-[#181422] cursor-pointer ${
+              !introPrologueChapter && !contemplationState && !sceneTransition &&
+              (currentBeat.type === 'dialogue' || currentBeat.type === 'choice' || currentBeat.type === 'memory_fragments')
+                ? 'story-b'
+                : ''
+            }`}
           >
             {/* Visual Environment Canvas */}
+            <div className="story-stage">
             <SceneBackground
               scene={currentScene}
               currentBeat={currentBeat}
@@ -1489,6 +1495,7 @@ export default function App() {
               completedRealActions={progress.completedRealActions}
             />
             <StoryShotOverlay scene={currentScene} currentBeat={currentBeat} isContemplating={!!contemplationState} />
+            </div>
 
             {/* Contemplation Overlay: 3-4s pause before advancing to next scene for deep immersion */}
             {contemplationState && (
@@ -1566,7 +1573,7 @@ export default function App() {
             })()}
 
             {/* Central / Interactive Beat Controller (flex-1 min-h-0: fits comfortably without pushing the bottom bar) */}
-            <div className={`relative z-30 w-full flex-1 min-h-0 flex flex-col items-center justify-end overflow-y-auto sm:overflow-visible ${
+            <div className={`story-controller relative z-30 w-full flex-1 min-h-0 flex flex-col items-center justify-end overflow-y-auto sm:overflow-visible ${
               menus.showBottom ? 'pb-1 sm:pb-2' : 'pb-[max(0.5rem,env(safe-area-inset-bottom))]'
             }`}>
               {!introPrologueChapter && !contemplationState && !sceneTransition &&

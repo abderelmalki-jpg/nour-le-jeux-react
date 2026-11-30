@@ -341,6 +341,22 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
     setCursorIndex(0);
   }, [beat.id, beat.choices]);
 
+  // Réponses longues : signaler qu'il reste du texte ou des choix à faire défiler
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const [hasMoreBelow, setHasMoreBelow] = useState(false);
+  const checkMoreBelow = () => {
+    const el = scrollRef.current;
+    if (el) setHasMoreBelow(el.scrollHeight - el.clientHeight - el.scrollTop > 6);
+  };
+  useEffect(() => {
+    checkMoreBelow();
+    const el = scrollRef.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const observer = new ResizeObserver(checkMoreBelow);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [beat.id, isTyping, displayedText]);
+
   // Keyboard navigation for Zelda-style choices (Arrow Up, Arrow Down, Enter, Space)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -402,14 +418,16 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
   }, [isTyping, beat.choices, cursorIndex, onSelectChoice, lockedChoicePopup]);
 
   return (
-    <div className={`w-full max-w-xl sm:max-w-2xl md:max-w-3xl lg:max-w-4xl mx-auto px-2 sm:px-4 md:px-6 z-30 select-none flex flex-col items-center ${isWaswas && isTyping ? 'animate-screen-rumble' : ''}`}>
+    <div className={`dialogue-root w-full max-w-xl sm:max-w-2xl md:max-w-3xl lg:max-w-4xl mx-auto px-2 sm:px-4 md:px-6 z-30 select-none flex flex-col items-center ${isWaswas && isTyping ? 'animate-screen-rumble' : ''}`}>
       {/* Dynamic Grand Character Sprite / Actor on Stage (standing tall behind the dialogue box) */}
+      <div className="actor-stage contents">
       <NarrativeActorStage
         speaker={beat.speaker}
         emotion={beat.emotion}
         isTyping={isTyping}
         customAssets={customAssets}
       />
+      </div>
 
       <div
         onClick={
@@ -419,7 +437,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
             ? handleSkipOrNext
             : undefined
         }
-        className={`w-full relative z-20 border-3 ${
+        className={`dialogue-card w-full relative z-20 border-3 ${
           beat.isPontDeNour
             ? 'bg-[#f4faef] border-emerald-700 shadow-[0_6px_0_#1b4332] text-[#1b3d2b]'
             : 'bg-[#fbf7ee]/95 backdrop-blur-md border-[#3c2311] shadow-[0_6px_0_#241407] text-[#3c2311]'
@@ -457,7 +475,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
 
         {/* Floating Name Banner Plaque */}
         {beat.speaker && beat.speaker !== 'system' && (
-          <div className="absolute -top-3.5 sm:-top-4.5 left-3 sm:left-6 z-30 flex items-center">
+          <div className="dialogue-name absolute -top-3.5 sm:-top-4.5 left-3 sm:left-6 z-30 flex items-center">
             <div
               className={`px-3 sm:px-5 py-0.5 sm:py-1 rounded-t-lg sm:rounded-t-xl rounded-br-xl sm:rounded-br-2xl border shadow-[0_4px_12px_rgba(0,0,0,0.6)] flex items-center gap-1.5 ${getSpeakerTagStyle()}`}
               style={{
@@ -471,12 +489,12 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
           </div>
         )}
 
-        <div className="dialogue-scroll flex flex-col gap-2 max-h-[48dvh] sm:max-h-[54dvh] overflow-y-auto pr-0.5 custom-scrollbar">
-          <div className="flex items-start sm:items-stretch gap-2.5 sm:gap-4 shrink-0">
+        <div ref={scrollRef} onScroll={checkMoreBelow} className="dialogue-scroll flex flex-col gap-2 max-h-[48dvh] sm:max-h-[54dvh] overflow-y-auto pr-0.5 custom-scrollbar">
+          <div className={`dialogue-row flex items-start sm:items-stretch gap-2.5 sm:gap-4 shrink-0 ${beat.choices && beat.choices.length > 0 ? 'with-choices' : ''} ${(beat.choices?.length ?? 0) > 3 ? 'many-choices' : ''}`}>
             {/* Incrusted Speaker Avatar / Portrait Medallion (hidden on narrow mobile during choices to give full width) */}
             {beat.speaker && beat.speaker !== 'system' && (
               <div
-                className={`flex-col items-center justify-start sm:justify-center pt-0.5 sm:pt-0 shrink-0 ${
+                className={`dialogue-portrait flex-col items-center justify-start sm:justify-center pt-0.5 sm:pt-0 shrink-0 ${
                   beat.choices && beat.choices.length > 0 ? 'hidden sm:flex' : 'flex'
                 }`}
               >
@@ -494,7 +512,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
             )}
 
             {/* Dialogue Header Controls + Text Column */}
-            <div className="flex-1 min-w-0 flex flex-col gap-1.5 sm:gap-2">
+            <div className="dialogue-column flex-1 min-w-0 flex flex-col gap-1.5 sm:gap-2">
               {/* Top Bar inside box: Voice narration toggle, replay & skip button */}
               <div className="flex items-center justify-end flex-wrap min-h-[20px] sm:min-h-[24px] gap-1.5 sm:gap-2 shrink-0">
               {/* Skip already-read replies (returning players) */}
@@ -639,7 +657,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
             {/* Main Dialogue Text lines — framed with a golden border when presenting a choice question */}
             <div
               dir={isRtl ? 'rtl' : 'ltr'}
-              className={`shrink-0 whitespace-pre-line break-words text-[#3c2311] ${
+              className={`dialogue-text shrink-0 whitespace-pre-line break-words text-[#3c2311] ${
                 beat.choices && beat.choices.length > 0
                   ? 'bg-[#fdf7e7] border-2 border-[#c89238] rounded-2xl px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_2px_10px_rgba(180,120,30,0.12)] font-cinzel font-black'
                   : 'min-h-[32px] sm:min-h-[44px] font-pixel font-bold'
@@ -659,7 +677,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
 
             {/* Click to continue prompt - Style Evoland indicateur ▶ */}
             {!isTyping && (!beat.choices || beat.choices.length === 0) && (
-              <div className="shrink-0 flex justify-end items-center gap-1.5 text-xs font-pixel font-bold pt-1 select-none text-[#3c2311] animate-pulse">
+              <div className="dialogue-next shrink-0 flex justify-end items-center gap-1.5 text-xs font-pixel font-bold pt-1 select-none text-[#3c2311] animate-pulse">
                 <span>{(UI_EXTRAS[language] || UI_EXTRAS.fr).next}</span>
                 <span className="text-sm font-black text-[#3c2311]">▶</span>
               </div>
@@ -735,6 +753,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
                     return (
                       <button
                         key={choice.id}
+                        data-actif={isSelected || isCursorActive}
                         disabled={selectedChoiceId !== null}
                         onMouseEnter={() => setCursorIndex(idx)}
                         onClick={(e) => {
@@ -781,6 +800,9 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
               </div>
             )}
         </div>
+        {hasMoreBelow && (
+          <div className="dialogue-more" aria-hidden="true">▼</div>
+        )}
       </div>
 
       {/* Friendly Locked Choice Modal / Stripe Launch Promo */}
