@@ -23,6 +23,7 @@ interface PixelioHeaderProps {
   onReturnToMenu?: () => void;
   customAssets?: CustomAssetsConfig;
   hasSpiritualGatePending?: boolean;
+  onMenuOpenChange?: (open: boolean) => void;
 }
 
 export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
@@ -37,7 +38,8 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
   onOpenLanding,
   onReturnToMenu,
   customAssets,
-  hasSpiritualGatePending = false
+  hasSpiritualGatePending = false,
+  onMenuOpenChange
 }) => {
   const heroAvatar = customAssets?.characters?.personnage || PIXEL_ASSETS.traveler;
   const { isParchment, toggleTheme } = useTheme();
@@ -132,6 +134,10 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
   const [showLangMenu, setShowLangMenu] = useState(false);
   const [justSaved, setJustSaved] = useState(false);
   const langMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    onMenuOpenChange?.(showLangMenu);
+  }, [showLangMenu, onMenuOpenChange]);
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {

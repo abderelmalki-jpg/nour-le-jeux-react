@@ -633,7 +633,7 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
         `}</style>
 
         {/* 1. Top Header: Clean Scene Number Pill */}
-        <div className="pt-5 pb-1 px-6 flex flex-col items-center text-center z-10">
+        <div className="scene-card-head pt-5 pb-1 px-6 flex flex-col items-center text-center z-10">
           <div className="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-[#f4ebd9] border border-[#d2be9f] text-[#8c5a2b] shadow-xs">
             <span className="text-amber-600 text-xs">✦</span>
             <span className="font-cinzel text-xs font-bold tracking-widest uppercase">
@@ -646,7 +646,7 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
         </div>
 
         {/* 2. Companion Journey Bar: Othmân & Noura walking together ➔ Destination */}
-        <div className="px-6 sm:px-8 py-2.5 flex items-center justify-center gap-3 z-10 max-w-md mx-auto w-full">
+        <div className="scene-card-trail px-6 sm:px-8 py-2.5 flex items-center justify-center gap-3 z-10 max-w-md mx-auto w-full">
           {/* Othmân & Noura Together (Companion Duo) */}
           <div className="flex items-center -space-x-2.5 rtl:space-x-reverse shrink-0" title="Othmân & Noura">
             <div className="relative z-10 w-10 h-10 rounded-full border-2 border-[#d97c27] bg-[#1a1209] overflow-hidden shadow-sm flex items-center justify-center">
@@ -721,7 +721,7 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
 
         {/* 3. Central 16:9 Cinematic Landscape Frame */}
         <div className="px-5 sm:px-8 py-2 z-10">
-          <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden border-2 border-[#d97c27]/40 shadow-md group bg-[#161322]">
+          <div className="scene-card-image relative w-full aspect-[16/9] rounded-2xl overflow-hidden border-2 border-[#d97c27]/40 shadow-md group bg-[#161322]">
             {transitionMeta.video ? (
               <video
                 src={transitionMeta.video}
@@ -745,7 +745,7 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
         </div>
 
         {/* 4. Scene Title & Brief */}
-        <div className="px-6 sm:px-10 py-2.5 text-center flex flex-col gap-1.5 z-10">
+        <div className="scene-card-text px-6 sm:px-10 py-2.5 text-center flex flex-col gap-1.5 z-10">
           {/* Main Title with Elegant Ornaments */}
           <h2 className="font-cinzel text-xl sm:text-2xl font-black text-[#3a2312] tracking-wide flex items-center justify-center gap-2">
             <span className="text-amber-600 text-sm">✦</span>
@@ -786,7 +786,7 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
         )}
 
         {/* 5. Bottom Action: Noble CTA Button */}
-        <div className="pt-2 pb-6 px-6 sm:px-10 flex flex-col items-center z-10">
+        <div className="scene-card-cta pt-2 pb-6 px-6 sm:px-10 flex flex-col items-center z-10">
           <button
             type="button"
             onClick={(e) => {

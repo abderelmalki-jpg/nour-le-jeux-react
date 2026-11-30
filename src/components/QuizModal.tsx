@@ -141,7 +141,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({
       dir={isRtl ? 'rtl' : 'ltr'}
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/65 backdrop-blur-xs animate-in fade-in duration-200 select-none"
     >
-      <div className="w-full max-w-lg bg-[#fbf7ee] border-3 border-[#3a2312] rounded-3xl shadow-[0_8px_0_#3a2312] flex flex-col max-h-[85vh] relative overflow-hidden animate-in zoom-in-95 duration-200">
+      <div className="story-quiz w-full max-w-lg bg-[#fbf7ee] border-3 border-[#3a2312] rounded-3xl shadow-[0_8px_0_#3a2312] flex flex-col max-h-[85vh] relative overflow-hidden animate-in zoom-in-95 duration-200">
         {/* Scrollable Content Body */}
         <div
           ref={scrollContainerRef}
@@ -170,7 +170,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({
               </div>
 
               {/* 4 Options Grid — wrong attempts are crossed out WITHOUT revealing the right answer until found */}
-              <div className="grid grid-cols-1 gap-2.5 shrink-0">
+              <div className="story-quiz-options grid grid-cols-1 gap-2.5 shrink-0">
                 {normalizedOptions.map((option) => {
                   const isWrongTried = wrongOptionIds.includes(option.id);
                   const resolvedStyle = isWrongTried
@@ -241,7 +241,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({
         </div>
 
         {/* Pinned Sticky Bottom Footer */}
-        <div className="p-3 sm:p-4 bg-[#f3ebd9] border-t-2 border-[#3a2312] shrink-0 z-10">
+        <div className="story-quiz-footer p-3 sm:p-4 bg-[#f3ebd9] border-t-2 border-[#3a2312] shrink-0 z-10">
           <div className="flex flex-col gap-2">
             {!isSolved && wrongOptionIds.length === 0 && (
               <div className="text-center py-1">

@@ -1,16 +1,18 @@
 // Génère l'icône App Store (1024x1024, sans transparence) et les écrans de lancement iOS
-// à partir de public/logo.png. Usage : node scripts/generate_ios_assets.mjs
+// Icône : design/icone/nour_icone_1024.png ; écrans de lancement : public/logo.png.
+// Usage : node scripts/generate_ios_assets.mjs
 import sharp from 'sharp';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const icon = path.join(root, 'design', 'icone', 'nour_icone_1024.png');
 const logo = path.join(root, 'public', 'logo.png');
 const assets = path.join(root, 'ios', 'App', 'App', 'Assets.xcassets');
 const BG = '#0e0b14'; // même couleur que theme-color dans index.html
 
 // Icône : l'App Store refuse toute transparence -> on aplatit sur le fond de l'app.
-await sharp(logo)
+await sharp(icon)
   .resize(1024, 1024, { fit: 'cover' })
   .flatten({ background: BG })
   .removeAlpha()

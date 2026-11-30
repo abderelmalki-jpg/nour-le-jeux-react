@@ -14,6 +14,7 @@ import { getLocalizedScene, getLocalizedHabitMessage } from './utils/narrativeI1
 import { PlayerProgress, DialogueChoice, TravelerAppearance, Scene, CharacterTraits } from './types';
 import { PixelioHeader } from './components/PixelioHeader';
 import { BottomNavBar, TabType } from './components/BottomNavBar';
+import { useAutoHideMenus } from './utils/useAutoHideMenus';
 import { HomeScreen } from './components/screens/HomeScreen';
 import { TravelMapScreen } from './components/screens/TravelMapScreen';
 import { QuestsScreen } from './components/screens/QuestsScreen';
@@ -44,7 +45,7 @@ import { speechManager } from './utils/speech';
 import { refreshDailyReminder } from './utils/notifications';
 import { loadCustomAssets, CustomAssetsConfig, PIXEL_ASSETS, DEFAULT_ASSETS } from './utils/assets';
 import { getSupporterStatus, setSupporterStatus, SUPPORTER_EVENT_NAME, SUPPORT_ENABLED } from './utils/stripe';
-import { Sparkles, Play, Compass, Shield, ChevronLeft, ChevronRight, BookOpen, ScrollText, MessageSquareQuote, FastForward, Flame } from 'lucide-react';
+import { Sparkles, Play, Compass, Shield, ChevronLeft, ChevronRight, BookOpen, ScrollText, MessageSquareQuote, FastForward, Flame, Menu } from 'lucide-react';
 import { DOCUMENT_TITLES } from './i18n/uiExtras';
 import {
   submitStoryXpScore,
@@ -1245,6 +1246,12 @@ export default function App() {
     }
   }, [progress.waswasXp, showSplash, viewMode, activeTab, showWaswasGameOver, softGameOverChoiceId]);
 
+  // Pendant l'histoire, les menus se masquent seuls pour laisser la place à la scène
+  const menus = useAutoHideMenus(
+    viewMode === 'game' && activeTab === 'adventure' && !showSplash && !introPrologueChapter && currentBeat?.type !== 'chapter_end',
+    `${progress.xp}:${progress.waswasXp || 0}`
+  );
+
   if (viewMode === 'landing') {
     return (
       <Suspense fallback={<div className="min-h-screen bg-[#f6ebd7]" />}>
@@ -1257,8 +1264,27 @@ export default function App() {
     <main className={`w-screen w-full h-screen h-[100dvh] max-h-[100dvh] flex flex-col justify-between overflow-hidden select-none font-sans relative transition-colors duration-300 ${
       isParchment ? 'bg-[#f6ebd7] text-[#2b2118]' : 'bg-[#0f131d] text-[#dfe2f1]'
     }`}>
+      {/* Bouton discret pour rouvrir les menus masqués */}
+      {!menus.showTop && (
+        <button
+          type="button"
+          onClick={() => {
+            soundManager.playSelect();
+            menus.reveal();
+          }}
+          aria-label={language === 'ar' ? 'إظهار القوائم' : language === 'en' ? 'Show menus' : 'Afficher les menus'}
+          className={`absolute z-40 top-[max(0.5rem,env(safe-area-inset-top))] ${
+            isRtl ? 'left-[max(0.5rem,env(safe-area-inset-left))]' : 'right-[max(0.5rem,env(safe-area-inset-right))]'
+          } w-11 h-11 rounded-xl bg-black/45 border-2 border-amber-400/50 text-amber-100 flex items-center justify-center cursor-pointer active:scale-95`}
+        >
+          <Menu className="w-5 h-5" />
+        </button>
+      )}
+
       {/* Top Header Bar (Unique, Transparent & Unified) */}
+      <div className={menus.showTop ? 'contents' : 'hidden'} onPointerDownCapture={menus.reveal}>
       <PixelioHeader
+        onMenuOpenChange={menus.setHeld}
         level={progress.level}
         xp={progress.xp}
         maxXp={
@@ -1284,6 +1310,7 @@ export default function App() {
         customAssets={customAssets}
         hasSpiritualGatePending={hasSpiritualGatePending}
       />
+      </div>
 
       {/* Centered Floating Status Toasts (XP, Waswâs, Streak) - Perfectly Centered, Sleek & Compact */}
       {(xpToast || (waswasToast && activeTab !== 'adventure') || streakCelebration) && (
@@ -1539,7 +1566,9 @@ export default function App() {
             })()}
 
             {/* Central / Interactive Beat Controller (flex-1 min-h-0: fits comfortably without pushing the bottom bar) */}
-            <div className="relative z-30 w-full flex-1 min-h-0 flex flex-col items-center justify-end pb-1 sm:pb-2 overflow-y-auto sm:overflow-visible">
+            <div className={`relative z-30 w-full flex-1 min-h-0 flex flex-col items-center justify-end overflow-y-auto sm:overflow-visible ${
+              menus.showBottom ? 'pb-1 sm:pb-2' : 'pb-[max(0.5rem,env(safe-area-inset-bottom))]'
+            }`}>
               {!introPrologueChapter && !contemplationState && !sceneTransition &&
                 (currentBeat.type === 'dialogue' ||
                   currentBeat.type === 'choice' ||
@@ -1795,12 +1824,14 @@ export default function App() {
         </button>
       )}
 
-      {/* Bottom Navigation Bar: Always visible everywhere, on mobile & desktop */}
-      <BottomNavBar
-        activeTab={activeTab}
-        onSelectTab={(tab) => setActiveTab(tab)}
-        unreadQuestsCount={unreadQuests}
-      />
+      {/* Bottom Navigation Bar: always visible on menu tabs, auto-hidden during the story */}
+      <div className={menus.showBottom ? 'contents' : 'hidden'} onPointerDownCapture={menus.reveal}>
+        <BottomNavBar
+          activeTab={activeTab}
+          onSelectTab={(tab) => setActiveTab(tab)}
+          unreadQuestsCount={unreadQuests}
+        />
+      </div>
 
       {/* Noura Guide Modal (Manual on-demand advice from travel map only) */}
       {aldwinModal && activeTab !== 'adventure' && (

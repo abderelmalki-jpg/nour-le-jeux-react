@@ -471,7 +471,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
           </div>
         )}
 
-        <div className="flex flex-col gap-2 max-h-[48dvh] sm:max-h-[54dvh] overflow-y-auto pr-0.5 custom-scrollbar">
+        <div className="dialogue-scroll flex flex-col gap-2 max-h-[48dvh] sm:max-h-[54dvh] overflow-y-auto pr-0.5 custom-scrollbar">
           <div className="flex items-start sm:items-stretch gap-2.5 sm:gap-4 shrink-0">
             {/* Incrusted Speaker Avatar / Portrait Medallion (hidden on narrow mobile during choices to give full width) */}
             {beat.speaker && beat.speaker !== 'system' && (
@@ -679,7 +679,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
                 )}
 
                 {/* Vertical Stacked Clean Choice Tiles */}
-                <div className="flex flex-col gap-2">
+                <div className="dialogue-choices flex flex-col gap-2">
                   {beat.choices.map((choice, idx) => {
                     const isSelected = selectedChoiceId === choice.id;
                     const isCursorActive = cursorIndex === idx;

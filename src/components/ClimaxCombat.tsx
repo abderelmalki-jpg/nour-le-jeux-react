@@ -1205,7 +1205,7 @@ export const ClimaxCombat: React.FC<ClimaxCombatProps> = ({
       {/* Gradient overlay to ensure modal readability in the center, keeping sides clear */}
       <div className="absolute inset-0 bg-gradient-to-r from-transparent via-black/80 to-transparent pointer-events-none" />
 
-      <div className="w-full max-w-md bg-[#fbf7ee] border-3 border-[#3a2312] rounded-3xl shadow-[0_8px_0_#3a2312] flex flex-col max-h-[94vh] sm:max-h-[90vh] relative overflow-hidden animate-in zoom-in-95 duration-200 z-10">
+      <div className="story-combat w-full max-w-md bg-[#fbf7ee] border-3 border-[#3a2312] rounded-3xl shadow-[0_8px_0_#3a2312] flex flex-col max-h-[94vh] sm:max-h-[90vh] relative overflow-hidden animate-in zoom-in-95 duration-200 z-10">
         {/* HEADER: Dual Mini Health Bars (Othmân vs Grand Waswâs) */}
         <div className="p-3 sm:p-3.5 bg-[#f3ebd9] border-b-2 border-[#3a2312] shrink-0 flex items-center justify-between gap-3">
           {/* Othmân Sérénité */}
@@ -1337,7 +1337,7 @@ export const ClimaxCombat: React.FC<ClimaxCombatProps> = ({
               )}
 
               {/* Riposte Choice Buttons */}
-              <div className="flex flex-col gap-2 mt-0.5">
+              <div className="story-combat-options flex flex-col gap-2 mt-0.5">
                 <span className="text-[10px] font-black uppercase tracking-wider text-[#8c5a2b] font-cinzel">
                   {choosePrompt}
                 </span>

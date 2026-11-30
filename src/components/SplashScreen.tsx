@@ -244,11 +244,11 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
         </div>
 
         {/* CENTRE : TITRE EN PIXEL ART & MENUS TUILES CLAIRES */}
-        <div className="relative z-20 w-full max-w-sm flex-1 flex flex-col items-center justify-center my-auto py-2">
+        <div className="splash-main relative z-20 w-full max-w-sm flex-1 flex flex-col items-center justify-center my-auto py-2">
           {/* ========================================================= */}
           {/* GRAND TITRE RPG DU JEU EN PIXEL ART */}
           {/* ========================================================= */}
-          <div className="flex flex-col items-center justify-center mb-6 sm:mb-8 select-none">
+          <div className="splash-logo flex flex-col items-center justify-center mb-6 sm:mb-8 select-none">
             {/* NOUR Title with Golden Gradient & Deep Shadow */}
             <h1
               className="font-pixel text-5xl sm:text-6xl md:text-7xl font-black uppercase text-center tracking-widest"
@@ -279,7 +279,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           {/* VUE 1 : MENU PRINCIPAL */}
           {/* ========================================================= */}
           {screenMode === 'title' && (
-            <div className="w-full flex flex-col gap-3 items-stretch max-w-[290px] sm:max-w-[320px] animate-in fade-in zoom-in-95 duration-200">
+            <div className="splash-menu w-full flex flex-col gap-3 items-stretch max-w-[290px] sm:max-w-[320px] animate-in fade-in zoom-in-95 duration-200">
               <button
                 type="button"
                 onClick={() => {
@@ -344,7 +344,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           {/* VUE 2 : MODE HISTOIRE (Nouvelle Partie, Continuer, Chapitres) */}
           {/* ========================================================= */}
           {screenMode === 'story_menu' && (
-            <div className="w-full flex flex-col gap-3 items-stretch max-w-[290px] sm:max-w-[320px] animate-in fade-in zoom-in-95 duration-200">
+            <div className="splash-menu w-full flex flex-col gap-3 items-stretch max-w-[290px] sm:max-w-[320px] animate-in fade-in zoom-in-95 duration-200">
               <button
                 type="button"
                 onClick={() => {
@@ -401,7 +401,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           {/* VUE 3 : CONTINUER / SLOTS DE SAUVEGARDE (Capture 3 Evoland) */}
           {/* ========================================================= */}
           {screenMode === 'continue_slots' && (
-            <div className="w-full flex flex-col gap-2.5 sm:gap-3 items-stretch max-w-[320px] sm:max-w-[360px] animate-in fade-in zoom-in-95 duration-200">
+            <div className="splash-menu w-full flex flex-col gap-2.5 sm:gap-3 items-stretch max-w-[320px] sm:max-w-[360px] animate-in fade-in zoom-in-95 duration-200">
               {/* Slot 1 : Sauvegarde active ou vide */}
               {hasSavedGame ? (
                 <button
@@ -471,7 +471,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           {/* VUE 4 : OPTIONS DU JEU */}
           {/* ========================================================= */}
           {screenMode === 'options' && (
-            <div className="w-full flex flex-col gap-2.5 items-stretch max-w-[320px] animate-in fade-in zoom-in-95 duration-200">
+            <div className="splash-menu w-full flex flex-col gap-2.5 items-stretch max-w-[320px] animate-in fade-in zoom-in-95 duration-200">
               {/* Tuile Langue */}
               <div className="pixel-tile-frame p-3 rounded-md flex flex-col gap-1.5">
                 <span className="font-pixel text-xs font-bold text-[#8c5a2b] uppercase tracking-wider">
@@ -541,7 +541,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           {screenMode === 'achievements' && (
             <div
               dir={uiLang === 'ar' ? 'rtl' : 'ltr'}
-              className="w-full flex flex-col gap-2.5 items-stretch max-w-[360px] animate-in fade-in zoom-in-95 duration-200"
+              className="splash-menu w-full flex flex-col gap-2.5 items-stretch max-w-[360px] animate-in fade-in zoom-in-95 duration-200"
             >
               <div className="pixel-tile-frame p-3 rounded-md flex flex-col gap-2">
                 <div className="flex items-center justify-between border-b-2 border-[#3c2311] pb-1.5">
@@ -625,7 +625,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           {/* VUE 6 : SÉLECTION DES CHAPITRES */}
           {/* ========================================================= */}
           {screenMode === 'chapters' && (
-            <div className="w-full flex flex-col gap-2 max-w-md max-h-[60vh] overflow-y-auto pr-1 animate-in fade-in zoom-in-95 duration-200">
+            <div className="splash-menu w-full flex flex-col gap-2 max-w-md max-h-[60vh] overflow-y-auto pr-1 animate-in fade-in zoom-in-95 duration-200">
               <div className="flex items-center justify-between pb-1 border-b-2 border-[#3c2311] mb-1">
                 <span className="font-pixel text-sm sm:text-base font-black text-[#3c2311] uppercase">
                   {ux.chapterSelect}
