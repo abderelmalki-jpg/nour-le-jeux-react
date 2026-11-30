@@ -638,6 +638,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
 
             {/* Main Dialogue Text lines — framed with a golden border when presenting a choice question */}
             <div
+              dir={isRtl ? 'rtl' : 'ltr'}
               className={`shrink-0 whitespace-pre-line break-words text-[#3c2311] ${
                 beat.choices && beat.choices.length > 0
                   ? 'bg-[#fdf7e7] border-2 border-[#c89238] rounded-2xl px-3.5 py-2.5 sm:px-4 sm:py-3 shadow-[0_2px_10px_rgba(180,120,30,0.12)] font-cinzel font-black'

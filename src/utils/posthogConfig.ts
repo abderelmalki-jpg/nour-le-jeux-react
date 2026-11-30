@@ -2,7 +2,7 @@ import posthog from 'posthog-js';
 import { isNativeApp } from './platform';
 
 export const posthogApiKey: string =
-  import.meta.env.VITE_POSTHOG_PROJECT_TOKEN || 'phc_si9wAvbE35sJQojXKyZy4EKcSfEdYwYN4V2rJqbfr3iu';
+  import.meta.env.VITE_POSTHOG_PROJECT_TOKEN || 'phc_pw9ZdTT5P52wN3jSPQBtxEwqtuyU8yHpag9Kybwrgb9A';
 export const posthogHost: string = import.meta.env.VITE_POSTHOG_HOST || 'https://eu.i.posthog.com';
 
 // App native (iOS/Android) : analytics minimaux et anonymes, sans enregistrement de session,
