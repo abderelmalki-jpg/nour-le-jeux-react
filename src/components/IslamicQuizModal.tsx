@@ -201,7 +201,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         tabHome: 'Home',
         tabTrain: 'Learn',
         tabComp: 'Compete',
-        tabRank: 'My records',
+        tabRank: 'Records',
         tabInfo: 'Stats',
         homeTrainTitle: 'Learning Mode',
         homeTrainDesc: 'Practice by topic & level at your own pace with cited sources',
@@ -268,7 +268,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
       tabHome: 'Accueil',
       tabTrain: 'Apprendre',
       tabComp: 'Défi',
-      tabRank: 'Mes records',
+      tabRank: 'Records',
       tabInfo: 'Infos',
       homeTrainTitle: 'Apprentissage',
       homeTrainDesc: 'Entraîne-toi par thème et par niveau, avec explications et sources',
@@ -684,14 +684,16 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         </div>
 
         {/* MAIN SCROLLABLE CONTENT AREA WITH SERENE PIXEL-ART BACKDROP */}
-        <div className="flex-1 min-h-0 overflow-y-auto relative">
+        {/* Le décor reste borné à cette zone : en `fixed`, il couvrait tout l'écran et masquait les onglets du bas.
+            La zone défilante a une hauteur définie pour que `min-h-full justify-center` centre chaque écran. */}
+        <div className="flex-1 min-h-0 relative">
           {/* Pixel-Art Scenic Background */}
           <div
-            className="fixed sm:absolute inset-0 bg-cover bg-center pointer-events-none transition-all duration-500"
+            className="absolute inset-0 bg-cover bg-center pointer-events-none transition-all duration-500"
             style={{ backgroundImage: `url('${activeBgImage}')` }}
           />
-          <div className="fixed sm:absolute inset-0 bg-gradient-to-b from-[#1a1008]/55 via-[#fbf7ee]/45 to-[#1a1008]/65 pointer-events-none" />
-          <div className="relative z-10 min-h-full">
+          <div className="absolute inset-0 bg-gradient-to-b from-[#1a1008]/55 via-[#fbf7ee]/45 to-[#1a1008]/65 pointer-events-none" />
+          <div className="absolute inset-0 overflow-y-auto">
           {/* ===================================================== */}
           {/* TAB 1 : HOME (Apprentissage / Compétition medallions) */}
           {/* ===================================================== */}
@@ -781,7 +783,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           {/* TAB 2 : TRAINING (Colored Theme Ribbons OR Questions) */}
           {/* ===================================================== */}
           {activeTab === 'training' && !selectedTheme && (
-            <div className="p-4 sm:p-5 flex flex-col gap-2.5">
+            <div className="p-4 sm:p-5 flex flex-col justify-center min-h-full gap-2.5">
               <div className="text-center mb-1">
                 <h2 className="inline-block px-4 py-1 rounded-full bg-[#2b180b]/85 border border-amber-400/40 font-cinzel font-black text-sm sm:text-base text-amber-100 uppercase tracking-wider shadow-sm">
                   {ui.chooseTheme}
@@ -943,7 +945,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
 
           {/* STEP 2C : ACTIVE TRAINING QUESTION (2x2 Colored Grid + 1-Tap Instant Feedback) */}
           {activeTab === 'training' && selectedTheme && selectedDiff && currentTrainQuiz && (
-            <div className="p-4 sm:p-5 flex flex-col gap-3">
+            <div className="p-4 sm:p-5 flex flex-col justify-center min-h-full gap-3">
               {/* Top Bar: Score circle left + Theme & Difficulty ribbons right (Inspired by shot 7 & 8) */}
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
@@ -1063,7 +1065,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           {/* TAB 3 : COMPETITION (Setup / Timed 90s / Results)     */}
           {/* ===================================================== */}
           {activeTab === 'competition' && compPhase === 'setup' && (
-            <div className="p-5 sm:p-6 flex flex-col items-center gap-4">
+            <div className="p-5 sm:p-6 flex flex-col items-center justify-center min-h-full gap-4">
               <div className="px-5 py-1.5 rounded-2xl bg-gradient-to-r from-[#d97c27] to-[#b45309] text-white font-cinzel font-black text-base sm:text-lg tracking-wider border-2 border-[#3a2312] shadow-md">
                 {ui.compHeader}
               </div>
@@ -1123,7 +1125,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           )}
 
           {activeTab === 'competition' && compPhase === 'playing' && currentCompQuiz && (
-            <div className="p-4 sm:p-5 flex flex-col gap-3">
+            <div className="p-4 sm:p-5 flex flex-col justify-center min-h-full gap-3">
               {/* Live HUD: Score + Flash left, Circular SVG Timer right (Inspired by reference video) */}
               <div className="flex items-center justify-between gap-2">
                 <div className="flex flex-col gap-1">
@@ -1273,7 +1275,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           {/* TAB 4 : LEADERBOARD (TOP 100 — Inspired by shot 1)    */}
           {/* ===================================================== */}
           {activeTab === 'leaderboard' && (
-            <div className="p-4 sm:p-5 flex flex-col gap-3">
+            <div className="p-4 sm:p-5 flex flex-col justify-center min-h-full gap-3">
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <span className="px-3.5 py-1 rounded-xl bg-gradient-to-r from-[#3a2312] to-[#5c361a] text-amber-200 font-cinzel font-black text-sm tracking-widest border border-[#d97c27]">
@@ -1355,7 +1357,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           {/* TAB 5 : STATS & SETTINGS (Inspired by screenshot 4)   */}
           {/* ===================================================== */}
           {activeTab === 'info' && (
-            <div className="p-5 flex flex-col gap-4">
+            <div className="p-5 flex flex-col justify-center min-h-full gap-4">
               <h2 className="font-cinzel font-black text-center text-base sm:text-lg text-[#3a2312] uppercase tracking-wider">
                 {ui.infoTitle}
               </h2>
