@@ -88,8 +88,6 @@ export interface ScreensTranslations {
     optionsTitle: string;
     soundEffects: string;
     soundMuted: string;
-    visualAssets: string;
-    openBtn: string;
     autoSaveActive: string;
     realTimeBadge: string;
     restartGameBtn: string;
@@ -252,8 +250,6 @@ export const SCREENS_TRANSLATIONS: Record<Language, ScreensTranslations> = {
       optionsTitle: 'Options & Paramètres',
       soundEffects: 'Effets sonores',
       soundMuted: 'Son coupé',
-      visualAssets: 'Assets Visuels',
-      openBtn: 'Ouvrir ➔',
       autoSaveActive: 'Sauvegarde automatique active',
       realTimeBadge: 'Temps réel ✓',
       restartGameBtn: 'Recommencer la partie à zéro',
@@ -414,8 +410,6 @@ export const SCREENS_TRANSLATIONS: Record<Language, ScreensTranslations> = {
       optionsTitle: 'Options & Settings',
       soundEffects: 'Sound effects',
       soundMuted: 'Sound muted',
-      visualAssets: 'Visual Assets',
-      openBtn: 'Open ➔',
       autoSaveActive: 'Autosave active',
       realTimeBadge: 'Real time ✓',
       restartGameBtn: 'Restart game from scratch',
@@ -576,8 +570,6 @@ export const SCREENS_TRANSLATIONS: Record<Language, ScreensTranslations> = {
       optionsTitle: 'الْإِعْدَادَاتُ وَالْخِيَارَاتُ',
       soundEffects: 'الْمُؤَثِّرَاتُ الصَّوْتِيَّةُ',
       soundMuted: 'كَتْمُ الصَّوْتِ',
-      visualAssets: 'الرُّسُومَاتُ',
-      openBtn: 'فَتْحٌ ➔',
       autoSaveActive: 'الْحِفْظُ التِّلْقَائِيُّ مُفَعَّلٌ',
       realTimeBadge: 'فَوْرِيٌّ ✓',
       restartGameBtn: 'إِعَادَةُ اللُّعْبَةِ مِنَ الصِّفْرِ',

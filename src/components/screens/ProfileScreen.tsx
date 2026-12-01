@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Flame, Trophy, Award, Sparkles, ChevronLeft, ChevronRight, Check, Shield, BookOpen, Clock, Heart, Anchor, Sun, Map, RotateCcw, Save, ScrollText, Volume2, VolumeX, Image as ImageIcon, ArrowRight, Lock, CheckCircle2, Star, GraduationCap } from 'lucide-react';
+import { Flame, Trophy, Award, Sparkles, ChevronLeft, ChevronRight, Check, Shield, BookOpen, Clock, Heart, Anchor, Sun, Map, RotateCcw, Save, ScrollText, Volume2, VolumeX, ArrowRight, Lock, CheckCircle2, Star, GraduationCap } from 'lucide-react';
 import { PlayerProgress, TravelerAppearance, BadgeItem, PLAYER_RANKS, getPlayerRank, getNextPlayerRank, CharacterTraits } from '../../types';
 import { PIXEL_ASSETS } from '../../utils/assets';
 import { soundManager } from '../../utils/audio';
@@ -12,7 +12,6 @@ interface ProfileScreenProps {
   progress: PlayerProgress;
   soundEnabled?: boolean;
   onToggleSound?: () => void;
-  onOpenAssetManager?: () => void;
   onOpenKnowledge?: () => void;
   onOpenSupport?: () => void;
   onUpdateAppearance?: (appearance: TravelerAppearance) => void;
@@ -24,7 +23,6 @@ export const ProfileScreen: React.FC<ProfileScreenProps> = ({
   progress,
   soundEnabled,
   onToggleSound,
-  onOpenAssetManager,
   onOpenKnowledge,
   onOpenSupport,
   onUpdateAppearance,
@@ -485,24 +483,6 @@ export const ProfileScreen: React.FC<ProfileScreenProps> = ({
                       : 'bg-zinc-200 text-zinc-600 border-zinc-300'
                   }`}>
                     {soundEnabled ? 'ON' : 'OFF'}
-                  </span>
-                </button>
-              )}
-
-              {onOpenAssetManager && (
-                <button
-                  type="button"
-                  onClick={onOpenAssetManager}
-                  className="flex items-center justify-between p-3 rounded-2xl bg-[#ebdfc8] hover:bg-[#ebdcc4] border-2 border-[#3a2312] shadow-[0_2px_0_#3a2312] active:translate-y-0.5 transition-all cursor-pointer"
-                >
-                  <div className="flex items-center gap-2.5">
-                    <ImageIcon className="w-4 h-4 text-[#d97c27]" />
-                    <span className="text-xs font-bold text-[#3a2312] font-cinzel">
-                      {t.visualAssets}
-                    </span>
-                  </div>
-                  <span className="text-[10px] font-bold text-[#d97c27] bg-[#fbf7ee] px-2 py-0.5 rounded-md border border-[#3a2312]/30">
-                    {t.openBtn}
                   </span>
                 </button>
               )}

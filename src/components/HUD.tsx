@@ -10,8 +10,7 @@ import {
   RotateCcw,
   ListOrdered,
   ChevronDown,
-  Layers,
-  Image as ImageIcon
+  Layers
 } from 'lucide-react';
 import { soundManager } from '../utils/audio';
 
@@ -21,7 +20,6 @@ interface HUDProps {
   onSelectScene: (sceneId: number) => void;
   onOpenKnowledge: () => void;
   onOpenHistory: () => void;
-  onOpenAssets: () => void;
   onToggleSound: () => void;
   onResetProgress: () => void;
 }
@@ -32,7 +30,6 @@ export const HUD: React.FC<HUDProps> = ({
   onSelectScene,
   onOpenKnowledge,
   onOpenHistory,
-  onOpenAssets,
   onToggleSound,
   onResetProgress
 }) => {
@@ -82,18 +79,6 @@ export const HUD: React.FC<HUDProps> = ({
 
         {/* Right Action Icons */}
         <div className="flex items-center gap-1 sm:gap-1.5">
-          {/* Custom Assets Manager */}
-          <button
-            onClick={() => {
-              soundManager.playSelect();
-              onOpenAssets();
-            }}
-            title="Personnaliser les visuels (Assets)"
-            className="p-1.5 rounded-lg bg-[#ebdcc0] hover:bg-[#e0cfb4] text-[#3c2311] border-2 border-[#3c2311] transition-all cursor-pointer shadow-xs active:translate-y-0.5"
-          >
-            <ImageIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-          </button>
-
           {/* Knowledge Codex */}
           <button
             onClick={() => {

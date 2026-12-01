@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import { Beat, DialogueChoice, CharacterTraits } from '../types';
 import { CharacterAvatar } from './CharacterAvatar';
 import { NarrativeActorStage } from './NarrativeActorStage';
@@ -365,6 +365,38 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
     return () => observer.disconnect();
   }, [beat.id, isTyping, displayedText]);
 
+  // Arabe en vertical : la réplique est agrandie jusqu'à remplir sa tuile
+  const lineRef = useRef<HTMLDivElement>(null);
+  const fillTile = isRtl && !beat.choices?.length;
+  useLayoutEffect(() => {
+    const box = scrollRef.current;
+    const line = lineRef.current;
+    if (!box || !line) return;
+    const fit = () => {
+      line.style.fontSize = '';
+      if (!fillTile || !box.closest('.story-b') || !window.matchMedia('(orientation: portrait)').matches) return;
+      let min = 19; // px ; en dessous on préfère faire défiler
+      let max = 40;
+      while (min < max) {
+        const size = Math.ceil((min + max) / 2);
+        line.style.fontSize = `${size}px`;
+        if (box.scrollHeight <= box.clientHeight + 1) min = size;
+        else max = size - 1;
+      }
+      line.style.fontSize = `${min}px`;
+      checkMoreBelow();
+    };
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(box);
+    // la police arabe peut arriver après le premier calcul
+    document.fonts?.addEventListener('loadingdone', fit);
+    return () => {
+      observer.disconnect();
+      document.fonts?.removeEventListener('loadingdone', fit);
+    };
+  }, [beat.id, fullText, fillTile]);
+
   // Keyboard navigation for Zelda-style choices (Arrow Up, Arrow Down, Enter, Space)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -664,6 +696,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
 
             {/* Main Dialogue Text lines — framed with a golden border when presenting a choice question */}
             <div
+              ref={lineRef}
               dir={isRtl ? 'rtl' : 'ltr'}
               className={`dialogue-text shrink-0 whitespace-pre-line break-words text-[#3c2311] ${
                 beat.choices && beat.choices.length > 0
@@ -681,11 +714,14 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
               {isTyping && (
                 <span className="inline-block w-1.5 sm:w-2 h-3 sm:h-3.5 ml-1 bg-[#d97c27] animate-pulse align-middle shadow-[0_0_8px_#d97c27]" />
               )}
+              {isTyping && (
+                <span className="invisible" aria-hidden="true">{fullText.slice(displayedText.length)}</span>
+              )}
             </div>
 
             {/* Click to continue prompt - Style Evoland indicateur ▶ */}
-            {!isTyping && (!beat.choices || beat.choices.length === 0) && (
-              <div className="dialogue-next shrink-0 flex justify-end items-center gap-1.5 text-xs font-read font-bold pt-1 select-none text-[#3c2311] animate-pulse">
+            {(!beat.choices || beat.choices.length === 0) && (
+              <div className={`dialogue-next shrink-0 flex justify-end items-center gap-1.5 text-xs font-read font-bold pt-1 select-none text-[#3c2311] ${isTyping ? 'invisible' : 'animate-pulse'}`}>
                 <span>{(UI_EXTRAS[language] || UI_EXTRAS.fr).next}</span>
                 <span className="text-sm font-black text-[#3c2311]">▶</span>
               </div>
@@ -695,7 +731,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
 
           {/* Full-width Clean Choice Tiles below the Avatar+Text row so mobile gets 100% horizontal space */}
           {beat.choices && beat.choices.length > 0 && !isTyping && (
-            <div className="shrink-0 mt-1 flex flex-col gap-2 animate-in fade-in duration-300 w-full">
+            <div className="choices-wrap shrink-0 mt-1 flex flex-col gap-2 animate-in fade-in duration-300 w-full">
                 {selectedChoiceId && (
                   <div className="flex justify-end">
                     <span className="text-[10px] px-2.5 py-0.5 rounded-full font-bold bg-emerald-700 text-white border border-emerald-800 shadow-xs">

@@ -95,74 +95,76 @@ export const PauseMenuModal: React.FC<PauseMenuModalProps> = ({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-xs sm:max-w-sm pixel-tile-frame p-5 flex flex-col gap-3 animate-in zoom-in-95 duration-150"
+        className="w-full max-w-xs sm:max-w-sm wood-frame rounded-2xl overflow-hidden flex flex-col animate-in zoom-in-95 duration-150"
       >
-        <div className="text-center border-b-2 border-[#3c2311]/25 pb-2.5">
-          <h2 className="font-pixel text-2xl font-black text-[#3c2311] tracking-widest">
+        <div className="wood-header text-center px-5 py-3.5">
+          <h2 className="font-pixel text-2xl font-black wood-text-engraved tracking-widest">
             {copy.title}
           </h2>
           {sceneTitle && (
-            <p className="font-cinzel text-xs font-bold text-[#8c5a2b] mt-0.5 truncate">
+            <p className="font-cinzel text-xs font-bold text-amber-200/90 mt-0.5 truncate">
               {sceneTitle}
             </p>
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={() => {
-            soundManager.playSelect();
-            onResume();
-          }}
-          className="pixel-tile-btn pixel-tile-btn-primary py-3 px-4 text-center text-base font-black flex items-center justify-center gap-2"
-        >
-          <Play className="w-4 h-4 fill-current shrink-0" />
-          <span>{copy.resume}</span>
-        </button>
+        <div className="p-5 flex flex-col gap-3">
+          <button
+            type="button"
+            onClick={() => {
+              soundManager.playSelect();
+              onResume();
+            }}
+            className="wood-btn wood-btn-gold wood-btn-rivets py-3 px-6 text-center text-base font-pixel font-black flex items-center justify-center gap-2"
+          >
+            <Play className="w-4 h-4 fill-current shrink-0" />
+            <span>{copy.resume}</span>
+          </button>
 
-        <button
-          type="button"
-          onClick={toggleSound}
-          className="pixel-tile-btn py-2.5 px-3.5 flex items-center justify-between text-xs sm:text-sm font-bold"
-        >
-          <span className="flex items-center gap-2">
-            {soundEnabled ? <Volume2 className="w-4 h-4 text-[#2d6a4f]" /> : <VolumeX className="w-4 h-4 text-[#8c2b2b]" />}
-            <span>{copy.sound}</span>
-          </span>
-          <span className={`px-2 py-0.5 rounded text-[10px] font-black ${soundEnabled ? 'bg-emerald-700 text-white' : 'bg-red-800 text-white'}`}>
-            {soundEnabled ? copy.on : copy.off}
-          </span>
-        </button>
+          <button
+            type="button"
+            onClick={toggleSound}
+            className="wood-btn wood-btn-rivets py-2.5 px-6 flex items-center justify-between text-xs sm:text-sm font-pixel font-bold"
+          >
+            <span className="flex items-center gap-2">
+              {soundEnabled ? <Volume2 className="w-4 h-4 text-amber-200" /> : <VolumeX className="w-4 h-4 text-red-300" />}
+              <span>{copy.sound}</span>
+            </span>
+            <span className={`px-2 py-0.5 rounded text-[10px] font-black border border-[#2c1606] ${soundEnabled ? 'bg-emerald-700 text-white' : 'bg-red-800 text-white'}`}>
+              {soundEnabled ? copy.on : copy.off}
+            </span>
+          </button>
 
-        <button
-          type="button"
-          onClick={toggleVoice}
-          className="pixel-tile-btn py-2.5 px-3.5 flex items-center justify-between text-xs sm:text-sm font-bold"
-        >
-          <span className="flex items-center gap-2">
-            {voiceEnabled ? <Mic className="w-4 h-4 text-[#2d6a4f]" /> : <MicOff className="w-4 h-4 text-[#8c2b2b]" />}
-            <span>{copy.voice}</span>
-          </span>
-          <span className={`px-2 py-0.5 rounded text-[10px] font-black ${voiceEnabled ? 'bg-emerald-700 text-white' : 'bg-red-800 text-white'}`}>
-            {voiceEnabled ? copy.voiceOn : copy.voiceOff}
-          </span>
-        </button>
+          <button
+            type="button"
+            onClick={toggleVoice}
+            className="wood-btn wood-btn-rivets py-2.5 px-6 flex items-center justify-between text-xs sm:text-sm font-pixel font-bold"
+          >
+            <span className="flex items-center gap-2">
+              {voiceEnabled ? <Mic className="w-4 h-4 text-amber-200" /> : <MicOff className="w-4 h-4 text-red-300" />}
+              <span>{copy.voice}</span>
+            </span>
+            <span className={`px-2 py-0.5 rounded text-[10px] font-black border border-[#2c1606] ${voiceEnabled ? 'bg-emerald-700 text-white' : 'bg-red-800 text-white'}`}>
+              {voiceEnabled ? copy.voiceOn : copy.voiceOff}
+            </span>
+          </button>
 
-        <button
-          type="button"
-          onClick={() => {
-            soundManager.playSelect();
-            onReturnToMenu();
-          }}
-          className="pixel-tile-btn py-2.5 px-4 text-center text-sm sm:text-base font-bold text-[#8c2b2b] flex items-center justify-center gap-2 mt-1"
-        >
-          <Home className="w-4 h-4 shrink-0" />
-          <span>{copy.mainMenu}</span>
-        </button>
+          <button
+            type="button"
+            onClick={() => {
+              soundManager.playSelect();
+              onReturnToMenu();
+            }}
+            className="wood-btn wood-btn-dark wood-btn-rivets py-2.5 px-6 text-center text-sm sm:text-base font-pixel font-bold flex items-center justify-center gap-2 mt-1"
+          >
+            <Home className="w-4 h-4 shrink-0" />
+            <span>{copy.mainMenu}</span>
+          </button>
 
-        <p className="text-[10px] text-center text-[#7a5837] font-semibold pt-0.5">
-          ✓ {copy.autoSaved}
-        </p>
+          <p className="text-[10px] text-center text-amber-200/75 font-semibold pt-0.5">
+            ✓ {copy.autoSaved}
+          </p>
+        </div>
       </div>
     </div>
   );

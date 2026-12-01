@@ -156,11 +156,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
   return (
     <header
       dir={isRtl ? 'rtl' : 'ltr'}
-      className={`w-full backdrop-blur-md px-1.5 sm:px-4 pt-[max(0.35rem,env(safe-area-inset-top))] pb-1 sm:py-2 flex items-center justify-between gap-1.5 shadow-lg z-40 select-none transition-all shrink-0 ${
-        isParchment
-          ? 'bg-[#f6ebd7]/95 border-b-2 border-[#c5a059]/70 text-[#2b2118]'
-          : 'bg-black/55 border-b border-amber-500/30 text-white'
-      }`}
+      className="w-full wood-header px-1.5 sm:px-4 pt-[max(0.35rem,env(safe-area-inset-top))] pb-1 sm:py-2 flex items-center justify-between gap-1.5 z-40 select-none transition-all shrink-0 text-amber-100"
     >
       {/* Left: Avatar & Dual Gauges (Othmân Nour & Waswâs Ombre) */}
       <div className="flex items-center gap-1 sm:gap-3 min-w-0 shrink">
@@ -187,12 +183,8 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
             <span
               className={`text-[9px] sm:text-[10px] font-bold font-mono whitespace-nowrap transition-colors duration-200 ${
                 isGaining
-                  ? isParchment
-                    ? 'text-amber-800 font-black scale-105'
-                    : 'text-yellow-300 font-black scale-105'
-                  : isParchment
-                  ? 'text-[#4a2e12]'
-                  : 'text-amber-100/90'
+                  ? 'text-yellow-300 font-black scale-105'
+                  : 'text-amber-100/95'
               }`}
             >
               {displayedXp}/{maxXp}
@@ -242,16 +234,10 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
             <span
               className={`text-[9px] sm:text-[10px] font-bold font-mono whitespace-nowrap transition-colors duration-200 ${
                 isWaswasGaining
-                  ? isParchment
-                    ? 'text-purple-800 font-black scale-105'
-                    : 'text-fuchsia-300 font-black scale-105'
+                  ? 'text-fuchsia-300 font-black scale-105'
                   : isWaswasDecreasing
-                  ? isParchment
-                    ? 'text-emerald-800 font-bold'
-                    : 'text-emerald-300 font-bold'
-                  : isParchment
-                  ? 'text-purple-900'
-                  : 'text-purple-300/90'
+                  ? 'text-emerald-300 font-bold'
+                  : 'text-purple-200/95'
               }`}
             >
               {displayedWaswasXp}/100
@@ -314,7 +300,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
                 ? 'Savoir requis pour la suite du voyage ! Réponds aux Quiz (+XP)'
                 : 'Quiz & Défis (+XP)'
             }
-            className="px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl border-2 transition-all cursor-pointer shadow-sm flex items-center gap-1 sm:gap-1.5 active:scale-95 font-cinzel text-[10px] sm:text-xs shrink-0 bg-[#2d6a4f] hover:bg-[#387f5e] border-[#52b788]/70 text-emerald-50 font-bold"
+            className="wood-btn wood-btn-green px-2 sm:px-2.5 py-1 sm:py-1.5 flex items-center gap-1 sm:gap-1.5 font-pixel text-[10px] sm:text-xs font-bold shrink-0"
           >
             <Award className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-300 shrink-0" />
             <span>{language === 'ar' ? 'اختبار' : 'Quiz'}</span>
@@ -329,7 +315,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
               onOpenKnowledge();
             }}
             title={language === 'ar' ? 'كتاب العلم والحكمة' : language === 'en' ? 'Book of Wisdom' : 'Livre du Savoir'}
-            className="px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-xl bg-amber-600/95 border-2 border-amber-400/70 hover:bg-amber-500 text-white font-bold transition-all cursor-pointer shadow-sm flex items-center gap-1 sm:gap-1.5 active:scale-95 font-cinzel text-[10px] sm:text-xs shrink-0"
+            className="wood-btn wood-btn-gold px-2 sm:px-2.5 py-1 sm:py-1.5 flex items-center gap-1 sm:gap-1.5 font-pixel text-[10px] sm:text-xs font-bold shrink-0"
           >
             <BookOpen className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
             <span className="hidden sm:inline">{language === 'ar' ? 'العلم' : language === 'en' ? 'Wisdom' : 'Savoir'}</span>
@@ -345,11 +331,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
             }}
             title={language === 'ar' ? 'القائمة والإعدادات' : language === 'en' ? 'Menu & Settings' : 'Menu & Réglages'}
             aria-label={language === 'ar' ? 'القائمة والإعدادات' : language === 'en' ? 'Menu & Settings' : 'Menu & Réglages'}
-            className={`px-2 py-1.5 rounded-xl border-2 transition-all cursor-pointer shadow-sm flex items-center gap-1.5 active:scale-95 text-[11px] sm:text-xs shrink-0 ${
-              isParchment
-                ? 'bg-[#eddcc3] hover:bg-[#e4ceb0] border-[#c5a059] text-[#3a2312] font-bold'
-                : 'bg-black/45 hover:bg-black/65 border-amber-400/45 hover:border-amber-400 text-amber-100'
-            }`}
+            className="wood-btn wood-btn-dark px-2 py-1.5 flex items-center gap-1.5 text-[11px] sm:text-xs font-bold shrink-0"
           >
             <PixelFlag lang={language} className="w-4 h-3" />
             <SlidersHorizontal className="w-3.5 h-3.5 shrink-0" />

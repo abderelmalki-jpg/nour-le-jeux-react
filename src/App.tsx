@@ -29,7 +29,6 @@ import { ClimaxCombat } from './components/ClimaxCombat';
 import { KnowledgeModal } from './components/KnowledgeModal';
 import { HistoryModal } from './components/HistoryModal';
 import { ChapterEnd } from './components/ChapterEnd';
-import { AssetManagerModal } from './components/AssetManagerModal';
 import { SceneTransitionModal } from './components/SceneTransitionModal';
 import { AldwinGuideModal } from './components/AldwinGuideModal';
 import { ContemplationOverlay } from './components/ContemplationOverlay';
@@ -292,13 +291,12 @@ export default function App() {
   const [showPauseMenu, setShowPauseMenu] = useState(false); // In-game Pause / Menu overlay
   const [introPrologueChapter, setIntroPrologueChapter] = useState<1 | 2 | 3 | 4 | 5 | null>(null); // Chapter opening cinematic
   const [activeTab, setActiveTab] = useState<TabType>('adventure');
-  const [customAssets, setCustomAssets] = useState<CustomAssetsConfig>(() => loadCustomAssets());
+  const [customAssets] = useState<CustomAssetsConfig>(() => loadCustomAssets());
 
   const [showKnowledge, setShowKnowledge] = useState(false);
   const [showQuiz, setShowQuiz] = useState(false);
   const [quizCategoryPreference, setQuizCategoryPreference] = useState<string | undefined>(undefined);
   const [showHistory, setShowHistory] = useState(false);
-  const [showAssetManager, setShowAssetManager] = useState(false);
   const [showSupportModal, setShowSupportModal] = useState(false);
   const [supportModalReason, setSupportModalReason] = useState<'chapter_end' | 'general' | 'profile'>('general');
   const [isSupporter, setIsSupporter] = useState<boolean>(() => getSupporterStatus());
@@ -1260,9 +1258,19 @@ export default function App() {
     );
   }
 
+  const isTreasureMapTab =
+    !showSplash &&
+    (activeTab === 'travel' || activeTab === 'quests' || activeTab === 'inventory' || activeTab === 'profile');
+
   return (
     <main className={`w-screen w-full h-screen h-[100dvh] max-h-[100dvh] flex flex-col justify-between overflow-hidden select-none font-sans relative transition-colors duration-300 ${
-      isParchment ? 'bg-[#f6ebd7] text-[#2b2118]' : 'bg-[#0f131d] text-[#dfe2f1]'
+      isTreasureMapTab
+        ? isParchment
+          ? 'parchment-treasure-map text-[#2b2118]'
+          : 'parchment-treasure-map-dark text-[#dfe2f1]'
+        : isParchment
+          ? 'bg-[#f6ebd7] text-[#2b2118]'
+          : 'bg-[#0f131d] text-[#dfe2f1]'
     }`}>
       {/* Bouton discret pour rouvrir les menus masqués */}
       {!menus.showTop && (
@@ -1376,10 +1384,14 @@ export default function App() {
         </div>
       )}
 
-      {/* Main Content Area based on activeTab — warm parchment backdrop on menu tabs so dark-brown headings are always 100% legible */}
+      {/* Main Content Area based on activeTab — antique treasure-map parchment backdrop on Chemin, Quêtes, Inventaire & Profil */}
       <div
         className={`flex-1 min-h-0 flex flex-col overflow-hidden relative ${
-          activeTab !== 'adventure' ? 'bg-[#efe3cd] text-[#3a2312]' : ''
+          isTreasureMapTab
+            ? 'parchment-treasure-map text-[#3a2312]'
+            : activeTab !== 'adventure'
+            ? 'bg-[#efe3cd] text-[#3a2312]'
+            : ''
         }`}
       >
         {activeTab === 'home' && (
@@ -1449,7 +1461,6 @@ export default function App() {
             progress={progress}
             soundEnabled={progress.soundEnabled}
             onToggleSound={toggleSound}
-            onOpenAssetManager={() => setShowAssetManager(true)}
             onOpenKnowledge={() => setShowKnowledge(true)}
             onOpenSupport={SUPPORT_ENABLED ? () => {
               setSupportModalReason('profile');
@@ -1882,15 +1893,6 @@ export default function App() {
         <HistoryModal
           history={progress.history}
           onClose={() => setShowHistory(false)}
-        />
-      )}
-
-      {/* Asset Manager Modal */}
-      {showAssetManager && (
-        <AssetManagerModal
-          customAssets={customAssets}
-          onUpdateAssets={(updated) => setCustomAssets(updated)}
-          onClose={() => setShowAssetManager(false)}
         />
       )}
 

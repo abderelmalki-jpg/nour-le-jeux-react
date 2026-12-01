@@ -183,54 +183,13 @@ export const DEFAULT_ASSETS: CustomAssetsConfig = {
   }
 };
 
-const STORAGE_KEY = 'nour_custom_assets_config';
-
+// L'ancien outil de remplacement des images a été retiré : une image importée par erreur
+// ne pouvait plus être annulée. On efface ce qui avait été enregistré sur l'appareil.
 export const loadCustomAssets = (): CustomAssetsConfig => {
-  if (typeof window !== 'undefined') {
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        const sanitizeAsset = (userVal: any, defaultVal?: string): string => {
-          if (typeof userVal !== 'string') return defaultVal || '';
-          // Only preserve genuine user-uploaded assets (base64 data URIs or blob URLs)
-          if (userVal.startsWith('data:image/') || userVal.startsWith('blob:')) {
-            return userVal;
-          }
-          // Never use stale build hash paths from previous deployments
-          return defaultVal || '';
-        };
-
-        const characters: CustomAssetsConfig['characters'] = {
-          personnage: sanitizeAsset(parsed?.characters?.personnage, DEFAULT_ASSETS.characters.personnage),
-          noura: sanitizeAsset(parsed?.characters?.noura, DEFAULT_ASSETS.characters.noura),
-          jeune: sanitizeAsset(parsed?.characters?.jeune, DEFAULT_ASSETS.characters.jeune),
-          waswas: sanitizeAsset(parsed?.characters?.waswas, DEFAULT_ASSETS.characters.waswas),
-          grand_waswas: sanitizeAsset(parsed?.characters?.grand_waswas, DEFAULT_ASSETS.characters.grand_waswas),
-          narrateur: sanitizeAsset(parsed?.characters?.narrateur, DEFAULT_ASSETS.characters.narrateur)
-        };
-
-        const backgrounds: CustomAssetsConfig['backgrounds'] = {};
-        for (const key of Object.keys(DEFAULT_ASSETS.backgrounds) as (keyof typeof DEFAULT_ASSETS.backgrounds)[]) {
-          backgrounds[key] = sanitizeAsset(parsed?.backgrounds?.[key], DEFAULT_ASSETS.backgrounds[key]);
-        }
-
-        return { characters, backgrounds };
-      }
-    } catch (e) {
-      console.error('Failed to load custom assets config', e);
-    }
+  try {
+    localStorage.removeItem('nour_custom_assets_config');
+  } catch {
+    // stockage indisponible : rien à effacer
   }
   return DEFAULT_ASSETS;
 };
-
-export const saveCustomAssets = (config: CustomAssetsConfig): void => {
-  if (typeof window !== 'undefined') {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(config));
-    } catch (e) {
-      console.error('Failed to save custom assets config', e);
-    }
-  }
-};
-

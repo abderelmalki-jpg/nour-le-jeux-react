@@ -1347,10 +1347,10 @@ html.theme-parchment select,
   }
   .story-b > .story-stage {
     bottom: auto;
-    height: 52%;
+    height: 60%;
   }
   .story-b > .story-controller {
-    flex: 0 0 48%;
+    flex: 0 0 40%;
     margin-top: auto;
     justify-content: flex-start;
     overflow: visible;
@@ -1424,8 +1424,21 @@ html.theme-parchment select,
     border: 3px solid #3a2312;
     box-shadow: inset 0 0 0 3px #d9ae5f;
   }
+  /* écran de choix : question et réponses se partagent toute la hauteur, sans vide en bas */
   .story-b .dialogue-row.with-choices {
-    flex: 0 0 auto;
+    flex: 1 0 auto;
+    align-items: stretch;
+  }
+  .story-b .dialogue-row.with-choices .dialogue-column {
+    justify-content: center;
+    padding-top: 0;
+  }
+  .story-b .choices-wrap {
+    flex: 2 0 auto;
+    margin-top: 0;
+  }
+  .story-b .choices-wrap > .dialogue-choices {
+    flex: 1;
   }
   .story-b .dialogue-portrait {
     display: none;
@@ -1435,11 +1448,28 @@ html.theme-parchment select,
     padding-top: 0.35rem;
   }
   .story-b .dialogue-text:not(.font-amiri) {
-    font-size: 1.0625rem;
-    line-height: 1.55;
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+  /* récit : le texte est centré dans sa tuile */
+  .story-b .dialogue-row:not(.with-choices) .dialogue-text {
+    margin-block: auto;
+  }
+  /* un écran de choix a besoin de plus de place que le récit */
+  .story-b:has(.with-choices) > .story-stage {
+    height: 50%;
+  }
+  .story-b:has(.with-choices) > .story-controller {
+    flex-basis: 50%;
   }
   .story-b .dialogue-choices > button > span:not(.font-amiri) {
-    font-size: 0.875rem;
+    font-size: 0.95rem;
+  }
+  /* l'arabe vocalisé se lit plus grand (le récit, lui, est ajusté à sa tuile dans DialogueBox) */
+  .story-b .dialogue-row.with-choices .dialogue-text.font-amiri,
+  .story-b .dialogue-choices > button > span.font-amiri {
+    font-size: 1.375rem;
+    line-height: 1.7;
   }
   .story-b .dialogue-next {
     margin-top: auto;
@@ -1449,6 +1479,8 @@ html.theme-parchment select,
     padding-inline-start: 0.5rem;
   }
   .story-b .dialogue-choices > button {
+    flex: 1 0 auto;
+    max-height: 8rem;
     min-height: 3.25rem;
     padding: 0.5rem 0.75rem;
     border: 3px solid #3a2312;
@@ -1478,6 +1510,9 @@ html.theme-parchment select,
     font-size: 0.9rem;
     padding-block: 0.4rem;
   }
+  .story-b .dialogue-row.many-choices .dialogue-text.font-amiri {
+    font-size: 1.125rem;
+  }
 }
 
 /* Il reste des réponses à faire défiler */
@@ -1498,10 +1533,19 @@ html.theme-parchment select,
 /* Petits téléphones : un peu moins de décor pour que trois réponses tiennent */
 @media (orientation: portrait) and (max-height: 700px) {
   .story-b > .story-stage {
+    height: 56%;
+  }
+  .story-b:has(.with-choices) > .story-stage {
     height: 45%;
   }
-  .story-b > .story-controller {
+  .story-b:has(.with-choices) > .story-controller {
     flex-basis: 55%;
+  }
+  .story-b .dialogue-text:not(.font-amiri) {
+    font-size: 1.0625rem;
+  }
+  .story-b > .story-controller {
+    flex-basis: 44%;
     padding-top: 1rem;
     padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
   }
@@ -1616,6 +1660,243 @@ html.theme-parchment select,
   .splash-menu > .wood-plank:first-child::before {
     display: none;
   }
+}
+
+/* ========================================================
+   SYSTÈME BOIS SCULPTÉ GLOBAL (Harmonisé avec le menu d'accueil)
+   ======================================================== */
+.wood-frame {
+  border: 3px solid #261205;
+  background:
+    repeating-linear-gradient(180deg, transparent 0 14px, rgba(16, 7, 2, 0.25) 14px 16px),
+    linear-gradient(180deg, #4b2a12 0%, #341b0a 50%, #241105 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 224, 166, 0.35),
+    inset 0 -3px 0 rgba(15, 6, 1, 0.7),
+    0 14px 40px rgba(0, 0, 0, 0.85);
+}
+
+.wood-header {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 10px, rgba(18, 8, 2, 0.28) 10px 12px),
+    repeating-linear-gradient(90deg, transparent 0 46px, rgba(255, 214, 150, 0.06) 46px 78px, transparent 78px 110px),
+    linear-gradient(180deg, #5a3316 0%, #3f220d 55%, #2b1507 100%);
+  border-bottom: 3px solid #231004;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 224, 166, 0.32),
+    inset 0 -2px 0 rgba(217, 145, 58, 0.45),
+    0 4px 10px rgba(15, 6, 1, 0.45);
+}
+
+.wood-nav-bar {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 10px, rgba(18, 8, 2, 0.26) 10px 12px),
+    linear-gradient(180deg, #522e13 0%, #3a1f0c 55%, #281407 100%);
+  border-top: 3px solid #231004;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 224, 166, 0.3),
+    0 -4px 14px rgba(15, 6, 1, 0.45);
+}
+
+.wood-nav-tab-active {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 9px, rgba(120, 66, 4, 0.22) 9px 11px),
+    linear-gradient(180deg, #ffd978 0%, #e7a53a 55%, #bd761b 100%);
+  border: 2px solid #2c1606;
+  color: #2b1404;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 248, 220, 0.7),
+    inset 0 -2px 0 rgba(92, 43, 6, 0.45),
+    0 2px 0 #1c0d03;
+}
+
+.wood-text-engraved {
+  color: #fff3cf;
+  text-shadow:
+    -1.5px 0 0 #3a1a04,
+     1.5px 0 0 #3a1a04,
+     0 -1.5px 0 #3a1a04,
+     0  1.5px 0 #3a1a04,
+     0  3px 0 rgba(26, 10, 0, 0.55);
+}
+
+/* Grande pancarte en bois peint avec veines & 4 clous en laiton */
+.wood-card {
+  position: relative;
+  border: 3px solid #2c1606;
+  border-radius: 14px;
+  box-shadow:
+    inset 0 3px 0 rgba(255, 228, 175, 0.55),
+    inset 0 -5px 0 rgba(48, 22, 4, 0.55),
+    0 5px 0 #1e0e03,
+    0 12px 22px rgba(15, 7, 2, 0.45);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+}
+
+.wood-card:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 232, 185, 0.65),
+    inset 0 -5px 0 rgba(48, 22, 4, 0.5),
+    0 7px 0 #1e0e03,
+    0 16px 26px rgba(15, 7, 2, 0.52);
+}
+
+.wood-card:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 4px rgba(24, 10, 2, 0.45),
+    0 2px 0 #1e0e03,
+    0 5px 10px rgba(15, 7, 2, 0.35);
+}
+
+.wood-card::before,
+.wood-card::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  height: 9px;
+  pointer-events: none;
+  z-index: 2;
+  background:
+    radial-gradient(circle at 4.5px 4.5px, #f7e4be 0 1.8px, #5a3413 1.8px 4.2px, transparent 4.5px) left / 9px 9px no-repeat,
+    radial-gradient(circle at 4.5px 4.5px, #f7e4be 0 1.8px, #5a3413 1.8px 4.2px, transparent 4.5px) right / 9px 9px no-repeat;
+}
+
+.wood-card::before {
+  top: 10px;
+}
+
+.wood-card::after {
+  bottom: 10px;
+}
+
+.wood-card-green {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 14px, rgba(6, 36, 20, 0.28) 14px 16px),
+    repeating-linear-gradient(90deg, transparent 0 48px, rgba(167, 243, 208, 0.08) 48px 82px, transparent 82px 115px),
+    linear-gradient(180deg, #438c69 0%, #2b694c 52%, #1b4833 100%);
+}
+
+.wood-card-gold {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 14px, rgba(105, 48, 4, 0.24) 14px 16px),
+    repeating-linear-gradient(90deg, transparent 0 44px, rgba(255, 232, 175, 0.14) 44px 76px, transparent 76px 108px),
+    linear-gradient(180deg, #ebb048 0%, #cf7e22 52%, #9f5210 100%);
+}
+
+.wood-card-cedar {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 14px, rgba(70, 34, 8, 0.24) 14px 16px),
+    repeating-linear-gradient(90deg, transparent 0 42px, rgba(255, 225, 170, 0.12) 42px 72px, transparent 72px 100px),
+    linear-gradient(180deg, #c98f4a 0%, #ad7132 55%, #8f5722 100%);
+}
+
+/* Bouton planche de bois autonome (identique au menu d'accueil, utilisable partout) */
+.wood-btn {
+  position: relative;
+  border: 3px solid #2c1606;
+  border-radius: 8px;
+  background:
+    repeating-linear-gradient(180deg, transparent 0 11px, rgba(70, 34, 8, 0.22) 11px 13px),
+    repeating-linear-gradient(90deg, transparent 0 37px, rgba(255, 225, 170, 0.14) 37px 61px, transparent 61px 83px),
+    linear-gradient(180deg, #c98f4a 0%, #ad7132 55%, #8f5722 100%);
+  box-shadow:
+    inset 0 3px 0 rgba(255, 224, 166, 0.65),
+    inset 0 -4px 0 rgba(64, 30, 6, 0.55),
+    0 4px 0 #1e0e03,
+    0 8px 14px rgba(20, 9, 2, 0.35);
+  color: #fff3cf;
+  text-shadow:
+    -1.5px 0 0 #3a1a04, 1.5px 0 0 #3a1a04, 0 -1.5px 0 #3a1a04, 0 1.5px 0 #3a1a04, 0 3px 0 rgba(30, 12, 0, 0.55);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.wood-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+}
+
+.wood-btn:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 4px rgba(40, 16, 4, 0.45),
+    0 1px 0 #1e0e03;
+}
+
+.wood-btn-rivets::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0.55rem;
+  right: 0.55rem;
+  height: 7px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 3.5px 3.5px, #f6e3bd 0 1.5px, #5a3413 1.5px 3.5px, transparent 3.6px) left / 7px 7px no-repeat,
+    radial-gradient(circle at 3.5px 3.5px, #f6e3bd 0 1.5px, #5a3413 1.5px 3.5px, transparent 3.6px) right / 7px 7px no-repeat;
+}
+
+.wood-btn-gold {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 11px, rgba(120, 66, 4, 0.2) 11px 13px),
+    linear-gradient(180deg, #ffd978 0%, #e7a53a 55%, #bd761b 100%);
+  color: #fffbe8;
+}
+
+.wood-btn-green {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 11px, rgba(6, 36, 20, 0.28) 11px 13px),
+    linear-gradient(180deg, #4d9673 0%, #2f6f50 55%, #1f5039 100%);
+  color: #fff8e7;
+}
+
+.wood-btn-dark {
+  background:
+    repeating-linear-gradient(180deg, transparent 0 11px, rgba(15, 6, 2, 0.35) 11px 13px),
+    linear-gradient(180deg, #693b1a 0%, #4a270e 55%, #311808 100%);
+  color: #fde68a;
+}
+
+/* Panneau parchemin encadré de bois (pour textes longs, scores, règles) */
+.wood-parchment {
+  background: linear-gradient(180deg, #fdf8ec 0%, #f3e6cc 100%);
+  border: 3px solid #3a1f0b;
+  border-radius: 12px;
+  box-shadow:
+    inset 0 0 0 2px rgba(196, 152, 86, 0.45),
+    inset 0 2px 0 rgba(255, 255, 255, 0.85),
+    0 4px 0 #1e0e03,
+    0 8px 16px rgba(18, 8, 2, 0.35);
+}
+
+/* ========================================================
+   FOND CARTE AU TRÉSOR / VIEUX PARCHEMIN (Chemin, Quêtes, Inventaire, Profil)
+   ======================================================== */
+.parchment-treasure-map {
+  background-color: #f2e1be;
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(255, 250, 236, 0.34) 0%, rgba(242, 224, 189, 0.16) 62%, rgba(92, 48, 12, 0.24) 100%),
+    url('/game-assets/parchment_treasure_map_bg.jpg');
+  background-size: 100% 100%, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  box-shadow: inset 0 0 80px rgba(84, 44, 10, 0.25);
+}
+
+.parchment-treasure-map-dark {
+  background-color: #16100a;
+  background-image:
+    linear-gradient(180deg, rgba(22, 14, 7, 0.82) 0%, rgba(18, 12, 6, 0.86) 100%),
+    url('/game-assets/parchment_treasure_map_bg.jpg');
+  background-size: 100% 100%, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
 }
 
 /* Nuages qui dérivent */

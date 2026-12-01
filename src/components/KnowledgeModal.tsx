@@ -59,18 +59,18 @@ export const KnowledgeModal: React.FC<KnowledgeModalProps> = ({
       dir={isRtl ? 'rtl' : 'ltr'}
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/70 backdrop-blur-md animate-in fade-in duration-200 select-none"
     >
-      <div className="bg-[#fbf7ee] border-3 border-[#3a2312] rounded-3xl w-full max-w-4xl max-h-[92vh] flex flex-col shadow-[0_12px_30px_rgba(0,0,0,0.8)] overflow-hidden">
-        {/* Top Header */}
-        <div className="flex items-center justify-between px-4 py-3 sm:px-5 sm:py-3.5 border-b-2 border-[#3a2312] bg-[#f3ebd9]">
+      <div className="bg-[#fbf7ee] wood-frame rounded-2xl w-full max-w-4xl max-h-[92vh] flex flex-col overflow-hidden">
+        {/* Top Header (Bois sculpté) */}
+        <div className="wood-header flex items-center justify-between px-4 py-3 sm:px-5 sm:py-3.5">
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-xl bg-[#e69138]/20 border border-[#e69138]/50 text-[#d97c27] shadow-xs">
+            <div className="p-2 rounded-xl bg-amber-300/20 border border-amber-300/50 text-amber-200 shadow-xs">
               <BookOpen className="w-5 h-5" />
             </div>
             <div>
-              <h2 className="text-sm sm:text-base font-bold text-[#3a2312] font-cinzel leading-tight">
+              <h2 className="text-sm sm:text-base font-bold wood-text-engraved font-pixel tracking-wider leading-tight">
                 {t.title}
               </h2>
-              <span className="text-[10px] text-[#8c5a2b] font-bold tracking-wider uppercase font-cinzel">
+              <span className="text-[10px] text-amber-200/85 font-bold tracking-wider uppercase font-cinzel">
                 {t.subtitle}
               </span>
             </div>
@@ -78,8 +78,8 @@ export const KnowledgeModal: React.FC<KnowledgeModalProps> = ({
 
           <div className="flex items-center gap-2 sm:gap-3">
             <div className="flex flex-col items-end">
-              <span className="text-[9px] font-bold text-[#8c5a2b] font-cinzel">{t.levelShort} {currentLevel}</span>
-              <span className="text-xs font-mono font-black text-[#d97c27] bg-[#fdf5e6] px-2 py-0.5 rounded-md border border-[#d97c27]/40 shadow-xs">
+              <span className="text-[9px] font-bold text-amber-200/85 font-cinzel">{t.levelShort} {currentLevel}</span>
+              <span className="text-xs font-mono font-black text-amber-200 bg-black/35 px-2 py-0.5 rounded-md border border-amber-400/40 shadow-xs">
                 {currentXp} XP
               </span>
             </div>
@@ -89,7 +89,7 @@ export const KnowledgeModal: React.FC<KnowledgeModalProps> = ({
                 onClose();
               }}
               title={t.closeBtn}
-              className="p-1.5 sm:p-2 rounded-xl bg-[#ebdcc4] hover:bg-[#d9c7ab] text-[#3a2312] transition-colors cursor-pointer border border-[#3a2312] shadow-xs"
+              className="p-1.5 sm:p-2 rounded-xl bg-white/10 hover:bg-white/20 text-amber-100 transition-colors cursor-pointer border border-amber-400/40 shadow-xs"
             >
               <X className="w-4 h-4 sm:w-5 sm:h-5" />
             </button>

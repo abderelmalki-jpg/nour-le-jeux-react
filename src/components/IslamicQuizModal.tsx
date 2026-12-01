@@ -632,9 +632,9 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
       dir={isRtl ? 'rtl' : 'ltr'}
       className="fixed inset-0 z-[200] flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md select-none animate-in fade-in duration-200"
     >
-      <div className="w-full max-w-xl h-[92vh] sm:h-[86vh] max-h-[780px] bg-[#1b120b] border-3 border-[#3a2312] rounded-3xl shadow-[0_14px_40px_rgba(0,0,0,0.85)] flex flex-col overflow-hidden relative animate-in zoom-in-95 duration-200">
-        {/* TOP BRAND BAR (Inspired by QuizzIslam header, adapted to NOUR Gold & Parchment) */}
-        <div className="bg-gradient-to-r from-[#2b180b] via-[#3a2312] to-[#2b180b] px-4 py-2.5 border-b-2 border-[#d97c27] flex items-center justify-between shrink-0 z-20">
+      <div className="w-full max-w-xl h-[92vh] sm:h-[86vh] max-h-[780px] wood-frame rounded-2xl flex flex-col overflow-hidden relative animate-in zoom-in-95 duration-200">
+        {/* TOP BRAND BAR (Bois sculpté harmonisé avec le menu principal) */}
+        <div className="wood-header px-4 py-2.5 flex items-center justify-between shrink-0 z-20">
           <div className="flex items-center gap-2">
             <span className="w-8 h-8 rounded-xl bg-gradient-to-br from-[#fcd34d] to-[#d97c27] border border-[#fbf7ee]/40 flex items-center justify-center text-[#2b180b] shadow-sm">
               <Award className="w-4 h-4" />
@@ -699,64 +699,56 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           {/* ===================================================== */}
           {activeTab === 'home' && (
             <div className="p-5 sm:p-7 flex flex-col items-center justify-center min-h-full gap-5">
-              {/* Medallion 1 : Apprentissage */}
+              {/* Pancarte Bois Peint Vert : Apprentissage */}
               <button
                 onClick={() => {
                   setSelectedTheme(null);
                   switchTab('training');
                 }}
-                className="w-full max-w-md group relative overflow-hidden rounded-3xl border-3 border-[#3a2312] bg-gradient-to-br from-[#2d6a4f] via-[#245840] to-[#1b4332] p-5 sm:p-6 text-center shadow-[0_6px_0_#1b4332] hover:-translate-y-0.5 active:translate-y-0.5 transition-all cursor-pointer"
+                className="w-full max-w-md group wood-card wood-card-green p-5 sm:p-6 text-center cursor-pointer"
               >
-                <div className="absolute top-2.5 left-2.5 w-3 h-3 bg-amber-300/80 rotate-45 border border-[#1b4332]" />
-                <div className="absolute top-2.5 right-2.5 w-3 h-3 bg-amber-300/80 rotate-45 border border-[#1b4332]" />
-                <div className="absolute bottom-2.5 left-2.5 w-3 h-3 bg-amber-300/80 rotate-45 border border-[#1b4332]" />
-                <div className="absolute bottom-2.5 right-2.5 w-3 h-3 bg-amber-300/80 rotate-45 border border-[#1b4332]" />
                 <div className="flex flex-col items-center gap-1.5 relative z-10">
-                  <div className="w-11 h-11 rounded-2xl bg-amber-300/20 border border-amber-300/50 flex items-center justify-center text-amber-200 mb-1">
+                  <div className="w-11 h-11 rounded-xl bg-black/25 border-2 border-amber-300/60 flex items-center justify-center text-amber-200 mb-1 shadow-inner">
                     <BookOpen className="w-5 h-5" />
                   </div>
-                  <h2 className="font-cinzel font-black text-xl sm:text-2xl text-[#fff8eb] tracking-wide">
+                  <h2 className="font-pixel font-black text-xl sm:text-2xl wood-text-engraved tracking-wider uppercase">
                     {ui.homeTrainTitle}
                   </h2>
-                  <p className="text-xs sm:text-sm text-emerald-100/90 font-medium max-w-xs">
+                  <p className="text-xs sm:text-sm text-emerald-50/95 font-semibold max-w-xs drop-shadow-[0_1px_1px_rgba(0,0,0,0.65)]">
                     {ui.homeTrainDesc}
                   </p>
                 </div>
               </button>
 
-              {/* Medallion 2 : Compétition */}
+              {/* Pancarte Bois Doré : Compétition */}
               <button
                 onClick={() => {
                   setCompPhase('setup');
                   switchTab('competition');
                 }}
-                className="w-full max-w-md group relative overflow-hidden rounded-3xl border-3 border-[#3a2312] bg-gradient-to-br from-[#d97c27] via-[#c46a1c] to-[#9a4d0e] p-5 sm:p-6 text-center shadow-[0_6px_0_#5c2b06] hover:-translate-y-0.5 active:translate-y-0.5 transition-all cursor-pointer"
+                className="w-full max-w-md group wood-card wood-card-gold p-5 sm:p-6 text-center cursor-pointer"
               >
-                <div className="absolute top-2.5 left-2.5 w-3 h-3 bg-[#fef3c7] rotate-45 border border-[#5c2b06]" />
-                <div className="absolute top-2.5 right-2.5 w-3 h-3 bg-[#fef3c7] rotate-45 border border-[#5c2b06]" />
-                <div className="absolute bottom-2.5 left-2.5 w-3 h-3 bg-[#fef3c7] rotate-45 border border-[#5c2b06]" />
-                <div className="absolute bottom-2.5 right-2.5 w-3 h-3 bg-[#fef3c7] rotate-45 border border-[#5c2b06]" />
                 <div className="flex flex-col items-center gap-1.5 relative z-10">
-                  <div className="w-11 h-11 rounded-2xl bg-black/20 border border-amber-200/60 flex items-center justify-center text-amber-100 mb-1">
+                  <div className="w-11 h-11 rounded-xl bg-black/25 border-2 border-amber-200/70 flex items-center justify-center text-amber-100 mb-1 shadow-inner">
                     <Trophy className="w-5 h-5" />
                   </div>
-                  <h2 className="font-cinzel font-black text-xl sm:text-2xl text-[#fffaf0] tracking-wide">
+                  <h2 className="font-pixel font-black text-xl sm:text-2xl wood-text-engraved tracking-wider uppercase">
                     {ui.homeCompTitle}
                   </h2>
-                  <p className="text-xs sm:text-sm text-amber-100 font-medium max-w-xs">
+                  <p className="text-xs sm:text-sm text-amber-50 font-semibold max-w-xs drop-shadow-[0_1px_1px_rgba(0,0,0,0.65)]">
                     {ui.homeCompDesc}
                   </p>
                 </div>
               </button>
 
-              {/* Personal Best Card */}
-              <div className="w-full max-w-md bg-[#f3ebd9] border-2 border-[#3a2312]/40 rounded-2xl px-4 py-3 flex items-center justify-between gap-3">
+              {/* Panneau Parchemin Encadré de Bois : Meilleur Score */}
+              <div className="w-full max-w-md wood-parchment px-4 py-3 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-xl bg-amber-100 border border-[#d97c27] flex items-center justify-center text-[#b45309]">
+                  <div className="w-9 h-9 rounded-lg bg-amber-100 border-2 border-[#8f5722] flex items-center justify-center text-[#8f5722] shadow-xs">
                     <BarChart3 className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-[10px] font-black uppercase tracking-wider text-[#8c5a2b] font-cinzel">
+                    <div className="text-[10px] font-black uppercase tracking-wider text-[#7a4b1f] font-pixel">
                       {ui.bestScoreLabel}
                     </div>
                     <div className="text-sm sm:text-base font-black text-[#3a2312] font-mono">
@@ -771,7 +763,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
                 </div>
                 <button
                   onClick={() => switchTab('leaderboard')}
-                  className="px-3 py-1.5 rounded-xl bg-[#3a2312] hover:bg-[#52321a] text-amber-200 font-cinzel font-bold text-xs cursor-pointer transition-colors shrink-0"
+                  className="wood-btn wood-btn-dark px-3.5 py-1.5 font-pixel font-bold text-xs tracking-wide shrink-0"
                 >
                   {ui.seeRanking}
                 </button>
@@ -1432,7 +1424,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
                   speechManager.stop();
                   onClose();
                 }}
-                className="w-full py-3 rounded-2xl bg-[#3a2312] hover:bg-[#52321a] text-amber-200 font-cinzel font-black text-xs uppercase tracking-wider cursor-pointer"
+                className="w-full py-3 wood-btn wood-btn-dark wood-btn-rivets font-pixel font-black text-xs uppercase tracking-wider"
               >
                 {ui.backToGame}
               </button>
@@ -1441,8 +1433,8 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           </div>
         </div>
 
-        {/* BOTTOM 5-TAB QUIZ NAVIGATION BAR (Inspired by QuizzIslam bottom bar, NOUR parchment style) */}
-        <div className="bg-[#f3ebd9] border-t-2 border-[#3a2312] px-2 py-1.5 grid grid-cols-5 gap-1 shrink-0">
+        {/* BOTTOM 5-TAB QUIZ NAVIGATION BAR (Bois sculpté harmonisé avec le menu) */}
+        <div className="wood-nav-bar px-2 py-1.5 grid grid-cols-5 gap-1 shrink-0">
           {(
             [
               { id: 'home', label: ui.tabHome, icon: Home },
@@ -1457,14 +1449,14 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
               <button
                 key={id}
                 onClick={() => switchTab(id)}
-                className={`flex flex-col items-center justify-center py-1.5 px-1 rounded-xl transition-all cursor-pointer ${
+                className={`flex flex-col items-center justify-center py-1.5 px-1 rounded-lg transition-all cursor-pointer ${
                   isActive
-                    ? 'bg-[#3a2312] text-amber-200 shadow-xs'
-                    : 'text-[#6b4724] hover:bg-[#e5d7bd]'
+                    ? 'wood-nav-tab-active'
+                    : 'text-amber-200/80 hover:text-amber-100 hover:bg-white/10'
                 }`}
               >
-                <Icon className={`w-4 h-4 ${isActive ? 'text-amber-300' : ''}`} />
-                <span className="text-[10px] font-cinzel font-bold mt-0.5 truncate max-w-full">
+                <Icon className={`w-4 h-4 ${isActive ? 'text-[#2b1404]' : ''}`} />
+                <span className="text-[10px] font-pixel font-bold mt-0.5 truncate max-w-full">
                   {label}
                 </span>
               </button>

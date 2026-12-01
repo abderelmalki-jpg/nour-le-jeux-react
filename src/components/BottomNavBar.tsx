@@ -52,7 +52,7 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
   return (
     <nav
       dir={isRtl ? 'rtl' : 'ltr'}
-      className="w-full shrink-0 sticky bottom-0 bg-[#f3ebd9]/98 backdrop-blur-md border-t-2 border-[#3a2312] px-1 sm:px-3 py-1 sm:py-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] flex items-center justify-around z-40 shadow-[0_-4px_12px_rgba(0,0,0,0.12)] select-none"
+      className="w-full shrink-0 sticky bottom-0 wood-nav-bar px-1 sm:px-3 py-1 sm:py-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] flex items-center justify-around z-40 select-none"
     >
       <div className="w-full max-w-xl mx-auto flex items-center justify-around gap-0.5 sm:gap-2">
         {tabs.map((tab) => {
@@ -64,23 +64,23 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
                 soundManager.playSelect();
                 onSelectTab(tab.id);
               }}
-              className={`flex flex-col items-center justify-center py-1 px-1 sm:px-3 min-h-[44px] rounded-xl transition-all relative cursor-pointer min-w-[48px] xs:min-w-[54px] sm:min-w-[64px] flex-1 max-w-[85px] ${
+              className={`flex flex-col items-center justify-center py-1 px-1 sm:px-3 min-h-[44px] rounded-lg transition-all relative cursor-pointer min-w-[48px] xs:min-w-[54px] sm:min-w-[64px] flex-1 max-w-[85px] ${
                 isActive
-                  ? 'bg-[#ebdfc8] text-[#3a2312] border-2 border-[#3a2312] shadow-[0_2px_0_#3a2312] -translate-y-0.5'
-                  : 'text-[#8c6b4e] hover:text-[#3a2312] hover:bg-[#ebdcc4]/50'
+                  ? 'wood-nav-tab-active -translate-y-0.5'
+                  : 'text-amber-200/80 hover:text-amber-100 hover:bg-white/10'
               }`}
             >
-              <div className={`relative ${isActive ? 'text-amber-700' : 'text-[#8c6b4e]'}`}>
+              <div className={`relative ${isActive ? 'text-[#2b1404]' : 'text-amber-200/80'}`}>
                 {tab.icon}
                 {tab.badge && tab.badge > 0 ? (
-                  <span className="absolute -top-1 -right-2 bg-[#d97c27] text-white text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center border border-[#3a2312] animate-pulse">
+                  <span className="absolute -top-1 -right-2 bg-[#d97c27] text-white text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center border border-[#2c1606] animate-pulse">
                     {tab.badge}
                   </span>
                 ) : null}
               </div>
               <span
-                className={`text-[10.5px] sm:text-[11px] font-bold mt-0.5 font-cinzel tracking-tight sm:tracking-normal ${
-                  isActive ? 'text-[#3a2312]' : 'text-[#8c6b4e]'
+                className={`text-[10.5px] sm:text-[11px] font-bold mt-0.5 font-pixel tracking-tight sm:tracking-normal ${
+                  isActive ? 'text-[#2b1404]' : 'text-amber-100/85'
                 }`}
               >
                 {tab.label}

@@ -73,85 +73,18 @@ class SoundEffects {
   }
 
   public playQuizSuccess() {
-    if (this.isMuted) return;
-    this.initCtx();
-    if (!this.ctx) return;
-
-    const now = this.ctx.currentTime;
-    const notes = [523.25, 659.25, 783.99, 1046.5]; // C5, E5, G5, C6 (warm major arpeggio)
-
-    notes.forEach((freq, index) => {
-      if (!this.ctx) return;
-      const osc = this.ctx.createOscillator();
-      const gain = this.ctx.createGain();
-
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq, now + index * 0.08);
-
-      gain.gain.setValueAtTime(0.08, now + index * 0.08);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + index * 0.08 + 0.35);
-
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
-
-      osc.start(now + index * 0.08);
-      osc.stop(now + index * 0.08 + 0.35);
-    });
+    // Son de tintement XP/récompense désactivé partout dans le jeu
+    return;
   }
 
   public playActionComplete() {
-    if (this.isMuted) return;
-    this.initCtx();
-    if (!this.ctx) return;
-
-    const now = this.ctx.currentTime;
-    const notes = [392.00, 523.25, 659.25, 783.99]; // G4, C5, E5, G5
-
-    notes.forEach((freq, index) => {
-      if (!this.ctx) return;
-      const osc = this.ctx.createOscillator();
-      const gain = this.ctx.createGain();
-
-      osc.type = 'triangle';
-      osc.frequency.setValueAtTime(freq, now + index * 0.09);
-
-      gain.gain.setValueAtTime(0.1, now + index * 0.09);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + index * 0.09 + 0.4);
-
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
-
-      osc.start(now + index * 0.09);
-      osc.stop(now + index * 0.09 + 0.4);
-    });
+    // Son de tintement XP/récompense désactivé partout dans le jeu
+    return;
   }
 
   public playWaswasDissolve() {
-    if (this.isMuted) return;
-    this.initCtx();
-    if (!this.ctx) return;
-
-    const now = this.ctx.currentTime;
-    // Radiant celestial crystal chime (ascending pure harmony: F5 -> A5 -> C6)
-    const notes = [698.46, 880.00, 1046.50];
-    notes.forEach((freq, idx) => {
-      if (!this.ctx) return;
-      const osc = this.ctx.createOscillator();
-      const gain = this.ctx.createGain();
-
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq, now + idx * 0.07);
-
-      gain.gain.setValueAtTime(0.001, now + idx * 0.07);
-      gain.gain.linearRampToValueAtTime(0.08, now + idx * 0.07 + 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.07 + 0.45);
-
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
-
-      osc.start(now + idx * 0.07);
-      osc.stop(now + idx * 0.07 + 0.45);
-    });
+    // Son de tintement cristallin désactivé partout dans le jeu
+    return;
   }
 
   public playWaswasGain() {
@@ -312,47 +245,8 @@ class SoundEffects {
   }
 
   public playXpHarvest() {
-    if (this.isMuted) return;
-    this.initCtx();
-    if (!this.ctx) return;
-
-    const now = this.ctx.currentTime;
-    // Ascending arpeggio of bright, sparkling chimes (C5, D5, E5, G5, A5, C6, E6)
-    const notes = [523.25, 587.33, 659.25, 783.99, 880.00, 1046.50, 1318.51];
-
-    notes.forEach((freq, idx) => {
-      if (!this.ctx) return;
-      const osc = this.ctx.createOscillator();
-      const gain = this.ctx.createGain();
-
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(freq, now + idx * 0.07);
-
-      gain.gain.setValueAtTime(0.09, now + idx * 0.07);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.07 + 0.35);
-
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
-
-      osc.start(now + idx * 0.07);
-      osc.stop(now + idx * 0.07 + 0.35);
-    });
-
-    // Final resonant high chime
-    setTimeout(() => {
-      if (!this.ctx || this.isMuted) return;
-      const bellTime = this.ctx.currentTime;
-      const bellOsc = this.ctx.createOscillator();
-      const bellGain = this.ctx.createGain();
-      bellOsc.type = 'triangle';
-      bellOsc.frequency.setValueAtTime(1567.98, bellTime);
-      bellGain.gain.setValueAtTime(0.12, bellTime);
-      bellGain.gain.exponentialRampToValueAtTime(0.0001, bellTime + 0.7);
-      bellOsc.connect(bellGain);
-      bellGain.connect(this.ctx.destination);
-      bellOsc.start(bellTime);
-      bellOsc.stop(bellTime + 0.7);
-    }, notes.length * 70);
+    // Son de tintement XP désactivé à la demande
+    return;
   }
 
   // --- CONTEMPLATIVE AMBIENT SOUND GENERATORS ---
