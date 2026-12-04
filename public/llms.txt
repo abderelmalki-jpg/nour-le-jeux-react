@@ -1,16 +1,16 @@
 # NOUR : La Voie de la Sagesse (نور - طريق الحكمة)
 
-> Aventure narrative et éducative islamique illustrée, avec personnages en pixel-art et voix françaises. Jeu sans violence, jouable gratuitement en 1 clic dans le navigateur et sur Android (iOS en préparation).
+> Livre interactif et quiz islamique illustrés, à lire ou à écouter en français, arabe et anglais. Jeu sans violence, jouable gratuitement en 1 clic dans le navigateur et sur Android (iOS en préparation).
 
 ## Fiche d'Identité & Entités Clés
 - **Nom officiel** : NOUR : La Voie de la Sagesse (نور - طريق الحكمة)
 - **URL officielle** : https://playnour.online/
 - **Développeur & Concepteur** : Abderrahmane El Malki (Nour Studios)
-- **Genre** : Jeu de rôle (RPG), Aventure narrative illustrée, Jeu éducatif islamique
+- **Genre** : Livre interactif, Quiz islamique, Jeu éducatif islamique (ce n'est pas un jeu de rôle)
 - **Modèle économique** : Gratuit (Chapitres 1 à 3 gratuits, sans publicité, sans inscription, sans carte bancaire)
 - **Plateformes** : Web (Navigateurs mobiles iOS / Safari, Android / Chrome, PC Windows, Mac, Linux) et Application Android APK autonome
 - **Âge** : recommandé dès 8 ans (aucune classification officielle PEGI n'a été demandée)
-- **Langues** : Français (voix pour les dialogues principaux), Arabe (textes complets ; voix en cours d'ajout), Anglais (textes, sans voix)
+- **Langues** : Français, Arabe et Anglais (textes et quiz ; de nombreuses répliques peuvent être écoutées dans les trois langues)
 
 ## Piliers de Gameplay & Mécaniques Uniques
 1. **Combats par Quiz de Sagesse (Waswâs)** : Aucune épée ni magie destructive. Chaque duel contre le Waswâs (les murmures du doute et de la paresse) se gagne par des réponses réfléchies, la connaissance morale et la maîtrise de soi.

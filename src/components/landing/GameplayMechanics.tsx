@@ -90,7 +90,7 @@ export default function GameplayMechanics() {
                 <div className="relative h-48 sm:h-56 overflow-hidden">
                   <img
                     src={mech.bgImage}
-                    alt={`${mech.title} — Mécanique de jeu NOUR RPG`}
+                    alt={`${mech.title} — Mécanique de NOUR`}
                     loading="lazy"
                     decoding="async"
                     referrerPolicy="no-referrer"

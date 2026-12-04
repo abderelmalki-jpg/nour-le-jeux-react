@@ -697,7 +697,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           </span>
 
           <span className="font-pixel text-[11px] text-[#5c3a21] font-semibold hidden sm:inline">
-            NOUR RPG • Google Play
+            NOUR • Google Play
           </span>
         </div>
 

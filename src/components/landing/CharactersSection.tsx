@@ -132,7 +132,7 @@ export default function CharactersSection() {
                 <div className="absolute inset-0 bg-radial-[circle_at_50%_50%] from-[#e5c158]/15 via-transparent to-transparent pointer-events-none" />
                 <img
                   src={selectedCharacter.portrait}
-                  alt={`${selectedCharacter.name} (${selectedCharacter.role}) — Personnage de NOUR RPG`}
+                  alt={`${selectedCharacter.name} (${selectedCharacter.role}) — Personnage de NOUR`}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-contain drop-shadow-[0_12px_24px_rgba(0,0,0,0.9)] group-hover:scale-105 transition-transform duration-500"

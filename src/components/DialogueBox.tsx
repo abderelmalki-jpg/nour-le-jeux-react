@@ -8,6 +8,7 @@ import { speechManager, isSilentSpeaker } from '../utils/speech';
 import { CustomAssetsConfig } from '../utils/assets';
 import { openStripeCheckout } from '../utils/stripe';
 import { useLanguage } from '../context/LanguageContext';
+import { waswasMessage } from '../utils/waswasMessages';
 import { useTheme } from '../context/ThemeContext';
 import { gameTranslations } from '../i18n/gameTranslations';
 import { TRAIT_CONFIG, getPersonalityProfile } from '../utils/characterTraits';
@@ -169,7 +170,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
       const isNeg = beat.waswasXpAmount < 0;
       setActiveWaswasImpact({
         amount: Math.abs(beat.waswasXpAmount),
-        reason: beat.waswasReason || (isNeg ? "L'Ombre recule..." : "Le doute s'insinue..."),
+        reason: beat.waswasReason || waswasMessage(language, isNeg ? 'beatLoss' : 'beatGain'),
         isNegative: isNeg
       });
     } else if (waswasToast) {
@@ -181,7 +182,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
     } else {
       setActiveWaswasImpact(null);
     }
-  }, [beat.id, beat.waswasXpAmount, beat.waswasReason, waswasToast]);
+  }, [beat.id, beat.waswasXpAmount, beat.waswasReason, waswasToast, language]);
 
   useEffect(() => {
     if (typingIntervalRef.current) {

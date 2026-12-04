@@ -177,9 +177,6 @@ export default function Navbar({ onOpenGame }: NavbarProps) {
           <div className="flex flex-col">
             <span className="font-cinzel text-lg sm:text-xl font-bold tracking-wider text-[#fbf6ec] group-hover:text-[#ffd700] transition-colors flex items-center gap-1.5">
               NOUR
-              <span className="text-[9px] uppercase font-cinzel font-bold tracking-widest px-1.5 py-0.2 rounded-full bg-[#1b140e] border border-[#d4af37]/40 text-[#ffd700]">
-                RPG
-              </span>
             </span>
           </div>
         </a>

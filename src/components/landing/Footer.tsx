@@ -20,7 +20,7 @@ export default function Footer({ onOpenGame }: FooterProps) {
 
   const handleShareWhatsapp = () => {
     const text = encodeURIComponent(
-      t.footer.shareWhatsapp || "NOUR RPG: https://playnour.online/"
+      t.footer.shareWhatsapp || "NOUR : https://playnour.online/"
     );
     window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
   };
@@ -42,7 +42,7 @@ export default function Footer({ onOpenGame }: FooterProps) {
           <div className="max-w-3xl mx-auto space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold">
               <Sparkles className="w-3.5 h-3.5" />
-              NOUR RPG
+              NOUR
             </div>
 
             <h2 className="font-cinzel text-3xl sm:text-5xl font-black text-amber-100">

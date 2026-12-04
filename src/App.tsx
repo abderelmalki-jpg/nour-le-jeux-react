@@ -65,6 +65,7 @@ import {
 } from './utils/analytics';
 import { Capacitor } from '@capacitor/core';
 import { WEB_ONLY_FEATURES_ENABLED } from './utils/platform';
+import { waswasMessage } from './utils/waswasMessages';
 
 const STORAGE_KEY = 'nour_pixelio_rpg_progress_v2';
 
@@ -545,7 +546,7 @@ export default function App() {
     if (waswasToastTimerRef.current) clearTimeout(waswasToastTimerRef.current);
     setWaswasToast({
       amount: Math.abs(amount),
-      reason: reason || (amount > 0 ? "Le Waswâs gagne en emprise..." : "L'Ombre se dissipe"),
+      reason: reason || waswasMessage(language, amount > 0 ? 'defaultGain' : 'defaultLoss'),
       isNegative: amount < 0
     });
     waswasToastTimerRef.current = setTimeout(() => {
@@ -650,7 +651,7 @@ export default function App() {
       if (targetQuest.iconType === 'focus') updatedStats.discipline += 1;
       if (targetQuest.iconType === 'bonus') updatedStats.bonte += 1;
 
-      triggerWaswasChange(-10, "Quête accomplie : L'Ombre recule");
+      triggerWaswasChange(-10, waswasMessage(language, 'questDone'));
       setProgress((prev) => ({
         ...prev,
         quests: prev.quests.map((q) => (q.id === questId ? { ...q, completed: true } : q)),
@@ -915,7 +916,7 @@ export default function App() {
   };
 
   const handleWaswasMistake = (amount: number = 15, reason?: string) => {
-    triggerWaswasChange(amount, reason || 'Erreur au Quiz : Le Waswâs prend de la force !');
+    triggerWaswasChange(amount, reason || waswasMessage(language, 'quizMistake'));
   };
 
   const handleQuizComplete = () => {
@@ -938,7 +939,7 @@ export default function App() {
             : (prev.unlockedKnowledgeIds || [])
         };
       });
-      triggerWaswasChange(-18, "Bonne réponse : Le Waswâs recule !");
+      triggerWaswasChange(-18, waswasMessage(language, 'quizRight'));
     }
     advanceBeat();
   };
@@ -984,7 +985,7 @@ export default function App() {
     handleHarvestXp(xpBonus, `Action d'Adab accomplie : ${action.title}`, e?.clientX, e?.clientY);
 
     trackRealActionValidated(action.id, action.title, xpBonus);
-    triggerWaswasChange(-15, "Action réelle accomplie : L'Ombre recule !");
+    triggerWaswasChange(-15, waswasMessage(language, 'realAction'));
 
     setProgress((prev) => ({
       ...prev,
@@ -1008,14 +1009,14 @@ export default function App() {
     ) {
       speechManager.stop();
       soundManager.playSelect();
-      triggerWaswasChange(15, "Céder au doute renforce le Waswâs (+15)");
+      triggerWaswasChange(15, waswasMessage(language, 'giveInDoubt'));
       setSoftGameOverChoiceId(choice.id);
       return;
     }
 
     // Positive narrative choices weaken the Waswâs visibly
     if (choice.traitGains || choice.statBonus) {
-      triggerWaswasChange(-8, "Bon choix : Le Waswâs recule !");
+      triggerWaswasChange(-8, waswasMessage(language, 'goodChoice'));
     }
 
     // 0. Character Traits & Habits progression
@@ -1201,7 +1202,7 @@ export default function App() {
         )
       };
     });
-    triggerWaswasChange(-15, "Défi de Savoir validé : Le Waswâs recule !");
+    triggerWaswasChange(-15, waswasMessage(language, 'knowledgeChallenge'));
   };
 
   const handleResetGame = () => {

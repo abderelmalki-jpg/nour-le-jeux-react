@@ -43,16 +43,16 @@
 
     <!-- Google Video Extension (Trailer & Gameplay Indexés dans l'onglet Vidéos) -->
     <video:video>
-      <video:thumbnail_loc>https://playnour.online/affiche_nour_whatsapp.jpg</video:thumbnail_loc>
-      <video:title>NOUR — Bande-Annonce Officielle de l'Aventure Narrative Islamique</video:title>
-      <video:description>Découvrez le gameplay de NOUR : aventure narrative et éducative islamique illustrée avec personnages en pixel-art et voix françaises. Combats par quiz de discernement contre le Waswâs.</video:description>
-      <video:content_loc>https://playnour.online/nour_le_jeu_trailer_25s.mp4</video:content_loc>
+      <video:thumbnail_loc>https://playnour.online/start_frame_nour_teaser_fr.jpg</video:thumbnail_loc>
+      <video:title>NOUR — Teaser officiel du livre interactif islamique</video:title>
+      <video:description>Découvrez NOUR : livre interactif et quiz islamique illustrés, à lire ou à écouter en français, arabe et anglais. Des choix à faire et des quiz de sagesse face au Waswâs.</video:description>
+      <video:content_loc>https://playnour.online/nour_promo_teaser_fr.mp4</video:content_loc>
       <video:player_loc>https://playnour.online/#gameplay-video</video:player_loc>
-      <video:duration>25</video:duration>
+      <video:duration>40</video:duration>
       <video:publication_date>2026-03-01T00:00:00+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:tag>jeu islamique</video:tag>
-      <video:tag>rpg islamique</video:tag>
+      <video:tag>quiz islamique</video:tag>
       <video:tag>waswas</video:tag>
       <video:tag>adab</video:tag>
       <video:tag>aventure illustrée</video:tag>
@@ -87,8 +87,8 @@
 
     <image:image>
       <image:loc>https://playnour.online/affiche_nour_whatsapp.jpg</image:loc>
-      <image:title>NOUR — The Path of Wisdom | Illustrated Islamic Narrative RPG</image:title>
-      <image:caption>Join Othman in a moral RPG adventure: Quiz-based combat against Waswas and real-life Adab quests</image:caption>
+      <image:title>NOUR — The Path of Wisdom | Interactive Islamic Story Book & Quiz</image:title>
+      <image:caption>Join Othman in an interactive story: choices, wisdom quizzes against the Waswas and real-life Adab quests</image:caption>
     </image:image>
   </url>
 

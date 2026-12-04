@@ -458,17 +458,17 @@ export const translations: Record<Language, Translations> = {
       apkAndroid: 'APK Android',
       musicOn: 'Ambiance active',
       musicOff: 'Musique',
-      rpgSubtitle: 'Le Jeu de Rôle Initiatique',
+      rpgSubtitle: 'Le Livre Interactif Initiatique',
       motDuConcepteur: 'Mot du Concepteur'
     },
     hero: {
-      badge: "L'Alliance du Jeu Vidéo RPG & de l'Éducation Islamique",
+      badge: "Un livre interactif pour apprendre l'adab, en famille",
       titleLine1: "Le jeu où votre enfant apprend l'Adab en jouant",
-      titleLine2: 'RPG gratuit en français, sans violence. Quiz de sagesse, références citées, aucune inscription.',
+      titleLine2: 'Livre interactif gratuit en français, arabe et anglais, sans violence. Quiz de sagesse, références citées, aucune inscription.',
       heroSubtitleDirect: "L'épopée du cœur — De la solitude à la fraternité",
       combatQuizPillTitle: "⚔️ Ni violence, ni magie :",
       combatQuizPillDesc: "Dans NOUR, les défis se relèvent par des Quiz. Votre enfant gagne en sagesse et en confiance, loin des jeux toxiques.",
-      description: "L'aventure narrative illustrée aux personnages en pixel-art pensée pour les familles musulmanes. Votre enfant apprend à gérer ses doutes, découvre l'honnêteté, la patience et le respect des parents, tout en s'amusant dans un environnement sans pub.",
+      description: "Une histoire illustrée, à lire ou à écouter, pensée pour les familles musulmanes. Votre enfant apprend à gérer ses doutes, découvre l'honnêteté, la patience et le respect des parents, tout en s'amusant dans un environnement sans pub.",
       ctaPlay: 'Jouer gratuitement dans le navigateur',
       ctaSubtext: 'Aucune installation • Mobile & PC • Sans inscription',
       trustRating: '🧪 Bêta Ouverte Collaborative • Chapitres 1 à 3 Gratuits en 1 Clic',
@@ -512,7 +512,7 @@ export const translations: Record<Language, Translations> = {
       featKnowledgeDesc: "Un recueil interactif fondé sur le Noble Coran et les hadiths authentiques (Bukhâri & Muslim) pour cultiver l'Adab au quotidien."
     },
     creatorLetter: {
-      badge: "Le Mot du Concepteur • Genèse d'un RPG Éthique",
+      badge: "Le Mot du Concepteur • Genèse d'un livre interactif éthique",
       title: "« Transmettre la Foi et la Sagesse à nos Enfants dans un Monde d'Écrans »",
       authorSubtitle: '✧ Abderrahmane El Malki • Père de 7 enfants • Développeur Web & Concepteur de NOUR ✧',
       openLetter: 'Lettre Ouverte aux Familles & Joueurs',
@@ -522,7 +522,7 @@ export const translations: Record<Language, Translations> = {
       dearParents: 'Chers frères, chères sœurs, chers parents,',
       p1: "Je m’appelle Abderrahmane El Malki, j’ai 49 ans. Après avoir passé plus de 45 ans en France, marié et père de 7 enfants, j'ai fait ma hijra au Maroc en 2022.",
       p2: "Comme beaucoup d'entre vous, je suis confronté chaque jour à ce défi qui nous tient tant à cœur : comment transmettre à nos enfants les nobles valeurs de notre belle religion, celles que nous avons nous-mêmes reçues, dans un monde saturé d'écrans et de contenus souvent futiles ou violents ?",
-      p3: "Évoluant dans le numérique éthique depuis 2024, c’est en 2026, après la naissance de ma fille Noura, que m’est venue l’idée de concevoir un jeu vidéo islamique pas comme les autres : un RPG d'aventure chaleureux, allié à des quiz d'apprentissage et à des actions simples dans la vraie vie pour progresser dans l’histoire.",
+      p3: "Évoluant dans le numérique éthique depuis 2024, c’est en 2026, après la naissance de ma fille Noura, que m’est venue l’idée de concevoir un jeu vidéo islamique pas comme les autres : un livre interactif d'aventure chaleureux, allié à des quiz d'apprentissage et à des actions simples dans la vraie vie pour progresser dans l’histoire.",
       calloutHeader: 'Ce qui différencie NOUR de tous les autres jeux',
       calloutQuote: "« Ici, point de magie ni de combats d'épée destructeurs, mais une lutte bien plus noble et essentielle : le combat intérieur contre ses propres waswâs (insufflations et doutes), pour faire triompher la sérénité et la bonté. »",
       p4: "À travers une contrée d’Orient lumineuse, nous suivons le jeune Othmân et sa maman Noura. Chaque rencontre devient l'occasion pour Othmân d’en apprendre sur sa religion et sur lui-même. Au fil des 4 grands chapitres, il découvre le Tawhīd (l’Unicité divine), le danger du Shirk (l'association), la force du Sabr (la patience), le Shukr (la gratitude), le ʿIlm (le savoir bénéfique) et bien d’autres vertus fondamentales.",
@@ -539,7 +539,7 @@ export const translations: Record<Language, Translations> = {
       readLess: 'Réduire la lettre ▴'
     },
     gameplayVideo: {
-      badge: 'Démonstration en Direct',
+      badge: 'Bande-annonce',
       title: 'Vivez l’Aventure Illustrée',
       subtitle: "Découvrez l'atmosphère chaleureuse, les dialogues interactifs et le carrefour du village.",
       liveIndicator: 'Session In-Game',
@@ -547,7 +547,7 @@ export const translations: Record<Language, Translations> = {
       downloadApk: "Télécharger l'APK (Drive)",
       openInNewTab: 'Ouvrir dans un nouvel onglet',
       clickToStart: 'Cliquez pour lancer la vidéo (40 secondes)',
-      highlight1Title: 'Décors Illustrés & Personnages Pixel-Art',
+      highlight1Title: 'Décors Illustrés & Personnages Dessinés',
       highlight1Desc: 'Des décors minutieusement dessinés, une lumière dorée du crépuscule et des ambiances sonores inspirées pour une immersion sereine.',
       highlight2Title: 'Épreuves Spirituelles & Choix',
       highlight2Desc: 'Affrontez les murmures intérieurs (Waswâs), domptez la colère avec le Hilm et choisissez la douceur guidée par les Hadiths authentiques.',
@@ -601,7 +601,7 @@ export const translations: Record<Language, Translations> = {
     mechanics: {
       badge: 'Un Gameplay Unique',
       title: 'Un Jeu Connecté à la Vie Réelle',
-      subTagline: "✧ RPG d'Aventure Intérieure • Éthique Interactive ✧",
+      subTagline: "✧ Aventure Intérieure • Éthique Interactive ✧",
       subtitle: 'Nour ne se contente pas de raconter une histoire : il invite le joueur à transformer son propre quotidien.',
       mech1Title: 'Combat Spirituel',
       mech1Desc: 'Identifier les pièges du Waswâs et utiliser les invocations appropriées pour garder un esprit clair.',
@@ -857,7 +857,7 @@ export const translations: Record<Language, Translations> = {
     gallery: {
       badge: 'Univers Visuel & Atmosphère',
       title: 'Les Panoramas de NOUR',
-      subtitle: "Une direction artistique poétique mariant le charme des RPG rétro et la chaleur lumineuse des décors d'Orient.",
+      subtitle: "Une direction artistique poétique mariant des illustrations soignées et la chaleur lumineuse des décors d'Orient.",
       items: [
         {
           id: 'vallee',
@@ -978,7 +978,7 @@ export const translations: Record<Language, Translations> = {
       subtitle: "La solution idéale pour les parents : réconcilier l'attrait irrésistible des jeux vidéo avec un apprentissage islamique authentique, ludique et bienveillant.",
       quizBadge: 'Jeu & Savoir',
       quizTitle: "L'Alliance du Jeu Vidéo & de l'Éducation Islamique",
-      quizDesc: "Fini les cours théoriques austères ou les écrans passifs : vos enfants testent et enrichissent leurs connaissances (Tawhīd, Adab, Hadiths) à travers des quiz interactifs stimulants intégrés au cœur de l'aventure RPG.",
+      quizDesc: "Fini les cours théoriques austères ou les écrans passifs : vos enfants testent et enrichissent leurs connaissances (Tawhīd, Adab, Hadiths) à travers des quiz interactifs stimulants intégrés au cœur de l'aventure.",
       ageBadge: 'Dès 8 ans',
       ageTitle: 'Enfants, Ados & Parents',
       ageDesc: 'Conçu pour captiver les enfants dès l’âge de 8 ans tout en offrant aux adolescents et parents une aventure réflexive profonde.',
@@ -1064,7 +1064,7 @@ export const translations: Record<Language, Translations> = {
       nextBtn: 'Suivant'
     },
     footer: {
-      description: 'Une aventure narrative illustrée aux personnages en pixel-art, combinant récits éducatifs, quiz aux sources citées et défis bienveillants dans la vraie vie.',
+      description: 'Une histoire illustrée, combinant récits éducatifs, quiz aux sources citées et défis bienveillants dans la vraie vie.',
       quickLinks: 'Liens Rapides',
       playGame: 'Jouer en Ligne (Gratuit)',
       downloadApk: "Télécharger l'APK Android",
@@ -1094,7 +1094,7 @@ export const translations: Record<Language, Translations> = {
       backToTop: 'Haut de page'
     },
     mobileSticky: {
-      title: 'NOUR : Le RPG Islamique',
+      title: 'NOUR : Livre Interactif & Quiz Islamique',
       subtitle: '100% Gratuit • Sans Inscription',
       freeText: '100% Gratuit • Sans Inscription',
       cta: 'Jouer (1 Clic)'
@@ -1114,17 +1114,17 @@ export const translations: Record<Language, Translations> = {
       apkAndroid: 'Android APK',
       musicOn: 'Audio Active',
       musicOff: 'Music',
-      rpgSubtitle: 'The Initiatory Role-Playing Game',
+      rpgSubtitle: 'The Initiatory Interactive Book',
       motDuConcepteur: 'A Word from the Designer'
     },
     hero: {
-      badge: 'The Alliance of Illustrated RPG Gaming & Islamic Education',
-      titleLine1: 'NOUR — The Narrative Islamic RPG',
+      badge: 'An interactive book to learn adab, as a family',
+      titleLine1: 'NOUR — The Interactive Islamic Story',
       titleLine2: 'Transforming everyday choices into an adventure',
       heroSubtitleDirect: 'The Epic of the Heart — From Solitude to Fraternity',
       combatQuizPillTitle: '⚔️ No swords, no destructive magic:',
       combatQuizPillDesc: 'In NOUR, battles are fought with Wisdom Quizzes. Defeat inner doubts (Waswâs) through knowledge, faith, and ethical discernment!',
-      description: 'The illustrated narrative RPG with pixel-art characters reconciling video game fun with thoughtful Islamic learning. Instead of violent combat, progress through Wisdom Quizzes, conquer inner doubts (Waswâs), and earn ethical XP.',
+      description: 'An illustrated interactive story reconciling the fun of a game with thoughtful Islamic learning. Instead of violent combat, progress through Wisdom Quizzes, conquer inner doubts (Waswâs), and earn ethical XP.',
       ctaPlay: 'Play Free in Browser',
       ctaSubtext: 'Zero installation • Mobile & PC • No signup required',
       trustRating: '🧪 Collaborative Open Beta • Chapters 1–3 Free in 1 Click',
@@ -1168,7 +1168,7 @@ export const translations: Record<Language, Translations> = {
       featKnowledgeDesc: "An interactive collection based on the Noble Qur'an and authentic hadiths (Bukhari & Muslim) to cultivate Adab on a daily basis."
     },
     creatorLetter: {
-      badge: 'A Word from the Designer • Genesis of an Ethical RPG',
+      badge: 'A Word from the Designer • Genesis of an Ethical Interactive Book',
       title: '"Passing on Faith and Wisdom to our Children in a World of Screens"',
       authorSubtitle: '✧ Abderrahmane El Malki • Father of 7 children • Web Developer & Designer at NOUR ✧',
       openLetter: 'Open Letter to Families & Players',
@@ -1178,7 +1178,7 @@ export const translations: Record<Language, Translations> = {
       dearParents: 'Dear brothers, dear sisters, dear parents,',
       p1: 'My name is Abderrahmane El Malki , I am 49 years old. After spending more than 45 years in France, married and father of 7 children, I made my hijra to Morocco in 2022.',
       p2: 'Like many of you, I am confronted every day with this challenge that is so dear to our hearts: how to pass on to our children the noble values of our beautiful religion , those which we ourselves received, in a world saturated with screens and often futile or violent content?',
-      p3: 'Having worked in ethical digital technology since 2024, it was in 2026, after the birth of my daughter Noura , that I had the idea to design an Islamic video game unlike any other: a warm adventure RPG, combined with learning quizzes and simple real-life actions to progress through the story.',
+      p3: 'Having worked in ethical digital technology since 2024, it was in 2026, after the birth of my daughter Noura , that I had the idea to design an Islamic video game unlike any other: a warm interactive adventure book, combined with learning quizzes and simple real-life actions to progress through the story.',
       calloutHeader: 'What sets NOUR apart from all other games',
       calloutQuote: '"Here, there is no magic or destructive sword fights, but a much nobler and more essential struggle: the inner battle against one\'s own waswas (whispers and doubts), to bring about serenity and kindness."',
       p4: 'In a sun-drenched Eastern land, we follow young Othman and his mother, Noura . Each encounter becomes an opportunity for Othman to learn about his religion and about himself. Through four main chapters , he discovers Tawhid (Divine Unity), the danger of Shirk (associating partners with God), the strength of Sabr (patience), Shukr (gratitude), ʿIlm (beneficial knowledge), and many other fundamental virtues.',
@@ -1195,7 +1195,7 @@ export const translations: Record<Language, Translations> = {
       readLess: 'Show less ▴'
     },
     gameplayVideo: {
-      badge: 'Live Demonstration',
+      badge: 'Teaser',
       title: 'Experience the Illustrated Adventure',
       subtitle: 'Discover the warm atmosphere, interactive dialogues, and village crossroads.',
       liveIndicator: 'In-Game Session',
@@ -1203,7 +1203,7 @@ export const translations: Record<Language, Translations> = {
       downloadApk: 'Download APK (Drive)',
       openInNewTab: 'Open in a new tab',
       clickToStart: 'Click to start the video (40 seconds)',
-      highlight1Title: 'Illustrated Scenery & Pixel-Art Characters',
+      highlight1Title: 'Illustrated Scenery & Characters',
       highlight1Desc: 'Meticulously designed sets, golden twilight lighting and inspired soundscapes for a serene immersion.',
       highlight2Title: 'Spiritual Trials & Choices',
       highlight2Desc: 'Confront the inner whispers (Waswâs), tame anger with Hilm and choose gentleness guided by authentic Hadiths.',
@@ -1257,7 +1257,7 @@ export const translations: Record<Language, Translations> = {
     mechanics: {
       badge: 'A Unique Gameplay',
       title: 'A Game Connected to Real Life',
-      subTagline: '✧ Inner Adventure RPG • Interactive Ethics ✧',
+      subTagline: '✧ Inner Adventure • Interactive Ethics ✧',
       subtitle: 'Nour does not simply tell a story: it invites the player to transform their own daily life.',
       mech1Title: 'Spiritual Warfare',
       mech1Desc: 'Identify the traps of Waswâs and use the appropriate invocations to keep a clear mind.',
@@ -1513,7 +1513,7 @@ export const translations: Record<Language, Translations> = {
     gallery: {
       badge: 'Visual Universe & Atmosphere',
       title: 'The Panoramas of NOUR',
-      subtitle: 'A poetic art direction that blends the charm of retro RPGs with the luminous warmth of Eastern settings.',
+      subtitle: 'A poetic art direction that blends careful illustration with the luminous warmth of Eastern settings.',
       items: [
         {
           id: 'vallee',
@@ -1720,7 +1720,7 @@ export const translations: Record<Language, Translations> = {
       nextBtn: 'Following'
     },
     footer: {
-      description: 'An illustrated narrative role-playing game with pixel-art characters, combining educational adventures, source-cited quizzes, and benevolent real-life challenges.',
+      description: 'An illustrated interactive story, combining educational adventures, source-cited quizzes, and benevolent real-life challenges.',
       quickLinks: 'Quick Links',
       playGame: 'Play Online (Free)',
       downloadApk: 'Download the Android APK',
@@ -1750,7 +1750,7 @@ export const translations: Record<Language, Translations> = {
       backToTop: 'Back to Top'
     },
     mobileSticky: {
-      title: 'NOUR: The Islamic RPG',
+      title: 'NOUR: Interactive Book & Islamic Quiz',
       subtitle: '100% Free • Instant Play',
       freeText: '100% Free • No Registration Required',
       cta: 'Play (1 Click)'
@@ -1770,17 +1770,17 @@ export const translations: Record<Language, Translations> = {
       apkAndroid: 'تطبيق أندرويد',
       musicOn: 'الموسيقى مفعلة',
       musicOff: 'الموسيقى',
-      rpgSubtitle: 'لعبة الأدوار التربوية والروحية',
+      rpgSubtitle: 'الكتاب التفاعلي التربوي والروحي',
       motDuConcepteur: 'كلمة المطور'
     },
     hero: {
-      badge: 'الجمع المبتكر بين متعة ألعاب RPG والتربية الإسلامية الهادفة',
-      titleLine1: 'نُور — لعبة الأدوار الروائية الإسلامية',
+      badge: 'كتاب تفاعلي لتعلّم الأدب مع الأسرة',
+      titleLine1: 'نُور — الكتاب التفاعلي الإسلامي',
       titleLine2: 'تحوّل مواقف الحياة اليومية إلى مغامرة قيم',
       heroSubtitleDirect: 'ملحمة القلب — من العزلة إلى الألفة والأخوة',
       combatQuizPillTitle: '⚔️ بلا سيوف وبلا سحر هدّام :',
       combatQuizPillDesc: 'في نُور، معارك اللعبة تُخاض باختبارات الحكمة (الكويزات) والمعرفة. كل نزال ضد الوسواس يُحسم بالعلم واليقين الأخلاقي!',
-      description: 'لعبة الأدوار الروائية التي تجمع بين متعة ألعاب الفيديو والتربية الإسلامية الهادفة. بدلاً من القتال العنيف، يتقدم أطفالكم باختبارات الحكمة ويدحرون وساوس الشك ويكسبون نقاط الإيمان.',
+      description: 'قصة تفاعلية مصوّرة تجمع بين متعة اللعب والتربية الإسلامية الهادفة. بدلاً من القتال العنيف، يتقدم أطفالكم باختبارات الحكمة ويدحرون وساوس الشك ويكسبون نقاط الإيمان.',
       ctaPlay: 'العب مجاناً في المتصفح',
       ctaSubtext: 'دون تثبيت • للجوال والكمبيوتر • دون تسجيل',
       trustRating: '🧪 نسخة تجريبية مفتوحة • الفصل الأول مجاني بنقرة واحدة',
@@ -2383,7 +2383,7 @@ export const translations: Record<Language, Translations> = {
       shareWhatsapp: 'مشاركة عبر واتساب',
       copyLink: 'نسخ رابط الصفحة',
       linkCopied: 'تم نسخ الرابط في الحافظة !',
-      subBrand: 'لعبة الأدوار التربوية والروحية',
+      subBrand: 'الكتاب التفاعلي التربوي والروحي',
       aboutText: '«نور» عمل مستقل مخصص للتعلم الانفعالي والوجداني ومكافحة الأفكار السلبية وترسيخ القيم الإنسانية والإسلامية السامية عبر الألعاب الهادفة.',
       madeWith: 'صُنع بحب وشغف لجميع الأعمار.',
       navTitle: 'التنقل',
@@ -2406,7 +2406,7 @@ export const translations: Record<Language, Translations> = {
       backToTop: 'العودة للأعلى'
     },
     mobileSticky: {
-      title: 'نُور : لعبة الأدوار الإسلامية',
+      title: 'نُور : كتاب تفاعلي ومسابقة إسلامية',
       subtitle: '١٠٠٪ مجاناً • دون تسجيل',
       freeText: '١٠٠٪ مجاناً • دون تسجيل',
       cta: 'العب الآن'

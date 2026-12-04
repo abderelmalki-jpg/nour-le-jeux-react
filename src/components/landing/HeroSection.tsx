@@ -49,7 +49,7 @@ export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVide
       <div className="absolute inset-0 z-0">
         <img
           src="/game-assets/title_screen_bg.jpg"
-          alt="Paysage de la vallée de NOUR : Le 1er RPG Islamique"
+          alt="Paysage de la vallée de NOUR : livre interactif et quiz islamique"
           fetchPriority="high"
           decoding="async"
           referrerPolicy="no-referrer"
