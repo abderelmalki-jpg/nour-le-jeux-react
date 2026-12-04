@@ -63,8 +63,9 @@
         posthog.init('phc_pw9ZdTT5P52wN3jSPQBtxEwqtuyU8yHpag9Kybwrgb9A', {
           api_host: 'https://eu.i.posthog.com',
           person_profiles: 'identified_only',
-          autocapture: false,
-          disable_session_recording: true,
+          autocapture: true,
+          disable_session_recording: false,
+          session_recording: { maskAllInputs: true },
           defaults: '2026-05-30'
         });
       })();

@@ -8,21 +8,21 @@ import { enableFirebaseAnalytics } from '../firebase';
 const TEXTS = {
   fr: {
     title: 'Statistiques anonymes',
-    body: "Pour améliorer le jeu, nous mesurons son usage de façon anonyme (sans enregistrement d'écran). Vous choisissez.",
+    body: "Pour améliorer le jeu, nous mesurons son usage de façon anonyme avec replay de session (saisies masquées). Vous choisissez.",
     accept: 'Accepter',
     refuse: 'Refuser',
     more: 'En savoir plus'
   },
   en: {
     title: 'Anonymous statistics',
-    body: 'To improve the game we measure its usage anonymously (no screen recording). It is your choice.',
+    body: 'To improve the game we measure its usage anonymously with session replay (inputs masked). It is your choice.',
     accept: 'Accept',
     refuse: 'Decline',
     more: 'Learn more'
   },
   ar: {
     title: 'إحصاءات مجهولة',
-    body: 'لتحسين اللعبة نقيس استخدامها بشكل مجهول (دون تسجيل الشاشة). القرار لك.',
+    body: 'لتحسين اللعبة نقيس استخدامها بشكل مجهول مع إعادة عرض الجلسة (مع إخفاء الحقول). القرار لك.',
     accept: 'أوافق',
     refuse: 'أرفض',
     more: 'المزيد'
@@ -41,10 +41,11 @@ export const ConsentBanner: React.FC = () => {
   const choose = (value: 'granted' | 'denied') => {
     setConsent(value);
     try {
-      const ph = getPostHog();
       if (value === 'granted') {
         initPostHog();
+        const ph = getPostHog();
         ph.opt_in_capturing?.();
+        ph.startSessionRecording?.();
         enableFirebaseAnalytics();
       }
     } catch {

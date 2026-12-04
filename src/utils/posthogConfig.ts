@@ -22,8 +22,9 @@ export const posthogOptions = isNativeApp
       person_profiles: 'identified_only' as const,
       capture_pageview: true,
       capture_pageleave: true,
-      autocapture: false,
-      disable_session_recording: true,
+      autocapture: true,
+      disable_session_recording: false,
+      session_recording: { maskAllInputs: true },
     };
 
 /** Démarre PostHog une seule fois (appelé après accord sur le web). */
