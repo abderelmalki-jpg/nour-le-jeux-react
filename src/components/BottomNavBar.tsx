@@ -1,26 +1,27 @@
 import React from 'react';
-import { Feather, Compass, ScrollText, Backpack, User } from 'lucide-react';
+import { Feather, Compass, Backpack, User } from 'lucide-react';
 import { soundManager } from '../utils/audio';
 import { useLanguage } from '../context/LanguageContext';
 import { gameTranslations } from '../i18n/gameTranslations';
 
-export type TabType = 'adventure' | 'travel' | 'quests' | 'inventory' | 'profile' | 'home';
+export type TabType = 'adventure' | 'travel' | 'inventory' | 'profile' | 'home';
+
+/** Écrans rangés dans « Mon carnet » (menu des réglages). */
+const CARNET_TABS: TabType[] = ['inventory', 'profile'];
 
 interface BottomNavBarProps {
   activeTab: TabType;
   onSelectTab: (tab: TabType) => void;
-  unreadQuestsCount?: number;
 }
 
 export const BottomNavBar: React.FC<BottomNavBarProps> = ({
   activeTab,
-  onSelectTab,
-  unreadQuestsCount = 0
+  onSelectTab
 }) => {
   const { language, isRtl } = useLanguage();
   const t = gameTranslations[language]?.nav || gameTranslations.fr.nav;
 
-  const tabs: Array<{ id: TabType; label: string; icon: React.ReactNode; badge?: number }> = [
+  const allTabs: Array<{ id: TabType; label: string; icon: React.ReactNode }> = [
     {
       id: 'adventure',
       label: t.adventure,
@@ -30,12 +31,6 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
       id: 'travel',
       label: t.map,
       icon: <Compass className="w-4 h-4 sm:w-5 sm:h-5" />
-    },
-    {
-      id: 'quests',
-      label: t.quests,
-      icon: <ScrollText className="w-4 h-4 sm:w-5 sm:h-5" />,
-      badge: unreadQuestsCount
     },
     {
       id: 'inventory',
@@ -48,6 +43,9 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
       icon: <User className="w-4 h-4 sm:w-5 sm:h-5" />
     }
   ];
+
+  // Pendant la lecture : « Histoire » et « Chapitres ». Le carnet ajoute ses propres onglets.
+  const tabs = CARNET_TABS.includes(activeTab) ? allTabs : allTabs.filter((tab) => !CARNET_TABS.includes(tab.id));
 
   return (
     <nav
@@ -72,11 +70,6 @@ export const BottomNavBar: React.FC<BottomNavBarProps> = ({
             >
               <div className={`relative ${isActive ? 'text-[#2b1404]' : 'text-amber-200/80'}`}>
                 {tab.icon}
-                {tab.badge && tab.badge > 0 ? (
-                  <span className="absolute -top-1 -right-2 bg-[#d97c27] text-white text-[9px] font-bold w-4 h-4 rounded-full flex items-center justify-center border border-[#2c1606] animate-pulse">
-                    {tab.badge}
-                  </span>
-                ) : null}
               </div>
               <span
                 className={`text-[10.5px] sm:text-[11px] font-bold mt-0.5 font-pixel tracking-tight sm:tracking-normal ${

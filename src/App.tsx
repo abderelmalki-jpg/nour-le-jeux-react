@@ -1,9 +1,10 @@
 import React, { useState, useEffect, useRef, Suspense, lazy } from 'react';
-import { getChapter1Scenes, getChapter1Quizzes, getChapter1RealActions, getDay2PoteauBeats } from './data/chapter1';
-import { CHAPTER_2_SCENES, CHAPTER_2_QUIZZES, CHAPTER_2_REAL_ACTIONS } from './data/chapter2';
-import { CHAPTER_3_SCENES, CHAPTER_3_QUIZZES, CHAPTER_3_REAL_ACTIONS } from './data/chapter3';
-import { CHAPTER_4_SCENES, CHAPTER_4_QUIZZES, CHAPTER_4_REAL_ACTIONS } from './data/chapter4';
-import { CHAPTER_5_SCENES, CHAPTER_5_QUIZZES, CHAPTER_5_REAL_ACTIONS } from './data/chapter5';
+import { getChapter1Scenes, getChapter1Quizzes, getDay2PoteauBeats } from './data/chapter1';
+import { CHAPTER_2_SCENES, CHAPTER_2_QUIZZES } from './data/chapter2';
+import { CHAPTER_3_SCENES, CHAPTER_3_QUIZZES } from './data/chapter3';
+import { CHAPTER_4_SCENES, CHAPTER_4_QUIZZES } from './data/chapter4';
+import { CHAPTER_5_SCENES, CHAPTER_5_QUIZZES } from './data/chapter5';
+import { withoutRetiredBeats, passedStoryActions } from './data/retiredBeats';
 import { useLanguage } from './context/LanguageContext';
 import { useTheme } from './context/ThemeContext';
 import { KNOWLEDGE_ITEMS } from './data/knowledge';
@@ -15,9 +16,7 @@ import { PlayerProgress, DialogueChoice, TravelerAppearance, Scene, CharacterTra
 import { PixelioHeader } from './components/PixelioHeader';
 import { BottomNavBar, TabType } from './components/BottomNavBar';
 import { useAutoHideMenus } from './utils/useAutoHideMenus';
-import { HomeScreen } from './components/screens/HomeScreen';
 import { TravelMapScreen } from './components/screens/TravelMapScreen';
-import { QuestsScreen } from './components/screens/QuestsScreen';
 import { InventoryScreen } from './components/screens/InventoryScreen';
 import { ProfileScreen } from './components/screens/ProfileScreen';
 import { SceneBackground } from './components/SceneBackground';
@@ -35,7 +34,6 @@ import { ContemplationOverlay } from './components/ContemplationOverlay';
 import { SplashScreen } from './components/SplashScreen';
 import { IntroPrologue } from './components/IntroPrologue';
 import { PauseMenuModal } from './components/PauseMenuModal';
-import { XpHarvestOverlay } from './components/XpHarvestOverlay';
 import { SupportModal } from './components/SupportModal';
 // Chargée à la demande : les joueurs qui arrivent sur /play ne téléchargent pas la landing
 const LandingPage = lazy(() => import('./components/landing/LandingPage').then((m) => ({ default: m.LandingPage })));
@@ -49,16 +47,10 @@ import { getSupporterStatus, setSupporterStatus, SUPPORTER_EVENT_NAME, SUPPORT_E
 import { Sparkles, Play, Compass, Shield, ChevronLeft, ChevronRight, BookOpen, ScrollText, MessageSquareQuote, FastForward, Flame, Menu } from 'lucide-react';
 import { DOCUMENT_TITLES } from './i18n/uiExtras';
 import {
-  submitStoryXpScore,
-  loadSavedPseudo
-} from './utils/quizLeaderboard';
-import {
   trackScreenView,
   trackSceneView,
   trackQuizCompleted,
-  trackRealActionValidated,
   trackSceneCompleted,
-  trackQuestToggled,
   trackGameStarted,
   trackStreakUpdated,
   trackEvent
@@ -215,9 +207,7 @@ export default function App() {
     'c_door_retreat' | 'c_ch2_anger_retreat' | 'c_ch3_isolate_retreat' | 'c_ch4_pride_retreat' | 'c_ch5_quit_retreat' | null
   >(null);
   const [choiceResetKey, setChoiceResetKey] = useState(0);
-  const [bossReadyModal, setBossReadyModal] = useState<{ chapter: number; bossIdx: number } | null>(null);
   const [showWaswasGameOver, setShowWaswasGameOver] = useState(false);
-  const promptedBossChaptersRef = useRef<Set<number>>(new Set());
 
   // Anonymous cookieless Firestore visitor & game-start counter (site_stats/global + daily)
   useEffect(() => {
@@ -276,12 +266,11 @@ export default function App() {
 
   const currentCh1Scenes = getChapter1Scenes(language);
   const currentCh1Quizzes = getChapter1Quizzes(language);
-  const currentCh1Actions = getChapter1RealActions(language);
   const currentDay2Beats = getDay2PoteauBeats(language);
 
-  const ALL_SCENES = [...currentCh1Scenes, ...CHAPTER_2_SCENES, ...CHAPTER_3_SCENES, ...CHAPTER_4_SCENES, ...CHAPTER_5_SCENES];
+  const RAW_SCENES = [...currentCh1Scenes, ...CHAPTER_2_SCENES, ...CHAPTER_3_SCENES, ...CHAPTER_4_SCENES, ...CHAPTER_5_SCENES];
+  const ALL_SCENES = RAW_SCENES.map(withoutRetiredBeats);
   const ALL_QUIZZES = { ...currentCh1Quizzes, ...CHAPTER_2_QUIZZES, ...CHAPTER_3_QUIZZES, ...CHAPTER_4_QUIZZES, ...CHAPTER_5_QUIZZES };
-  const ALL_ACTIONS = { ...currentCh1Actions, ...CHAPTER_2_REAL_ACTIONS, ...CHAPTER_3_REAL_ACTIONS, ...CHAPTER_4_REAL_ACTIONS, ...CHAPTER_5_REAL_ACTIONS };
 
   const getChapterForSceneId = (id: number): 1 | 2 | 3 | 4 | 5 => {
     if (id >= 40 && id <= 49) return 5;
@@ -367,15 +356,8 @@ export default function App() {
     nextScene?: Scene;
     onFinish: () => void;
   } | null>(null);
-  const [xpToast, setXpToast] = useState<{ amount: number; reason: string } | null>(null);
   const [waswasToast, setWaswasToast] = useState<{ amount: number; reason?: string; isNegative?: boolean } | null>(null);
   const waswasToastTimerRef = useRef<NodeJS.Timeout | null>(null);
-  const [harvestOverlay, setHarvestOverlay] = useState<{
-    amount: number;
-    reason: string;
-    startX?: number;
-    startY?: number;
-  } | null>(null);
   const [climaxStep, setClimaxStep] = useState(0);
 
   // Sync with localStorage
@@ -492,12 +474,8 @@ export default function App() {
       return;
     }
 
-    if (activeTab === 'home') {
-      trackScreenView("Chambre d'Othmân (Accueil)", 'HomeScreen');
-    } else if (activeTab === 'travel') {
+    if (activeTab === 'travel') {
       trackScreenView('Carte du Voyage', 'TravelMapScreen');
-    } else if (activeTab === 'quests') {
-      trackScreenView('Quêtes & Sagesse', 'QuestsScreen');
     } else if (activeTab === 'inventory') {
       trackScreenView('Inventaire du Voyageur', 'InventoryScreen');
     } else if (activeTab === 'profile') {
@@ -514,7 +492,7 @@ export default function App() {
 
   useEffect(() => {
     if (showQuiz) {
-      trackScreenView('Quiz Islamique (+XP)', 'IslamicQuizModal');
+      trackScreenView('Quiz Islamique', 'IslamicQuizModal');
     }
   }, [showQuiz]);
 
@@ -619,50 +597,11 @@ export default function App() {
         lightPercent: Math.min(100, prev.lightPercent + Math.round(amount / 20))
       };
     });
-    setXpToast({ amount, reason });
-    setTimeout(() => {
-      setXpToast(null);
-    }, 2800);
   };
 
-  const handleHarvestXp = (amount: number, reason: string, startX?: number, startY?: number) => {
-    setHarvestOverlay({ amount, reason, startX, startY });
-    // Trigger progressive count-up right as particles approach the header target (approx 450ms)
-    setTimeout(() => {
-      triggerXpGain(amount, reason);
-    }, 450);
-  };
-
-  const handleToggleQuest = (questId: string, e?: React.MouseEvent) => {
-    soundManager.playSelect();
-    const targetQuest = progress.quests.find((q) => q.id === questId);
-    if (!targetQuest) return;
-
-    const wasCompleted = targetQuest.completed;
-    trackQuestToggled(questId, targetQuest.title, !wasCompleted);
-
-    if (!wasCompleted) {
-      handleHarvestXp(targetQuest.xpReward, `Quête : ${targetQuest.title}`, e?.clientX, e?.clientY);
-
-      // Increment stats slightly
-      const updatedStats = { ...progress.stats };
-      if (targetQuest.iconType === 'prayer') updatedStats.constance += 1;
-      if (targetQuest.iconType === 'book') updatedStats.savoir += 1;
-      if (targetQuest.iconType === 'focus') updatedStats.discipline += 1;
-      if (targetQuest.iconType === 'bonus') updatedStats.bonte += 1;
-
-      triggerWaswasChange(-10, waswasMessage(language, 'questDone'));
-      setProgress((prev) => ({
-        ...prev,
-        quests: prev.quests.map((q) => (q.id === questId ? { ...q, completed: true } : q)),
-        stats: updatedStats
-      }));
-    } else {
-      setProgress((prev) => ({
-        ...prev,
-        quests: prev.quests.map((q) => (q.id === questId ? { ...q, completed: false } : q))
-      }));
-    }
+  // L'expérience reste enregistrée dans la sauvegarde, sans animation ni affichage.
+  const handleHarvestXp = (amount: number, reason: string) => {
+    triggerXpGain(amount, reason);
   };
 
   const handleEquipItem = (itemId: string) => {
@@ -944,56 +883,6 @@ export default function App() {
     advanceBeat();
   };
 
-  // Option A: Real-life actions never interrupt the story flow.
-  // They are silently unlocked in the Quests tab as optional bonus XP challenges and the story continues seamlessly.
-  useEffect(() => {
-    if (showSplash || viewMode !== 'game' || activeTab !== 'adventure') return;
-    if (contemplationState || sceneTransition) return;
-    if (!currentBeat || currentBeat.type !== 'real_action') return;
-
-    const actionId = currentBeat.realActionId;
-    if (actionId && ALL_ACTIONS[actionId]) {
-      setProgress((prev) => {
-        const alreadyDone = (prev.completedRealActions || []).includes(actionId);
-        const alreadyPledged = (prev.pledgedRealActions || []).includes(actionId);
-        if (alreadyDone || alreadyPledged) return prev;
-        return {
-          ...prev,
-          pledgedRealActions: [...(prev.pledgedRealActions || []), actionId]
-        };
-      });
-    }
-    advanceBeat();
-  }, [
-    showSplash,
-    viewMode,
-    activeTab,
-    contemplationState,
-    sceneTransition,
-    currentScene.id,
-    progress.currentBeatIndex,
-    currentBeat?.type,
-    currentBeat?.realActionId
-  ]);
-
-  const handleValidatePledgedAction = (actionId: string, e?: React.MouseEvent) => {
-    soundManager.playSelect();
-    const action = ALL_ACTIONS[actionId];
-    if (!action) return;
-
-    const xpBonus = action.xpReward;
-    handleHarvestXp(xpBonus, `Action d'Adab accomplie : ${action.title}`, e?.clientX, e?.clientY);
-
-    trackRealActionValidated(action.id, action.title, xpBonus);
-    triggerWaswasChange(-15, waswasMessage(language, 'realAction'));
-
-    setProgress((prev) => ({
-      ...prev,
-      completedRealActions: Array.from(new Set([...prev.completedRealActions, actionId])),
-      pledgedRealActions: (prev.pledgedRealActions || []).filter((id) => id !== actionId)
-    }));
-  };
-
   const handleClimaxComplete = () => {
     advanceBeat();
   };
@@ -1212,51 +1101,6 @@ export default function App() {
     setActiveTab('adventure');
   };
 
-  const unreadQuests = progress.quests.filter((q) => !q.completed).length;
-  const nextSceneToUnlock = ALL_SCENES[progress.currentSceneIndex + 1];
-  const hasSpiritualGatePending = Boolean(
-    nextSceneToUnlock && progress.xp < (nextSceneToUnlock.requiredXp || 0)
-  );
-
-  // Sync player's highest XP to the Story XP Leaderboard when completing milestones
-  const lastSubmittedXpRef = useRef<number>(0);
-  useEffect(() => {
-    if (progress.xp >= 100 && progress.xp - lastSubmittedXpRef.current >= 50) {
-      lastSubmittedXpRef.current = progress.xp;
-      const savedPseudo = loadSavedPseudo();
-      if (savedPseudo) {
-        submitStoryXpScore({
-          pseudo: savedPseudo,
-          xp: progress.xp,
-          level: progress.level,
-        });
-      }
-    }
-  }, [progress.xp, progress.level]);
-
-  // Auto-trigger celebratory transition overlay the first time Othman reaches enough XP to challenge the chapter's Great Waswas Boss
-  useEffect(() => {
-    if (showSplash || viewMode === 'landing' || activeTab !== 'adventure' || !currentScene) return;
-    const ch = getChapterForSceneId(currentScene.id);
-    if (promptedBossChaptersRef.current.has(ch)) return;
-    const bossMap: Record<number, { sceneId: number; xpNeeded: number }> = {
-      1: { sceneId: 9, xpNeeded: 220 },
-      2: { sceneId: 16, xpNeeded: 550 },
-      3: { sceneId: 25, xpNeeded: 900 },
-      4: { sceneId: 34, xpNeeded: 1250 },
-      5: { sceneId: 44, xpNeeded: 1600 },
-    };
-    const cfg = bossMap[ch];
-    if (!cfg || currentScene.id === cfg.sceneId || progress.xp < cfg.xpNeeded) return;
-    if (currentBeat?.type === 'quiz' || currentBeat?.type === 'climax_combat') return;
-    const bossIdx = ALL_SCENES.findIndex((s) => s.id === cfg.sceneId);
-    if (bossIdx !== -1) {
-      promptedBossChaptersRef.current.add(ch);
-      soundManager.playChapterComplete();
-      setBossReadyModal({ chapter: ch, bossIdx });
-    }
-  }, [progress.xp, currentScene?.id, currentBeat?.type, activeTab, showSplash, viewMode]);
-
   // Trigger gentle Waswas Game Over if Waswas pressure reaches 100/100
   useEffect(() => {
     if (showSplash || viewMode === 'landing' || activeTab !== 'adventure' || softGameOverChoiceId) return;
@@ -1270,7 +1114,7 @@ export default function App() {
   // Pendant l'histoire, les menus se masquent seuls pour laisser la place à la scène
   const menus = useAutoHideMenus(
     viewMode === 'game' && activeTab === 'adventure' && !showSplash && !introPrologueChapter && currentBeat?.type !== 'chapter_end',
-    `${progress.xp}:${progress.waswasXp || 0}`
+    `${progress.waswasXp || 0}`
   );
 
   if (viewMode === 'landing') {
@@ -1283,7 +1127,7 @@ export default function App() {
 
   const isTreasureMapTab =
     !showSplash &&
-    (activeTab === 'travel' || activeTab === 'quests' || activeTab === 'inventory' || activeTab === 'profile');
+    (activeTab === 'travel' || activeTab === 'inventory' || activeTab === 'profile');
 
   return (
     <main className={`w-screen w-full h-screen h-[100dvh] max-h-[100dvh] flex flex-col justify-between overflow-hidden select-none font-sans relative transition-colors duration-300 ${
@@ -1316,35 +1160,22 @@ export default function App() {
       <div className={menus.showTop ? 'contents' : 'hidden'} onPointerDownCapture={menus.reveal}>
       <PixelioHeader
         onMenuOpenChange={menus.setHeld}
-        level={progress.level}
-        xp={progress.xp}
-        maxXp={
-          progress.level === 1
-            ? 180
-            : progress.level === 2
-              ? 450
-              : progress.level === 3
-                ? 780
-                : progress.level === 4
-                  ? 1180
-                  : 1350
-        }
         waswasXp={progress.waswasXp || 0}
         lightPercent={progress.lightPercent}
         streakDays={progress.streakDays}
         onOpenMap={() => setActiveTab('travel')}
+        onOpenCarnet={() => setActiveTab('profile')}
         onOpenLanding={WEB_ONLY_FEATURES_ENABLED ? () => handleOpenLanding(true) : undefined}
         onReturnToMenu={() => {
           speechManager.stop();
           setShowPauseMenu(true);
         }}
         customAssets={customAssets}
-        hasSpiritualGatePending={hasSpiritualGatePending}
       />
       </div>
 
-      {/* Centered Floating Status Toasts (XP, Waswâs, Streak) - Perfectly Centered, Sleek & Compact */}
-      {(xpToast || (waswasToast && activeTab !== 'adventure') || streakCelebration) && (
+      {/* Centered Floating Status Toasts (Waswâs, Streak) - Perfectly Centered, Sleek & Compact */}
+      {((waswasToast && activeTab !== 'adventure') || streakCelebration) && (
         <div className="fixed inset-x-0 top-14 sm:top-16 z-[80] flex flex-col items-center justify-center gap-1.5 pointer-events-none px-4 select-none">
           {/* Streak Celebration Toast */}
           {streakCelebration && (
@@ -1352,22 +1183,6 @@ export default function App() {
               <span className="text-sm">🔥</span>
               <span className="text-xs font-black font-cinzel tracking-wide text-amber-100">
                 Série de {streakCelebration} jours !
-              </span>
-              <span className="text-[10px] font-sans text-white/90 truncate max-w-[180px]">
-                Quêtes quotidiennes renouvelées
-              </span>
-            </div>
-          )}
-
-          {/* 1. XP Gain Toast */}
-          {xpToast && (
-            <div className="max-w-[360px] w-auto px-3.5 py-1.5 bg-gradient-to-r from-yellow-500 via-amber-300 to-yellow-400 text-amber-950 font-black rounded-xl shadow-[0_4px_16px_rgba(250,204,21,0.5),0_2px_0_#92400e] flex items-center justify-center gap-2 border border-yellow-100 backdrop-blur-md transition-all duration-200">
-              <div className="w-5 h-5 rounded-full bg-gradient-to-tr from-amber-600 to-yellow-200 border border-yellow-100 flex items-center justify-center shadow-inner shrink-0 text-amber-950">
-                <Sparkles className="w-3 h-3 fill-yellow-100" />
-              </div>
-              <span className="text-xs sm:text-sm font-black font-cinzel tracking-wider shrink-0">+{xpToast.amount} XP</span>
-              <span className="text-[11px] font-bold font-sans bg-amber-900/15 px-2 py-0.5 rounded-md border border-amber-800/20 truncate max-w-[200px]">
-                {xpToast.reason}
               </span>
             </div>
           )}
@@ -1417,23 +1232,6 @@ export default function App() {
             : ''
         }`}
       >
-        {activeTab === 'home' && (
-          <HomeScreen
-            progress={progress}
-            onToggleQuest={handleToggleQuest}
-            onStartAdventure={() => {
-              if (currentScene.id >= 10 && !isSupporter) {
-                setSupportModalReason('chapter_end');
-                setShowSupportModal(true);
-                return;
-              }
-              setActiveTab('adventure');
-            }}
-            onGoToMap={() => setActiveTab('travel')}
-            customAssets={customAssets}
-          />
-        )}
-
         {activeTab === 'travel' && (
           <TravelMapScreen
             currentSceneIndex={progress.currentSceneIndex}
@@ -1447,28 +1245,7 @@ export default function App() {
             }}
             onSelectScene={handleSelectSceneFromMap}
             onOpenKnowledgeQuiz={() => setShowQuiz(true)}
-            onBack={() => setActiveTab('home')}
-          />
-        )}
-
-        {activeTab === 'quests' && (
-          <QuestsScreen
-            progress={progress}
-            allActions={ALL_ACTIONS}
-            onToggleQuest={handleToggleQuest}
-            onValidatePledgedAction={handleValidatePledgedAction}
-            isSupporter={isSupporter}
-            onOpenSupportModal={() => {
-              setSupportModalReason('chapter_end');
-              setShowSupportModal(true);
-            }}
-            onStartStoryQuest={(sceneId) => {
-              if (typeof sceneId === 'number') {
-                handleSelectSceneFromMap(sceneId);
-              } else {
-                setActiveTab('travel');
-              }
-            }}
+            onBack={() => setActiveTab('adventure')}
           />
         )}
 
@@ -1495,7 +1272,7 @@ export default function App() {
           />
         )}
 
-        {/* Narrative Adventure Mode (Dialogue, Quiz, Combat, Real Actions) */}
+        {/* Narrative Adventure Mode (Dialogue, Quiz, Combat) */}
         {activeTab === 'adventure' && !showSplash && (
           <div
             onClick={() => {
@@ -1526,7 +1303,10 @@ export default function App() {
               waswasDissolved={progress.currentSceneIndex === 8 && progress.currentBeatIndex > 20}
               customAssets={customAssets}
               isContemplating={!!contemplationState}
-              completedRealActions={progress.completedRealActions}
+              completedRealActions={[
+                ...(progress.completedRealActions || []),
+                ...passedStoryActions(RAW_SCENES[progress.currentSceneIndex], currentBeat?.id)
+              ]}
             />
             <StoryShotOverlay scene={currentScene} currentBeat={currentBeat} isContemplating={!!contemplationState} />
             </div>
@@ -1552,59 +1332,6 @@ export default function App() {
 
 
 
-            {/* Fast-track Boss Challenge Button when player earns enough XP in current chapter */}
-            {(() => {
-              const ch = getChapterForSceneId(currentScene.id);
-              const bossMap: Record<number, { sceneId: number; xpNeeded: number }> = {
-                1: { sceneId: 9, xpNeeded: 220 },
-                2: { sceneId: 16, xpNeeded: 550 },
-                3: { sceneId: 25, xpNeeded: 900 },
-                4: { sceneId: 34, xpNeeded: 1250 },
-                5: { sceneId: 44, xpNeeded: 1600 },
-              };
-              const cfg = bossMap[ch];
-              if (
-                !cfg ||
-                currentScene.id === cfg.sceneId ||
-                progress.xp < cfg.xpNeeded ||
-                introPrologueChapter ||
-                contemplationState ||
-                sceneTransition ||
-                currentBeat.type === 'quiz' ||
-                currentBeat.type === 'climax_combat'
-              ) {
-                return null;
-              }
-              const bossIdx = ALL_SCENES.findIndex((s) => s.id === cfg.sceneId);
-              if (bossIdx === -1) return null;
-              return (
-                <div className="relative z-30 flex justify-center pt-2 px-3 pointer-events-auto">
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      soundManager.playQuizSuccess();
-                      speechManager.stop();
-                      setProgress((prev) => ({
-                        ...prev,
-                        currentSceneIndex: bossIdx,
-                        currentBeatIndex: 0
-                      }));
-                    }}
-                    className="px-4 py-1.5 rounded-full bg-gradient-to-r from-[#5b21b6] via-[#7c3aed] to-[#b45309] hover:brightness-110 text-amber-100 font-cinzel font-black text-[11px] sm:text-xs tracking-wide border-2 border-amber-300/80 shadow-[0_3px_12px_rgba(124,58,237,0.5)] cursor-pointer flex items-center gap-2 animate-in fade-in slide-in-from-top-2 duration-300"
-                  >
-                    <Shield className="w-3.5 h-3.5 text-amber-300 shrink-0" />
-                    <span>
-                      {language === 'ar'
-                        ? 'نِقَاطُكَ كَافِيَةٌ! وَاجِهِ الْوَسْوَاسَ الْأَكْبَرَ مُبَاشَرَةً'
-                        : language === 'en'
-                          ? 'Enough XP! Challenge the Great Waswas Directly'
-                          : 'XP suffisant ! Affronter le Grand Waswâs directement'}
-                    </span>
-                  </button>
-                </div>
-              );
-            })()}
 
             {/* Central / Interactive Beat Controller (flex-1 min-h-0: fits comfortably without pushing the bottom bar) */}
             <div className={`story-controller relative z-30 w-full flex-1 min-h-0 flex flex-col items-center justify-end overflow-y-auto sm:overflow-visible ${
@@ -1870,7 +1597,6 @@ export default function App() {
         <BottomNavBar
           activeTab={activeTab}
           onSelectTab={(tab) => setActiveTab(tab)}
-          unreadQuestsCount={unreadQuests}
         />
       </div>
 
@@ -1896,7 +1622,7 @@ export default function App() {
         </Suspense>
       )}
 
-      {/* Dedicated Islamic Quiz (+XP) Modal */}
+      {/* Dedicated Islamic Quiz Modal */}
       {showQuiz && (
         <IslamicQuizModal
           completedQuizIds={progress.completedIslamicQuizIds || []}
@@ -1937,8 +1663,6 @@ export default function App() {
         <SceneTransitionModal
           completedScene={sceneTransition.completedScene}
           nextScene={sceneTransition.nextScene}
-          playerXp={progress.xp}
-          onOpenQuiz={() => setShowQuiz(true)}
           customAssets={customAssets}
           onProceedToNextScene={handleProceedToNextScene}
           onReplayScene={handleReplayScene}
@@ -1975,8 +1699,7 @@ export default function App() {
         <SplashScreen
           hasSavedGame={progress.xp > 0 || progress.completedScenes.length > 0}
           savedSummary={{
-            level: progress.level,
-            xp: progress.xp,
+            chapter: getChapterForSceneId(currentScene.id),
             sceneTitle: getLocalizedScene(currentScene, language).title
           }}
           onContinue={() => {
@@ -2014,16 +1737,6 @@ export default function App() {
         />
       )}
 
-      {/* Visual XP Harvest Flying Orbs & Sound Animation */}
-      {harvestOverlay && (
-        <XpHarvestOverlay
-          amount={harvestOverlay.amount}
-          reason={harvestOverlay.reason}
-          startX={harvestOverlay.startX}
-          startY={harvestOverlay.startY}
-          onComplete={() => setHarvestOverlay(null)}
-        />
-      )}
 
       {/* Support & Mécénat / Founder Unlock Modal (Stripe Web) */}
       {showSupportModal && SUPPORT_ENABLED && (
@@ -2048,6 +1761,7 @@ export default function App() {
           }}
         />
       )}
+
 
       {/* Cinematic Black Screen — Waswas 100/100 Soft Game Over (matches IntroPrologue aesthetic) */}
       {showWaswasGameOver && (
@@ -2120,98 +1834,6 @@ export default function App() {
                   ? 'Restart Scene ↺'
                   : 'Recommencer la scène ↺'}
             </button>
-          </div>
-        </div>
-      )}
-
-      {/* Cinematic Black Screen — Othman gained enough XP to challenge the Great Waswas Boss directly! */}
-      {bossReadyModal && (
-        <div
-          dir={language === 'ar' ? 'rtl' : 'ltr'}
-          className="fixed inset-0 z-[185] bg-[#07060b] flex flex-col items-center justify-center px-6 text-center animate-in fade-in duration-500 select-none"
-        >
-          <div
-            className="pointer-events-none absolute rounded-full blur-3xl"
-            style={{
-              width: '26rem',
-              height: '26rem',
-              background:
-                'radial-gradient(circle, rgba(251, 191, 36, 0.36) 0%, rgba(217, 119, 6, 0.14) 45%, rgba(0, 0, 0, 0) 75%)',
-            }}
-          />
-
-          <div className="relative z-10 max-w-xl mx-auto flex flex-col items-center gap-5 animate-in fade-in slide-in-from-bottom-3 duration-500">
-            <span className="text-xs sm:text-sm uppercase tracking-[0.28em] text-amber-300/85 font-cinzel font-bold">
-              {language === 'ar'
-                ? `الْفَصْلُ ${bossReadyModal.chapter} • اكْتِمَالُ الْيَقِينِ`
-                : language === 'en'
-                  ? `CHAPTER ${bossReadyModal.chapter} • WISDOM AWAKENED`
-                  : `CHAPITRE ${bossReadyModal.chapter} • GRANDE EXPÉRIENCE ACQUISE`}
-            </span>
-
-            <h2
-              className={`text-2xl sm:text-4xl font-bold text-[#fde68a] leading-snug drop-shadow-[0_2px_20px_rgba(245,158,11,0.45)] ${
-                language === 'ar' ? 'font-amiri text-3xl sm:text-5xl' : 'font-cinzel tracking-wider'
-              }`}
-            >
-              {language === 'ar'
-                ? 'اكْتَسَبَ عُثْمَانُ خِبْرَةً عَظِيمَةً…'
-                : language === 'en'
-                  ? 'Othman has gained great experience…'
-                  : 'Othmân a acquis une grande expérience…'}
-            </h2>
-
-            <p
-              className={`text-[#fff7e6]/90 leading-relaxed whitespace-pre-line ${
-                language === 'ar'
-                  ? 'font-amiri text-lg sm:text-2xl leading-loose'
-                  : 'font-cinzel text-sm sm:text-lg tracking-wide'
-              }`}
-            >
-              {language === 'ar'
-                ? 'بِفَضْلِ إِجَابَاتِكَ الصَّحِيحَةِ، امْتَلَأَ قَلْبُ عُثْمَانَ نُورًا.\nيُمْكِنُهُ الْآنَ مُوَاجَهَةُ الْوَسْوَاسِ الْأَكْبَرِ مُبَاشَرَةً!'
-                : language === 'en'
-                  ? 'Through your accurate answers, Othman’s heart has filled with light.\nHe is now ready to confront the Great Waswas directly.'
-                  : 'Grâce à tes bonnes réponses, le cœur d’Othmân s’est rempli de lumière.\nIl est désormais prêt à affronter directement le Grand Waswâs.'}
-            </p>
-
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-3 w-full">
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playQuizSuccess();
-                  speechManager.stop();
-                  const targetIdx = bossReadyModal.bossIdx;
-                  setBossReadyModal(null);
-                  setProgress((prev) => ({
-                    ...prev,
-                    currentSceneIndex: targetIdx,
-                    currentBeatIndex: 0
-                  }));
-                }}
-                className="w-full sm:w-auto px-7 py-3 rounded-full bg-amber-500/20 hover:bg-amber-500/30 border border-amber-300/80 text-[#fde68a] font-cinzel font-bold text-xs sm:text-sm uppercase tracking-[0.16em] cursor-pointer transition-all shadow-[0_0_24px_rgba(251,191,36,0.28)]"
-              >
-                {language === 'ar'
-                  ? 'مُوَاجَهَةُ الْوَسْوَاسِ الْأَكْبَرِ الْآنَ'
-                  : language === 'en'
-                    ? 'Confront the Great Waswas'
-                    : 'Affronter le Grand Waswâs'}
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playSelect();
-                  setBossReadyModal(null);
-                }}
-                className="w-full sm:w-auto px-6 py-3 rounded-full bg-white/5 hover:bg-white/10 border border-white/25 text-[#f7ecd7]/85 font-cinzel font-bold text-xs uppercase tracking-[0.14em] cursor-pointer transition-colors"
-              >
-                {language === 'ar'
-                  ? 'مُتَابَعَةُ الْقِصَّةِ أَوَّلًا'
-                  : language === 'en'
-                    ? 'Continue story first'
-                    : 'Continuer l’histoire d’abord'}
-              </button>
-            </div>
           </div>
         </div>
       )}

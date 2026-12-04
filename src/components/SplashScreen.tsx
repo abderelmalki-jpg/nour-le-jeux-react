@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Volume2, VolumeX, RotateCcw, Lock, Clock, Award, Sparkles, BookOpen, Shield, Film, ArrowLeft } from 'lucide-react';
+import { Volume2, VolumeX, RotateCcw, Lock, Clock, Sparkles, BookOpen, Shield, Film, ArrowLeft } from 'lucide-react';
 import { soundManager } from '../utils/audio';
 import { speechManager } from '../utils/speech';
 import { useLanguage } from '../context/LanguageContext';
@@ -7,11 +7,6 @@ import { UI_EXTRAS, CHAPTER_LABELS } from '../i18n/uiExtras';
 import { SupportModal } from './SupportModal';
 import { SplashAmbience } from './SplashAmbience';
 import { PixelFlag } from './PixelFlag';
-import {
-  fetchStoryXpLeaderboard,
-  loadSavedPseudo,
-  StoryXpEntry
-} from '../utils/quizLeaderboard';
 
 import bgCh2 from '../assets/images/bg_marche_fruits_renverses.jpg';
 import bgCh3 from '../assets/images/bg_mosquee_marches_attelle.jpg';
@@ -21,8 +16,7 @@ import bgCh5 from '../assets/images/bg_climax_apaise.jpg';
 interface SplashScreenProps {
   hasSavedGame?: boolean;
   savedSummary?: {
-    level: number;
-    xp: number;
+    chapter: number;
     sceneTitle: string;
   };
   onContinue: () => void;
@@ -46,7 +40,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
 
   // Navigation mode between screens inspired by Evoland
   const [screenMode, setScreenMode] = useState<
-    'title' | 'story_menu' | 'continue_slots' | 'options' | 'achievements' | 'chapters'
+    'title' | 'story_menu' | 'continue_slots' | 'options' | 'chapters'
   >('title');
 
   const [showSupportModal, setShowSupportModal] = useState(false);
@@ -58,26 +52,6 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
 
   const [isFadingOut, setIsFadingOut] = useState(false);
   const [showNewGameConfirm, setShowNewGameConfirm] = useState(false);
-  const [xpBoard, setXpBoard] = useState<StoryXpEntry[]>([]);
-  const [xpBoardLoading, setXpBoardLoading] = useState(false);
-
-  useEffect(() => {
-    if (screenMode !== 'achievements') return;
-    let cancelled = false;
-    setXpBoardLoading(true);
-    fetchStoryXpLeaderboard(
-      loadSavedPseudo(),
-      savedSummary ? { xp: savedSummary.xp, level: savedSummary.level } : undefined
-    ).then((res) => {
-      if (cancelled) return;
-      setXpBoard(res.entries);
-      setXpBoardLoading(false);
-    });
-    return () => {
-      cancelled = true;
-    };
-  }, [screenMode, savedSummary]);
-
   // Audio / Speech State
   const [soundEnabled, setSoundEnabled] = useState<boolean>(() => !soundManager.getMuted());
   const [voiceEnabled, setVoiceEnabled] = useState<boolean>(() => speechManager.isVoiceEnabled());
@@ -146,6 +120,11 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
 
   const subtitleText =
     uiLang === 'ar' ? 'طَرِيقُ الحِكْمَة' : uiLang === 'en' ? 'The Path of Wisdom' : 'La Voie de la Sagesse';
+
+  const chapterLabels = CHAPTER_LABELS[uiLang] || CHAPTER_LABELS.fr;
+  const savedPlace = savedSummary
+    ? `${chapterLabels.chapter} ${savedSummary.chapter} · ${savedSummary.sceneTitle}`
+    : '';
 
   return (
     <>
@@ -276,6 +255,29 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                 {subtitleText}
               </span>
             </div>
+
+            {/* En un coup d'œil : ce qu'est le livre et comment il se lit */}
+            {screenMode === 'title' && (
+              <div
+                dir={uiLang === 'ar' ? 'rtl' : 'ltr'}
+                className="splash-pitch mt-4 w-full max-w-[320px] bg-[#fbf7ee]/95 border-2 border-[#3c2311] rounded-md shadow-[0_3px_0_#241407] px-3 py-2.5 text-center text-[#3c2311]"
+              >
+                <p className="text-[15px] font-extrabold leading-snug">{ux.tagline}</p>
+                <ol className="splash-steps mt-2 flex flex-col gap-1 text-[13px] font-bold text-[#5c3a21]">
+                  {[ux.step1, ux.step2, ux.step3].map((step, i) => (
+                    <li key={step} className="flex items-center gap-2 text-start">
+                      <span className="w-5 h-5 shrink-0 rounded-full bg-[#d97c27] text-white text-[11px] font-black flex items-center justify-center">
+                        {i + 1}
+                      </span>
+                      <span className="leading-tight">{step}</span>
+                    </li>
+                  ))}
+                </ol>
+                <p className="splash-facts mt-2 pt-1.5 border-t border-[#3c2311]/25 text-[11px] font-bold text-[#8c5a2b] leading-snug">
+                  {ux.factsLine}
+                </p>
+              </div>
+            )}
           </div>
 
           {/* ========================================================= */}
@@ -323,17 +325,6 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                 type="button"
                 onClick={() => {
                   soundManager.playSelect();
-                  setScreenMode('achievements');
-                }}
-                className="wood-plank pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center"
-              >
-                <span>{ux.achievements}</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playSelect();
                   setShowSupportModal(true);
                 }}
                 className="wood-plank pixel-tile-btn pixel-tile-menu-item py-3 px-8 text-center text-base sm:text-lg font-bold flex items-center justify-center"
@@ -359,7 +350,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                 }}
                 className="wood-plank pixel-tile-btn pixel-tile-btn-primary pixel-tile-menu-item py-3.5 px-8 text-center text-base sm:text-lg font-black"
               >
-                {ux.newGame}
+                {hasSavedGame ? ux.restartStory : ux.newGame}
               </button>
 
               <button
@@ -417,7 +408,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                       Othmân - {savedSummary?.sceneTitle || 'Voyageur'}
                     </span>
                     <span className="text-[11px] text-[#8c5a2b] font-mono">
-                      {ux.levelShort} {savedSummary?.level || 1} • {savedSummary?.xp || 0} XP
+                      {chapterLabels.chapter} {savedSummary?.chapter || 1}
                     </span>
                   </div>
                   <span className="text-base">🕒</span>
@@ -539,97 +530,11 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           )}
 
           {/* ========================================================= */}
-          {/* VUE 5 : RÉUSSITES & VERTUS DU CŒUR */}
-          {/* ========================================================= */}
-          {screenMode === 'achievements' && (
-            <div
-              dir={uiLang === 'ar' ? 'rtl' : 'ltr'}
-              className="splash-menu w-full flex flex-col gap-2.5 items-stretch max-w-[360px] animate-in fade-in zoom-in-95 duration-200"
-            >
-              <div className="pixel-tile-frame p-3 rounded-md flex flex-col gap-2">
-                <div className="flex items-center justify-between border-b-2 border-[#3c2311] pb-1.5">
-                  <span className="font-pixel text-sm font-black text-[#3c2311] flex items-center gap-1.5">
-                    <Award className="w-4 h-4 text-[#d97c27]" />
-                    <span>
-                      {uiLang === 'ar'
-                        ? 'نِقَاطُ خِبْرَتِي (XP)'
-                        : uiLang === 'en'
-                          ? 'My XP records'
-                          : 'Mes records XP'}
-                    </span>
-                  </span>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-[#ebdfc8] border border-[#3c2311]/40 text-[#5c3a21]">
-                    {uiLang === 'ar' ? 'عَلَى هَذَا الْجِهَازِ' : uiLang === 'en' ? 'On this device' : 'Sur cet appareil'}
-                  </span>
-                </div>
-
-                <p className="text-[11px] text-[#6b4728] text-center font-medium leading-snug">
-                  {uiLang === 'ar'
-                    ? 'أَفْضَلُ نَتَائِجِكَ، مَحْفُوظَةٌ عَلَى هَذَا الْجِهَازِ فَقَطْ'
-                    : uiLang === 'en'
-                      ? 'Your best results, kept on this device only'
-                      : 'Tes meilleurs résultats, conservés uniquement sur cet appareil'}
-                </p>
-
-                <div className="max-h-52 overflow-y-auto flex flex-col gap-1.5 pr-0.5">
-                  {xpBoardLoading ? (
-                    <div className="py-6 text-center text-xs font-bold text-[#6b4728]">
-                      {uiLang === 'ar' ? 'جَارِي التَّحْمِيلُ…' : uiLang === 'en' ? 'Loading…' : 'Chargement…'}
-                    </div>
-                  ) : xpBoard.length === 0 ? (
-                    <div className="py-6 text-center text-xs font-bold text-[#6b4728]">
-                      {uiLang === 'ar' ? 'لَا أَرْقَامَ بَعْدُ' : uiLang === 'en' ? 'No record yet' : 'Pas encore de record'}
-                    </div>
-                  ) : (
-                    xpBoard.slice(0, 10).map((entry, idx) => {
-                      const medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : `#${idx + 1}`;
-                      return (
-                        <div
-                          key={entry.id}
-                          className={`flex items-center justify-between px-2.5 py-1.5 rounded border text-xs font-pixel ${
-                            entry.isCurrentUser
-                              ? 'bg-amber-100 border-[#d97c27] text-[#2b180b] font-black'
-                              : 'bg-[#f3ebd9] border-[#3c2311]/40 text-[#3c2311]'
-                          }`}
-                        >
-                          <div className="flex items-center gap-2 min-w-0">
-                            <span className="w-6 text-center font-black shrink-0">{medal}</span>
-                            <span className="truncate font-bold">{entry.pseudo}</span>
-                          </div>
-                          <div className="flex items-center gap-2 shrink-0">
-                            <span className="text-[10px] text-[#6b4728]">
-                              {uiLang === 'ar' ? `م.${entry.level}` : `Niv.${entry.level}`}
-                            </span>
-                            <span className="px-2 py-0.5 rounded bg-[#3c2311] text-amber-200 font-mono text-[11px] font-bold">
-                              {entry.xp.toLocaleString()} XP
-                            </span>
-                          </div>
-                        </div>
-                      );
-                    })
-                  )}
-                </div>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playSelect();
-                  setScreenMode('title');
-                }}
-                className="pixel-tile-btn py-2.5 px-4 text-center text-base font-bold text-[#8c2b2b]"
-              >
-                {ux.back}
-              </button>
-            </div>
-          )}
-
-          {/* ========================================================= */}
           {/* VUE 6 : SÉLECTION DES CHAPITRES */}
           {/* ========================================================= */}
           {screenMode === 'chapters' && (
             <div className="splash-menu w-full flex flex-col gap-2 max-w-md max-h-[60vh] overflow-y-auto pr-1 animate-in fade-in zoom-in-95 duration-200">
-              <div className="flex items-center justify-between pb-1 border-b-2 border-[#3c2311] mb-1">
+              <div className="flex items-center justify-between px-3 py-1.5 rounded-lg bg-[#fbf3df]/95 border-2 border-[#3c2311] mb-1">
                 <span className="font-pixel text-sm sm:text-base font-black text-[#3c2311] uppercase">
                   {ux.chapterSelect}
                 </span>
@@ -670,6 +575,9 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
                     </div>
                     <div className="text-xs sm:text-sm font-bold text-[#3c2311] truncate">
                       {(CHAPTER_LABELS[uiLang] || CHAPTER_LABELS.fr).items[ch.id]?.title || ch.title}
+                    </div>
+                    <div className="text-[11px] text-[#5c3a21] leading-snug">
+                      {chapterLabels.items[ch.id]?.subtitle || ch.subtitle}
                     </div>
                   </div>
                   <span className="text-sm font-bold pr-1">▶</span>
@@ -728,7 +636,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
 
               {savedSummary && (
                 <div className="w-full bg-[#ebdcc0] py-1.5 px-3 rounded border border-[#3c2311] font-pixel text-xs font-bold text-[#3c2311]">
-                  {ux.levelShort} {savedSummary.level} • {savedSummary.xp} {ux.resetXp}
+                  {savedPlace}
                 </div>
               )}
 

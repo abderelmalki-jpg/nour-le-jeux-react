@@ -60,7 +60,7 @@ export const TravelMapScreen: React.FC<TravelMapScreenProps> = ({
           youAreHere: 'أَنْتَ هُنَا',
           summit: 'الْقِمَّةُ',
           stepOf: (n: number, total: number) => `الْخُطْوَةُ ${n} مِنْ ${total}`,
-          validated: '✓ مُكْتَمِلَةٌ (+XP)',
+          validated: '✓ مَقْرُوءَةٌ',
           toCross: 'التَّالِيَةُ',
           replayStep: 'إِعَادَةُ هٰذِهِ الْخُطْوَةِ',
           continueJourney: 'مُتَابَعَةُ الرِّحْلَةِ ←'
@@ -74,7 +74,7 @@ export const TravelMapScreen: React.FC<TravelMapScreenProps> = ({
           youAreHere: 'YOU ARE HERE',
           summit: 'SUMMIT',
           stepOf: (n: number, total: number) => `Step ${n} of ${total}`,
-          validated: '✓ Completed (+XP)',
+          validated: '✓ Read',
           toCross: 'Next step',
           replayStep: 'REPLAY THIS STEP',
           continueJourney: 'CONTINUE JOURNEY →'
@@ -87,7 +87,7 @@ export const TravelMapScreen: React.FC<TravelMapScreenProps> = ({
           youAreHere: 'TU ES ICI',
           summit: 'SOMMET',
           stepOf: (n: number, total: number) => `Étape ${n} sur ${total}`,
-          validated: '✓ Validée (+XP acquis)',
+          validated: '✓ Lue',
           toCross: 'À franchir',
           replayStep: 'REJOUER CETTE ÉTAPE',
           continueJourney: 'POURSUIVRE LE VOYAGE →'

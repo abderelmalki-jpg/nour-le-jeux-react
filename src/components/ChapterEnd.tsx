@@ -236,7 +236,6 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
               { num: 'الفصل ٥', title: 'قمّة المثابرة', desc: 'الثبات خطوةً بعد خطوة، والصبر الجميل حتى بلوغ القمة.' }
             ],
             statsTitle: 'حصيلة رحلتك',
-            xpLabel: 'مجموع نقاط الخبرة',
             rankLabel: 'الطبع المكتسب',
             creditsTitle: 'شارة الختام والشكر',
             creatorRole: 'الفكرة والكتابة والإخراج',
@@ -246,11 +245,11 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
             sourcesRole: 'المصادر والمراجع الأصيلة',
             sourcesNames: 'القرآن الكريم • صحيح البخاري • صحيح مسلم • سنن أبي داود • جامع الترمذي',
             thanksRole: 'شكر خاص',
-            thanksText: 'شكراً لك لمرافقة عثمان حتى القمة، ولكلّ أسرةٍ ولاعبٍ يدعم مشروع نُور. أجمل ما في الرحلة هو ما نطبّقه الآن في حياتنا اليومية.',
+            thanksText: 'شكراً لك لمرافقة عثمان حتى القمة، ولكلّ أسرةٍ ولاعبٍ يدعم مشروع نُور. ليبقَ هذا النور في قلبك.',
             toBeContinued: 'يُتبع... فصولٌ جديدة قيد الإعداد بإذن الله',
             alhamdulillah: 'الْحَمْدُ لِلَّهِ',
             finalCardTitle: 'لقد أتممت الموسم الأول!',
-            finalCardSub: 'أحسنت! لقد أتممت الفصول الخمسة من نُور. أعِد لعب أيّ فصل لاستكشاف خيارات أخرى، ورفع نقاط الخبرة، والتقدّم في التصنيفات — وفصول جديدة قادمة قريباً!',
+            finalCardSub: 'أحسنت! لقد قرأت قصص نُور الخمس. أعِد قراءة أيّ فصل لاكتشاف خيارات أخرى — وفصول جديدة قيد الإعداد!',
             openMap: 'العودة إلى خريطة الرحلة',
             replayCh5: 'إعادة الفصل الخامس',
             chooseChapter: 'إعادة فصلٍ محدّد',
@@ -273,7 +272,6 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
               { num: 'Chapter 5', title: 'The Summit of Perseverance', desc: 'Climbing step by step with Sabr and steady faithfulness to the very peak.' }
             ],
             statsTitle: 'Your Traveler Record',
-            xpLabel: 'Total Experience',
             rankLabel: 'Character Forged',
             creditsTitle: 'Credits & Acknowledgements',
             creatorRole: 'Creation, Writing & Direction',
@@ -283,11 +281,11 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
             sourcesRole: 'Authentic Sources & References',
             sourcesNames: 'The Noble Qur’an • Sahih al-Bukhari • Sahih Muslim • Sunan Abi Dawud • Jamiʿ at-Tirmidhi',
             thanksRole: 'Special Thanks',
-            thanksText: 'Thank you for walking alongside Othman to the summit, and thank you to every family, parent, and player supporting NOUR. The finest chapter now continues in real life.',
+            thanksText: 'Thank you for walking alongside Othman to the summit, and thank you to every family, parent, and player supporting NOUR. May this light stay in your heart.',
             toBeContinued: 'To be continued… New chapters are already in the making.',
             alhamdulillah: 'الْحَمْدُ لِلَّهِ',
             finalCardTitle: 'Victory — Season 1 Completed!',
-            finalCardSub: 'Well done! You completed all 5 chapters of NOUR. Replay any chapter to explore other choices, boost your XP score, and climb the rankings — new chapters are coming soon!',
+            finalCardSub: 'Well done! You have read all 5 stories of NOUR. Read any chapter again to explore other choices — new chapters are coming soon!',
             openMap: 'Return to Travel Map',
             replayCh5: 'Replay Chapter 5',
             chooseChapter: 'Replay a specific chapter',
@@ -309,7 +307,6 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
               { num: 'Chapitre 5', title: 'Le Sommet de la Persévérance', desc: 'Gravir la montagne pas à pas par le Sabr et la constance jusqu’aux crêtes.' }
             ],
             statsTitle: 'Ton Bilan de Voyageur',
-            xpLabel: 'Expérience Totale',
             rankLabel: 'Tempérament Forgé',
             creditsTitle: 'Générique & Remerciements',
             creatorRole: 'Création, Écriture & Direction',
@@ -319,11 +316,11 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
             sourcesRole: 'Sources & Repères Authentiques',
             sourcesNames: 'Le Saint Coran • Sahih al-Bukhari • Sahih Muslim • Sunan Abi Dawud • Jamiʿ at-Tirmidhi',
             thanksRole: 'Remerciements',
-            thanksText: 'Merci à toi d’avoir accompagné Othmân jusqu’au sommet, et merci à toutes les familles, parents et joueurs qui soutiennent NOUR. La plus belle suite commence maintenant, dans la vraie vie.',
+            thanksText: 'Merci à toi d’avoir accompagné Othmân jusqu’au sommet, et merci à toutes les familles, parents et joueurs qui soutiennent NOUR. Que cette lumière reste dans ton cœur.',
             toBeContinued: 'À suivre… De nouveaux chapitres sont déjà en préparation.',
             alhamdulillah: 'الْحَمْدُ لِلَّهِ',
             finalCardTitle: 'Victoire — Saison 1 Terminée !',
-            finalCardSub: 'Bravo ! Tu as achevé les 5 chapitres de NOUR. Rejoue un chapitre pour explorer d’autres choix, améliorer ton score XP et grimper dans les classements — de nouveaux chapitres arrivent bientôt !',
+            finalCardSub: 'Bravo ! Tu as lu les 5 histoires de NOUR. Relis un chapitre pour découvrir d’autres choix — de nouveaux chapitres arrivent bientôt !',
             openMap: 'Retourner sur la Carte',
             replayCh5: 'Rejouer le Chapitre 5',
             chooseChapter: 'Rejouer un chapitre au choix',
@@ -474,15 +471,7 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
                   <span className="text-xs font-cinzel font-bold tracking-[0.25em] uppercase text-[#e6b667]">
                     — {finaleText.statsTitle} —
                   </span>
-                  <div className="grid grid-cols-2 gap-3 w-full max-w-md">
-                    <div className="p-3.5 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center">
-                      <span className="text-[10px] font-cinzel uppercase tracking-wider text-[#e6b667]/85">
-                        {finaleText.xpLabel}
-                      </span>
-                      <span className="text-2xl font-cinzel font-black text-[#f8d78e] mt-1">
-                        {xpTotal} XP
-                      </span>
-                    </div>
+                  <div className="grid grid-cols-1 gap-3 w-full max-w-md">
                     <div className="p-3.5 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center">
                       <span className="text-[10px] font-cinzel uppercase tracking-wider text-[#e6b667]/85">
                         {finaleText.rankLabel}
@@ -568,15 +557,7 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
                 </p>
               </div>
 
-              <div className="w-full grid grid-cols-2 gap-2.5">
-                <div className="p-3 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center">
-                  <span className="text-[10px] font-cinzel uppercase text-[#e6b667]/85">
-                    {finaleText.xpLabel}
-                  </span>
-                  <span className="text-lg sm:text-xl font-cinzel font-black text-[#f8d78e]">
-                    {xpTotal} XP
-                  </span>
-                </div>
+              <div className="w-full grid grid-cols-1 gap-2.5">
                 <div className="p-3 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center justify-center">
                   <span className="text-[10px] font-cinzel uppercase text-[#e6b667]/85">
                     {finaleText.rankLabel}
@@ -802,15 +783,7 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
                 </p>
               </div>
 
-              <div className="grid grid-cols-2 gap-3 w-full max-w-sm">
-                <div className="p-3.5 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center">
-                  <span className="text-[10px] font-cinzel uppercase tracking-wider text-[#e6b667]/85">
-                    {language === 'ar' ? 'نقاط الخبرة' : language === 'en' ? 'Traveler Score' : 'Score du Voyageur'}
-                  </span>
-                  <span className="text-2xl font-cinzel font-black text-[#f8d78e] mt-1">
-                    {xpTotal} XP
-                  </span>
-                </div>
+              <div className="grid grid-cols-1 gap-3 w-full max-w-sm">
                 <div className="p-3.5 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center justify-center">
                   <span className="text-[10px] font-cinzel uppercase tracking-wider text-[#e6b667]/85">
                     {language === 'ar' ? 'الطبع المكتسب' : language === 'en' ? 'Character Forged' : 'Tempérament'}
@@ -872,15 +845,7 @@ export const ChapterEnd: React.FC<ChapterEndProps> = ({
         </div>
 
         {/* XP & Forged Character */}
-        <div className="w-full grid grid-cols-2 gap-2.5">
-          <div className="p-3 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center">
-            <span className="text-[10px] font-cinzel uppercase tracking-wider text-[#e6b667]/85">
-              {language === 'ar' ? 'نقاط الخبرة' : language === 'en' ? 'Traveler Score' : 'Score du Voyageur'}
-            </span>
-            <span className="text-lg sm:text-xl font-cinzel font-black text-[#f8d78e] mt-0.5">
-              {xpTotal} XP
-            </span>
-          </div>
+        <div className="w-full grid grid-cols-1 gap-2.5">
           <div className="p-3 rounded-2xl bg-white/[0.05] border border-[#e6b667]/30 flex flex-col items-center justify-center">
             <span className="text-[10px] font-cinzel uppercase tracking-wider text-[#e6b667]/85">
               {language === 'ar' ? 'الطبع المكتسب' : language === 'en' ? 'Character Forged' : 'Tempérament'}

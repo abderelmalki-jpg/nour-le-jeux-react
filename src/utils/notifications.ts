@@ -10,14 +10,14 @@ const LAST_SESSION_HOUR_KEY = 'nour_last_session_hour';
 const REMINDER_ID = 1001;
 
 const REMINDER_TITLES = [
-  'Ta quête du jour t\u2019attend 🌙',
-  'Nour a besoin de toi ✨',
-  'Le village t\u2019attend, Othmân 🌾'
+  'L’histoire d’Othmân continue 🌙',
+  'Une page de lumière ✨',
+  'Le village t’attend, Othmân 🌾'
 ];
 const REMINDER_BODIES = [
-  'Quelques minutes suffisent : une réplique, une action réelle, et ta lumière grandit.',
-  'Ta série de jours est précieuse — continue l\u2019aventure aujourd\u2019hui.',
-  'Une micro-action dans la vraie vie t\u2019attend. Prêt·e pour aujourd\u2019hui ?'
+  'Quelques minutes suffisent pour lire la suite.',
+  'Que va choisir Othmân aujourd’hui ?',
+  'Un moment calme en famille : une scène à lire ensemble.'
 ];
 
 export const isNotificationsSupported = (): boolean =>

@@ -281,11 +281,11 @@ export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVide
                 </div>
               </div>
 
-              {/* Floating Pixel Characters Badges */}
+              {/* Floating Characters Badges */}
               <div className="absolute bottom-10 -left-6 bg-[#161322] border border-amber-500/30 rounded-xl p-2.5 shadow-xl flex items-center gap-3 backdrop-blur-md hidden md:flex animate-float-slow z-20">
                 <img
                   src="/game-assets/othman.png"
-                  alt="Othmân pixel"
+                  alt="Othmân"
                   className="w-10 h-10 object-contain rounded-lg bg-amber-950/40 p-1 border border-amber-500/30"
                 />
                 <div>
@@ -297,7 +297,7 @@ export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVide
               <div className="absolute top-10 -right-6 bg-[#161322] border border-purple-500/40 rounded-xl p-2.5 shadow-xl flex items-center gap-3 backdrop-blur-md hidden md:flex z-20">
                 <img
                   src="/game-assets/waswas.png"
-                  alt="Waswâs pixel"
+                  alt="Waswâs"
                   className="w-10 h-10 object-contain rounded-lg bg-purple-950/40 p-1 border border-purple-500/30"
                 />
                 <div>

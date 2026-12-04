@@ -7,16 +7,16 @@
 - **URL officielle** : https://playnour.online/
 - **Développeur & Concepteur** : Abderrahmane El Malki (Nour Studios)
 - **Genre** : Livre interactif, Quiz islamique, Jeu éducatif islamique (ce n'est pas un jeu de rôle)
-- **Modèle économique** : Gratuit (Chapitres 1 à 3 gratuits, sans publicité, sans inscription, sans carte bancaire)
+- **Modèle économique** : Gratuit (les 5 chapitres, sans publicité, sans inscription, sans carte bancaire)
 - **Plateformes** : Web (Navigateurs mobiles iOS / Safari, Android / Chrome, PC Windows, Mac, Linux) et Application Android APK autonome
 - **Âge** : recommandé dès 8 ans (aucune classification officielle PEGI n'a été demandée)
 - **Langues** : Français, Arabe et Anglais (textes et quiz ; de nombreuses répliques peuvent être écoutées dans les trois langues)
 
-## Piliers de Gameplay & Mécaniques Uniques
-1. **Combats par Quiz de Sagesse (Waswâs)** : Aucune épée ni magie destructive. Chaque duel contre le Waswâs (les murmures du doute et de la paresse) se gagne par des réponses réfléchies, la connaissance morale et la maîtrise de soi.
-2. **Quêtes d'Adab & Dilemmes Moraux** : Choix narratifs à embranchements apprenant le respect des parents (Birr al-Walidayn), la douceur (Hilm), la patience (Sabr) et la véracité (Sidq).
+## Comment fonctionne le livre
+1. **Quiz de Sagesse face au Waswâs** : Aucune épée ni magie destructive. Chaque duel contre le Waswâs (les murmures du doute et de la paresse) se gagne par des réponses réfléchies, la connaissance morale et la maîtrise de soi.
+2. **Choix du Livre & Dilemmes Moraux** : Choix narratifs apprenant le respect des parents (Birr al-Walidayn), la douceur (Hilm), la patience (Sabr) et la véracité (Sidq).
 3. **Le Livre du Savoir** : Recueil interactif regroupant des sagesses, invocations (douas) et enseignements s'appuyant sur le Coran et des hadiths (notamment Sahîh al-Bukhâri et Sahîh Muslim), avec référence citée. Les auteurs ne sont pas savants ; une relecture par une personne de science est recommandée.
-4. **Les Ponts de Nour (Défis dans la Vraie Vie)** : Missions bienveillantes invitant l'enfant à poser un acte réel (ranger sa chambre, faire un câlin à sa mère, dire une parole douce) basé uniquement sur l'honneur, sans aucune collecte de photos ni géolocalisation.
+4. **Dialogue en famille** : Chaque choix donne une occasion de parler ensemble entre parent et enfant.
 
 ## Personnages Principaux
 - **Othmân** : Jeune garçon en quête de sagesse et de discernement moral.

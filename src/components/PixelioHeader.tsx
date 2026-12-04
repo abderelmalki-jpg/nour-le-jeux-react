@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { BookOpen, Award, SlidersHorizontal, Sun, Moon, Pause, MessageSquare, Save, Check } from 'lucide-react';
+import { BookOpen, Award, SlidersHorizontal, Sun, Moon, Pause, MessageSquare, Save, Check, Notebook } from 'lucide-react';
 import { soundManager } from '../utils/audio';
 import { PixelFlag } from './PixelFlag';
 import { PIXEL_ASSETS, CustomAssetsConfig } from '../utils/assets';
@@ -10,45 +10,33 @@ import { RealFlag } from './landing/Navbar';
 import { Language } from '../i18n/translations';
 
 interface PixelioHeaderProps {
-  level: number;
-  xp: number;
-  maxXp?: number;
   lightPercent?: number;
   streakDays?: number;
   waswasXp?: number;
   onOpenMap?: () => void;
+  onOpenCarnet?: () => void;
   onOpenKnowledge?: () => void;
   onOpenQuiz?: () => void;
   onOpenLanding?: () => void;
   onReturnToMenu?: () => void;
   customAssets?: CustomAssetsConfig;
-  hasSpiritualGatePending?: boolean;
   onMenuOpenChange?: (open: boolean) => void;
 }
 
 export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
-  level,
-  xp,
-  maxXp = 500,
   waswasXp = 0,
   streakDays = 1,
   onOpenMap,
+  onOpenCarnet,
   onOpenKnowledge,
   onOpenQuiz,
   onOpenLanding,
   onReturnToMenu,
   customAssets,
-  hasSpiritualGatePending = false,
   onMenuOpenChange
 }) => {
   const heroAvatar = customAssets?.characters?.personnage || PIXEL_ASSETS.traveler;
   const { isParchment, toggleTheme } = useTheme();
-
-  // Animated progressive XP roll-up
-  const [displayedXp, setDisplayedXp] = useState(xp);
-  const [isGaining, setIsGaining] = useState(false);
-  const [lastGain, setLastGain] = useState<number | null>(null);
-  const prevXpRef = useRef(xp);
 
   // Animated Waswâs XP & pulse
   const [displayedWaswasXp, setDisplayedWaswasXp] = useState(waswasXp);
@@ -57,44 +45,6 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
   const [lastWaswasGain, setLastWaswasGain] = useState<number | null>(null);
   const [lastWaswasDecrease, setLastWaswasDecrease] = useState<number | null>(null);
   const prevWaswasXpRef = useRef(waswasXp);
-
-  useEffect(() => {
-    const diff = xp - prevXpRef.current;
-    if (diff > 0) {
-      setIsGaining(true);
-      setLastGain(diff);
-
-      const startVal = prevXpRef.current;
-      const endVal = xp;
-      const duration = 900; // 900ms roll-up
-      const startTime = performance.now();
-
-      const animateRoll = (now: number) => {
-        const elapsed = now - startTime;
-        const progress = Math.min(1, elapsed / duration);
-        // Smooth easeOutQuad
-        const ease = 1 - (1 - progress) * (1 - progress);
-        const currentVal = Math.round(startVal + (endVal - startVal) * ease);
-        setDisplayedXp(currentVal);
-
-        if (progress < 1) {
-          requestAnimationFrame(animateRoll);
-        } else {
-          setDisplayedXp(endVal);
-          setTimeout(() => {
-            setIsGaining(false);
-            setLastGain(null);
-          }, 400);
-        }
-      };
-
-      requestAnimationFrame(animateRoll);
-    } else {
-      setDisplayedXp(xp);
-    }
-
-    prevXpRef.current = xp;
-  }, [xp]);
 
   useEffect(() => {
     const diff = waswasXp - prevWaswasXpRef.current;
@@ -126,8 +76,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
 
   const { language, isRtl, setLanguage } = useLanguage();
   const t = gameTranslations[language]?.hud || gameTranslations.fr.hud;
-  // Libellés courts lisibles (au lieu de couper les mots : « NIVE. », « Pressio »)
-  const shortLevel = language === 'fr' ? 'Niv.' : language === 'en' ? 'Lv.' : t.level;
+  // Libellé court lisible (au lieu de couper le mot : « Pressio »)
   const shortWaswas = language === 'fr' ? 'Pression' : language === 'en' ? 'Shadow' : t.waswasGauge;
   const tNav = gameTranslations[language]?.nav || gameTranslations.fr.nav;
 
@@ -151,14 +100,12 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [showLangMenu]);
 
-  const xpPercent = Math.min(100, Math.round((displayedXp / maxXp) * 100));
-
   return (
     <header
       dir={isRtl ? 'rtl' : 'ltr'}
       className="w-full wood-header px-1.5 sm:px-4 pt-[max(0.35rem,env(safe-area-inset-top))] pb-1 sm:py-2 flex items-center justify-between gap-1.5 z-40 select-none transition-all shrink-0 text-amber-100"
     >
-      {/* Left: Avatar & Dual Gauges (Othmân Nour & Waswâs Ombre) */}
+      {/* Left: Avatar & jauge du Waswâs */}
       <div className="flex items-center gap-1 sm:gap-3 min-w-0 shrink">
         {/* Avatar badge */}
         <div className="hidden sm:block w-7 h-7 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-amber-950/70 border-2 border-amber-400/60 overflow-hidden p-0.5 relative shadow-md shrink-0">
@@ -169,53 +116,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
           />
         </div>
 
-        {/* 1. Othmân XP Block (Gleaming Pure Gold) */}
-        <div
-          id="pixelio-header-xp-target"
-          className={`flex flex-col justify-center relative transition-transform duration-300 ${
-            isGaining ? 'scale-105 drop-shadow-[0_0_14px_#f59e0b]' : ''
-          }`}
-        >
-          <div className="flex items-center gap-0.5 sm:gap-1.5 relative">
-            <span className="text-[9px] sm:text-[10px] font-black text-amber-950 bg-gradient-to-r from-yellow-400 via-amber-300 to-yellow-300 px-1 sm:px-1.5 py-0.2 rounded-md border border-yellow-200 font-mono shadow-xs uppercase whitespace-nowrap">
-              {shortLevel} {level}
-            </span>
-            <span
-              className={`text-[9px] sm:text-[10px] font-bold font-mono whitespace-nowrap transition-colors duration-200 ${
-                isGaining
-                  ? 'text-yellow-300 font-black scale-105'
-                  : 'text-amber-100/95'
-              }`}
-            >
-              {displayedXp}/{maxXp}
-            </span>
-
-            {/* Floating gain badge when XP increases */}
-            {isGaining && lastGain && (
-              <span className="absolute top-full mt-1.5 left-2 bg-gradient-to-r from-yellow-400 via-amber-300 to-yellow-200 text-amber-950 font-black text-[8px] sm:text-xs font-mono px-1.5 py-0.2 rounded-full border border-yellow-100 shadow-[0_0_12px_rgba(250,204,21,0.9)] animate-bounce z-50 whitespace-nowrap">
-                +{lastGain} XP 🪙
-              </span>
-            )}
-          </div>
-
-          {/* Bar 1: Pure Radiant Golden XP Bar */}
-          <div
-            className={`w-12 xs:w-16 sm:w-28 h-2 sm:h-2.5 bg-black/60 rounded-full border overflow-hidden relative mt-0.5 sm:mt-1 shadow-inner transition-all duration-300 ${
-              isGaining ? 'border-yellow-200 ring-2 ring-yellow-400/80 shadow-[0_0_14px_#fbbf24]' : 'border-amber-500/50'
-            }`}
-          >
-            <div
-              className={`h-full rounded-full transition-all duration-300 shadow-[0_0_10px_rgba(250,204,21,0.9)] ${
-                isGaining
-                  ? 'bg-gradient-to-r from-yellow-300 via-white to-yellow-400 animate-pulse'
-                  : 'bg-gradient-to-r from-yellow-500 via-amber-300 via-yellow-200 to-amber-400'
-              }`}
-              style={{ width: `${xpPercent}%` }}
-            />
-          </div>
-        </div>
-
-        {/* 2. Waswâs XP Block (Purple) - High Visibility on Mobile */}
+        {/* Jauge du Waswâs : elle montre la conséquence des choix */}
         <div
           title={`${t.waswasGauge} : ${displayedWaswasXp}/100`}
           className={`flex flex-col justify-center relative transition-transform duration-300 ${
@@ -229,7 +130,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
           <div className="flex items-center gap-0.5 sm:gap-1.5 relative">
             <span className="text-[9px] sm:text-[10px] font-black text-fuchsia-200 bg-purple-950/90 px-1 sm:px-1.5 py-0.2 rounded-md border border-purple-400/60 font-mono shadow-xs flex items-center gap-0.5 sm:gap-1">
               <span>🌑</span>
-              <span className="tracking-wide hidden sm:inline">{shortWaswas}</span>
+              <span className="tracking-wide">{shortWaswas}</span>
             </span>
             <span
               className={`text-[9px] sm:text-[10px] font-bold font-mono whitespace-nowrap transition-colors duration-200 ${
@@ -260,7 +161,7 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
 
           {/* Bar 2: Waswâs Shadow Bar (Purple) */}
           <div
-            className={`w-12 xs:w-16 sm:w-28 h-2 sm:h-2.5 bg-purple-950/90 rounded-full border overflow-hidden relative mt-0.5 sm:mt-1 shadow-inner transition-all duration-300 ${
+            className={`w-24 xs:w-28 sm:w-36 h-2 sm:h-2.5 bg-purple-950/90 rounded-full border overflow-hidden relative mt-0.5 sm:mt-1 shadow-inner transition-all duration-300 ${
               isWaswasGaining
                 ? 'border-purple-300 ring-2 ring-purple-400 shadow-[0_0_12px_rgba(168,85,247,0.9)]'
                 : isWaswasDecreasing
@@ -293,12 +194,10 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
             }}
             title={
               language === 'ar'
-                ? 'اختبارات وتحدّيات (+XP)'
+                ? 'الاختبارات'
                 : language === 'en'
-                ? 'Quiz & Challenges (+XP)'
-                : hasSpiritualGatePending
-                ? 'Savoir requis pour la suite du voyage ! Réponds aux Quiz (+XP)'
-                : 'Quiz & Défis (+XP)'
+                ? 'Quiz'
+                : 'Quiz'
             }
             className="wood-btn wood-btn-green px-2 sm:px-2.5 py-1 sm:py-1.5 flex items-center gap-1 sm:gap-1.5 font-pixel text-[10px] sm:text-xs font-bold shrink-0"
           >
@@ -414,6 +313,25 @@ export const PixelioHeader: React.FC<PixelioHeaderProps> = ({
                     : 'Nuit'}
                 </span>
               </button>
+
+              {/* Mon carnet : inventaire et profil, hors du fil de la lecture */}
+              {onOpenCarnet && (
+                <button
+                  onClick={() => {
+                    soundManager.playSelect();
+                    setShowLangMenu(false);
+                    onOpenCarnet();
+                  }}
+                  className={`flex items-center gap-2 px-2.5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer w-full ${
+                    isParchment
+                      ? 'hover:bg-[#efe4d0] text-[#3a2312]'
+                      : 'hover:bg-amber-900/50 text-amber-100'
+                  }`}
+                >
+                  <Notebook className={`w-4 h-4 ${isParchment ? 'text-[#8c5a2b]' : 'text-amber-300'}`} />
+                  <span>{language === 'ar' ? 'دَفْتَرِي' : language === 'en' ? 'My notebook' : 'Mon carnet'}</span>
+                </button>
+              )}
 
               {/* Section Avis / À propos */}
               {onOpenLanding && (

@@ -22,10 +22,6 @@ export interface FeedbackData {
   completed: string;
   duration: string;
   slowScene: string;
-  action1: string;
-  action2: string;
-  action3: string;
-  validation: string;
   quiz: string;
   design: string;
   navigation: string;
@@ -45,10 +41,6 @@ const INITIAL_DATA: FeedbackData = {
   completed: '',
   duration: '',
   slowScene: '',
-  action1: '',
-  action2: '',
-  action3: '',
-  validation: '',
   quiz: '',
   design: '4',
   navigation: '',
@@ -73,7 +65,7 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [lastDownloadUrl, setLastDownloadUrl] = useState<string | null>(null);
 
-  const totalSteps = 6;
+  const totalSteps = 5;
 
   const updateField = (field: keyof FeedbackData, value: string) => {
     setFormData((prev) => ({ ...prev, [field]: value }));
@@ -93,11 +85,6 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
         return false;
       }
     } else if (currentStep === 2) {
-      if (!formData.validation) {
-        setErrorMsg("Veuillez indiquer si la validation des actions réelles était claire.");
-        return false;
-      }
-    } else if (currentStep === 3) {
       if (!formData.quiz) {
         setErrorMsg("Veuillez donner votre avis sur la difficulté des quiz.");
         return false;
@@ -106,7 +93,7 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
         setErrorMsg("Veuillez indiquer si la navigation était fluide.");
         return false;
       }
-    } else if (currentStep === 4) {
+    } else if (currentStep === 3) {
       if (!formData.feeling) {
         setErrorMsg("Veuillez choisir votre sentiment à la fin du chapitre.");
         return false;
@@ -115,7 +102,7 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
         setErrorMsg("Veuillez attribuer une note de recommandation de 0 à 10.");
         return false;
       }
-    } else if (currentStep === 5) {
+    } else if (currentStep === 4) {
       if (!formData.nextChapter) {
         setErrorMsg("Veuillez indiquer si vous souhaitez continuer vers le Chapitre 2.");
         return false;
@@ -157,15 +144,10 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
       `• Durée approximative : ~${data.duration || '30'} minutes`,
       data.slowScene ? `• Scène longue/ralentie : ${data.slowScene}` : '',
       "",
-      "🌟 ACTIONS RÉELLES (Vie courante) :",
-      `• Scène 1 (Lit rangé) : ${data.action1 || 'Non spécifié'}`,
-      `• Scène 2 (Bismillâh eau) : ${data.action2 || 'Non spécifié'}`,
-      `• Scène 3 (Saluer un proche) : ${data.action3 || 'Non spécifié'}`,
-      `• Clarté de validation : ${data.validation || 'ok'}`,
       "",
       "🎨 DESIGN & ERGONOMIE :",
       `• Difficulté des quiz : ${data.quiz || 'Bien équilibré'}`,
-      `• Note Pixel-Art : ${data.design}/5 ⭐`,
+      `• Note illustrations : ${data.design}/5 ⭐`,
       `• Fluidité navigation : ${data.navigation || 'Fluide'}`,
       `• Sentiment ressenti : ${data.feeling || 'Satisfait'}`,
       `• Recommandation : ${data.recommend}/10 ⭐`,
@@ -545,134 +527,12 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
                 </div>
               )}
 
-              {/* SECTION 3: ACTIONS RÉELLES */}
+              {/* SECTION 4: UX & DESIGN */}
               {currentStep === 2 && (
                 <div className="flex flex-col gap-5 animate-in fade-in duration-200">
                   <div className="border-b border-[#d4af37]/25 pb-2">
                     <h3 className="text-base sm:text-lg font-black text-[#fbf6ec] font-cinzel flex items-center gap-2">
-                      <span>3. Actions dans la vraie vie</span>
-                    </h3>
-                    <p className="text-xs text-[#d8c29d]">Le cœur pédagogique de NOUR : avez-vous réalisé les gestes ?</p>
-                  </div>
-
-                  {/* Scène 1 : Lit */}
-                  <div className="flex flex-col gap-2">
-                    <label className="text-xs sm:text-sm font-bold text-[#fbf6ec]">
-                      🛏️ Scène 1 : Avez-vous vraiment rangé votre lit ?
-                    </label>
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                      {[
-                        { id: 'oui', label: 'Oui, tout à fait' },
-                        { id: 'partiel', label: 'En partie' },
-                        { id: 'non', label: 'Non' },
-                        { id: 'nspp', label: 'Pas applicable' }
-                      ].map((item) => (
-                        <button
-                          key={item.id}
-                          type="button"
-                          onClick={() => updateField('action1', item.id)}
-                          className={`py-2 px-2.5 rounded-xl border font-bold text-xs transition-all cursor-pointer text-center ${
-                            formData.action1 === item.id
-                              ? 'bg-gradient-to-r from-[#d4af37] via-[#ffd700] to-[#e5c158] text-[#120e18] font-black border-[#ffd700] shadow-[0_0_15px_rgba(212,175,55,0.35)] -translate-y-0.5'
-                              : 'bg-[#1a1426] text-[#ede2cf] border-[#d4af37]/30 hover:border-[#d4af37]/60 hover:bg-[#231a33]'
-                          }`}
-                        >
-                          {item.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Scène 2 : Bismillah */}
-                  <div className="flex flex-col gap-2">
-                    <label className="text-xs sm:text-sm font-bold text-[#fbf6ec]">
-                      💧 Scène 2 : Avez-vous bu l'eau avec « Bismillâh » ?
-                    </label>
-                    <div className="flex flex-col gap-2">
-                      {[
-                        { id: 'oui', label: 'Oui, assis en disant Bismillâh' },
-                        { id: 'partiellement', label: 'Oui, mais sans le rituel complet' },
-                        { id: 'non', label: 'Non, j\'ai juste validé dans le jeu' }
-                      ].map((item) => (
-                        <button
-                          key={item.id}
-                          type="button"
-                          onClick={() => updateField('action2', item.id)}
-                          className={`py-2 px-3 rounded-xl border font-bold text-xs sm:text-sm transition-all cursor-pointer text-left ${
-                            formData.action2 === item.id
-                              ? 'bg-gradient-to-r from-[#d4af37] via-[#ffd700] to-[#e5c158] text-[#120e18] font-black border-[#ffd700] shadow-[0_0_15px_rgba(212,175,55,0.35)] -translate-y-0.5'
-                              : 'bg-[#1a1426] text-[#ede2cf] border-[#d4af37]/30 hover:border-[#d4af37]/60 hover:bg-[#231a33]'
-                          }`}
-                        >
-                          {item.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Scène 3 : Saluer */}
-                  <div className="flex flex-col gap-2">
-                    <label className="text-xs sm:text-sm font-bold text-[#fbf6ec]">
-                      🤝 Scène 3 : Avez-vous salué un proche ou voisin ?
-                    </label>
-                    <div className="grid grid-cols-2 gap-2">
-                      {[
-                        { id: 'oui', label: 'Oui, avec le sourire' },
-                        { id: 'non', label: 'Non, pas encore' }
-                      ].map((item) => (
-                        <button
-                          key={item.id}
-                          type="button"
-                          onClick={() => updateField('action3', item.id)}
-                          className={`py-2 px-3 rounded-xl border font-bold text-xs sm:text-sm transition-all cursor-pointer text-center ${
-                            formData.action3 === item.id
-                              ? 'bg-gradient-to-r from-[#d4af37] via-[#ffd700] to-[#e5c158] text-[#120e18] font-black border-[#ffd700] shadow-[0_0_15px_rgba(212,175,55,0.35)] -translate-y-0.5'
-                              : 'bg-[#1a1426] text-[#ede2cf] border-[#d4af37]/30 hover:border-[#d4af37]/60 hover:bg-[#231a33]'
-                          }`}
-                        >
-                          {item.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Clarté validation */}
-                  <div className="flex flex-col gap-2">
-                    <label className="text-xs sm:text-sm font-bold text-[#fbf6ec] flex items-center gap-1">
-                      <span>Comment validez-vous les actions ? Était-ce clair ?</span>
-                      <span className="text-[#ffd700] font-black">*</span>
-                    </label>
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                      {[
-                        { id: 'tres-clair', label: 'Très clair 👍' },
-                        { id: 'ok', label: 'C\'était ok 👌' },
-                        { id: 'confus', label: 'Confus ❓' },
-                        { id: 'nspp', label: 'Je ne sais pas' }
-                      ].map((item) => (
-                        <button
-                          key={item.id}
-                          type="button"
-                          onClick={() => updateField('validation', item.id)}
-                          className={`py-2.5 px-2 rounded-xl border font-bold text-xs transition-all cursor-pointer text-center ${
-                            formData.validation === item.id
-                              ? 'bg-gradient-to-r from-[#d4af37] via-[#ffd700] to-[#e5c158] text-[#120e18] font-black border-[#ffd700] shadow-[0_0_15px_rgba(212,175,55,0.35)] -translate-y-0.5'
-                              : 'bg-[#1a1426] text-[#ede2cf] border-[#d4af37]/30 hover:border-[#d4af37]/60 hover:bg-[#231a33]'
-                          }`}
-                        >
-                          {item.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              )}
-
-              {/* SECTION 4: UX & DESIGN */}
-              {currentStep === 3 && (
-                <div className="flex flex-col gap-5 animate-in fade-in duration-200">
-                  <div className="border-b border-[#d4af37]/25 pb-2">
-                    <h3 className="text-base sm:text-lg font-black text-[#fbf6ec] font-cinzel flex items-center gap-2">
-                      <span>4. Interface & Graphismes</span>
+                      <span>3. Interface & Graphismes</span>
                     </h3>
                     <p className="text-xs text-[#d8c29d]">Votre appréciation du design et de l'ergonomie.</p>
                   </div>
@@ -708,7 +568,7 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
                   {/* Note Pixel-art / Design (1 à 5) */}
                   <div className="flex flex-col gap-2">
                     <label className="text-xs sm:text-sm font-bold text-[#fbf6ec] flex items-center justify-between">
-                      <span>Le pixel-art et les décors vous ont plu ?</span>
+                      <span>Les illustrations et les décors vous ont plu ?</span>
                       <span className="text-xs text-[#ffd700] font-black font-cinzel">{formData.design} / 5</span>
                     </label>
                     <div className="flex justify-between gap-2">
@@ -765,11 +625,11 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
               )}
 
               {/* SECTION 5: SENTIMENT GÉNÉRAL */}
-              {currentStep === 4 && (
+              {currentStep === 3 && (
                 <div className="flex flex-col gap-5 animate-in fade-in duration-200">
                   <div className="border-b border-[#d4af37]/25 pb-2">
                     <h3 className="text-base sm:text-lg font-black text-[#fbf6ec] font-cinzel flex items-center gap-2">
-                      <span>5. Sentiment général</span>
+                      <span>4. Sentiment général</span>
                     </h3>
                     <p className="text-xs text-[#d8c29d]">Ce que vous avez ressenti en jouant.</p>
                   </div>
@@ -862,11 +722,11 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
               )}
 
               {/* SECTION 6: POUR LA SUITE */}
-              {currentStep === 5 && (
+              {currentStep === 4 && (
                 <div className="flex flex-col gap-5 animate-in fade-in duration-200">
                   <div className="border-b border-[#d4af37]/25 pb-2">
                     <h3 className="text-base sm:text-lg font-black text-[#fbf6ec] font-cinzel flex items-center gap-2">
-                      <span>6. Pour la suite de l'aventure</span>
+                      <span>5. Pour la suite de l'histoire</span>
                     </h3>
                     <p className="text-xs text-[#d8c29d]">Votre envie de poursuivre et vos idées.</p>
                   </div>
@@ -908,7 +768,7 @@ export const TesterFeedbackForm: React.FC<TesterFeedbackFormProps> = ({ onLaunch
                       value={formData.suggestions}
                       onChange={(e) => updateField('suggestions', e.target.value)}
                       rows={3}
-                      placeholder="Des idées de quêtes réelles, d'améliorations sonores, de dialogues..."
+                      placeholder="Des idées de scènes, de dialogues, d'améliorations sonores..."
                       className="w-full px-4 py-3 rounded-xl bg-[#1d1728] border border-[#d4af37]/40 text-base sm:text-sm text-[#ffffff] placeholder-[#8e8175] focus:outline-hidden focus:border-[#ffd700] focus:ring-1 focus:ring-[#ffd700] shadow-inner resize-none"
                     />
                   </div>

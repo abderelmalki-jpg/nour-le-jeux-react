@@ -920,7 +920,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
                     <span className="text-emerald-700">✓</span> <span><strong>Chapitre 3</strong> : La Patience face à l'Épreuve (L'Enfant à l'Attelle)</span>
                   </div>
                   <div className="flex items-center gap-1.5 font-medium">
-                    <span className="text-emerald-700">✓</span> <span>Codex complet, quêtes réelles & soutien 100% sans publicité</span>
+                    <span className="text-emerald-700">✓</span> <span>Livre du Savoir complet et soutien, 100% sans publicité</span>
                   </div>
                 </div>
 

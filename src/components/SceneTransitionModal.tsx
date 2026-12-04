@@ -1,12 +1,10 @@
 import React from 'react';
 import { Scene } from '../types';
-import { REAL_ACTIONS } from '../data/chapter1';
 import { useLanguage } from '../context/LanguageContext';
 import {
   Sparkles,
   ArrowRight,
   RotateCcw,
-  Lock,
   Compass,
   CheckCircle2,
   BookOpen
@@ -32,8 +30,6 @@ import trans9 from '../assets/images/transitions/transition_scene_9.jpg';
 interface SceneTransitionModalProps {
   completedScene: Scene;
   nextScene?: Scene;
-  playerXp?: number;
-  onOpenQuiz?: () => void;
   customAssets?: CustomAssetsConfig;
   onProceedToNextScene: () => void;
   onReplayScene: () => void;
@@ -486,8 +482,6 @@ const ALL_SCENE_TRANSITIONS: Record<number, TransitionData> = {
 export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
   completedScene,
   nextScene,
-  playerXp = 0,
-  onOpenQuiz,
   customAssets,
   onProceedToNextScene,
   onReplayScene
@@ -563,16 +557,6 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
     video: predefined?.video
   };
 
-  // Action completed in previous scene
-  const actionBeat = completedScene.beats.find((b) => b.type === 'real_action');
-  const action = actionBeat?.realActionId ? REAL_ACTIONS[actionBeat.realActionId] : undefined;
-
-  // Spiritual Gate & XP requirements (débloqué pour tous)
-  const nextRequiredXp = nextScene?.requiredXp || 0;
-  const isLocked = false;
-  const missingXp = Math.max(0, nextRequiredXp - playerXp);
-  const xpPercent = nextRequiredXp > 0 ? Math.min(100, Math.round((playerXp / nextRequiredXp) * 100)) : 100;
-
   // Header Subtitle Phrases
   const headerSubtitleText = {
     fr: 'LE VOYAGE SE POURSUIT',
@@ -580,25 +564,15 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
     en: 'THE JOURNEY CONTINUES'
   }[langKey];
 
-  const ctaButtonText = isLocked
-    ? {
-        fr: `DÉBLOQUER LA PORTE (+${missingXp} XP REQUIS)`,
-        ar: `فَتْحُ الْبَابِ (+${missingXp} نُقْطَةٍ مَطْلُوبَةٍ)`,
-        en: `UNLOCK THE GATE (+${missingXp} XP NEEDED)`
-      }[langKey]
-    : {
-        fr: 'POURSUIVRE LE VOYAGE',
-        ar: 'مُوَاصَلَةُ الرِّحْلَةِ',
-        en: 'CONTINUE THE JOURNEY'
-      }[langKey];
+  const ctaButtonText = {
+    fr: "POURSUIVRE L'HISTOIRE",
+    ar: 'مُتَابَعَةُ الْقِصَّةِ',
+    en: 'CONTINUE THE STORY'
+  }[langKey];
 
   const handleProceed = () => {
     soundManager.playSelect();
-    if (isLocked) {
-      onOpenQuiz?.();
-    } else {
-      onProceedToNextScene();
-    }
+    onProceedToNextScene();
   };
 
   return (
@@ -758,32 +732,6 @@ export const SceneTransitionModal: React.FC<SceneTransitionModalProps> = ({
             {transitionMeta.brief[langKey]}
           </p>
         </div>
-
-        {/* Spiritual Gate / Missing XP Notification */}
-        {isLocked && (
-          <div className="mx-6 sm:mx-10 mb-3 p-3 rounded-2xl bg-amber-50 border border-amber-400 flex items-center justify-between gap-3 z-10 text-xs">
-            <div className="flex items-center gap-2 text-amber-900">
-              <Lock className="w-4 h-4 text-amber-600 shrink-0" />
-              <span>
-                {language === 'ar'
-                  ? `الباب مغلق : يلزمك ${missingXp} نقطة علم إضافية.`
-                  : `Porte fermée : il te manque ${missingXp} XP.`}
-              </span>
-            </div>
-            {onOpenQuiz && (
-              <button
-                type="button"
-                onClick={() => {
-                  soundManager.playSelect();
-                  onOpenQuiz();
-                }}
-                className="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold font-cinzel text-xs cursor-pointer shadow-xs shrink-0"
-              >
-                {language === 'ar' ? 'اختبار علم ⚡' : 'Quiz Savoir ⚡'}
-              </button>
-            )}
-          </div>
-        )}
 
         {/* 5. Bottom Action: Noble CTA Button */}
         <div className="scene-card-cta pt-2 pb-6 px-6 sm:px-10 flex flex-col items-center z-10">

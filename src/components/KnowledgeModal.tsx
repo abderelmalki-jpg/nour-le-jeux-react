@@ -77,12 +77,6 @@ export const KnowledgeModal: React.FC<KnowledgeModalProps> = ({
           </div>
 
           <div className="flex items-center gap-2 sm:gap-3">
-            <div className="flex flex-col items-end">
-              <span className="text-[9px] font-bold text-amber-200/85 font-cinzel">{t.levelShort} {currentLevel}</span>
-              <span className="text-xs font-mono font-black text-amber-200 bg-black/35 px-2 py-0.5 rounded-md border border-amber-400/40 shadow-xs">
-                {currentXp} XP
-              </span>
-            </div>
             <button
               onClick={() => {
                 soundManager.playSelect();

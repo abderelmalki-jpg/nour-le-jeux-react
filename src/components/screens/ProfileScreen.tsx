@@ -763,12 +763,6 @@ export const ProfileScreen: React.FC<ProfileScreenProps> = ({
               <p className="text-sm sm:text-base font-bold text-[#3a2312] leading-snug">
                 {ux.resetWarning}
               </p>
-              
-              <div className="flex items-center justify-center gap-2 bg-[#ebdfc8] py-2 px-3 rounded-xl border border-[#3a2312] text-xs sm:text-sm font-bold text-[#5c4028]">
-                <span>{ux.levelShort} {progress.level || 1}</span>
-                <span>•</span>
-                <span className="text-[#d97c27] font-black">{progress.xp || 0} {ux.resetXp}</span>
-              </div>
             </div>
 
             {/* Action Buttons */}

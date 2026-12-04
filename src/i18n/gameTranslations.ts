@@ -93,8 +93,8 @@ export const gameTranslations: Record<Language, GameUI> = {
       language: 'Langue'
     },
     nav: {
-      adventure: 'Aventure',
-      map: 'Chemin',
+      adventure: 'Histoire',
+      map: 'Chapitres',
       quests: 'Quêtes',
       inventory: 'Inventaire',
       profile: 'Profil'
@@ -171,8 +171,8 @@ export const gameTranslations: Record<Language, GameUI> = {
       language: 'Language'
     },
     nav: {
-      adventure: 'Adventure',
-      map: 'The Path',
+      adventure: 'Story',
+      map: 'Chapters',
       quests: 'Quests',
       inventory: 'Inventory',
       profile: 'Profile'
@@ -249,8 +249,8 @@ export const gameTranslations: Record<Language, GameUI> = {
       language: 'اللغة'
     },
     nav: {
-      adventure: 'المغامرة',
-      map: 'الطريق',
+      adventure: 'القصة',
+      map: 'الفصول',
       quests: 'المهمات',
       inventory: 'الحقيبة',
       profile: 'الملف'

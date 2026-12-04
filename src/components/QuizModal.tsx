@@ -119,16 +119,16 @@ export const QuizModal: React.FC<QuizModalProps> = ({
   };
 
   const hintText = language === 'ar'
-    ? 'اختر الإجابة الصحيحة (من المحاولة الأولى: +40 نقطة)'
+    ? 'اختر الإجابة الصحيحة'
     : language === 'en'
-    ? 'Choose the right answer (1st try: +40 XP)'
-    : 'Choisis la bonne réponse (du 1er coup : +40 XP)';
+    ? 'Choose the right answer'
+    : 'Choisis la bonne réponse';
 
   const wrongWarning = language === 'ar'
-    ? `ليست الإجابة الصحيحة — ازداد الوسواس قوة (+18) ! حاول مرة أخرى (المكافأة الحالية: +${xpReward} XP)`
+    ? `ليست الإجابة الصحيحة — ازداد الوسواس قوة (+18) ! حاول مرة أخرى`
     : language === 'en'
-    ? `Not the right answer — the Waswas grew stronger (+18)! Try again (current reward: +${xpReward} XP)`
-    : `Ce n’est pas la bonne réponse — le Waswâs augmente (+18) ! Essaie encore (gain actuel : +${xpReward} XP)`;
+    ? `Not the right answer — the Waswas grew stronger (+18)! Try again`
+    : `Ce n’est pas la bonne réponse — le Waswâs augmente (+18) ! Essaie encore`;
 
   const harvestLabel = language === 'ar'
     ? `احصل على +${xpReward} نقطة إيمان`
@@ -264,7 +264,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({
                 type="button"
                 onClick={(e) => {
                   if (onHarvestXp) {
-                    onHarvestXp(xpReward, `${activeQuiz.topic} (+${xpReward} XP)`, e.clientX, e.clientY);
+                    onHarvestXp(xpReward, `${activeQuiz.topic}`, e.clientX, e.clientY);
                   } else {
                     soundManager.playQuizSuccess();
                   }

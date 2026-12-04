@@ -36,16 +36,22 @@ export interface UiExtras {
   voiceDisabled: string;
   selectLanguage: string;
   virtuesTitle: string;
+  tagline: string;
+  factsLine: string;
+  step1: string;
+  step2: string;
+  step3: string;
+  restartStory: string;
 }
 
 export const UI_EXTRAS: Record<Language, UiExtras> = {
   fr: {
     play: 'JOUER',
-    storyMode: 'Mode Histoire',
+    storyMode: 'Lire l\u2019histoire',
     quizMode: 'Quiz',
     continueGame: 'Continuer',
-    chapterSelect: 'Sélection des Chapitres',
-    newGame: 'Nouvelle Partie',
+    chapterSelect: 'Les cinq histoires',
+    newGame: 'Commencer',
     about: 'À propos',
     loading: 'Éveil de la lumière...',
     soon: 'BIENTÔT',
@@ -72,15 +78,21 @@ export const UI_EXTRAS: Record<Language, UiExtras> = {
     voiceEnabled: 'ACTIVE',
     voiceDisabled: 'COUPÉE',
     selectLanguage: 'Langue du jeu',
-    virtuesTitle: 'Vertus du Cœur'
+    virtuesTitle: 'Vertus du Cœur',
+    tagline: 'Un livre interactif pour apprendre l\u2019adab par tes choix.',
+    factsLine: '5 chapitres · plus de 150 questions de quiz · quiz en famille',
+    step1: 'Lis ou écoute',
+    step2: 'Choisis comment Othmân réagit',
+    step3: 'Vois ce que ton choix change',
+    restartStory: 'Recommencer'
   },
   en: {
     play: 'PLAY',
-    storyMode: 'Story Mode',
+    storyMode: 'Read the story',
     quizMode: 'Quiz',
     continueGame: 'Continue',
-    chapterSelect: 'Chapter Selection',
-    newGame: 'New Game',
+    chapterSelect: 'The five stories',
+    newGame: 'Start',
     about: 'About',
     loading: 'Awakening the light...',
     soon: 'SOON',
@@ -107,15 +119,21 @@ export const UI_EXTRAS: Record<Language, UiExtras> = {
     voiceEnabled: 'ACTIVE',
     voiceDisabled: 'MUTED',
     selectLanguage: 'Game Language',
-    virtuesTitle: 'Heart Virtues'
+    virtuesTitle: 'Heart Virtues',
+    tagline: 'An interactive book to learn adab through your choices.',
+    factsLine: '5 chapters · 150+ quiz questions · family quiz',
+    step1: 'Read or listen',
+    step2: 'Choose how Othman reacts',
+    step3: 'See what your choice changes',
+    restartStory: 'Start over'
   },
   ar: {
     play: 'ابْدَأْ',
-    storyMode: 'وَضْعُ الْقِصَّةِ',
+    storyMode: 'اقْرَأِ الْقِصَّةَ',
     quizMode: 'الِاخْتِبَارَاتُ',
     continueGame: 'مُتَابَعَةٌ',
-    chapterSelect: 'اخْتِيَارُ الْفُصُولِ',
-    newGame: 'لُعْبَةٌ جَدِيدَةٌ',
+    chapterSelect: 'الْقِصَصُ الْخَمْسُ',
+    newGame: 'ابْدَأْ',
     about: 'عَنِ اللُّعْبَةِ',
     loading: 'إِيقَاظُ النُّورِ...',
     soon: 'قَرِيبًا',
@@ -142,7 +160,13 @@ export const UI_EXTRAS: Record<Language, UiExtras> = {
     voiceEnabled: 'مُفَعَّلٌ',
     voiceDisabled: 'مَكْتُومٌ',
     selectLanguage: 'لغة اللعبة',
-    virtuesTitle: 'فضائل القلب'
+    virtuesTitle: 'فضائل القلب',
+    tagline: 'كِتَابٌ تَفَاعُلِيٌّ لِتَعَلُّمِ الْأَدَبِ مِنْ خِلَالِ اخْتِيَارَاتِكَ',
+    factsLine: '5 فصول · أكثر من 150 سؤالًا · مسابقة مع العائلة',
+    step1: 'اقْرَأْ أَوِ اسْتَمِعْ',
+    step2: 'اخْتَرْ كَيْفَ يَتَصَرَّفُ عُثْمَانُ',
+    step3: 'انْظُرْ مَا يُغَيِّرُهُ اخْتِيَارُكَ',
+    restartStory: 'أَعِدْ مِنَ الْبِدَايَةِ'
   }
 };
 
@@ -182,9 +206,9 @@ export const CHAPTER_LABELS: Record<Language, { chapter: string; items: Record<n
 
 // Titre de l'onglet du navigateur (le français reste celui d'index.html, pensé pour le référencement).
 export const DOCUMENT_TITLES: Record<Language, string> = {
-  fr: "Le jeu où votre enfant apprend l'Adab en jouant | NOUR RPG",
-  en: 'The game where your child learns Adab through play | NOUR RPG',
-  ar: 'لُعْبَةٌ يَتَعَلَّمُ فِيهَا طِفْلُكَ الْأَدَبَ بِالْمَرَحِ | نُور'
+  fr: 'NOUR — Un livre interactif pour apprendre l’adab',
+  en: 'NOUR — An interactive book to learn adab',
+  ar: 'نُور — كِتَابٌ تَفَاعُلِيٌّ لِتَعَلُّمِ الْأَدَبِ'
 };
 
 // Vignettes d'action (victoire du chapitre 1), clés = titre français.

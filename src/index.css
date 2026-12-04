@@ -1574,6 +1574,29 @@ html.theme-parchment select,
 /* ========================================================
    ACCUEIL : planches de bois suspendues et paysage vivant
    ======================================================== */
+/* Petits écrans : la présentation du livre se resserre pour garder les boutons visibles */
+@media (max-height: 700px) {
+  .splash-pitch .splash-facts {
+    display: none;
+  }
+  .splash-pitch {
+    margin-top: 0.5rem;
+    padding-block: 0.35rem;
+  }
+  .splash-pitch .splash-steps {
+    margin-top: 0.25rem;
+    gap: 0.15rem;
+  }
+  .splash-main > .splash-logo:has(.splash-pitch) {
+    margin-bottom: 0.5rem;
+  }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .splash-pitch .splash-steps {
+    display: none;
+  }
+}
+
 /* En vertical, on cadre Othmân et Noura assis devant le couchant */
 .splash-bg {
   background-position: 50% 50%;

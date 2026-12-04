@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, ArrowRight, X, Heart, Star, Check, BookOpen, ScrollText, User } from 'lucide-react';
+import { Sparkles, ArrowRight, X, Heart, Star, Check, BookOpen, User } from 'lucide-react';
 import { DEFAULT_ASSETS, CustomAssetsConfig } from '../utils/assets';
 import { soundManager } from '../utils/audio';
 import { useLanguage } from '../context/LanguageContext';
@@ -77,15 +77,6 @@ export const AldwinGuideModal: React.FC<NouraGuideModalProps> = ({
         {/* Interface Guide Cards */}
         {mode !== 'scene_unlocked' && (
         <div className="flex flex-col gap-2">
-          <div className="p-3 bg-[#f3ebd9] border-2 border-[#3a2312] rounded-2xl flex items-center gap-3">
-            <div className="w-8 h-8 rounded-xl bg-[#ebdfc8] border border-[#3a2312] flex items-center justify-center text-[#8c5a2b] shrink-0">
-              <ScrollText className="w-4 h-4" />
-            </div>
-            <div className="text-xs sm:text-sm text-[#3a2312] leading-snug">
-              <span className="font-black">{t.questsTipTitle} </span>{t.questsTipDesc}
-            </div>
-          </div>
-
           <div className="p-3 bg-[#f3ebd9] border-2 border-[#3a2312] rounded-2xl flex items-center gap-3">
             <div className="w-8 h-8 rounded-xl bg-[#ebdfc8] border border-[#3a2312] flex items-center justify-center text-[#8c5a2b] shrink-0">
               <BookOpen className="w-4 h-4" />

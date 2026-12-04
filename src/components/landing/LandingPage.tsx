@@ -7,7 +7,6 @@ import CharactersSection from './CharactersSection';
 import ChaptersRoadmap from './ChaptersRoadmap';
 import FamilySection from './FamilySection';
 import CreatorLetterSection from './CreatorLetterSection';
-import EmailCaptureSection from './EmailCaptureSection';
 import UnifiedBenefitsSection from './UnifiedBenefitsSection';
 import VisualGallery from './VisualGallery';
 import PricingSection from './PricingSection';
@@ -33,7 +32,7 @@ const LandingPageContent: React.FC<LandingPageProps> = ({ onLaunchGame }) => {
   const { t } = useLanguage();
   const { isParchment } = useTheme();
 
-  // Directly launch the immersive browser RPG game
+  // Directly launch the interactive book
   const handleOpenGame = () => {
     onLaunchGame();
   };
@@ -81,7 +80,7 @@ const LandingPageContent: React.FC<LandingPageProps> = ({ onLaunchGame }) => {
 
         <MirageArabesqueDivider className="my-8 sm:my-14" />
 
-        {/* 4. Unified Benefits Section (Merge GameplayMechanics, BookOfWisdom, Real Life actions) */}
+        {/* 4. Unified Benefits Section (Merge GameplayMechanics, BookOfWisdom) */}
         <UnifiedBenefitsSection />
 
         <MirageArabesqueDivider className="my-8 sm:my-14" />
@@ -113,11 +112,6 @@ const LandingPageContent: React.FC<LandingPageProps> = ({ onLaunchGame }) => {
 
         {/* 10. FAQ Section */}
         <FaqSection />
-
-        <MirageArabesqueDivider className="my-8 sm:my-14" />
-
-        {/* 11. Email Capture */}
-        <EmailCaptureSection />
 
         <MirageArabesqueDivider className="my-8 sm:my-14" />
 

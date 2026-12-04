@@ -446,10 +446,10 @@ export interface Translations {
 export const translations: Record<Language, Translations> = {
   fr: {
     navbar: {
-      gameplay: 'Gameplay',
-      adventure: "L'Aventure",
+      gameplay: 'Aperçu',
+      adventure: "L'histoire",
       characters: 'Personnages',
-      mechanics: 'Mécaniques',
+      mechanics: 'Comment ça marche',
       demoWaswas: 'Démo Waswâs',
       chapters: 'Chapitres',
       wisdomBook: 'Livre du Savoir',
@@ -463,26 +463,26 @@ export const translations: Record<Language, Translations> = {
     },
     hero: {
       badge: "Un livre interactif pour apprendre l'adab, en famille",
-      titleLine1: "Le jeu où votre enfant apprend l'Adab en jouant",
+      titleLine1: "Un livre interactif pour apprendre l'Adab par ses choix",
       titleLine2: 'Livre interactif gratuit en français, arabe et anglais, sans violence. Quiz de sagesse, références citées, aucune inscription.',
       heroSubtitleDirect: "L'épopée du cœur — De la solitude à la fraternité",
       combatQuizPillTitle: "⚔️ Ni violence, ni magie :",
       combatQuizPillDesc: "Dans NOUR, les défis se relèvent par des Quiz. Votre enfant gagne en sagesse et en confiance, loin des jeux toxiques.",
-      description: "Une histoire illustrée, à lire ou à écouter, pensée pour les familles musulmanes. Votre enfant apprend à gérer ses doutes, découvre l'honnêteté, la patience et le respect des parents, tout en s'amusant dans un environnement sans pub.",
+      description: "Une histoire illustrée, à lire ou à écouter, pensée pour les familles musulmanes. Votre enfant choisit comment Othmân réagit, voit ce que ce choix change, et découvre l'honnêteté, la patience et le respect des parents, dans un environnement sans publicité.",
       ctaPlay: 'Jouer gratuitement dans le navigateur',
       ctaSubtext: 'Aucune installation • Mobile & PC • Sans inscription',
-      trustRating: '🧪 Bêta Ouverte Collaborative • Chapitres 1 à 3 Gratuits en 1 Clic',
+      trustRating: '🧪 Bêta Ouverte Collaborative • 5 chapitres gratuits',
       studioVoicesBadge: '🎙️ Voix françaises & Aventure illustrée',
       adFreeBadge: '100% Sans Pub • Éthique',
       ctaDemo: 'Tester un Combat Quiz (Waswâs)',
-      ctaVideo: 'Découvrir le Gameplay (32s)',
+      ctaVideo: 'Voir un aperçu (32s)',
       feature1Title: 'Combats par Quiz de Sagesse',
       feature1Desc: 'Remportez les duels contre le Waswâs grâce à des quiz de savoir et de discernement moral (sans armes ni magie).',
-      feature2Title: "Quiz Islamiques & Gain d'XP",
-      feature2Desc: 'Des quiz stimulants sur le Tawhīd, le comportement (Adab) et les hadiths pour faire évoluer votre personnage.',
+      feature2Title: 'Plus de 150 questions de quiz',
+      feature2Desc: 'Tawhīd, comportement (Adab) et hadiths : à jouer seul ou en famille, dans un salon privé avec un code.',
       feature3Title: 'Choix Moraux & Sources Citées',
       feature3Desc: 'Des dilemmes éthiques à embranchements inspirés du Coran et de la Sunnah, avec leurs références citées.',
-      stat1Label: 'Chapitres 1 à 3 Gratuits',
+      stat1Label: '5 Chapitres Gratuits',
       stat1Value: '100%',
       stat2Label: 'Saga Initiatique',
       stat2Value: '5 Chapitres',
@@ -493,7 +493,7 @@ export const translations: Record<Language, Translations> = {
       frictionFree: '100% Gratuit & Sans Inscription',
       frictionDevice: 'Tourne directement sur Mobile & PC',
       frictionBackup: 'Sauvegarde automatique',
-      cardBadge: 'Gameplay (32s)',
+      cardBadge: 'Aperçu (32s)',
       cardOfficialWeb: 'Version Web Officielle',
       cardChapter1: 'Chapitre 1 : Vaincre la Solitude',
       cardJoinOthman: "Accompagnez Othmân dès aujourd'hui",
@@ -504,8 +504,8 @@ export const translations: Record<Language, Translations> = {
       waswasRole: "L'Ombre intérieure",
       featWaswasTitle: 'Combats par Quiz contre le Waswâs',
       featWaswasDesc: "Au lieu d'armes ou de sorts destructeurs, chaque confrontation est un duel de connaissances et de sagesse où vous dissipez le doute par des réponses éclairées.",
-      featBridgesTitle: "Quiz d'Apprentissage & XP",
-      featBridgesDesc: "Validez vos connaissances et accumulez de l'XP à travers des quiz éducatifs sur le Tawhīd, la patience et les nobles caractères, ponctués de petits rappels bienveillants.",
+      featBridgesTitle: "Quiz d'Apprentissage",
+      featBridgesDesc: 'Plus de 150 questions sur le Tawhīd, la patience et les nobles caractères, avec leurs explications et leurs sources.',
       featCrossroadsTitle: 'Le Carrefour du Village',
       featCrossroadsDesc: 'Un poteau indicateur propose à Othmân 5 directions : rompre la solitude, le Hilm (douceur), le Sabr (patience), le Birr (bonté envers les parents) et le grand Climax.',
       featKnowledgeTitle: 'Le Livre du Savoir',
@@ -522,17 +522,17 @@ export const translations: Record<Language, Translations> = {
       dearParents: 'Chers frères, chères sœurs, chers parents,',
       p1: "Je m’appelle Abderrahmane El Malki, j’ai 49 ans. Après avoir passé plus de 45 ans en France, marié et père de 7 enfants, j'ai fait ma hijra au Maroc en 2022.",
       p2: "Comme beaucoup d'entre vous, je suis confronté chaque jour à ce défi qui nous tient tant à cœur : comment transmettre à nos enfants les nobles valeurs de notre belle religion, celles que nous avons nous-mêmes reçues, dans un monde saturé d'écrans et de contenus souvent futiles ou violents ?",
-      p3: "Évoluant dans le numérique éthique depuis 2024, c’est en 2026, après la naissance de ma fille Noura, que m’est venue l’idée de concevoir un jeu vidéo islamique pas comme les autres : un livre interactif d'aventure chaleureux, allié à des quiz d'apprentissage et à des actions simples dans la vraie vie pour progresser dans l’histoire.",
+      p3: "Évoluant dans le numérique éthique depuis 2024, c’est en 2026, après la naissance de ma fille Noura, que m’est venue l’idée de concevoir un jeu islamique pas comme les autres : un livre interactif d'aventure chaleureux, où l'enfant choisit comment le héros réagit, allié à des quiz d'apprentissage.",
       calloutHeader: 'Ce qui différencie NOUR de tous les autres jeux',
       calloutQuote: "« Ici, point de magie ni de combats d'épée destructeurs, mais une lutte bien plus noble et essentielle : le combat intérieur contre ses propres waswâs (insufflations et doutes), pour faire triompher la sérénité et la bonté. »",
-      p4: "À travers une contrée d’Orient lumineuse, nous suivons le jeune Othmân et sa maman Noura. Chaque rencontre devient l'occasion pour Othmân d’en apprendre sur sa religion et sur lui-même. Au fil des 4 grands chapitres, il découvre le Tawhīd (l’Unicité divine), le danger du Shirk (l'association), la force du Sabr (la patience), le Shukr (la gratitude), le ʿIlm (le savoir bénéfique) et bien d’autres vertus fondamentales.",
+      p4: "À travers une contrée d’Orient lumineuse, nous suivons le jeune Othmân et sa maman Noura. Chaque rencontre devient l'occasion pour Othmân d’en apprendre sur sa religion et sur lui-même. Au fil des 5 grands chapitres, il découvre le Tawhīd (l’Unicité divine), le danger du Shirk (l'association), la force du Sabr (la patience), le Shukr (la gratitude), le ʿIlm (le savoir bénéfique) et bien d’autres vertus fondamentales.",
       p5: "Tout cela à la lumière du Saint Coran et des hadiths authentiques de notre bien-aimé Prophète ﷺ et de nos pieux prédécesseurs. N'étant ni étudiant en sciences religieuses et encore moins savant, je garde à l'esprit la parole de nos savants : transmettre le savoir avec preuve, même humblement, est essentiel. C’est pour cela que chaque parole et chaque quiz mentionne précisément la source authentique dont il est tiré.",
       p6: "Le jeu étant actuellement en version Bêta, soyez donc indulgents ! Si vous constatez la moindre faute, coquille de traduction ou maladresse, c’est avec une immense gratitude que j’apporterai les corrections nécessaires. Le musulman est le frère et le miroir de son frère, et c'est dans cet esprit d'entraide que NOUR a été façonné.",
       dua: "« Qu’Allah fasse de ce projet une cause de bienfaisance pour nos enfants, et qu’Il nous le compte comme bonne action sur notre balance le Jour du Jugement. Āmīn. »",
       signoff: 'Bon voyage sur la Voie de la Sagesse !',
       designerTitle: 'Abderrahmane El Malki — Concepteur de NOUR',
       arabicPeace: 'والسلام عليكم ورحمة الله',
-      testNotice: 'Testez gratuitement le Chapitre 1 avec vos enfants directement dans votre navigateur',
+      testNotice: 'Lisez gratuitement le Chapitre 1 avec vos enfants directement dans votre navigateur',
       testButton: 'Tester le Jeu (1 Clic)',
       apkButton: 'APK Android',
       readMore: "Lire la lettre complète d'Abderrahmane 📜",
@@ -542,7 +542,7 @@ export const translations: Record<Language, Translations> = {
       badge: 'Bande-annonce',
       title: 'Vivez l’Aventure Illustrée',
       subtitle: "Découvrez l'atmosphère chaleureuse, les dialogues interactifs et le carrefour du village.",
-      liveIndicator: 'Session In-Game',
+      liveIndicator: 'Extrait',
       playChapter1: 'Jouer au Chapitre 1',
       downloadApk: "Télécharger l'APK (Drive)",
       openInNewTab: 'Ouvrir dans un nouvel onglet',
@@ -551,8 +551,8 @@ export const translations: Record<Language, Translations> = {
       highlight1Desc: 'Des décors minutieusement dessinés, une lumière dorée du crépuscule et des ambiances sonores inspirées pour une immersion sereine.',
       highlight2Title: 'Épreuves Spirituelles & Choix',
       highlight2Desc: 'Affrontez les murmures intérieurs (Waswâs), domptez la colère avec le Hilm et choisissez la douceur guidée par les Hadiths authentiques.',
-      highlight3Title: 'Les « Ponts de Nour » en Vie Réelle',
-      highlight3Desc: "Le jeu dépasse l'écran : accomplissez des missions bienveillantes concrètes dans votre foyer pour débloquer la suite de l'aventure.",
+      highlight3Title: 'Un choix, une conséquence',
+      highlight3Desc: "La jauge du Waswâs monte ou recule selon ce que l'enfant décide pour Othmân.",
       ctaLaunch: "Lancer l'Aventure Immédiatement",
       ctaDownloadApk: "Télécharger l'APK Android (Drive)"
     },
@@ -599,10 +599,10 @@ export const translations: Record<Language, Translations> = {
       victoryReplay: 'Rejouer la démo'
     },
     mechanics: {
-      badge: 'Un Gameplay Unique',
-      title: 'Un Jeu Connecté à la Vie Réelle',
-      subTagline: "✧ Aventure Intérieure • Éthique Interactive ✧",
-      subtitle: 'Nour ne se contente pas de raconter une histoire : il invite le joueur à transformer son propre quotidien.',
+      badge: 'Comment on lit',
+      title: "Un Livre où l'Enfant Choisit",
+      subTagline: '✧ Aventure Intérieure • Éthique Interactive ✧',
+      subtitle: "Nour raconte une histoire et laisse l'enfant choisir : chaque réponse a une conséquence.",
       mech1Title: 'Combat Spirituel',
       mech1Desc: 'Identifier les pièges du Waswâs et utiliser les invocations appropriées pour garder un esprit clair.',
       mech1Badge: 'Combat Spirituel',
@@ -612,14 +612,14 @@ export const translations: Record<Language, Translations> = {
         "Désamorçage des pensées intrusives par l'Istiʿādhah",
         "Victoires par la présence du cœur et l'action vertueuse"
       ],
-      mech2Title: 'Les Ponts de Nour',
-      mech2Desc: "Chaque bonne action accomplie dans la vraie vie peut ouvrir un nouveau chemin dans l'aventure. Basé sur l'honneur et la confiance : aucune photo ni donnée privée n'est demandée. Idéal en famille.",
-      mech2Badge: 'Actions Hors-Écran',
-      mech2Quote: "« As-tu pensé à ordonner ton lit ou ton coin ce matin ? Prends une minute dans le monde réel... le jeu t'attend ici ! »",
+      mech2Title: 'Les Choix du Livre',
+      mech2Desc: "À chaque moment important, l'enfant décide comment Othmân réagit. La suite des répliques et la jauge du Waswâs en tiennent compte.",
+      mech2Badge: 'Histoire à choix',
+      mech2Quote: "« Prends le temps de lire chaque réponse avant de choisir : c'est là que se travaille le cœur. »",
       mech2Points: [
-        "Missions bienveillantes concrètes basées sur l'honneur et la confiance réciproque",
-        '100% respectueux de la vie privée : zéro caméra, zéro donnée collectée',
-        'Idéal pour ouvrir un dialogue complice et constructif parent-enfant'
+        'Des situations du quotidien : la peur, la colère, le refus, la gratitude',
+        "Une erreur n'est pas définitive : on peut revenir au choix",
+        'Idéal pour ouvrir une discussion entre parent et enfant'
       ],
       mech3Title: 'Le Poteau aux Chemins',
       mech3Desc: 'Un carrefour central symbolique où chaque embranchement explore une vertu fondamentale.',
@@ -627,7 +627,7 @@ export const translations: Record<Language, Translations> = {
       mech3Quote: "« Le chemin ne commence pas sous tes semelles, il commence dans ton cœur. Quand l'intention est sincère, chaque pas trouve son sens. » — Noura",
       mech3Points: [
         'Des choix moraux clairs pour guider Othmân vers sa destinée',
-        'Aucun game-over punitif : apprentissage bienveillant et résilience',
+        'Aucun échec définitif : apprentissage bienveillant',
         'Une progression accessible et captivante à travers 5 grands chapitres'
       ],
       mech4Title: 'Le Livre du Savoir',
@@ -684,7 +684,7 @@ export const translations: Record<Language, Translations> = {
       comingSoon: 'Bientôt Disponible',
       chooseChapter: '🧭 Choisis un Chapitre',
       virtueToMaster: 'Vertu Centrale à Maîtriser',
-      keyTrialsQuests: 'Épreuves & Quêtes Clés du Chapitre',
+      keyTrialsQuests: 'Les moments clés du chapitre',
       playChapter1Now: 'Jouer au Chapitre 1 Maintenant',
       founderPackUnlock: 'Jouable gratuitement dès maintenant',
       tab1: 'Ch. 1 : Solitude',
@@ -700,15 +700,15 @@ export const translations: Record<Language, Translations> = {
           arabicTitle: 'طريق الصداقة والمؤانسة',
           subtitle: "Se faire des amis & briser l'invisibilité",
           status: 'available',
-          statusLabel: 'Chapitre 1 Complet — Jouable Dès Maintenant',
+          statusLabel: 'Chapitre 1 — Disponible, gratuit',
           synopsis: "Othmân quitte son lit et doit traverser la ruelle jusqu'au grand carrefour. Confronté aux premiers murmures du Waswâs et à l'appréhension de parler aux autres jeunes du village, il découvre comment un simple sourire et une parole bienveillante ouvrent les portes les plus verrouillées.",
           virtue: "L'Ouverture du Cœur & Le Courage Social",
           location: 'La Terrasse, Le Carrefour du Chêne & La Vallée',
           bgImage: '/game-assets/carrefour.jpg',
           highlights: [
             'Dissiper le premier assaut de la brume du Waswâs',
-            'Le Pont de Nour : Ordonner son lit dans la vraie vie',
-            "Débloquer l'Adab du langage dans le Livre du Savoir",
+            'Choisir comment commencer sa journée',
+            "Découvrir l'Adab du langage dans le Livre du Savoir",
             "Entrer en contact avec le groupe d'enfants du village"
           ]
         },
@@ -718,8 +718,8 @@ export const translations: Record<Language, Translations> = {
           title: 'Le chemin du Hilm',
           arabicTitle: 'طريق الحلم وضبط النفس',
           subtitle: 'La Colère & la Maîtrise de soi',
-          status: 'upcoming',
-          statusLabel: 'Chapitre 2 — Finalisation en cours',
+          status: 'available',
+          statusLabel: 'Chapitre 2 — Disponible, gratuit',
           synopsis: "Devant les étals du marché aux fruits, une bousculade injuste renverse les paniers. Othmân sent le sang lui monter aux tempes. Pour progresser, il devra dompter l'embrasement de l'irritation et expérimenter la puissance libératrice du pardon et de la douceur.",
           virtue: 'Al-Hilm (Douceur, Clémence & Sang-froid)',
           location: "Le Marché aux Fruits & L'Atelier du Potier",
@@ -728,7 +728,7 @@ export const translations: Record<Language, Translations> = {
             "Système de respiration et désamorçage de l'agressivité",
             'Éviter le piège de la réplique blessante',
             "Réparer l'erreur d'un autre sans orgueil",
-            'Action réelle : Apaiser une dispute autour de soi'
+            'Réparer le tort et se réconcilier'
           ]
         },
         {
@@ -737,8 +737,8 @@ export const translations: Record<Language, Translations> = {
           title: 'Le chemin du Tawakkul',
           arabicTitle: 'طريق التوكل واليقين',
           subtitle: 'La Décision & la Confiance en Dieu',
-          status: 'development',
-          statusLabel: 'Chapitre 3 — En développement',
+          status: 'available',
+          statusLabel: 'Chapitre 3 — Disponible, gratuit',
           synopsis: "Au pied du sentier des falaises, le brouillard masque l'horizon. Othmân hésite à s'engager. Il apprend que la confiance n'est pas l'absence d'efforts, mais le fait d'attacher sa monture tout en remettant l'issue entre les mains du Créateur.",
           virtue: "At-Tawakkul (L'Effort Sincère & La Confiance)",
           location: 'Le Sentier des Brumes & Les Hauts Plateaux',
@@ -747,7 +747,7 @@ export const translations: Record<Language, Translations> = {
             'Faire les causes avant d’attendre le résultat',
             "L'énigme du berger et du nœud de corde",
             'Raffermir sa détermination face à l’inconnu',
-            'Déblocage de l’invocation de la décision'
+            'L’invocation au moment de décider'
           ]
         },
         {
@@ -756,8 +756,8 @@ export const translations: Record<Language, Translations> = {
           title: 'Ce que tu as encore',
           arabicTitle: 'طريق بر الوالدين والإحسان',
           subtitle: 'La Bonté envers les Parents & la Reconnaissance',
-          status: 'development',
-          statusLabel: 'Chapitre 4 — En Scénarisation',
+          status: 'available',
+          statusLabel: 'Chapitre 4 — Disponible, gratuit',
           synopsis: "Après un agacement matinal envers sa mère, Othmân quitte précipitamment la maison. Réfugié sous un grand arbre avec son ami d'enfance, ils observent en silence un oiseau nourrir son nid. Une confidence inattendue et bouleversante va alors bousculer toutes ses certitudes sur ce qu'il croyait ordinaire dans son quotidien.",
           virtue: 'Birr al-Wālidayn (La Piété Filiale & La Gratitude du Cœur)',
           location: "La Maison Familiale & L'Arbre des Confidences",
@@ -775,8 +775,8 @@ export const translations: Record<Language, Translations> = {
           title: 'La Montagne Intérieure',
           arabicTitle: 'جبل الصبر والثبات',
           subtitle: "La Persévérance (Sabr) face à l'épreuve",
-          status: 'development',
-          statusLabel: 'Chapitre 5 — Le Sommet de la Saga',
+          status: 'available',
+          statusLabel: 'Chapitre 5 — Disponible, gratuit',
           synopsis: "L'ascension finale vers le sommet de la montagne. Confronté à la fatigue physique et à l'adversité, Othmân unit toutes les vertus acquises pour surmonter l'épreuve finale et faire rayonner la Lumière (Nour) sur l'ensemble de la vallée.",
           virtue: "As-Sabr (L'Endurance Noble & La Constance)",
           location: 'Le Sanctuaire du Pic Céleste',
@@ -785,7 +785,7 @@ export const translations: Record<Language, Translations> = {
             "L'épreuve ultime face au Souffle des Ombres",
             "L'harmonie complète de l'arbre de sagesse",
             'Couronnement du héros et bénédiction de la vallée',
-            'Déblocage du mode Libre & Récits secondaires'
+            'Le regard sur tout le chemin parcouru'
           ]
         }
       ]
@@ -799,7 +799,7 @@ export const translations: Record<Language, Translations> = {
       sheets: 'Feuillets',
       wordsOfGuidance: '— Parole de Guidance & Lumière —',
       revealedSource: '— Source Révélée :',
-      spiritualScope: 'Portée Spirituelle & Action Concrète',
+      spiritualScope: 'Ce que l’on retient',
       category: 'Catégorie :',
       verseTitle: 'Verset Clé sur la Fraternité',
       verseArabic: 'يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا',
@@ -846,10 +846,10 @@ export const translations: Record<Language, Translations> = {
           id: 'ordre_espace',
           title: "L'Harmonie du Quotidien",
           arabicPhrase: 'النَّظَافَةُ وَحُسْنُ التَّدْبِيرِ',
-          concept: 'Les Ponts de Nour (Action Réelle)',
+          concept: "L'ordre et la propreté",
           quote: '« L’ordre du monde extérieur apaise le tumulte intérieur de l’esprit. »',
           source: 'Sagesse éducative & Pédagogie de NOUR',
-          lesson: 'Prendre deux minutes chaque matin pour faire son lit et ranger son espace prépare l’esprit à triompher des grands défis de la journée.',
+          lesson: 'Un espace rangé aide l’esprit à rester calme et attentif.',
           category: 'famille'
         }
       ]
@@ -959,13 +959,13 @@ export const translations: Record<Language, Translations> = {
       subtitle: "NOUR est une œuvre indépendante en plein essor. Le Chapitre 1 est 100% gratuit et sans inscription : nous avons besoin de vos critiques franches, de vos ressentis de joueurs et de parents pour perfectionner l'expérience.",
       step1Badge: 'Étape 1',
       step1Title: 'Jouez au Chapitre 1 (Gratuit)',
-      step1Desc: "Lancez le jeu en 1 clic dans votre navigateur. Explorez les dialogues doublés en voix de cinéma, testez les combats par quiz et vivez l'histoire d'Othmân sans rien installer.",
+      step1Desc: "Lancez l'histoire en 1 clic dans votre navigateur. Lisez ou écoutez les dialogues, faites vos choix et essayez les quiz, sans rien installer.",
       step2Badge: 'Étape 2',
       step2Title: 'Donnez votre Avis Sans Filtre',
       step2Desc: "Qu'avez-vous aimé ? Vos enfants ont-ils accroché ? Y a-t-il des blocages ou des passages trop lents ? Partagez vos impressions en 2 minutes via notre questionnaire ou sur WhatsApp.",
       step3Badge: 'Étape 3',
       step3Title: 'Contribuez aux Prochains Chapitres',
-      step3Desc: "Vos idées d'énigmes, retours d'Adab et remarques constructives guideront le développement des Chapitres 2 à 5. Les meilleurs testeurs seront crédités dans le jeu !",
+      step3Desc: "Vos idées, retours sur l'Adab et remarques constructives guideront les améliorations des 5 chapitres. Les meilleurs testeurs seront crédités !",
       ctaForm: 'Remplir le questionnaire de retour (2 min) ✍️',
       ctaWhatsapp: 'Envoyer un retour direct sur WhatsApp 💬',
       guaranteeTitle: 'Démarche 100% Transparente & Éthique',
@@ -987,7 +987,7 @@ export const translations: Record<Language, Translations> = {
       parentsDesc: 'Idéal pour créer un moment de complicité et de discussion bienveillante en famille autour des situations du quotidien.',
       ethicsBadge: '100% Éthique',
       ethicsTitle: 'Zéro Pub & Respect Absolu de la Vie Privée',
-      ethicsDesc: 'Aucune publicité intrusive, aucune inscription obligatoire. Les défis réels reposent sur l’honneur : aucune caméra, photo ni donnée privée n’est demandée.',
+      ethicsDesc: 'Aucune publicité intrusive, aucune inscription obligatoire : aucune caméra, photo ni donnée privée n’est demandée.',
       sourcesBadge: 'Authenticité',
       sourcesTitle: 'Sources Religieuses Rigoureuses',
       sourcesDesc: 'Inspiré des enseignements authentiques du Noble Coran et des Hadiths (Bukhâri & Muslim), axé sur l’Adab, le Hilm et la fraternité.',
@@ -1003,7 +1003,7 @@ export const translations: Record<Language, Translations> = {
       items: [
         {
           q: 'Le jeu est-il gratuit ? Faut-il payer pour jouer ?',
-          a: "Les Chapitres 1, 2 et 3 sont 100% gratuits et sans engagement. Vous pouvez y jouer immédiatement sans carte bancaire ni inscription. Les voix françaises sont intégrées dans le jeu, et les prochains chapitres (4 et 5) sont en préparation."
+          a: 'Oui, les 5 chapitres sont gratuits et sans engagement. Vous pouvez lire immédiatement, sans carte bancaire ni inscription. De nombreuses répliques peuvent être écoutées.'
         },
         {
           q: 'Faut-il créer un compte ou installer une application ?',
@@ -1019,11 +1019,11 @@ export const translations: Record<Language, Translations> = {
         },
         {
           q: 'À partir de quel âge le jeu est-il recommandé ?',
-          a: "NOUR est particulièrement recommandé à partir de 8 ans (lecture autonome ou accompagnée). Les parents peuvent parfaitement jouer côte à côte avec leurs enfants pour échanger sur les choix moraux et spirituels d'Othmân."
+          a: "NOUR est particulièrement recommandé à partir de 8 ans (lecture autonome ou accompagnée). Les parents peuvent lire côte à côte avec leurs enfants pour échanger sur les choix d'Othmân."
         },
         {
-          q: 'Comment fonctionnent les « Ponts de Nour » (défis dans la vraie vie) ?',
-          a: "À certains moments clés, le jeu invite avec délicatesse le joueur à poser un acte réel dans son foyer (ranger sa chambre, exprimer sa gratitude à ses parents, sourire). Ce système fonctionne à 100% sur l'honneur et la confiance personnelle : aucune photo, vidéo ni géolocalisation n'est demandée."
+          q: 'Comment se déroule l’histoire ?',
+          a: "On lit ou on écoute une scène, puis on choisit comment Othmân réagit. Le choix change les répliques qui suivent et la jauge du Waswâs. Des quiz permettent de revoir ce qu'on a appris."
         },
         {
           q: 'Quelles sont les sources religieuses utilisées ?',
@@ -1036,9 +1036,9 @@ export const translations: Record<Language, Translations> = {
       ]
     },
     preFooter: {
-      badge: 'Chapitre 1 Complet • 100% Gratuit',
+      badge: '5 chapitres • 100% Gratuit',
       title: 'Prêt à Vivre la Voie de la Sagesse ?',
-      description: "Rejoignez plus de 1 200 joueurs et testez gratuitement l'aventure d'Othmân dès maintenant. Sans installation, sans inscription requise, directement dans votre navigateur.",
+      description: "Lisez l'histoire d'Othmân gratuitement dès maintenant. Sans installation, sans inscription, directement dans votre navigateur.",
       ctaPlay: 'Tester le Jeu en 1 Clic (Gratuit)',
       downloadApk: "Télécharger l'APK Android (264 Mo)",
       benefit1: '✧ Sauvegarde instantanée',
@@ -1064,15 +1064,15 @@ export const translations: Record<Language, Translations> = {
       nextBtn: 'Suivant'
     },
     footer: {
-      description: 'Une histoire illustrée, combinant récits éducatifs, quiz aux sources citées et défis bienveillants dans la vraie vie.',
+      description: 'Un livre interactif illustré : des histoires à choix et des quiz aux sources citées.',
       quickLinks: 'Liens Rapides',
       playGame: 'Jouer en Ligne (Gratuit)',
       downloadApk: "Télécharger l'APK Android",
       shareWhatsapp: 'Partager sur WhatsApp',
       copyLink: 'Copier le lien de la page',
       linkCopied: 'Lien copié dans le presse-papier !',
-      subBrand: 'Jeu de Rôle Initiatique & Bienveillant',
-      aboutText: "NOUR est une œuvre indépendante dédiée à l'apprentissage émotionnel, à la lutte contre les pensées négatives et à l'ancrage des valeurs éthiques universelles à travers le jeu vidéo.",
+      subBrand: 'Livre Interactif & Quiz Islamique',
+      aboutText: "NOUR est une œuvre indépendante dédiée à l'apprentissage de l'adab et des valeurs de l'islam à travers un livre interactif.",
       madeWith: 'Fait avec bienveillance & passion pour tous les âges.',
       navTitle: 'Navigation',
       navHome: 'Accueil',
@@ -1102,10 +1102,10 @@ export const translations: Record<Language, Translations> = {
   },
   en: {
     navbar: {
-      gameplay: 'Gameplay',
-      adventure: 'The Adventure',
+      gameplay: 'Preview',
+      adventure: 'The Story',
       characters: 'Characters',
-      mechanics: 'Mechanics',
+      mechanics: 'How it works',
       demoWaswas: 'Waswâs Demo',
       chapters: 'Chapters',
       wisdomBook: 'The Book of Knowledge',
@@ -1119,26 +1119,26 @@ export const translations: Record<Language, Translations> = {
     },
     hero: {
       badge: 'An interactive book to learn adab, as a family',
-      titleLine1: 'NOUR — The Interactive Islamic Story',
+      titleLine1: 'An interactive book to learn adab through choices',
       titleLine2: 'Transforming everyday choices into an adventure',
       heroSubtitleDirect: 'The Epic of the Heart — From Solitude to Fraternity',
       combatQuizPillTitle: '⚔️ No swords, no destructive magic:',
       combatQuizPillDesc: 'In NOUR, battles are fought with Wisdom Quizzes. Defeat inner doubts (Waswâs) through knowledge, faith, and ethical discernment!',
-      description: 'An illustrated interactive story reconciling the fun of a game with thoughtful Islamic learning. Instead of violent combat, progress through Wisdom Quizzes, conquer inner doubts (Waswâs), and earn ethical XP.',
+      description: 'An illustrated story to read or listen to, made for Muslim families. Your child chooses how Othman reacts, sees what that choice changes, and discovers honesty, patience and respect for parents, with no ads.',
       ctaPlay: 'Play Free in Browser',
       ctaSubtext: 'Zero installation • Mobile & PC • No signup required',
-      trustRating: '🧪 Collaborative Open Beta • Chapters 1–3 Free in 1 Click',
+      trustRating: '🧪 Collaborative Open Beta • 5 chapters free',
       studioVoicesBadge: '🎙️ French Voices & Illustrated World',
       adFreeBadge: '100% Ad-Free • Ethical',
       ctaDemo: 'Test a Quiz Combat (Waswâs)',
-      ctaVideo: 'Watch Gameplay (32s)',
+      ctaVideo: 'Watch a preview (32s)',
       feature1Title: 'Battles via Wisdom Quizzes',
       feature1Desc: 'Win duels against Waswâs with knowledge and moral discernment instead of weapons or destructive magic.',
-      feature2Title: 'Islamic Quizzes & XP Rewards',
-      feature2Desc: 'Engaging interactive quizzes on Tawheed, prophetic ethics (Adab), and hadiths to level up your character.',
+      feature2Title: '150+ quiz questions',
+      feature2Desc: 'Tawheed, manners (Adab) and hadiths: play alone or as a family, in a private room with a code.',
       feature3Title: 'Moral Choices & Cited Sources',
       feature3Desc: 'Narrative branching dilemmas inspired by the Quran and the Sunnah, with cited references.',
-      stat1Label: 'Chapters 1–3 Free',
+      stat1Label: '5 Chapters Free',
       stat1Value: '100%',
       stat2Label: '5 Chapters',
       stat2Value: '5 Chapters',
@@ -1149,7 +1149,7 @@ export const translations: Record<Language, Translations> = {
       frictionFree: '100% Free & No Registration Required',
       frictionDevice: 'Runs directly on Mobile & PC',
       frictionBackup: 'Automatic backup',
-      cardBadge: 'Gameplay (32s)',
+      cardBadge: 'Preview (32s)',
       cardOfficialWeb: 'Official Web Version',
       cardChapter1: 'Chapter 1: Overcoming Loneliness',
       cardJoinOthman: 'Join Othmân today',
@@ -1160,8 +1160,8 @@ export const translations: Record<Language, Translations> = {
       waswasRole: 'The Inner Shadow',
       featWaswasTitle: 'Quiz Battles against Waswâs',
       featWaswasDesc: 'Instead of weapons or destructive spells, each confrontation is a duel of knowledge and wisdom where you dispel doubt with enlightened answers.',
-      featBridgesTitle: 'Knowledge Quizzes & XP Progression',
-      featBridgesDesc: 'Validate your understanding and gain XP through educational quizzes on Tawheed, patience, and noble manners, accompanied by gentle ethical reminders.',
+      featBridgesTitle: 'Knowledge Quizzes',
+      featBridgesDesc: 'More than 150 questions on Tawheed, patience and noble manners, with explanations and sources.',
       featCrossroadsTitle: 'The Village Crossroads',
       featCrossroadsDesc: 'A signpost offers Othmân 5 directions: breaking the solitude, Hilm (gentleness), Sabr (patience), Birr (kindness towards parents) and the great Climax.',
       featKnowledgeTitle: 'The Book of Knowledge',
@@ -1178,17 +1178,17 @@ export const translations: Record<Language, Translations> = {
       dearParents: 'Dear brothers, dear sisters, dear parents,',
       p1: 'My name is Abderrahmane El Malki , I am 49 years old. After spending more than 45 years in France, married and father of 7 children, I made my hijra to Morocco in 2022.',
       p2: 'Like many of you, I am confronted every day with this challenge that is so dear to our hearts: how to pass on to our children the noble values of our beautiful religion , those which we ourselves received, in a world saturated with screens and often futile or violent content?',
-      p3: 'Having worked in ethical digital technology since 2024, it was in 2026, after the birth of my daughter Noura , that I had the idea to design an Islamic video game unlike any other: a warm interactive adventure book, combined with learning quizzes and simple real-life actions to progress through the story.',
+      p3: 'Having worked in ethical digital technology since 2024, it was in 2026, after the birth of my daughter Noura, that I had the idea to design an Islamic game unlike any other: a warm interactive adventure book, where the child chooses how the hero reacts, combined with learning quizzes.',
       calloutHeader: 'What sets NOUR apart from all other games',
       calloutQuote: '"Here, there is no magic or destructive sword fights, but a much nobler and more essential struggle: the inner battle against one\'s own waswas (whispers and doubts), to bring about serenity and kindness."',
-      p4: 'In a sun-drenched Eastern land, we follow young Othman and his mother, Noura . Each encounter becomes an opportunity for Othman to learn about his religion and about himself. Through four main chapters , he discovers Tawhid (Divine Unity), the danger of Shirk (associating partners with God), the strength of Sabr (patience), Shukr (gratitude), ʿIlm (beneficial knowledge), and many other fundamental virtues.',
+      p4: 'In a sun-drenched Eastern land, we follow young Othman and his mother, Noura . Each encounter becomes an opportunity for Othman to learn about his religion and about himself. Through five main chapters, he discovers Tawhid (Divine Unity), the danger of Shirk (associating partners with God), the strength of Sabr (patience), Shukr (gratitude), ʿIlm (beneficial knowledge), and many other fundamental virtues.',
       p5: 'All this in the light of the Holy Quran and the authentic hadiths of our beloved Prophet ﷺ and our pious predecessors. Being neither a student of religious sciences nor a scholar, I keep in mind the words of our scholars: transmitting knowledge with evidence, even humbly, is essential. This is why each word and each quiz mentions precisely the authentic source from which it is taken.',
       p6: 'The game is currently in Beta version, so please be forgiving! If you notice the slightest mistake, translation typo, or clumsiness, I will be immensely grateful to make the necessary corrections. A Muslim is the brother and the mirror of his brother, and it is in this spirit of mutual support that NOUR was shaped.',
       dua: '"May Allah make this project a source of good for our children, and may He count it as a good deed on our scales on the Day of Judgment. Āmīn."',
       signoff: 'Have a great journey on the Path of Wisdom!',
       designerTitle: 'Abderrahmane El Malki — Designer of NOUR',
       arabicPeace: 'والسلام عليكم ورحمة الله',
-      testNotice: 'Try Chapter 1 for free with your children directly in your browser',
+      testNotice: 'Read Chapter 1 for free with your children directly in your browser',
       testButton: 'Try the game (1 Click)',
       apkButton: 'APK Android',
       readMore: "Read Abderrahmane's full letter 📜",
@@ -1198,7 +1198,7 @@ export const translations: Record<Language, Translations> = {
       badge: 'Teaser',
       title: 'Experience the Illustrated Adventure',
       subtitle: 'Discover the warm atmosphere, interactive dialogues, and village crossroads.',
-      liveIndicator: 'In-Game Session',
+      liveIndicator: 'Excerpt',
       playChapter1: 'Play Chapter 1 Now',
       downloadApk: 'Download APK (Drive)',
       openInNewTab: 'Open in a new tab',
@@ -1207,8 +1207,8 @@ export const translations: Record<Language, Translations> = {
       highlight1Desc: 'Meticulously designed sets, golden twilight lighting and inspired soundscapes for a serene immersion.',
       highlight2Title: 'Spiritual Trials & Choices',
       highlight2Desc: 'Confront the inner whispers (Waswâs), tame anger with Hilm and choose gentleness guided by authentic Hadiths.',
-      highlight3Title: 'The "Bridges of Nour" in Real Life',
-      highlight3Desc: 'The game goes beyond the screen: complete concrete acts of kindness in your home to unlock the next part of the adventure.',
+      highlight3Title: 'One choice, one consequence',
+      highlight3Desc: 'The Waswas gauge rises or falls depending on what the child decides for Othman.',
       ctaLaunch: 'Start the Adventure Immediately',
       ctaDownloadApk: 'Download the Android APK (Drive)'
     },
@@ -1255,10 +1255,10 @@ export const translations: Record<Language, Translations> = {
       victoryReplay: 'Replay Demo'
     },
     mechanics: {
-      badge: 'A Unique Gameplay',
-      title: 'A Game Connected to Real Life',
+      badge: 'How you read it',
+      title: 'A Book Where the Child Chooses',
       subTagline: '✧ Inner Adventure • Interactive Ethics ✧',
-      subtitle: 'Nour does not simply tell a story: it invites the player to transform their own daily life.',
+      subtitle: 'Nour tells a story and lets the child choose: every answer has a consequence.',
       mech1Title: 'Spiritual Warfare',
       mech1Desc: 'Identify the traps of Waswâs and use the appropriate invocations to keep a clear mind.',
       mech1Badge: 'Spiritual Combat',
@@ -1268,14 +1268,14 @@ export const translations: Record<Language, Translations> = {
         'Defusing intrusive thoughts through Istiʿādhah',
         'Victories through heartfelt presence and virtuous action'
       ],
-      mech2Title: 'The Bridges of Nour',
-      mech2Desc: 'Every good deed accomplished in real life opens a new path in the adventure. Honor and trust-based: no photos or private data requested. Ideal for families.',
-      mech2Badge: 'Off-Screen Actions',
-      mech2Quote: '"Did you think about tidying your bed or your corner this morning? Take a minute in the real world... the game is waiting for you here!"',
+      mech2Title: 'The Choices of the Book',
+      mech2Desc: 'At each important moment, the child decides how Othman reacts. The following lines and the Waswas gauge reflect it.',
+      mech2Badge: 'Story with choices',
+      mech2Quote: '"Take time to read each answer before choosing: that is where the heart is trained."',
       mech2Points: [
-        'Meaningful offline kindness missions based on personal integrity and trust',
-        '100% privacy-friendly: no cameras, no personal data tracked',
-        'Ideal for inspiring positive family conversations between parents and children'
+        'Everyday situations: fear, anger, refusal, gratitude',
+        'A mistake is never final: you can go back to the choice',
+        'A good way to start a parent and child conversation'
       ],
       mech3Title: 'The Post at the Paths',
       mech3Desc: 'A symbolic central crossroads where each branch explores a fundamental virtue.',
@@ -1283,7 +1283,7 @@ export const translations: Record<Language, Translations> = {
       mech3Quote: '"The path doesn\'t begin beneath your feet, it begins in your heart. When the intention is sincere, every step finds its meaning." — Noura',
       mech3Points: [
         'Clear moral choices to guide Othman towards his destiny',
-        'No punitive game-overs: kind learning and resilience',
+        'No permanent failure: kind learning',
         'An accessible and captivating progression through 5 main chapters'
       ],
       mech4Title: 'The Book of Knowledge',
@@ -1340,7 +1340,7 @@ export const translations: Record<Language, Translations> = {
       comingSoon: 'Coming Soon',
       chooseChapter: '🧭 Choose a Chapter',
       virtueToMaster: 'Central Virtue to Master',
-      keyTrialsQuests: 'Chapter Key Trials & Quests',
+      keyTrialsQuests: 'Key moments of the chapter',
       playChapter1Now: 'Play Chapter 1 Now',
       founderPackUnlock: 'Playable for free right now',
       tab1: '01 Overcoming Loneliness',
@@ -1356,15 +1356,15 @@ export const translations: Record<Language, Translations> = {
           arabicTitle: 'طريق الصداقة والمؤانسة',
           subtitle: 'The path of friendship and companionship',
           status: 'available',
-          statusLabel: 'Chapter 01 • Chapter 1 Complete — Playable Now',
+          statusLabel: 'Chapter 1 — Available, free',
           synopsis: 'Othmân leaves his bed and must cross the alleyway to the large crossroads. Confronted with the first whispers of Waswâs and the apprehension of speaking to other village youth, he discovers how a simple smile and kind words unlock the most guarded doors.',
           virtue: 'Opening of the Heart & Social Courage',
           location: 'The Terrace, Oak Crossroads & The Valley',
           bgImage: '/game-assets/carrefour.jpg',
           highlights: [
             'Dispelling the first onslaught of Waswâs mist',
-            'The Bridge of Nour: Tidying your bed in real life',
-            'Unlocking Adab of Speech in the Book of Knowledge',
+            'Choosing how to start the day',
+            'Discovering the Adab of speech in the Book of Knowledge',
             'Connecting with the group of village children'
           ]
         },
@@ -1374,8 +1374,8 @@ export const translations: Record<Language, Translations> = {
           title: 'The Hilm path',
           arabicTitle: 'طريق الحلم وضبط النفس',
           subtitle: 'The path of dreams and self-control',
-          status: 'upcoming',
-          statusLabel: 'Chapter 2 — Finalization in progress',
+          status: 'available',
+          statusLabel: 'Chapter 2 — Available, free',
           synopsis: 'In front of the fruit market stalls, an unfair shove knocks over the baskets. Othmân feels the blood rushing to his temples. To progress, he will have to tame the flare of irritation and experience the liberating power of forgiveness and gentleness.',
           virtue: 'Al-Hilm (Gentleness, Clemency & Composure)',
           location: 'The Fruit Market & Pottery Workshop',
@@ -1384,7 +1384,7 @@ export const translations: Record<Language, Translations> = {
             'Breathing system and defusing aggression',
             'Avoiding the trap of hurtful replies',
             "Mending someone else's mistake without pride",
-            'Real action: Calming a dispute around you'
+            'Repairing the harm and making peace'
           ]
         },
         {
@@ -1393,8 +1393,8 @@ export const translations: Record<Language, Translations> = {
           title: 'The Path of Enlightenment',
           arabicTitle: 'طريق التوكل واليقين',
           subtitle: 'The path of trust and certainty',
-          status: 'development',
-          statusLabel: 'Chapter 3 — In development',
+          status: 'available',
+          statusLabel: 'Chapter 3 — Available, free',
           synopsis: 'At the foot of the cliff trail, fog masks the horizon. Othmân hesitates to step forward. He learns that trust is not the absence of effort, but tying one\'s mount while leaving the outcome in the hands of the Creator.',
           virtue: 'At-Tawakkul (Sincere Effort & Trust in God)',
           location: 'The Mist Trail & High Plateaus',
@@ -1403,7 +1403,7 @@ export const translations: Record<Language, Translations> = {
             'Taking practical steps before expecting results',
             'The riddle of the shepherd and the rope knot',
             'Strengthening determination in the face of the unknown',
-            'Unlocking the supplication for decisive choices'
+            'The supplication when making a decision'
           ]
         },
         {
@@ -1412,8 +1412,8 @@ export const translations: Record<Language, Translations> = {
           title: 'What you still have',
           arabicTitle: 'طريق بر الوالدين والإحسان',
           subtitle: 'The path of honoring and showing kindness to parents',
-          status: 'development',
-          statusLabel: 'Chapter 4 — In Screenwriting',
+          status: 'available',
+          statusLabel: 'Chapter 4 — Available, free',
           synopsis: 'After a morning outburst of irritation with his mother, Othman rushes out of the house. Taking refuge under a large tree with his childhood friend, they silently watch a bird feeding its nest. An unexpected and profound revelation will shake his perspective on what he thought was ordinary.',
           virtue: 'Birr al-Wālidayn (Kindness Towards Parents & Gratitude)',
           location: 'The Family Home & Tree of Confidences',
@@ -1431,8 +1431,8 @@ export const translations: Record<Language, Translations> = {
           title: 'The Inner Mountain',
           arabicTitle: 'جبل الصبر والثبات',
           subtitle: 'The mountain of patience and perseverance',
-          status: 'development',
-          statusLabel: 'Chapter 5 — The Climax of the Saga',
+          status: 'available',
+          statusLabel: 'Chapter 5 — Available, free',
           synopsis: 'The final ascent to the summit of the mountain. Facing physical exhaustion and adversity, Othman brings together all the acquired virtues to overcome the ultimate trial and spread the Light (Nour) across the entire valley.',
           virtue: 'As-Sabr (Noble Endurance & Constancy)',
           location: 'The Celestial Peak Sanctuary',
@@ -1441,7 +1441,7 @@ export const translations: Record<Language, Translations> = {
             'The ultimate test against the Breath of Shadows',
             'Full harmony of the Tree of Wisdom',
             'Crowning of the hero and blessing of the valley',
-            'Unlocking Free Roam mode and side stories'
+            'Looking back on the whole path'
           ]
         }
       ]
@@ -1455,7 +1455,7 @@ export const translations: Record<Language, Translations> = {
       sheets: '4 Sheets',
       wordsOfGuidance: '— Words of Guidance & Light —',
       revealedSource: '— Revealed Source: Narrated by al-Bukhari & Muslim',
-      spiritualScope: 'Spiritual Scope & Concrete Action',
+      spiritualScope: 'What we take away',
       category: 'Category:',
       verseTitle: 'Key Verse on Brotherhood',
       verseArabic: 'يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا',
@@ -1502,10 +1502,10 @@ export const translations: Record<Language, Translations> = {
           id: 'ordre_espace',
           title: 'The Harmony of Everyday Life',
           arabicPhrase: 'النَّظَافَةُ وَحُسْنُ التَّدْبِيرِ',
-          concept: 'The Bridges of Nour (Real Action)',
+          concept: 'Order and cleanliness',
           quote: '“ The order of the outer world calms the inner turmoil of the mind. ”',
           source: 'Educational Wisdom & Pedagogy of NOUR',
-          lesson: 'Taking two minutes each morning to make one’s bed and tidy one’s room prepares the mind to overcome the day’s major challenges.',
+          lesson: 'A tidy space helps the mind stay calm and attentive.',
           category: 'family'
         }
       ]
@@ -1615,13 +1615,13 @@ export const translations: Record<Language, Translations> = {
       subtitle: 'NOUR is a blooming independent project. Chapter 1 is 100% free and open to everyone: we need your honest feedback, player impressions, and parental insights to craft the best possible experience.',
       step1Badge: 'Step 1',
       step1Title: 'Play Chapter 1 (Free)',
-      step1Desc: 'Launch the game in 1 click right in your browser. Experience voice-acted narrative, quiz combats, and Othmân’s quest with zero download required.',
+      step1Desc: 'Open the story in 1 click in your browser. Read or listen to the dialogues, make your choices and try the quizzes, with nothing to install.',
       step2Badge: 'Step 2',
       step2Title: 'Share Unfiltered Feedback',
       step2Desc: 'What did you enjoy? Did your kids connect with the story? Any confusing parts? Share your impressions in 2 minutes via our form or on WhatsApp.',
       step3Badge: 'Step 3',
       step3Title: 'Contribute to Future Chapters',
-      step3Desc: 'Your puzzle suggestions, ethical dilemmas, and constructive critique will directly shape Chapters 2 to 5. Top beta contributors will be credited in the game!',
+      step3Desc: 'Your ideas, feedback on Adab and constructive remarks will guide improvements to all 5 chapters. Top beta contributors will be credited!',
       ctaForm: 'Fill out Beta Feedback Form (2 min) ✍️',
       ctaWhatsapp: 'Send Direct Feedback on WhatsApp 💬',
       guaranteeTitle: '100% Transparent & Ethical Commitment',
@@ -1643,7 +1643,7 @@ export const translations: Record<Language, Translations> = {
       parentsDesc: 'An ideal interactive companion to spark positive conversations around emotional intelligence and everyday values.',
       ethicsBadge: '100% Ethical',
       ethicsTitle: 'Zero Ads & Absolute Privacy',
-      ethicsDesc: 'No annoying ads, no forced account creation. Real-life challenges are honor-based: no camera, photos or personal data collected.',
+      ethicsDesc: 'No annoying ads, no forced account: no camera, photos or personal data requested.',
       sourcesBadge: 'Authentic',
       sourcesTitle: 'Cited Sources & Universal Values',
       sourcesDesc: "Grounded in the Noble Qur'an and authentic hadiths (Bukhari & Muslim), emphasizing Adab, patience, and kind character.",
@@ -1659,7 +1659,7 @@ export const translations: Record<Language, Translations> = {
       items: [
         {
           q: 'Is the game free? Are there any hidden fees?',
-          a: 'Chapters 1, 2, and 3 are 100% free with no commitment. You can play right away without credit card info or signup. French voices are built into the game, and Chapters 4 and 5 are in development.'
+          a: 'Yes, all 5 chapters are free with no commitment. You can read right away, without a card or sign-up. Many lines can be listened to.'
         },
         {
           q: 'Do I need to create an account or download an app?',
@@ -1675,11 +1675,11 @@ export const translations: Record<Language, Translations> = {
         },
         {
           q: 'What age is recommended and how can parents participate?',
-          a: 'NOUR is recommended from age 8 and up. Parents can easily play alongside their children or discuss Othmân’s choices and real-life deeds together after each session.'
+          a: 'NOUR is recommended from age 8 and up. Parents can read alongside their children and talk about the choices made for Othman.'
         },
         {
-          q: 'How do the "Bridges of Nour" (real-life challenges) work?',
-          a: 'At pivotal narrative points, the game invites the player to accomplish a kind deed in their home (tidying a room, expressing gratitude, smiling). This operates 100% on honor and personal reflection: no photos, videos, or GPS tracking are ever requested.'
+          q: 'How does the story work?',
+          a: 'You read or listen to a scene, then choose how Othman reacts. The choice changes the lines that follow and the Waswas gauge. Quizzes help you review what you learned.'
         },
         {
           q: 'What religious and ethical sources are used?',
@@ -1692,9 +1692,9 @@ export const translations: Record<Language, Translations> = {
       ]
     },
     preFooter: {
-      badge: 'Chapter 1 Complete • 100% Free',
+      badge: '5 chapters • 100% Free',
       title: 'Ready to Live the Path of Wisdom?',
-      description: "Join over 1,200 players and try Othman's adventure for free right now. No installation, no registration required, directly in your browser.",
+      description: "Read Othman's story for free right now. No installation, no sign-up, directly in your browser.",
       ctaPlay: 'Try the game in 1 click (Free)',
       downloadApk: 'Download the Android APK (264 MB)',
       benefit1: '✧ Instant backup',
@@ -1720,15 +1720,15 @@ export const translations: Record<Language, Translations> = {
       nextBtn: 'Following'
     },
     footer: {
-      description: 'An illustrated interactive story, combining educational adventures, source-cited quizzes, and benevolent real-life challenges.',
+      description: 'An illustrated interactive book: stories with choices and quizzes with cited sources.',
       quickLinks: 'Quick Links',
       playGame: 'Play Online (Free)',
       downloadApk: 'Download the Android APK',
       shareWhatsapp: 'Share on WhatsApp',
       copyLink: 'Copy the page link',
       linkCopied: 'Link copied to clipboard!',
-      subBrand: 'Initiatory & Benevolent Role-Playing Game',
-      aboutText: 'NOUR is an independent work dedicated to emotional learning, combating negative thoughts, and anchoring universal ethical values through video games.',
+      subBrand: 'Interactive Book & Islamic Quiz',
+      aboutText: 'NOUR is an independent work dedicated to learning adab and the values of Islam through an interactive book.',
       madeWith: 'Made with kindness & passion for all ages.',
       navTitle: 'Navigation',
       navHome: 'Welcome',
@@ -1758,10 +1758,10 @@ export const translations: Record<Language, Translations> = {
   },
   ar: {
     navbar: {
-      gameplay: 'أسلوب اللعب',
-      adventure: 'المغامرة',
+      gameplay: 'لمحة',
+      adventure: 'القصة',
       characters: 'الشخصيات',
-      mechanics: 'الميكانيكيات',
+      mechanics: 'كيف تُقرأ',
       demoWaswas: 'مواجهة الوسواس',
       chapters: 'الفصول',
       wisdomBook: 'كتاب الحكمة',
@@ -1775,26 +1775,26 @@ export const translations: Record<Language, Translations> = {
     },
     hero: {
       badge: 'كتاب تفاعلي لتعلّم الأدب مع الأسرة',
-      titleLine1: 'نُور — الكتاب التفاعلي الإسلامي',
+      titleLine1: 'كتاب تفاعلي لتعلّم الأدب من خلال الاختيارات',
       titleLine2: 'تحوّل مواقف الحياة اليومية إلى مغامرة قيم',
       heroSubtitleDirect: 'ملحمة القلب — من العزلة إلى الألفة والأخوة',
       combatQuizPillTitle: '⚔️ بلا سيوف وبلا سحر هدّام :',
       combatQuizPillDesc: 'في نُور، معارك اللعبة تُخاض باختبارات الحكمة (الكويزات) والمعرفة. كل نزال ضد الوسواس يُحسم بالعلم واليقين الأخلاقي!',
-      description: 'قصة تفاعلية مصوّرة تجمع بين متعة اللعب والتربية الإسلامية الهادفة. بدلاً من القتال العنيف، يتقدم أطفالكم باختبارات الحكمة ويدحرون وساوس الشك ويكسبون نقاط الإيمان.',
+      description: 'قصة مصوّرة تُقرأ أو تُسمع، موجّهة للأسر المسلمة. يختار طفلك كيف يتصرّف عثمان، ويرى ما يغيّره اختياره، ويكتشف الصدق والصبر وبرّ الوالدين، دون أي إعلانات.',
       ctaPlay: 'العب مجاناً في المتصفح',
       ctaSubtext: 'دون تثبيت • للجوال والكمبيوتر • دون تسجيل',
-      trustRating: '🧪 نسخة تجريبية مفتوحة • الفصل الأول مجاني بنقرة واحدة',
+      trustRating: '🧪 نسخة تجريبية مفتوحة • الفصول الخمسة مجانية',
       studioVoicesBadge: '🎙️ أصوات فرنسية وعالم مصوّر',
       adFreeBadge: '١٠٠٪ دون إعلانات • أخلاقية',
       ctaDemo: 'جرّب مواجهة الوسواس (كويز)',
-      ctaVideo: 'استكشف أسلوب اللعب (٣٢ ث)',
+      ctaVideo: 'شاهد لمحة (٣٢ ث)',
       feature1Title: 'معارك باختبارات الحكمة (كويز)',
       feature1Desc: 'انتصر في النزالات ضد الوسواس بحسن الاختيار والعلم النافع بدلاً من السيوف والسحر.',
-      feature2Title: 'كويزات إسلامية ونقاط خبرة (XP)',
-      feature2Desc: 'اختبارات تفاعلية مشوقة في التوحيد والآداب والأحاديث النبوية لتطوير شخصيتك.',
+      feature2Title: 'أكثر من ١٥٠ سؤالًا',
+      feature2Desc: 'في التوحيد والآداب والأحاديث: وحدك أو مع العائلة في غرفة خاصة برمز.',
       feature3Title: 'خيارات أخلاقية ومصادر موثوقة',
       feature3Desc: 'مسارات وقرارات روائية مستندة إلى القرآن الكريم وصحيح السنة.',
-      stat1Label: 'الفصل الأول مجاناً',
+      stat1Label: '٥ فصول مجانية',
       stat1Value: '١٠٠٪',
       stat2Label: 'ملحمة متكاملة',
       stat2Value: '٥ فصول',
@@ -1805,7 +1805,7 @@ export const translations: Record<Language, Translations> = {
       frictionFree: '١٠٠٪ مجاناً ودون تسجيل',
       frictionDevice: 'تعمل مباشرة على الجوال والحاسوب',
       frictionBackup: 'حفظ تلقائي للتقدم',
-      cardBadge: 'استعراض أسلوب اللعب (٣٢ ث)',
+      cardBadge: 'لمحة (٣٢ ث)',
       cardOfficialWeb: 'النسخة الرسمية للمتصفح',
       cardChapter1: 'الفصل الأول : التغلب على العزلة',
       cardJoinOthman: 'رافق عثمان في رحلته اليوم',
@@ -1816,8 +1816,8 @@ export const translations: Record<Language, Translations> = {
       waswasRole: 'الظل الداخلي',
       featWaswasTitle: 'معارك الكويز ضد الوسواس',
       featWaswasDesc: 'بدلاً من الأسلحة أو السحر الهدام، كل مواجهة هي مبارزة في العلم والحكمة تدحر فيها وساوس الشك بالإجابات والخيارات الصائبة.',
-      featBridgesTitle: 'كويزات المعرفة ونقاط XP',
-      featBridgesDesc: 'اكسب نقاط الخبرة وعزز حصيلتك المعرفية باختبارات تربوية في التوحيد والحلم وحسن الخلق، مع تذكيرات طيبة بالحياة اليومية.',
+      featBridgesTitle: 'اختبارات التعلّم',
+      featBridgesDesc: 'أكثر من ١٥٠ سؤالًا في التوحيد والصبر وحسن الخلق، مع الشرح والمصدر.',
       featCrossroadsTitle: 'مفترق طرق القرية',
       featCrossroadsDesc: 'عمود خشبي تاريخي يوجه عثمان إلى ٥ مسارات قلبية : كسر العزلة، الحِلم، الصبر، بر الوالدين والذروة الكبرى.',
       featKnowledgeTitle: 'كتاب الحكمة',
@@ -1834,17 +1834,17 @@ export const translations: Record<Language, Translations> = {
       dearParents: 'إخواني وأخواتي وأولياء الأمور الأفاضل،',
       p1: 'اسمي عبد الرحمن المالكي، أبلغ من العمر ٤٩ عاماً. بعد أن قضيت أكثر من ٤٥ عاماً في فرنسا، متزوج وأب لـ ٧ أطفال، قمت بفضل الله بالهجرة إلى المغرب عام ٢٠٢٢.',
       p2: 'وككثير منكم، أواجه يومياً هذا التحدي الكبير الذي يمس قلوبنا جميعاً: كيف ننقل لأبنائنا قيم ديننا الحنيف النبيلة في عالم مليء بالشاشات والمحتويات التافهة أو العنيفة؟',
-      p3: 'من خلال عملي في المجال الرقمي الأخلاقي منذ عام ٢٠٢٤، جاءتني الفكرة في عام ٢٠٢٦، بعد ولادة ابنتي نورة، لتصميم لعبة فيديو إسلامية فريدة من نوعها: لعبة أدوار دافئة ومشوقة، تجمع بين أسئلة الحكمة وتطبيقات عملية في الحياة الواقعية للمضي قدماً في القصة.',
+      p3: 'من خلال عملي في المجال الرقمي الأخلاقي منذ عام ٢٠٢٤، جاءتني الفكرة في عام ٢٠٢٦، بعد ولادة ابنتي نورة، لتصميم لعبة إسلامية مختلفة: كتاب مغامرة تفاعلي دافئ، يختار فيه الطفل كيف يتصرّف البطل، مع اختبارات للتعلّم.',
       calloutHeader: 'ما يميز لعبة «نور» عن غيرها من الألعاب',
       calloutQuote: '« هنا لا وجود للسحر أو المعارك المدمرة، بل جهاد أسمى وأهم: مجاهدة النفس والخواطر والوساوس، لإشراق الطمأنينة والخير في القلب. »',
-      p4: 'في ربوع مشرقية دافئة، نرافق الفتى عثمان ووالدته نورة. كل لقاء يمثل فرصة لعثمان ليتعلم عن دينه وعن نفسه. عبر الفصول الكبرى، يكتشف التوحيد، وخطر الشرك، وفضل الصبر، والشكر، والعلم النافع، وغيرها من مكارم الأخلاق.',
+      p4: 'في ربوع مشرقية دافئة، نرافق الفتى عثمان ووالدته نورة. كل لقاء يمثل فرصة لعثمان ليتعلم عن دينه وعن نفسه. عبر الفصول الخمسة الكبرى، يكتشف التوحيد، وخطر الشرك، وفضل الصبر، والشكر، والعلم النافع، وغيرها من مكارم الأخلاق.',
       p5: 'كل ذلك مستمد من القرآن الكريم والسنة النبوية الصحيحة لرسولنا ﷺ وهدي السلف الصالح. ولأني لست عالماً ولا طالب علم شرعي متخصص، فإني أستحضر دوماً قول علمائنا: نقل العلم بالدليل هو الأساس. ولهذا تُذكر المصادر الصحيحة بدقة في كل حوار وفائدة.',
       p6: 'اللعبة حالياً في نسختها التجريبية (بيتا)، فنسألكم حسن الظن والتوجيه! إذا وجدتم أي خطأ أو ملاحظة، فببالغ الشكر والامتنان سنقوم بتصحيحها. فالمؤمن مرآة أخيه وعونه.',
       dua: '« نسأل الله تعالى أن يجعل هذا العمل سبباً للخير والبركة لأبنائنا، وأن يتقبله منا في ميزان الحسنات يوم القيامة. آمين. »',
       signoff: 'رحلة مباركة على طريق الحكمة !',
       designerTitle: 'عبد الرحمن المالكي — مصمم لعبة نـور',
       arabicPeace: 'والسلام عليكم ورحمة الله وبركاته',
-      testNotice: 'جرّب الفصل الأول مجاناً مع أطفالك مباشرة في المتصفح',
+      testNotice: 'اقرأ الفصل الأول مجانًا مع أطفالك مباشرة في المتصفح',
       testButton: 'تجربة اللعبة (بنقرة واحدة)',
       apkButton: 'تطبيق أندرويد',
       readMore: 'قراءة رسالة عبد الرحمن كاملة 📜',
@@ -1854,7 +1854,7 @@ export const translations: Record<Language, Translations> = {
       badge: 'استعراض حي',
       title: 'عِش المغامرة المصوّرة',
       subtitle: 'اكتشف الأجواء الهادئة، والحوارات المؤثرة، ومفترق طرق القرية العريق.',
-      liveIndicator: 'جلسة لعب مباشرة',
+      liveIndicator: 'مقتطف',
       playChapter1: 'العب الفصل الأول الآن',
       downloadApk: 'تحميل التطبيق APK (درايف)',
       openInNewTab: 'فتح في نافذة مستقلة',
@@ -1863,8 +1863,8 @@ export const translations: Record<Language, Translations> = {
       highlight1Desc: 'مشاهد مرسومة بدقة، وإضاءة ذهبية مستوحاة من فترات الغروب، وأصوات هادئة لغمر الحواس في سكينة.',
       highlight2Title: 'اختبارات روحية وخيارات واعية',
       highlight2Desc: 'واجه وساوس الشكوك، واكظم الغيظ بالحِلم، واختر اللين والرفق مسترشداً بالأحاديث الشريفة.',
-      highlight3Title: '«جسور النور» في واقعك',
-      highlight3Desc: 'تتعدى اللعبة حدود الشاشة : أنجز مهمات بر ومودة حقيقية في بيتك لتفتح مراحل جديدة.',
+      highlight3Title: 'لكل اختيار أثر',
+      highlight3Desc: 'يرتفع مقياس الوسواس أو يتراجع بحسب ما يقرّره الطفل لعثمان.',
       ctaLaunch: 'ابدأ المغامرة فوراً',
       ctaDownloadApk: 'تحميل التطبيق APK (درايف)'
     },
@@ -1911,10 +1911,10 @@ export const translations: Record<Language, Translations> = {
       victoryReplay: 'إعادة التجربة'
     },
     mechanics: {
-      badge: 'أسلوب لعب فريد',
-      title: 'لعبة متصلة بحياتك اليومية',
-      subTagline: '✧ لعبة أدوار تربوية • أخلاق تفاعلية ✧',
-      subtitle: 'لا تكتفي «نور» بسرد قصة مشوقة، بل تحفزك على إحداث أثر طيب وحقيقي في يومك.',
+      badge: 'كيف تُقرأ',
+      title: 'كتاب يختار فيه الطفل',
+      subTagline: '✧ رحلة داخلية • أخلاق تفاعلية ✧',
+      subtitle: 'تحكي «نور» قصة وتترك الاختيار للطفل: لكل جواب أثر.',
       mech1Title: 'مجاهدة الخواطر والوسواس',
       mech1Desc: 'التعرف على مداخل اليأس والشك واستعمال الأذكار النبوية لتثبيت الفؤاد.',
       mech1Badge: 'مجاهدة الخواطر',
@@ -1924,14 +1924,14 @@ export const translations: Record<Language, Translations> = {
         'تفكيك الأفكار التلقائية السلبية بالاستعاذة الصادقة',
         'الانتصار بحضور القلب والعمل الصالح'
       ],
-      mech2Title: 'جسور النور والعمل الحقيقي',
-      mech2Desc: 'كل عمل طيب تنجزه في واقعك يفتح طريقاً جديداً في المغامرة. قائم على الأمانة الذاتية: لا نطلب أي صور أو بيانات شخصية. مثالي للأسرة.',
-      mech2Badge: 'مهمات خارج الشاشة',
-      mech2Quote: '« هل رتبت سريرك وزاويتك هذا الصباح؟ خذ دقيقة في عالمك الحقيقي... واللعبة تنتظرك هنا! »',
+      mech2Title: 'اختيارات الكتاب',
+      mech2Desc: 'عند كل موقف مهم يقرّر الطفل كيف يتصرّف عثمان، فيتغيّر الحوار التالي ومقياس الوسواس.',
+      mech2Badge: 'قصة بالاختيارات',
+      mech2Quote: '« خذ وقتك في قراءة كل جواب قبل أن تختار: هنا يتربّى القلب. »',
       mech2Points: [
-        'مهمات بر وخير عملية قائمة على الأمانة وحسن المراقبة الذاتية',
-        '١٠٠٪ خصوصية تامة : دون كاميرا ودون جمع لأي بيانات شخصية',
-        'فرصة رائعة لفتح حوار تربوي دافئ ومثمر بين الآباء والأبناء'
+        'مواقف من الحياة اليومية: الخوف والغضب والرفض والشكر',
+        'الخطأ ليس نهائيًا: يمكن الرجوع إلى الاختيار',
+        'فرصة لفتح حوار بين الوالدين والطفل'
       ],
       mech3Title: 'عمود مفترق الطرق',
       mech3Desc: 'مفترق رمزي تتفرع منه مسارات الفصول، كل مسار يستكشف فضيلة قلبية كبرى.',
@@ -1939,7 +1939,7 @@ export const translations: Record<Language, Translations> = {
       mech3Quote: '« الطريق لا يبدأ تحت قدميك، بل ينبع من نيتك في قلبك. وحين تصدق النية، تجد كل خطوة معناها. » — نورة',
       mech3Points: [
         'قرارات أخلاقية واضحة تقود عثمان نحو غايته النبيلة',
-        'لا خسارة محبطة : تعلّم رفيق وتشجيع على النهوض',
+        'لا فشل نهائي: تعلّم برفق',
         'تدرج مشوق وممتع عبر ٥ فصول كبرى'
       ],
       mech4Title: 'كتاب الحكمة والمعرفة',
@@ -1988,7 +1988,7 @@ export const translations: Record<Language, Translations> = {
       badge: 'الملحمة الكاملة',
       title: 'خارطة طريق الفصول الخمسة',
       subtitle: 'تدرج تربوي ملهم عبر أعظم مقامات القلوب.',
-      statusFree: '✓ متاح مجاناً',
+      statusFree: '✓ متاح مجانًا',
       statusFounder: '✨ باقة المؤسسين (٤.٩٩ €)',
       statusUpcoming: '🔒 قريباً بإذن الله',
       playNow: 'ابدأ اللعب',
@@ -1996,7 +1996,7 @@ export const translations: Record<Language, Translations> = {
       comingSoon: 'قريباً',
       chooseChapter: '🧭 اختر فصلاً',
       virtueToMaster: 'الفضيلة الكبرى للمرحلة',
-      keyTrialsQuests: 'أهم المهمات والتحديات',
+      keyTrialsQuests: 'أهم لحظات الفصل',
       playChapter1Now: 'العب الفصل الأول الآن',
       founderPackUnlock: 'متاح مجاناً الآن',
       tab1: 'ف١ : العزلة',
@@ -2012,15 +2012,15 @@ export const translations: Record<Language, Translations> = {
           arabicTitle: 'طريق الصداقة والمؤانسة',
           subtitle: 'بناء الصداقة وتجاوز الخجل الاجتماعي',
           status: 'available',
-          statusLabel: 'الفصل الأول كامل — متاح للعب الآن',
+          statusLabel: 'الفصل الأول — متاح مجانًا',
           synopsis: 'يغادر عثمان غرفته قاصداً مفترق طرق القرية. في مواجهة أولى وساوس الشك والخوف من الحديث مع فتيان القرية، يكتشف كيف تصنع الابتسامة والكلمة الطيبة المعجزات.',
           virtue: 'انشراح الصدر والإقدام الاجتماعي',
           location: 'شرفة البيت، شجرة البلوط العظيمة والوادي',
           bgImage: '/game-assets/carrefour.jpg',
           highlights: [
             'تبديد هجمة وسواس العزلة الأولى',
-            'جسر النور : ترتيب السرير في الحياة الحقيقية',
-            'فتح باب أدب الكلام في كتاب الحكمة',
+            'اختيار كيف يبدأ يومه',
+            'اكتشاف أدب الكلام في كتاب الحكمة',
             'المبادرة بالسلام والتعرف على أطفال القرية'
           ]
         },
@@ -2030,8 +2030,8 @@ export const translations: Record<Language, Translations> = {
           title: 'طريق الحِلم',
           arabicTitle: 'طريق الحلم وضبط النفس',
           subtitle: 'كظم الغيظ والتحكم في النفس',
-          status: 'upcoming',
-          statusLabel: 'الفصل الثاني — قيد اللمسات الأخيرة',
+          status: 'available',
+          statusLabel: 'الفصل الثاني — متاح مجانًا',
           synopsis: 'في سوق الفواكه المزدحم، يؤدي تصادم غير مقصود إلى سقوط السلال. يشعر عثمان بالغضب يشتعل في صدره، وعليه أن يختبر قوة الحلم والعفو.',
           virtue: 'الحِلم والعفو وسكينة النفس',
           location: 'سوق الفواكه وورشة الخزاف',
@@ -2040,7 +2040,7 @@ export const translations: Record<Language, Translations> = {
             'تمارين التنفس وتهدئة فورة الغضب',
             'تجنب الردود الجارحة في مواقف النزاع',
             'إصلاح خطأ الغير بروح طيبة وتواضع',
-            'مهمة واقعية : التوسط للإصلاح بين اثنين'
+            'إصلاح الضرر والمصالحة'
           ]
         },
         {
@@ -2049,8 +2049,8 @@ export const translations: Record<Language, Translations> = {
           title: 'طريق التوكل واليقين',
           arabicTitle: 'طريق التوكل واليقين',
           subtitle: 'الأخذ بالأسباب وحسن الاعتماد على الله',
-          status: 'development',
-          statusLabel: 'الفصل الثالث — قيد التطوير',
+          status: 'available',
+          statusLabel: 'الفصل الثالث — متاح مجانًا',
           synopsis: 'عند مسار الجبال الصخرية والضباب، يتردد عثمان في اتخاذ القرار. يتعلم أن التوكل الحقيقي هو عقل الناقة مع تفويض النتائج لرب العالمين.',
           virtue: 'التوكل الصادق واليقين بالفرج',
           location: 'ممر الضباب والمرتفعات',
@@ -2059,7 +2059,7 @@ export const translations: Record<Language, Translations> = {
             'بذل الوسع في الأسباب قبل انتظار النتائج',
             'لغز الراعي وعقدة الحبل الحكيمة',
             'تثبيت العزيمة في مواجهة المجهول',
-            'تعلم دعاء الاستخارة وتفويض الأمر'
+            'دعاء الاستخارة عند القرار'
           ]
         },
         {
@@ -2068,8 +2068,8 @@ export const translations: Record<Language, Translations> = {
           title: 'ما بقي لك',
           arabicTitle: 'طريق بر الوالدين والإحسان',
           subtitle: 'بر الوالدين وعظيم الامتنان',
-          status: 'development',
-          statusLabel: 'الفصل الرابع — في مرحلة السيناريو',
+          status: 'available',
+          statusLabel: 'الفصل الرابع — متاح مجانًا',
           synopsis: 'إثر لحظة ضيق عابرة مع والدته في الصباح، يخرج عثمان متأثراً. وتحت الشجرة العظيمة مع صديقه، يتأملان طائراً يطعم فراخه، فتحدث مكاشفة تفتح عينيه على أعظم نعم حياته.',
           virtue: 'بر الوالدين والإحسان والشكر',
           location: 'بيت العائلة وشجرة المكاشفة',
@@ -2087,8 +2087,8 @@ export const translations: Record<Language, Translations> = {
           title: 'جبل الصبر والثبات',
           arabicTitle: 'جبل الصبر والثبات',
           subtitle: 'قمة الملحمة — الصبر الجميل',
-          status: 'development',
-          statusLabel: 'الفصل الخامس — ذروة الملحمة',
+          status: 'available',
+          statusLabel: 'الفصل الخامس — متاح مجانًا',
           synopsis: 'الصعود النهائي نحو قمة الجبل الشاهق. في مواجهة مشقة الطريق والعقبات، يجمع عثمان كل ما تعلمه من فضائل ليشرق النور على كامل الوادي.',
           virtue: 'الصبر الجميل والثبات على الحق',
           location: 'محراب القمة السماوية',
@@ -2097,7 +2097,7 @@ export const translations: Record<Language, Translations> = {
             'المواجهة الكبرى مع ريح الظلال',
             'اكتمال شجرة الحكمة والفضائل',
             'بزوغ النور وبركة الوادي',
-            'فتح الوضع الحر والقصص الإضافية'
+            'نظرة إلى الطريق كله'
           ]
         }
       ]
@@ -2111,7 +2111,7 @@ export const translations: Record<Language, Translations> = {
       sheets: '٤ بطاقات',
       wordsOfGuidance: '— هدي ونور —',
       revealedSource: '— المصدر الصحيح :',
-      spiritualScope: 'الأثر التربوي والعمل التطبيقي',
+      spiritualScope: 'ما نتعلّمه',
       category: 'المجال :',
       verseTitle: 'آية محكمة في التعارف والأخوة',
       verseArabic: 'يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا',
@@ -2158,10 +2158,10 @@ export const translations: Record<Language, Translations> = {
           id: 'ordre_espace',
           title: 'ترتيب المكان ونظافته',
           arabicPhrase: 'النَّظَافَةُ وَحُسْنُ التَّدْبِيرِ',
-          concept: 'جسور النور (تطبيق عملي)',
+          concept: 'النظام والنظافة',
           quote: '« ترتيب المكان وتهذيبه يبعث على هدوء البال ووضوح التفكير. »',
           source: 'حكمة تربوية من منهج نور',
-          lesson: 'البدء بترتيب الفراش والغرفة كل صباح ينظم الذهن ويعد النفس لمواجهة مهام اليوم بنشاط.',
+          lesson: 'المكان المرتّب يساعد الذهن على الهدوء والانتباه.',
           category: 'الأسرة'
         }
       ]
@@ -2169,7 +2169,7 @@ export const translations: Record<Language, Translations> = {
     gallery: {
       badge: 'الهوية الفنية والجمالية',
       title: 'بانوراما عوالم «نور»',
-      subtitle: 'رؤية فنية تجمع بين الخلفيات المرسومة الدافئة وشخصيات البيكسل آرت.',
+      subtitle: 'رؤية فنية بخلفيات وشخصيات مرسومة دافئة.',
       items: [
         {
           id: 'vallee',
@@ -2271,13 +2271,13 @@ export const translations: Record<Language, Translations> = {
       subTagline: '✧ دون تقييمات مصطنعة • رأيك الحقيقي هو بوصلة التطوير ✧',
       step1Badge: 'الخطوة ١',
       step1Title: 'جرّب الفصل الأول (مجاناً)',
-      step1Desc: 'ابدأ اللعب بنقرة واحدة في المتصفح. اختبر الحوارات ومواجهة الوسواس ومعارك الكويز دون تحميل أي تطبيق.',
+      step1Desc: 'افتح القصة بنقرة واحدة في المتصفح: اقرأ الحوارات أو استمع إليها، واختر، وجرّب الاختبارات دون تحميل.',
       step2Badge: 'الخطوة ٢',
       step2Title: 'شاركنا انطباعك الصادق',
       step2Desc: 'ما الذي أعجبك؟ وهل تفاعل أطفالك مع القصة؟ هل واجهت أي صعوبة؟ أخبرنا في دقيقتين عبر الاستبيان أو رسالة واتساب مباشرة.',
       step3Badge: 'الخطوة ٣',
       step3Title: 'ساهم في الفصول القادمة',
-      step3Desc: 'مقترحاتكم وأفكاركم في الألغاز والآداب ستُدمج في الفصول من ٢ إلى ٥، مع تخليد أسماء أبرز المساهمين في شكر وتقدير اللعبة!',
+      step3Desc: 'أفكاركم وملاحظاتكم في الآداب ستوجّه تحسين الفصول الخمسة، مع ذكر أبرز المساهمين.',
       ctaForm: 'تعبئة استبيان المختبرين (دقيقتان) ✍️',
       ctaWhatsapp: 'مراسلتنا مباشرة عبر واتساب 💬',
       guaranteeTitle: 'شفافية كاملة والتزام أخلاقي',
@@ -2299,7 +2299,7 @@ export const translations: Record<Language, Translations> = {
       parentsDesc: 'فرصة رائعة لاجتماع الأسرة ومناقشة مواقف الحياة اليومية وغرس معاني الحِلم والصبر والأخوة.',
       ethicsBadge: '١٠٠٪ آمنة وأخلاقية',
       ethicsTitle: 'دون إعلانات ودون جمع لأي بيانات شخصية',
-      ethicsDesc: 'خالية تماماً من الإعلانات المزعجة والتسجيل الإجباري. مهمات الحياة الواقعية قائمة على الأمانة الذاتية دون كاميرا أو صور.',
+      ethicsDesc: 'خالية من الإعلانات المزعجة والتسجيل الإجباري: لا نطلب كاميرا ولا صورًا ولا بيانات خاصة.',
       sourcesBadge: 'أصالة ومصداقية',
       sourcesTitle: 'مراجع قرآنية ونبوية مذكورة وقيم إنسانية',
       sourcesDesc: 'مبنية على هدي القرآن الكريم وصحيح السنة النبوية (البخاري ومسلم) لترسيخ مكارم الأخلاق والآداب.',
@@ -2315,7 +2315,7 @@ export const translations: Record<Language, Translations> = {
       items: [
         {
           q: 'هل اللعبة مجانية بالكامل ؟ وهل توجد أي رسوم خفية ؟',
-          a: 'الفصول ١ و٢ و٣ مجانية ١٠٠٪ دون أي شروط أو بطاقة بنكية أو تسجيل. يمكنكم اللعب فوراً، بينما يجري العمل على الفصلين الرابع والخامس.'
+          a: 'نعم، الفصول الخمسة مجانية دون أي التزام أو بطاقة بنكية أو تسجيل. ويمكن الاستماع إلى كثير من الحوارات.'
         },
         {
           q: 'هل يجب إنشاء حساب أو تحميل تطبيق للعب ؟',
@@ -2331,11 +2331,11 @@ export const translations: Record<Language, Translations> = {
         },
         {
           q: 'ما هو السن المناسب للعبة وكيف يشارك الوالدان ؟',
-          a: 'نوصي باللعبة من عمر ٨ سنوات فما فوق (قراءة مستقلة أو بمساعدة). ويُعد جلوس الوالدين مع أطفالهم فرصة ثمينة لمناقشة قرارات عثمان الأخلاقية والدروس المستفادة.'
+          a: 'نوصي بها من عمر ٨ سنوات فما فوق. يمكن للوالدين القراءة مع أطفالهم والحديث عن اختيارات عثمان.'
         },
         {
-          q: 'كيف تعمل «جسور النور» (مهمات الحياة الواقعية) ؟ وهل تطلبون أدلة ؟',
-          a: 'في مواقف معينة، تدعو اللعبة اللاعب بلطف إلى أداء عمل طيب في بيته (ترتيب غرفته، بر والديه، الابتسام). الأمر قائم كلياً على الأمانة والتربية الذاتية : لا نطلب أي صور ولا فيديوهات ولا نجمع أي بيانات.'
+          q: 'كيف تسير القصة؟',
+          a: 'تقرأ أو تسمع مشهدًا ثم تختار كيف يتصرّف عثمان، فيتغيّر الحوار التالي ومقياس الوسواس. وتساعد الاختبارات على مراجعة ما تعلّمته.'
         },
         {
           q: 'ما هي المصادر الدينية والأخلاقية المعتمدة في اللعبة ؟',
@@ -2348,9 +2348,9 @@ export const translations: Record<Language, Translations> = {
       ]
     },
     preFooter: {
-      badge: 'الفصل الأول كامل • ١٠٠٪ مجاناً',
+      badge: '٥ فصول • مجانية ١٠٠٪',
       title: 'هل أنت مستعد لخوض طريق الحكمة ؟',
-      description: 'انضم إلى أكثر من ١٢٠٠ لاعب وعائلة وجرّب مغامرة عثمان مجاناً الآن في متصفحك دون تسجيل أو تثبيت.',
+      description: 'اقرأ قصة عثمان مجانًا الآن، دون تثبيت أو تسجيل، مباشرة في متصفحك.',
       ctaPlay: 'جرّب اللعبة بنقرة واحدة (مجاناً)',
       downloadApk: 'تحميل تطبيق الأندرويد APK (٢٦٤ ميغابايت)',
       benefit1: '✧ حفظ فوري للتقدم',
@@ -2376,15 +2376,15 @@ export const translations: Record<Language, Translations> = {
       nextBtn: 'التالي'
     },
     footer: {
-      description: 'مغامرة سردية مصوّرة بشخصيات بيكسل آرت تجمع بين القيم التربوية، واختبارات الحكمة بمراجعها، والمهمات العملية الإيجابية.',
+      description: 'كتاب تفاعلي مصوّر: قصص بالاختيارات واختبارات بمصادرها.',
       quickLinks: 'روابط سريعة',
       playGame: 'العب في المتصفح (مجاناً)',
       downloadApk: 'تحميل تطبيق الأندرويد APK',
       shareWhatsapp: 'مشاركة عبر واتساب',
       copyLink: 'نسخ رابط الصفحة',
       linkCopied: 'تم نسخ الرابط في الحافظة !',
-      subBrand: 'الكتاب التفاعلي التربوي والروحي',
-      aboutText: '«نور» عمل مستقل مخصص للتعلم الانفعالي والوجداني ومكافحة الأفكار السلبية وترسيخ القيم الإنسانية والإسلامية السامية عبر الألعاب الهادفة.',
+      subBrand: 'كتاب تفاعلي ومسابقة إسلامية',
+      aboutText: '«نور» عمل مستقل لتعلّم الأدب وقيم الإسلام من خلال كتاب تفاعلي.',
       madeWith: 'صُنع بحب وشغف لجميع الأعمار.',
       navTitle: 'التنقل',
       navHome: 'الرئيسية',
