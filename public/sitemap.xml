@@ -18,7 +18,7 @@
     <image:image>
       <image:loc>https://playnour.online/affiche_nour_whatsapp.jpg</image:loc>
       <image:title>NOUR — Affiche Officielle de l'Aventure Narrative Islamique</image:title>
-      <image:caption>Aventure initiatique d'Othmân : Combats par quiz de sagesse et apprentissage de l'Adab</image:caption>
+      <image:caption>L'histoire d'Othmân : des choix à faire et l'apprentissage de l'Adab</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://playnour.online/game-assets/chambre.jpg</image:loc>
@@ -28,11 +28,11 @@
     <image:image>
       <image:loc>https://playnour.online/game-assets/verger.jpg</image:loc>
       <image:title>NOUR — Le Verger des Amandiers (Épreuve du Hilm et de la Patience)</image:title>
-      <image:caption>Rencontre et apprentissage de la sagesse face au Waswâs</image:caption>
+      <image:caption>Rencontre et apprentissage de la patience</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://playnour.online/game-assets/marche.jpg</image:loc>
-      <image:title>NOUR — Le Marché de la Ville (Quête de Fraternité et d'Adab)</image:title>
+      <image:title>NOUR — Le Marché de la Ville (Fraternité et Adab)</image:title>
       <image:caption>Dilemme moral et application concrète des valeurs islamiques</image:caption>
     </image:image>
     <image:image>
@@ -45,7 +45,7 @@
     <video:video>
       <video:thumbnail_loc>https://playnour.online/start_frame_nour_teaser_fr.jpg</video:thumbnail_loc>
       <video:title>NOUR — Teaser officiel du livre interactif islamique</video:title>
-      <video:description>Découvrez NOUR : livre interactif et quiz islamique illustrés, à lire ou à écouter en français, arabe et anglais. Des choix à faire et des quiz de sagesse face au Waswâs.</video:description>
+      <video:description>Découvrez NOUR : livre interactif et quiz islamique illustrés, à lire ou à écouter en français, arabe et anglais. Des choix à faire et des quiz pour réviser.</video:description>
       <video:content_loc>https://playnour.online/nour_promo_teaser_fr.mp4</video:content_loc>
       <video:player_loc>https://playnour.online/#gameplay-video</video:player_loc>
       <video:duration>40</video:duration>
@@ -72,7 +72,7 @@
     <image:image>
       <image:loc>https://playnour.online/affiche_nour_whatsapp.jpg</image:loc>
       <image:title>لعبة نُور — طريق الحكمة | مغامرة تربوية إسلامية مصوّرة</image:title>
-      <image:caption>مغامرة عثمان التربوية : مواجهة الوسواس بمسابقات الحكمة والأدب النبوي</image:caption>
+      <image:caption>قصة عثمان: اختيارات واختبارات لتعلّم الأدب النبوي</image:caption>
     </image:image>
   </url>
 
@@ -88,7 +88,7 @@
     <image:image>
       <image:loc>https://playnour.online/affiche_nour_whatsapp.jpg</image:loc>
       <image:title>NOUR — The Path of Wisdom | Interactive Islamic Story Book & Quiz</image:title>
-      <image:caption>Join Othman in an interactive story: choices, wisdom quizzes against the Waswas and real-life Adab quests</image:caption>
+      <image:caption>Join Othman in an interactive story: choices to make and quizzes to learn good manners</image:caption>
     </image:image>
   </url>
 

@@ -87,7 +87,7 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ onOpenGame }) => {
   ];
 
   return (
-    <section id="pour-les-familles" className="py-20 sm:py-28 bg-[#0a0810] relative overflow-hidden border-t border-[#d4af37]/25">
+    <section id="pour-les-familles" className="py-14 bg-[#0a0810] relative overflow-hidden border-t border-[#d4af37]/25">
       {/* Subtle desert ambient lighting */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-gradient-to-b from-[#d4af37]/10 via-[#9c6f1c]/5 to-transparent blur-[140px] pointer-events-none rounded-full" />
       <div className="absolute bottom-0 right-10 w-80 h-80 bg-purple-950/20 blur-[130px] pointer-events-none" />
@@ -111,18 +111,18 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ onOpenGame }) => {
         </div>
 
         {/* Feature Cards Grid (6 Balanced Cards: 3x2) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
           {familyPoints.map((item) => {
             const Icon = item.icon;
             return (
               <div
                 key={item.id}
-                className={`p-6 sm:p-7 rounded-2xl bg-gradient-to-b from-[#181322] via-[#130f1c] to-[#0d0a14] border ${item.border} shadow-[0_10px_30px_rgba(0,0,0,0.6)] hover:border-[#ffd700]/70 hover:shadow-[0_15px_40px_rgba(212,175,55,0.2)] transition-all duration-300 flex flex-col justify-between group`}
+                className={`p-4 sm:p-6 rounded-2xl bg-gradient-to-b from-[#181322] via-[#130f1c] to-[#0d0a14] border ${item.border} shadow-[0_10px_30px_rgba(0,0,0,0.6)] hover:border-[#ffd700]/70 hover:shadow-[0_15px_40px_rgba(212,175,55,0.2)] transition-all duration-300 flex flex-col justify-between group`}
               >
                 <div>
                   {/* Top Bar: Icon + Badge */}
-                  <div className="flex items-center justify-between gap-3 mb-5">
-                    <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${item.iconBg} border border-white/10 group-hover:scale-110 transition-transform shadow-md`}>
+                  <div className="flex items-center justify-between gap-3 mb-3">
+                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center ${item.iconBg} border border-white/10 group-hover:scale-110 transition-transform shadow-md`}>
                       <Icon className="w-6 h-6" />
                     </div>
                     <span className={`px-3 py-1 rounded-full text-xs font-cinzel font-bold border border-white/10 ${item.badgeBg} ${item.badgeText}`}>
@@ -138,19 +138,13 @@ export const FamilySection: React.FC<FamilySectionProps> = ({ onOpenGame }) => {
                     {item.desc}
                   </p>
                 </div>
-
-                {/* Sub-accent decorative line */}
-                <div className="pt-5 mt-4 border-t border-white/5 flex items-center gap-2 text-xs text-[#d8c29d]/70 font-cinzel">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#d4af37]" />
-                  <span>Sérénité & Clarté</span>
-                </div>
               </div>
             );
           })}
         </div>
 
         {/* Central Closing Action Banner */}
-        <div className="mt-12 text-center">
+        <div className="mt-8 text-center">
           <button
             onClick={() => {
               trackPlayGameClick('family_section');

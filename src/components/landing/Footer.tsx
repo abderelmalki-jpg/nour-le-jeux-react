@@ -156,11 +156,8 @@ export default function Footer({ onOpenGame }: FooterProps) {
             </span>
             <ul className="space-y-2 text-xs">
               <li><a href="#hero" className="hover:text-amber-300 transition-colors">{t.footer.navHome}</a></li>
-              <li><a href="#demo" className="hover:text-amber-300 transition-colors">{t.footer.navDemo}</a></li>
-              <li><a href="#personnages" className="hover:text-amber-300 transition-colors">{t.footer.navChars}</a></li>
               <li><a href="#mecaniques" className="hover:text-amber-300 transition-colors">{t.footer.navMechanics}</a></li>
               <li><a href="#chapitres" className="hover:text-amber-300 transition-colors">{t.footer.navChapters}</a></li>
-              <li><a href="#savoir" className="hover:text-amber-300 transition-colors">{t.footer.navWisdom}</a></li>
             </ul>
           </div>
 

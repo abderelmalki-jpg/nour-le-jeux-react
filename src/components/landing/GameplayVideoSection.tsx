@@ -320,47 +320,6 @@ export const GameplayVideoSection: React.FC<GameplayVideoSectionProps> = ({ onOp
 
         </div>
 
-        {/* 3 Strategic Key Highlights */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-10 max-w-5xl mx-auto">
-          
-          <div className="p-5 rounded-xl bg-[#12101b] border border-amber-500/20 hover:border-amber-500/40 transition-colors">
-            <div className="w-10 h-10 rounded-lg bg-amber-950/60 border border-amber-500/30 flex items-center justify-center text-amber-300 mb-3">
-              <Compass className="w-5 h-5" />
-            </div>
-            <h3 className="font-cinzel text-base font-bold text-amber-100 mb-1">
-              {t.gameplayVideo.highlight1Title}
-            </h3>
-            <p className="text-xs text-stone-400 leading-relaxed">
-              {t.gameplayVideo.highlight1Desc}
-            </p>
-          </div>
-
-          <div className="p-5 rounded-xl bg-[#12101b] border border-amber-500/20 hover:border-amber-500/40 transition-colors">
-            <div className="w-10 h-10 rounded-lg bg-emerald-950/60 border border-emerald-500/30 flex items-center justify-center text-emerald-300 mb-3">
-              <ShieldCheck className="w-5 h-5" />
-            </div>
-            <h3 className="font-cinzel text-base font-bold text-amber-100 mb-1">
-              {t.gameplayVideo.highlight2Title}
-            </h3>
-            <p className="text-xs text-stone-400 leading-relaxed">
-              {t.gameplayVideo.highlight2Desc}
-            </p>
-          </div>
-
-          <div className="p-5 rounded-xl bg-[#12101b] border border-amber-500/20 hover:border-amber-500/40 transition-colors">
-            <div className="w-10 h-10 rounded-lg bg-purple-950/60 border border-purple-500/30 flex items-center justify-center text-purple-300 mb-3">
-              <Gamepad2 className="w-5 h-5" />
-            </div>
-            <h3 className="font-cinzel text-base font-bold text-amber-100 mb-1">
-              {t.gameplayVideo.highlight3Title}
-            </h3>
-            <p className="text-xs text-stone-400 leading-relaxed">
-              {t.gameplayVideo.highlight3Desc}
-            </p>
-          </div>
-
-        </div>
-
         {/* Strategic Dual Call To Actions below Video */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
           <button

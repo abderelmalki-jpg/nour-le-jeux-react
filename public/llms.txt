@@ -13,8 +13,8 @@
 - **Langues** : Français, Arabe et Anglais (textes et quiz ; de nombreuses répliques peuvent être écoutées dans les trois langues)
 
 ## Comment fonctionne le livre
-1. **Quiz de Sagesse face au Waswâs** : Aucune épée ni magie destructive. Chaque duel contre le Waswâs (les murmures du doute et de la paresse) se gagne par des réponses réfléchies, la connaissance morale et la maîtrise de soi.
-2. **Choix du Livre & Dilemmes Moraux** : Choix narratifs apprenant le respect des parents (Birr al-Walidayn), la douceur (Hilm), la patience (Sabr) et la véracité (Sidq).
+1. **Choix du Livre & Dilemmes Moraux** : Choix narratifs apprenant le respect des parents (Birr al-Walidayn), la douceur (Hilm), la patience (Sabr) et la véracité (Sidq).
+2. **Quiz** : Plus de 150 questions avec explications et sources, seul ou en famille. Aucune épée ni magie ; le Waswâs (les murmures du doute) est un élément du récit parmi d'autres.
 3. **Le Livre du Savoir** : Recueil interactif regroupant des sagesses, invocations (douas) et enseignements s'appuyant sur le Coran et des hadiths (notamment Sahîh al-Bukhâri et Sahîh Muslim), avec référence citée. Les auteurs ne sont pas savants ; une relecture par une personne de science est recommandée.
 4. **Dialogue en famille** : Chaque choix donne une occasion de parler ensemble entre parent et enfant.
 
@@ -26,7 +26,6 @@
 
 ## Liens d'Accès Direct
 - Jouer en ligne : https://playnour.online/
-- Démo combat Waswâs : https://playnour.online/#demo
 - Bande-annonce vidéo : https://playnour.online/#gameplay-video
 - Téléchargement APK Android : https://playnour.online/NOUR-LaVoieDeLaSagesse-final.apk
 - Politique de confidentialité : https://playnour.online/privacy.html

@@ -446,7 +446,7 @@ export interface Translations {
 export const translations: Record<Language, Translations> = {
   fr: {
     navbar: {
-      gameplay: 'Aperçu',
+      gameplay: 'Bande-annonce',
       adventure: "L'histoire",
       characters: 'Personnages',
       mechanics: 'Comment ça marche',
@@ -476,8 +476,8 @@ export const translations: Record<Language, Translations> = {
       adFreeBadge: '100% Sans Pub • Éthique',
       ctaDemo: 'Tester un Combat Quiz (Waswâs)',
       ctaVideo: 'Voir un aperçu (32s)',
-      feature1Title: 'Combats par Quiz de Sagesse',
-      feature1Desc: 'Remportez les duels contre le Waswâs grâce à des quiz de savoir et de discernement moral (sans armes ni magie).',
+      feature1Title: 'Une histoire à choix',
+      feature1Desc: "L'enfant décide comment Othmân réagit et voit ce que son choix change.",
       feature2Title: 'Plus de 150 questions de quiz',
       feature2Desc: 'Tawhīd, comportement (Adab) et hadiths : à jouer seul ou en famille, dans un salon privé avec un code.',
       feature3Title: 'Choix Moraux & Sources Citées',
@@ -621,14 +621,14 @@ export const translations: Record<Language, Translations> = {
         "Une erreur n'est pas définitive : on peut revenir au choix",
         'Idéal pour ouvrir une discussion entre parent et enfant'
       ],
-      mech3Title: 'Le Poteau aux Chemins',
-      mech3Desc: 'Un carrefour central symbolique où chaque embranchement explore une vertu fondamentale.',
-      mech3Badge: 'Le Poteau aux Chemins',
+      mech3Title: 'Les Quiz',
+      mech3Desc: "Pour revoir ce que l'on a appris, seul ou en famille.",
+      mech3Badge: 'Quiz',
       mech3Quote: "« Le chemin ne commence pas sous tes semelles, il commence dans ton cœur. Quand l'intention est sincère, chaque pas trouve son sens. » — Noura",
       mech3Points: [
-        'Des choix moraux clairs pour guider Othmân vers sa destinée',
-        'Aucun échec définitif : apprentissage bienveillant',
-        'Une progression accessible et captivante à travers 5 grands chapitres'
+        'Plus de 150 questions, avec explications et sources',
+        'Salon privé avec un code pour jouer en famille',
+        'Tawhīd, comportement (Adab) et hadiths'
       ],
       mech4Title: 'Le Livre du Savoir',
       mech4Desc: 'Des enseignements tirés du noble Coran et de la tradition prophétique authentique.',
@@ -1078,7 +1078,7 @@ export const translations: Record<Language, Translations> = {
       navHome: 'Accueil',
       navDemo: 'Démo du Waswâs',
       navChars: 'Personnages',
-      navMechanics: 'Mécaniques de Jeu',
+      navMechanics: 'Comment ça marche',
       navChapters: 'Les 5 Chapitres',
       navWisdom: 'Le Livre du Savoir',
       infoTitle: 'Informations',
@@ -1102,7 +1102,7 @@ export const translations: Record<Language, Translations> = {
   },
   en: {
     navbar: {
-      gameplay: 'Preview',
+      gameplay: 'Trailer',
       adventure: 'The Story',
       characters: 'Characters',
       mechanics: 'How it works',
@@ -1132,8 +1132,8 @@ export const translations: Record<Language, Translations> = {
       adFreeBadge: '100% Ad-Free • Ethical',
       ctaDemo: 'Test a Quiz Combat (Waswâs)',
       ctaVideo: 'Watch a preview (32s)',
-      feature1Title: 'Battles via Wisdom Quizzes',
-      feature1Desc: 'Win duels against Waswâs with knowledge and moral discernment instead of weapons or destructive magic.',
+      feature1Title: 'A story with choices',
+      feature1Desc: 'The child decides how Othman reacts and sees what that choice changes.',
       feature2Title: '150+ quiz questions',
       feature2Desc: 'Tawheed, manners (Adab) and hadiths: play alone or as a family, in a private room with a code.',
       feature3Title: 'Moral Choices & Cited Sources',
@@ -1277,14 +1277,14 @@ export const translations: Record<Language, Translations> = {
         'A mistake is never final: you can go back to the choice',
         'A good way to start a parent and child conversation'
       ],
-      mech3Title: 'The Post at the Paths',
-      mech3Desc: 'A symbolic central crossroads where each branch explores a fundamental virtue.',
-      mech3Badge: 'The Post of Paths',
+      mech3Title: 'The Quizzes',
+      mech3Desc: 'To go over what was learned, alone or as a family.',
+      mech3Badge: 'Quizzes',
       mech3Quote: '"The path doesn\'t begin beneath your feet, it begins in your heart. When the intention is sincere, every step finds its meaning." — Noura',
       mech3Points: [
-        'Clear moral choices to guide Othman towards his destiny',
-        'No permanent failure: kind learning',
-        'An accessible and captivating progression through 5 main chapters'
+        'More than 150 questions, with explanations and sources',
+        'Private room with a code to play as a family',
+        'Tawheed, good manners (Adab) and hadiths'
       ],
       mech4Title: 'The Book of Knowledge',
       mech4Desc: 'Teachings drawn from the noble Quran and the authentic prophetic tradition.',
@@ -1734,7 +1734,7 @@ export const translations: Record<Language, Translations> = {
       navHome: 'Welcome',
       navDemo: 'Demo of Waswâs',
       navChars: 'Characters',
-      navMechanics: 'Game Mechanics',
+      navMechanics: 'How it works',
       navChapters: 'The 5 Chapters',
       navWisdom: 'The Book of Knowledge',
       infoTitle: 'Information',
@@ -1758,7 +1758,7 @@ export const translations: Record<Language, Translations> = {
   },
   ar: {
     navbar: {
-      gameplay: 'لمحة',
+      gameplay: 'العرض',
       adventure: 'القصة',
       characters: 'الشخصيات',
       mechanics: 'كيف تُقرأ',
@@ -1788,8 +1788,8 @@ export const translations: Record<Language, Translations> = {
       adFreeBadge: '١٠٠٪ دون إعلانات • أخلاقية',
       ctaDemo: 'جرّب مواجهة الوسواس (كويز)',
       ctaVideo: 'شاهد لمحة (٣٢ ث)',
-      feature1Title: 'معارك باختبارات الحكمة (كويز)',
-      feature1Desc: 'انتصر في النزالات ضد الوسواس بحسن الاختيار والعلم النافع بدلاً من السيوف والسحر.',
+      feature1Title: 'قصة بالاختيارات',
+      feature1Desc: 'يقرّر الطفل كيف يتصرّف عثمان ويرى أثر اختياره.',
       feature2Title: 'أكثر من ١٥٠ سؤالًا',
       feature2Desc: 'في التوحيد والآداب والأحاديث: وحدك أو مع العائلة في غرفة خاصة برمز.',
       feature3Title: 'خيارات أخلاقية ومصادر موثوقة',
@@ -1933,14 +1933,14 @@ export const translations: Record<Language, Translations> = {
         'الخطأ ليس نهائيًا: يمكن الرجوع إلى الاختيار',
         'فرصة لفتح حوار بين الوالدين والطفل'
       ],
-      mech3Title: 'عمود مفترق الطرق',
-      mech3Desc: 'مفترق رمزي تتفرع منه مسارات الفصول، كل مسار يستكشف فضيلة قلبية كبرى.',
-      mech3Badge: 'مفترق الطرق',
+      mech3Title: 'الاختبارات',
+      mech3Desc: 'لمراجعة ما تعلّمناه، منفردين أو مع العائلة.',
+      mech3Badge: 'اختبارات',
       mech3Quote: '« الطريق لا يبدأ تحت قدميك، بل ينبع من نيتك في قلبك. وحين تصدق النية، تجد كل خطوة معناها. » — نورة',
       mech3Points: [
-        'قرارات أخلاقية واضحة تقود عثمان نحو غايته النبيلة',
-        'لا فشل نهائي: تعلّم برفق',
-        'تدرج مشوق وممتع عبر ٥ فصول كبرى'
+        'أكثر من ١٥٠ سؤالًا مع الشرح والمصدر',
+        'غرفة خاصة برمز للّعب مع العائلة',
+        'التوحيد والأدب والحديث'
       ],
       mech4Title: 'كتاب الحكمة والمعرفة',
       mech4Desc: 'قبسات نورانية من القرآن الكريم والسنة النبوية المطهرة.',
@@ -2390,7 +2390,7 @@ export const translations: Record<Language, Translations> = {
       navHome: 'الرئيسية',
       navDemo: 'مواجهة الوسواس',
       navChars: 'الشخصيات',
-      navMechanics: 'أسلوب اللعب',
+      navMechanics: 'كيف تُقرأ',
       navChapters: 'الفصول الخمسة',
       navWisdom: 'كتاب الحكمة',
       infoTitle: 'معلومات تقنية',

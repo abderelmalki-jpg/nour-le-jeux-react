@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { Volume2, VolumeX, Play, Compass, Sparkles, BookOpen, Users, ShieldAlert, Layers, Download, Crown, Menu, X, Check, MessageCircleHeart, Sun, Moon } from 'lucide-react';
+import { Volume2, VolumeX, Play, Compass, Sparkles, Layers, Download, Menu, X, Check, MessageCircleHeart, Sun, Moon } from 'lucide-react';
 import { GAME_URL, APK_DOWNLOAD_URL } from '../../data/gameData';
 import { trackApkDownloadClick, trackPlayGameClick } from '../../utils/analytics';
 import { useLanguage } from '../../context/LanguageContext';
@@ -128,27 +128,16 @@ export default function Navbar({ onOpenGame }: NavbarProps) {
     }
   };
 
-  // Essential desktop links to guarantee no overflow
+  // Seulement des liens vers des sections présentes sur la page
   const desktopNavLinks = [
     { label: t.navbar.motDuConcepteur, href: "#mot-du-concepteur", icon: MessageCircleHeart },
     { label: t.navbar.gameplay, href: "#gameplay-video", icon: Play },
-    { label: t.navbar.adventure, href: "#histoire", icon: Compass },
+    { label: t.navbar.mechanics, href: "#mecaniques", icon: Compass },
     { label: t.navbar.chapters, href: "#chapitres", icon: Layers },
-    { label: t.navbar.offers, href: "#tarifs", icon: Crown },
   ];
 
   // Full links in mobile drawer
-  const allNavLinks = [
-    { label: t.navbar.motDuConcepteur, href: "#mot-du-concepteur", icon: MessageCircleHeart },
-    { label: t.navbar.gameplay, href: "#gameplay-video", icon: Play },
-    { label: t.navbar.adventure, href: "#histoire", icon: Compass },
-    { label: t.navbar.characters, href: "#personnages", icon: Users },
-    { label: t.navbar.mechanics, href: "#mecaniques", icon: Sparkles },
-    { label: t.navbar.demoWaswas, href: "#demo", icon: ShieldAlert },
-    { label: t.navbar.chapters, href: "#chapitres", icon: Layers },
-    { label: t.navbar.wisdomBook, href: "#savoir", icon: BookOpen },
-    { label: t.navbar.offers, href: "#tarifs", icon: Crown },
-  ];
+  const allNavLinks = [...desktopNavLinks, { label: 'FAQ', href: "#faq", icon: Sparkles }];
 
   const languagesList: { code: Language; label: string; shortLabel: string }[] = [
     { code: 'fr', label: 'Français', shortLabel: 'FR' },

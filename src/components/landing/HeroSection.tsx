@@ -6,11 +6,10 @@ import { useLanguage } from '../../context/LanguageContext';
 
 interface HeroSectionProps {
   onOpenGame: () => void;
-  onScrollToDemo: () => void;
   onScrollToVideo?: () => void;
 }
 
-export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVideo }: HeroSectionProps) {
+export default function HeroSection({ onOpenGame, onScrollToVideo }: HeroSectionProps) {
   const { t } = useLanguage();
   const heroVideoRef = useRef<HTMLVideoElement>(null);
   const [isHeroPlaying, setIsHeroPlaying] = useState(true);
@@ -89,7 +88,7 @@ export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVide
               
               {/* Direct Value Proposition Header */}
               <h2 className="font-cinzel text-xl sm:text-2xl lg:text-3xl text-[#fce8a6] font-bold tracking-wide leading-snug">
-                {t.hero.titleLine1} — {t.hero.titleLine2}
+                {t.hero.titleLine1}
               </h2>
 
               {/* Poetic Sub-tagline preserved */}
@@ -102,24 +101,6 @@ export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVide
             <p className="text-base sm:text-lg text-[#ede2cf] leading-relaxed max-w-2xl mx-auto lg:mx-0 font-sans font-normal">
               {t.hero.description}
             </p>
-
-            {/* Combat by Quiz Highlight Banner (Zero Sword / Zero Destructive Magic) */}
-            <div className="hero-quiz-card p-3.5 sm:p-4 rounded-2xl bg-gradient-to-r from-[#201530]/90 via-[#181126]/90 to-[#1b1910]/90 border border-amber-400/40 shadow-[0_4px_25px_rgba(0,0,0,0.5)] max-w-xl mx-auto lg:mx-0 flex items-start gap-3.5 text-left">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500/25 via-purple-500/20 to-amber-600/20 border border-amber-400/60 flex items-center justify-center shrink-0 text-xl shadow-inner">
-                ⚔️
-              </div>
-              <div className="space-y-1">
-                <div className="font-cinzel text-xs sm:text-sm font-bold text-amber-200 flex items-center gap-2 flex-wrap">
-                  <span>{t.hero.combatQuizPillTitle}</span>
-                  <span className="px-2 py-0.5 rounded-full bg-emerald-950/90 border border-emerald-400/70 text-[10px] text-emerald-300 font-sans font-bold uppercase tracking-wider shadow-sm">
-                    Gameplay Clé • 100% Sagesse
-                  </span>
-                </div>
-                <p className="text-xs sm:text-sm text-[#e8dac1] leading-relaxed font-sans font-normal">
-                  {t.hero.combatQuizPillDesc}
-                </p>
-              </div>
-            </div>
 
             {/* Key Value Checklist */}
             <div className="grid grid-cols-2 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-[#e0cfb4] pt-1 max-w-lg mx-auto lg:mx-0">
@@ -186,17 +167,6 @@ export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVide
                   <span>{t.hero.ctaVideo}</span>
                 </button>
                 
-                <span className="text-stone-500 hidden sm:inline">•</span>
-
-                <button
-                  id="btn-hero-demo"
-                  onClick={onScrollToDemo}
-                  className="inline-flex items-center gap-1.5 text-xs text-purple-300 font-semibold hover:text-purple-200 transition-colors cursor-pointer"
-                >
-                  <Sparkles className="w-3.5 h-3.5 text-purple-400" />
-                  <span>{t.hero.ctaDemo}</span>
-                </button>
-
                 <span className="text-stone-500 hidden sm:inline">•</span>
 
                 <a
@@ -294,72 +264,7 @@ export default function HeroSection({ onOpenGame, onScrollToDemo, onScrollToVide
                 </div>
               </div>
 
-              <div className="absolute top-10 -right-6 bg-[#161322] border border-purple-500/40 rounded-xl p-2.5 shadow-xl flex items-center gap-3 backdrop-blur-md hidden md:flex z-20">
-                <img
-                  src="/game-assets/waswas.png"
-                  alt="Waswâs"
-                  className="w-10 h-10 object-contain rounded-lg bg-purple-950/40 p-1 border border-purple-500/30"
-                />
-                <div>
-                  <div className="text-xs font-bold text-purple-300 font-cinzel">{t.hero.waswasTitle}</div>
-                  <div className="text-[10px] text-purple-900 dark:text-purple-300/80 font-medium">{t.hero.waswasRole}</div>
-                </div>
-              </div>
-
             </div>
-          </div>
-
-        </div>
-
-        {/* 4 Feature Highlights Grid */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-          
-          <div className="p-5 rounded-xl bg-[#13111c]/80 border border-amber-500/20 hover:border-amber-400/40 transition-all hover:-translate-y-1 group">
-            <div className="w-10 h-10 rounded-lg bg-purple-950/60 border border-purple-500/30 flex items-center justify-center mb-3 text-purple-300 group-hover:scale-110 transition-transform">
-              <Shield className="w-5 h-5" />
-            </div>
-            <h4 className="font-cinzel text-base font-bold text-amber-100 mb-1">
-              {t.hero.featWaswasTitle}
-            </h4>
-            <p className="text-xs text-stone-400 leading-relaxed">
-              {t.hero.featWaswasDesc}
-            </p>
-          </div>
-
-          <div className="p-5 rounded-xl bg-[#13111c]/80 border border-amber-500/20 hover:border-amber-400/40 transition-all hover:-translate-y-1 group">
-            <div className="w-10 h-10 rounded-lg bg-emerald-950/60 border border-emerald-500/30 flex items-center justify-center mb-3 text-emerald-300 group-hover:scale-110 transition-transform">
-              <HeartHandshake className="w-5 h-5" />
-            </div>
-            <h4 className="font-cinzel text-base font-bold text-amber-100 mb-1">
-              {t.hero.featBridgesTitle}
-            </h4>
-            <p className="text-xs text-stone-400 leading-relaxed">
-              {t.hero.featBridgesDesc}
-            </p>
-          </div>
-
-          <div className="p-5 rounded-xl bg-[#13111c]/80 border border-amber-500/20 hover:border-amber-400/40 transition-all hover:-translate-y-1 group">
-            <div className="w-10 h-10 rounded-lg bg-amber-950/60 border border-amber-500/30 flex items-center justify-center mb-3 text-amber-300 group-hover:scale-110 transition-transform">
-              <Compass className="w-5 h-5" />
-            </div>
-            <h4 className="font-cinzel text-base font-bold text-amber-100 mb-1">
-              {t.hero.featCrossroadsTitle}
-            </h4>
-            <p className="text-xs text-stone-400 leading-relaxed">
-              {t.hero.featCrossroadsDesc}
-            </p>
-          </div>
-
-          <div className="p-5 rounded-xl bg-[#13111c]/80 border border-amber-500/20 hover:border-amber-400/40 transition-all hover:-translate-y-1 group">
-            <div className="w-10 h-10 rounded-lg bg-sky-950/60 border border-sky-500/30 flex items-center justify-center mb-3 text-sky-300 group-hover:scale-110 transition-transform">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <h4 className="font-cinzel text-base font-bold text-amber-100 mb-1">
-              {t.hero.featKnowledgeTitle}
-            </h4>
-            <p className="text-xs text-stone-400 leading-relaxed">
-              {t.hero.featKnowledgeDesc}
-            </p>
           </div>
 
         </div>

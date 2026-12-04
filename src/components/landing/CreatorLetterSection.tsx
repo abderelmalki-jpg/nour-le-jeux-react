@@ -13,7 +13,7 @@ export default function CreatorLetterSection({ onOpenGame }: CreatorLetterSectio
   const [isExpanded, setIsExpanded] = React.useState(false);
 
   return (
-    <section id="mot-du-concepteur" className="py-16 sm:py-24 bg-[#0a080e] relative overflow-hidden">
+    <section id="mot-du-concepteur" className="py-14 bg-[#0a080e] relative overflow-hidden">
       
       {/* Mirage Desert Glows */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[650px] h-[650px] bg-amber-600/5 blur-[160px] pointer-events-none" />
@@ -91,6 +91,9 @@ export default function CreatorLetterSection({ onOpenGame }: CreatorLetterSectio
             </p>
 
             <p>{t.creatorLetter.p1}</p>
+            {/* Expandable Extended Narrative */}
+            {isExpanded && (
+              <div className="space-y-5 pt-2 border-t border-white/5 animate-in fade-in duration-300">
             <p>{t.creatorLetter.p2}</p>
 
             {/* Highlighted Callout Quote in Codex Style */}
@@ -104,9 +107,6 @@ export default function CreatorLetterSection({ onOpenGame }: CreatorLetterSectio
               </p>
             </div>
 
-            {/* Expandable Extended Narrative */}
-            {isExpanded && (
-              <div className="space-y-5 pt-2 border-t border-white/5 animate-in fade-in duration-300">
                 <p>{t.creatorLetter.p3}</p>
                 <p>{t.creatorLetter.p4}</p>
                 <p>{t.creatorLetter.p5}</p>
