@@ -13,55 +13,53 @@ Nour : Jeu Islamique & Quiz
 
 ### Description courte
 ```text
-Livre interactif et quiz islamique : adab, Coran, hadiths, en famille. Gratuit
+Histoire à choix pour apprendre l'adab, 150+ questions et salons en famille
 ```
 
 ### Description complète
 ```text
-Nour : La Voie de la Sagesse est un livre interactif et un quiz islamique pour les enfants dès 7 ans et pour toute la famille. Suis Othmân, un jeune garçon guidé par sa maman Noura et par un vieux Sage, et apprends l'adab (le bon comportement) en faisant tes propres choix.
+Nour est un livre interactif où tes choix t'apprennent l'adab (le bon comportement) et les valeurs de l'islam. Avec aussi un quiz de plus de 150 questions et des parties à plusieurs en salon privé. Pour les enfants dès 7 ans, la famille et les amis.
 
 Gratuit, sans publicité, sans achat intégré et sans création de compte.
 
-Ici, pas d'épée ni de magie. Ce qu'Othmân affronte, ce sont ses doutes, sa colère et ses hésitations, que le Waswâs lui souffle tout bas. À chaque rencontre, une histoire. À chaque histoire, un choix : que ferais-tu à sa place ?
-
-UNE HISTOIRE EN CINQ CHAPITRES
+UNE HISTOIRE À CHOIX EN CINQ CHAPITRES
+Suis Othmân, un jeune garçon guidé par sa maman Noura et par un vieux Sage. Ici, pas d'épée ni de magie : il affronte ses doutes, sa colère et ses hésitations, que le Waswâs lui souffle tout bas. À chaque situation, un choix : que ferais-tu à sa place ?
 • Le premier pas : sortir de sa chambre et aller vers les autres
 • La colère : apprendre la douceur (hilm)
 • L'épreuve : ne pas abandonner et faire confiance à Allah (tawakkul)
 • La reconnaissance : la bonté envers ceux qui t'aiment, tes parents
 • La persévérance : continuer jusqu'au sommet (sabr)
-Du village à la mosquée, jusqu'aux chemins les plus reculés, chaque chapitre est illustré et se lit à ton rythme.
 
-UN LIVRE INTERACTIF, PAS UN JEU DE COMBAT
+UN LIVRE INTERACTIF
 • Tu lis l'histoire ou tu l'écoutes, tu touches pour avancer, tu choisis tes réponses
 • De nombreuses répliques peuvent être écoutées à voix haute
 • Des personnages illustrés sans traits de visage
 • Une carte du chemin pour suivre ta progression
 
-QUIZ ISLAMIQUE POUR APPRENDRE EN S'AMUSANT
-• Plus de 150 questions avec explications et sources
-• Huit grands thèmes : croyance et tawhîd, Coran et sourates, prière et purification, jeûne, zakât et Hajj, vie du Prophète, prophètes et messagers, compagnons et califes, éthique et invocations
-• Trois niveaux : débutant, intermédiaire, étudiant
-• Mode Apprentissage : entraîne-toi par thème et par niveau
-• Mode Compétition : défi chronométré de deux minutes, points de rapidité et records personnels
+QUIZ ISLAMIQUE : PLUS DE 150 QUESTIONS
+Un quiz complet, qui se lance directement, avec ou sans l'histoire.
+• Huit grands thèmes : croyance et tawhîd ; Coran et sourates ; prière et purification ; jeûne, zakât et Hajj ; vie du Prophète ; prophètes et messagers ; compagnons et califes ; éthique et invocations
+• Après chaque réponse : une explication et sa source, pour comprendre et retenir
+• Trois niveaux (débutant, intermédiaire, étudiant) qui se débloquent au fil des bonnes réponses
+• Mode Apprentissage : choisis ton thème et ton niveau, avance à ton rythme et suis les questions réussies
+• Une série de jours à faire grandir en revenant chaque jour
+• Mode Compétition : deux minutes pour répondre au plus grand nombre de questions ; plus tu es rapide, plus la bonne réponse rapporte, et une erreur coûte des points
+• Tes records personnels, gardés sur ton appareil
 
-QUIZ À PLUSIEURS, EN FAMILLE OU ENTRE AMIS
-• De 2 à 10 joueurs avec un simple code de partie
-• Dix questions de 20 secondes, des points de rapidité, un classement et une revanche
+MULTIJOUEUR EN SALON PRIVÉ, EN FAMILLE OU ENTRE AMIS
+• Crée un salon et partage son code : seuls ceux qui ont le code peuvent entrer
+• De 2 à 10 joueurs
+• Dix questions de 20 secondes, des points de rapidité, un classement, un podium et une revanche
+• Chacun joue dans sa langue : français, arabe ou anglais
 • Pas de messagerie : dans l'application, chacun choisit son nom dans une liste de prénoms
-
-AU QUOTIDIEN
-• Des quêtes à réaliser dans la vraie vie : un sourire sincère, un espace rangé, un merci, une nouvelle invocation, la maîtrise de la colère
-• Des habitudes du jour à valider et des points d'expérience
-• Un rappel quotidien facultatif
+• Une connexion Internet est nécessaire pour jouer à plusieurs
 
 EN FRANÇAIS, EN ARABE ET EN ANGLAIS
 Textes et quiz en trois langues, répliques à écouter dans les trois langues. L'interface s'affiche de droite à gauche en arabe.
 
 POUR TOUTE LA FAMILLE
-• Une histoire islamique et un jeu éducatif pour enfants musulmans
+• Un jeu islamique éducatif pour enfants et parents
 • Sans violence, sans publicité, sans achat intégré, sans compte
-• Idéal pour lire, écouter et jouer ensemble à la maison
 • Pour apprendre par l'exemple les valeurs de l'islam, l'adab et les hadiths
 
 CONFIDENTIALITÉ
@@ -70,7 +68,7 @@ Politique de confidentialité : https://playnour.online/privacy.html
 
 Les versets, hadiths et invocations sont présentés avec leurs sources. Une erreur ? Écris-nous depuis https://playnour.online et nous la corrigerons.
 
-Le premier pas est le plus difficile. Viens découvrir ta lumière.
+Fais tes choix, apprends l'adab, puis invite ta famille dans ton salon.
 ```
 
 ### Notes de version (1.1.18)
@@ -87,55 +85,53 @@ Nour: Islamic Game & Quiz
 
 ### Short description
 ```text
-Interactive story and Islamic quiz for kids: adab, Quran and hadith. Free.
+A story of choices to learn adab, 150+ quiz questions and family rooms
 ```
 
 ### Full description
 ```text
-Nour: The Path of Wisdom is an interactive story book and an Islamic quiz for children aged 7 and up and the whole family. Follow Othman, a young boy guided by his mother Noura and by an old Sage, and learn adab (good manners) by making your own choices.
+Nour is an interactive book where your choices teach you adab (good manners) and the values of Islam. It also has a quiz of more than 150 questions and multiplayer games in private rooms. For children aged 7 and up, family and friends.
 
 Free, with no ads, no in-app purchases and no account to create.
 
-There are no swords or magic here. What Othman faces are his doubts, his anger and his hesitations, which the Waswas whispers to him. Every encounter is a story. Every story is a choice: what would you do in his place?
-
-A STORY IN FIVE CHAPTERS
+A STORY OF CHOICES IN FIVE CHAPTERS
+Follow Othman, a young boy guided by his mother Noura and by an old Sage. There are no swords or magic here: he faces his doubts, his anger and his hesitations, which the Waswas whispers to him. In every situation, a choice: what would you do in his place?
 • The first step: leaving his room and reaching out to others
 • Anger: learning gentleness (hilm)
 • The trial: not giving up and trusting Allah (tawakkul)
 • Gratitude: kindness to those who love you, your parents
 • Perseverance: keeping on to the summit (sabr)
-From the village to the mosque and the most remote paths, every chapter is illustrated and read at your own pace.
 
-AN INTERACTIVE BOOK, NOT A FIGHTING GAME
+AN INTERACTIVE BOOK
 • Read the story or listen to it, tap to move on, choose your answers
 • Many lines can be listened to aloud
 • Illustrated characters drawn without facial features
 • A path map to follow your progress
 
-ISLAMIC QUIZ TO LEARN WHILE HAVING FUN
-• More than 150 questions with explanations and sources
-• Eight main themes: belief and tawhid, the Quran and its surahs, prayer and purification, fasting, zakat and Hajj, the life of the Prophet, prophets and messengers, companions and caliphs, ethics and supplications
-• Three levels: beginner, intermediate, student
-• Learning mode: practise by theme and by level
-• Competition mode: a two-minute timed challenge, speed points and personal records
+ISLAMIC QUIZ: MORE THAN 150 QUESTIONS
+A full quiz that you can start directly, with or without the story.
+• Eight main themes: belief and tawhid; the Quran and its surahs; prayer and purification; fasting, zakat and Hajj; the life of the Prophet; prophets and messengers; companions and caliphs; ethics and supplications
+• After each answer: an explanation and its source, to understand and remember
+• Three levels (beginner, intermediate, student) unlocked as you answer correctly
+• Learning mode: pick your theme and level, go at your own pace and track the questions you have passed
+• A day streak that grows when you come back every day
+• Competition mode: two minutes to answer as many questions as you can; the faster you are, the more a right answer earns, and a mistake costs points
+• Your personal records, kept on your device
 
-MULTIPLAYER QUIZ FOR FAMILY AND FRIENDS
-• From 2 to 10 players with a simple game code
-• Ten questions of 20 seconds, speed points, a ranking and a rematch
+MULTIPLAYER IN PRIVATE ROOMS, WITH FAMILY OR FRIENDS
+• Create a room and share its code: only people with the code can join
+• From 2 to 10 players
+• Ten questions of 20 seconds, speed points, a ranking, a podium and a rematch
+• Everyone plays in their own language: French, Arabic or English
 • No chat: in the app, everyone picks a name from a list of first names
-
-EVERY DAY
-• Quests to do in real life: a sincere smile, a tidy space, a thank you, a new supplication, keeping calm when angry
-• Daily habits to tick off and experience points
-• An optional daily reminder
+• An Internet connection is needed to play together
 
 IN FRENCH, ARABIC AND ENGLISH
 Text and quizzes in three languages, with lines you can listen to in all three. The interface reads right to left in Arabic.
 
 FOR THE WHOLE FAMILY
-• An Islamic story and an educational game for Muslim children
+• An educational Islamic game for children and parents
 • No violence, no ads, no in-app purchases, no account
-• Ideal for reading, listening and playing together at home
 • Learn the values of Islam, adab and hadith by example
 
 PRIVACY
@@ -144,7 +140,7 @@ Privacy policy: https://playnour.online/privacy.html
 
 Verses, hadiths and supplications come with their sources. Spotted a mistake? Write to us from https://playnour.online and we will fix it.
 
-The first step is the hardest. Come and discover your light.
+Make your choices, learn adab, then invite your family into your room.
 ```
 
 ### What's new (1.1.18)
@@ -161,55 +157,53 @@ New: multiplayer quiz to play with family and friends using a game code (2 to 10
 
 ### الوصف المختصر
 ```text
-قصة تفاعلية ومسابقة إسلامية للأطفال: الأدب والقرآن والحديث. مجاني.
+قصة بالاختيارات لتعلّم الأدب، وأكثر من 150 سؤالًا وغرف للأسرة
 ```
 
 ### الوصف الكامل
 ```text
-نور: طريق الحكمة كتاب تفاعلي ومسابقة إسلامية للأطفال من سن 7 سنوات ولكل الأسرة. رافق عثمان، الفتى الذي ترشده أمه نورا وحكيم عجوز، وتعلّم الأدب (حسن السلوك) من خلال اختياراتك أنت.
+نور كتاب تفاعلي تعلّمك فيه اختياراتك الأدب (حسن السلوك) وقيم الإسلام. وفيه أيضًا مسابقة بأكثر من 150 سؤالًا ولعب جماعي في غرف خاصة. للأطفال من سن 7 سنوات وللأسرة والأصدقاء.
 
 مجاني، بلا إعلانات، بلا مشتريات داخل التطبيق وبلا إنشاء حساب.
 
-لا سيوف هنا ولا سحر. ما يواجهه عثمان هو شكوكه وغضبه وتردده، يهمس بها له الوسواس. في كل لقاء حكاية، وفي كل حكاية اختيار: ماذا كنت ستفعل مكانه؟
-
-قصة في خمسة فصول
+قصة بالاختيارات في خمسة فصول
+رافق عثمان، الفتى الذي ترشده أمه نورا وحكيم عجوز. لا سيوف هنا ولا سحر: إنه يواجه شكوكه وغضبه وتردده التي يهمس بها له الوسواس. وفي كل موقف اختيار: ماذا كنت ستفعل مكانه؟
 • الخطوة الأولى: الخروج من غرفته والتوجه نحو الآخرين
 • الغضب: تعلّم الحلم
 • الابتلاء: عدم الاستسلام والتوكل على الله
 • الامتنان: الإحسان إلى من يحبونك، ومنهم والداك
 • المثابرة: مواصلة الطريق حتى القمة (الصبر)
-من القرية إلى المسجد وحتى أبعد الدروب، كل فصل مصوَّر ويُقرأ بإيقاعك.
 
-كتاب تفاعلي وليس لعبة قتال
+كتاب تفاعلي
 • تقرأ القصة أو تستمع إليها، وتلمس الشاشة لتتقدم، وتختار إجاباتك
 • يمكن الاستماع إلى كثير من الحوارات بصوت مسموع
 • شخصيات مرسومة دون ملامح وجه
 • خريطة للطريق لمتابعة تقدمك
 
-مسابقة إسلامية للتعلم والمتعة
-• أكثر من 150 سؤالًا مع الشرح والمصادر
-• ثمانية محاور: العقيدة والتوحيد، القرآن والسور، الصلاة والطهارة، الصيام والزكاة والحج، سيرة النبي، الأنبياء والرسل، الصحابة والخلفاء، الأخلاق والأدعية
-• ثلاثة مستويات: مبتدئ ومتوسط وطالب
-• وضع التعلم: تدرّب حسب المحور والمستوى
-• وضع التحدي: مباراة بوقت محدد مدتها دقيقتان، ونقاط للسرعة وأرقام قياسية شخصية
+مسابقة إسلامية: أكثر من 150 سؤالًا
+مسابقة متكاملة تبدأ مباشرة، مع القصة أو بدونها.
+• ثمانية محاور: العقيدة والتوحيد؛ القرآن والسور؛ الصلاة والطهارة؛ الصيام والزكاة والحج؛ سيرة النبي؛ الأنبياء والرسل؛ الصحابة والخلفاء؛ الأخلاق والأدعية
+• بعد كل إجابة: شرح ومصدره، للفهم والحفظ
+• ثلاثة مستويات (مبتدئ ومتوسط وطالب) تُفتح مع الإجابات الصحيحة
+• وضع التعلم: اختر المحور والمستوى، وتقدّم على مهلك، وتابع الأسئلة التي نجحت فيها
+• سلسلة أيام تكبر كلما عدت كل يوم
+• وضع التحدي: دقيقتان للإجابة عن أكبر عدد من الأسئلة؛ كلما أسرعت زادت نقاط الإجابة الصحيحة، والخطأ يُنقص النقاط
+• أرقامك القياسية الشخصية محفوظة على جهازك
 
-مسابقة جماعية مع الأسرة والأصدقاء
-• من 2 إلى 10 لاعبين برمز لعبة بسيط
-• عشرة أسئلة مدة كل منها 20 ثانية، ونقاط للسرعة وترتيب وإعادة المباراة
+لعب جماعي في غرفة خاصة مع الأسرة أو الأصدقاء
+• أنشئ غرفة وشارك رمزها: لا يدخلها إلا من لديه الرمز
+• من 2 إلى 10 لاعبين
+• عشرة أسئلة مدة كل منها 20 ثانية، ونقاط للسرعة وترتيب ومنصة تتويج وإعادة المباراة
+• يلعب كل واحد بلغته: العربية أو الفرنسية أو الإنجليزية
 • بلا محادثات: يختار كل لاعب في التطبيق اسمه من قائمة أسماء
-
-في كل يوم
-• مهام تنفذها في الحياة الواقعية: ابتسامة صادقة، مكان مرتب، كلمة شكر، دعاء جديد، ضبط الغضب
-• عادات يومية تؤكدها ونقاط خبرة
-• تذكير يومي اختياري
+• يلزم الاتصال بالإنترنت للعب الجماعي
 
 بالعربية والفرنسية والإنجليزية
 النصوص والمسابقات بثلاث لغات، ويمكن الاستماع إلى الحوارات بالثلاث. تظهر الواجهة من اليمين إلى اليسار بالعربية.
 
 لكل الأسرة
-• قصة إسلامية ولعبة تعليمية للأطفال المسلمين
+• لعبة إسلامية تعليمية للأطفال والآباء
 • بلا عنف، بلا إعلانات، بلا مشتريات داخل التطبيق، بلا حساب
-• مناسب للقراءة والاستماع واللعب معًا في البيت
 • لتعلّم قيم الإسلام والأدب والأحاديث بالقدوة
 
 الخصوصية
@@ -218,7 +212,7 @@ New: multiplayer quiz to play with family and friends using a game code (2 to 10
 
 الآيات والأحاديث والأدعية معروضة مع مصادرها. وجدت خطأ؟ راسلنا عبر https://playnour.online وسنصححه.
 
-الخطوة الأولى هي الأصعب. تعال واكتشف نورك.
+اختر، وتعلّم الأدب، ثم ادعُ أسرتك إلى غرفتك.
 ```
 
 ### ملاحظات الإصدار (1.1.18)
@@ -231,6 +225,6 @@ New: multiplayer quiz to play with family and friends using a game code (2 to 10
 - Google indexe le titre, la description courte et la description complète. Les mots clés visés (jeu islamique, quiz islamique, jeu éducatif, adab, Coran, hadith, enfants musulmans, histoire islamique, quiz multijoueur, en famille) sont déjà dans le texte, sans répétition forcée : ne pas en ajouter d'autres de façon artificielle.
 - Catégorie : Jeux, puis Éducatif ou Questions (selon ce que la console propose) ; étiquettes à choisir dans la console parmi « éducatif », « questions », « famille ».
 - Titre : le mot « Quiz » et « Jeu Islamique » sont dans les 30 caractères ; ne pas rallonger.
-- Les captures (frise) portent les messages : livre interactif, choix, cinq chapitres, quiz avec sources, quêtes. Garder la même ligne dans les textes.
+- Ordre voulu : d'abord l'histoire à choix (apprendre l'adab), puis le quiz (plus de 150 questions) et le multijoueur en salon privé, bien visibles. Ne pas mettre en avant les quêtes « dans la vraie vie » (appelées à être réduites). La frise suit la même ligne (`art_incoming/frise_v2`).
 - À relire par une personne de science avant publication : la présentation des chapitres, des thèmes de quiz et des citations. L'arabe ci-dessus est une rédaction à faire relire par un arabophone.
 - La description se met à jour sans nouvelle version ; la modification passe par l'examen Google (publication gérée activée).

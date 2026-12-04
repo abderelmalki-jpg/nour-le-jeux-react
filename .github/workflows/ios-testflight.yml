@@ -48,6 +48,10 @@ jobs:
       - name: Synchroniser Capacitor iOS
         run: npx cap sync ios
 
+      - name: Retirer les vidéos et images promotionnelles du site
+        # Elles servent à la page d'accueil web, jamais affichée dans l'application
+        run: rm -f ios/App/App/public/nour_promo_*.mp4 ios/App/App/public/start_frame_nour*.jpg ios/App/App/public/flyer_nour_stores.png ios/App/App/public/nour_le_jeu_trailer_25s.mp4
+
       - name: Choisir Xcode
         run: |
           # Apple exige un build avec le SDK iOS récent : on prend le Xcode le plus récent du runner
