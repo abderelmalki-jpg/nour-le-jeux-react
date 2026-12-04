@@ -6,6 +6,7 @@ import {
   Home,
   BookOpen,
   Trophy,
+  Users,
   BarChart3,
   SlidersHorizontal,
   CheckCircle,
@@ -52,6 +53,8 @@ interface IslamicQuizModalProps {
   initialCategory?: string;
   storyQuizzes?: Record<string, Quiz>;
   standalone?: boolean;
+  /** Ouvre le quiz à plusieurs (site web uniquement) : ajoute une tuile « Multijoueur » à l'accueil du quiz. */
+  onOpenMultiplayer?: () => void;
 }
 
 type QuizTab = 'home' | 'training' | 'competition' | 'leaderboard' | 'info';
@@ -81,6 +84,27 @@ const RIBBON_PALETTE = [
   'from-[#6d28d9] to-[#5b21b6] text-[#f5f3ff] border-[#2e1065]',
 ];
 
+/** Tuile de l'accueil du quiz : icône à gauche, titre et description à droite (compacte, sans défilement). */
+const HomeTile: React.FC<{
+  onClick: () => void;
+  tone: 'green' | 'gold' | 'cedar';
+  icon: React.ReactNode;
+  title: string;
+  desc: string;
+}> = ({ onClick, tone, icon, title, desc }) => (
+  <button onClick={onClick} className={`w-full max-w-md group wood-card wood-card-${tone} px-4 py-3 text-start cursor-pointer`}>
+    <div className="flex items-center gap-3.5 relative z-10">
+      <div className="w-11 h-11 shrink-0 rounded-xl bg-black/25 border-2 border-amber-200/70 flex items-center justify-center text-amber-100 shadow-inner">
+        {icon}
+      </div>
+      <div className="min-w-0 flex-1">
+        <h2 className="font-pixel font-black text-base sm:text-lg leading-tight wood-text-engraved tracking-wider uppercase">{title}</h2>
+        <p className="mt-0.5 text-[11px] sm:text-xs leading-snug text-amber-50 font-semibold drop-shadow-[0_1px_1px_rgba(0,0,0,0.65)]">{desc}</p>
+      </div>
+    </div>
+  </button>
+);
+
 export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   completedQuizIds = [],
   onCompleteQuiz,
@@ -88,7 +112,8 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   onClose,
   initialCategory,
   storyQuizzes,
-  standalone = false
+  standalone = false,
+  onOpenMultiplayer
 }) => {
   const { language, isRtl } = useLanguage();
 
@@ -139,6 +164,8 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         homeTrainDesc: 'تَدَرَّبْ بِحَسَبِ الْمَوْضُوعِ وَالْمُسْتَوَى مَعَ الشَّرْحِ وَالْمَصَادِرِ',
         homeCompTitle: 'وَضْعُ الْمُنَافَسَةِ',
         homeCompDesc: 'تَحَدِّي دَقِيقَتَيْنِ • نِقَاطٌ بِالسُّرْعَةِ وَأَرْقَامُكَ الْقِيَاسِيَّةُ',
+        homeMultiTitle: 'اللَّعِبُ مَعَ الْآخَرِينَ',
+        homeMultiDesc: 'تَحَدَّ عَائِلَتَكَ وَأَصْدِقَاءَكَ بِرَمْزِ لُعْبَةٍ',
         bestScoreLabel: 'أَفْضَلُ نَتِيجَةٍ لَكَ',
         seeRanking: 'عَرْضُ أَرْقَامِي',
         allThemes: 'كُلُّ الْأَسْئِلَةِ',
@@ -207,6 +234,8 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         homeTrainDesc: 'Practice by topic & level at your own pace with cited sources',
         homeCompTitle: 'Competition Mode',
         homeCompDesc: '2:00 timed challenge • Speed points & personal records',
+        homeMultiTitle: 'Multiplayer',
+        homeMultiDesc: 'Challenge your family and friends with a game code',
         bestScoreLabel: 'Your Best Score',
         seeRanking: 'See my records',
         allThemes: 'All Questions',
@@ -274,6 +303,8 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
       homeTrainDesc: 'Entraîne-toi par thème et par niveau, avec explications et sources',
       homeCompTitle: 'Compétition',
       homeCompDesc: 'Défi 2:00 • Points de rapidité & records personnels',
+      homeMultiTitle: 'Multijoueur',
+      homeMultiDesc: 'Défie ta famille et tes amis avec un code de partie',
       bestScoreLabel: 'Ton Meilleur Score',
       seeRanking: 'Voir mes records',
       allThemes: 'Toutes les Questions',
@@ -698,48 +729,33 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
           {/* TAB 1 : HOME (Apprentissage / Compétition medallions) */}
           {/* ===================================================== */}
           {activeTab === 'home' && (
-            <div className="p-5 sm:p-7 flex flex-col items-center justify-center min-h-full gap-5">
-              {/* Pancarte Bois Peint Vert : Apprentissage */}
-              <button
+            <div className="p-4 flex flex-col items-center justify-center min-h-full gap-2.5">
+              <HomeTile
+                tone="green"
+                icon={<BookOpen className="w-5 h-5" />}
+                title={ui.homeTrainTitle}
+                desc={ui.homeTrainDesc}
                 onClick={() => {
                   setSelectedTheme(null);
                   switchTab('training');
                 }}
-                className="w-full max-w-md group wood-card wood-card-green p-5 sm:p-6 text-center cursor-pointer"
-              >
-                <div className="flex flex-col items-center gap-1.5 relative z-10">
-                  <div className="w-11 h-11 rounded-xl bg-black/25 border-2 border-amber-300/60 flex items-center justify-center text-amber-200 mb-1 shadow-inner">
-                    <BookOpen className="w-5 h-5" />
-                  </div>
-                  <h2 className="font-pixel font-black text-xl sm:text-2xl wood-text-engraved tracking-wider uppercase">
-                    {ui.homeTrainTitle}
-                  </h2>
-                  <p className="text-xs sm:text-sm text-emerald-50/95 font-semibold max-w-xs drop-shadow-[0_1px_1px_rgba(0,0,0,0.65)]">
-                    {ui.homeTrainDesc}
-                  </p>
-                </div>
-              </button>
+              />
 
-              {/* Pancarte Bois Doré : Compétition */}
-              <button
+              <HomeTile
+                tone="gold"
+                icon={<Trophy className="w-5 h-5" />}
+                title={ui.homeCompTitle}
+                desc={ui.homeCompDesc}
                 onClick={() => {
                   setCompPhase('setup');
                   switchTab('competition');
                 }}
-                className="w-full max-w-md group wood-card wood-card-gold p-5 sm:p-6 text-center cursor-pointer"
-              >
-                <div className="flex flex-col items-center gap-1.5 relative z-10">
-                  <div className="w-11 h-11 rounded-xl bg-black/25 border-2 border-amber-200/70 flex items-center justify-center text-amber-100 mb-1 shadow-inner">
-                    <Trophy className="w-5 h-5" />
-                  </div>
-                  <h2 className="font-pixel font-black text-xl sm:text-2xl wood-text-engraved tracking-wider uppercase">
-                    {ui.homeCompTitle}
-                  </h2>
-                  <p className="text-xs sm:text-sm text-amber-50 font-semibold max-w-xs drop-shadow-[0_1px_1px_rgba(0,0,0,0.65)]">
-                    {ui.homeCompDesc}
-                  </p>
-                </div>
-              </button>
+              />
+
+              {/* Multijoueur (web uniquement) */}
+              {onOpenMultiplayer && (
+                <HomeTile tone="cedar" icon={<Users className="w-5 h-5" />} title={ui.homeMultiTitle} desc={ui.homeMultiDesc} onClick={onOpenMultiplayer} />
+              )}
 
               {/* Panneau Parchemin Encadré de Bois : Meilleur Score */}
               <div className="w-full max-w-md wood-parchment px-4 py-3 flex items-center justify-between gap-3">

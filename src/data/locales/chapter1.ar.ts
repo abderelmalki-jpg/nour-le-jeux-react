@@ -612,7 +612,6 @@ export const CHAPTER_1_SCENES_AR: Scene[] = [
         type: 'dialogue',
         speaker: 'personnage',
         requiredNarrativeFlag: { flag: 'morning_gesture', value: 'sandals' },
-        arabicText: 'بِسْمِ اللَّهِ ، تَوَكَّلْتُ عَلَى اللَّهِ ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ',
         text: '« بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ... » نَعْلَايَ جَاهِزَتَانِ، وَخُطْوَتِي ثَابِتَةٌ.',
         emotion: 'determined',
         actionVignette: {

@@ -92,7 +92,7 @@ on choisit. On ne dirige pas un personnage librement. **Règle : ne jamais vendr
 
 - Violence, contenu sexuel, jeux d'argent, horreur, alcool/drogues, langage grossier : **Aucun**.
 - Combats : les « duels » sont des dialogues symboliques contre le doute et la colère → **pas de violence représentée**.
-- Accès web illimité : **Non** · Contenu généré par les utilisateurs : **Non**.
+- Accès web illimité : **Non** · Contenu généré par les utilisateurs : **Non** (dans l'app, le nom de joueur du quiz à plusieurs se choisit dans une liste de prénoms : aucun texte libre, aucune messagerie).
 - Résultat attendu : **4+** (ou 9+ selon l'avis d'Apple).
 - Ne **pas** cocher la catégorie « Enfants » : elle interdit les outils d'analytics tiers et impose des règles très strictes.
 
@@ -100,6 +100,7 @@ on choisit. On ne dirige pas un personnage librement. **Règle : ne jamais vendr
 
 - **Suivi (tracking)** : Non. Pas de boîte ATT.
 - **Données collectées** : *Usage → Interactions avec le produit*, **non liées à l'identité**, finalité **Analytics**.
+- **Quiz à plusieurs** (depuis la version 1.1.18) : *Identifiants → ID utilisateur* (identifiant anonyme Firebase) et *Usage → Contenu de jeu* (réponses, points), finalité **Fonctionnalité de l'app**, non utilisés pour le suivi. Voir `docs/PUBLICATION_STORES.md`.
 - Tout le reste : **Données non collectées** (pas de compte, localisation, contacts, achats, identifiant publicitaire).
 - Cela correspond au fichier `ios/App/App/PrivacyInfo.xcprivacy`.
 
@@ -108,6 +109,11 @@ on choisit. On ne dirige pas un personnage librement. **Règle : ne jamais vendr
 > Nour est un jeu éducatif narratif gratuit. Il n'y a ni compte, ni achat intégré, ni publicité, ni contenu communautaire.
 > Aucune identification n'est nécessaire : lancez l'app et touchez « Jouer ». Le seul accès demandé est l'autorisation facultative
 > de notifications locales pour un rappel quotidien. Les analytics sont anonymes (pas d'enregistrement d'écran, pas de suivi).
+>
+> Quiz à plusieurs (Quiz → Multijoueur) : jeu en salle privée à code de 5 caractères, 2 à 10 joueurs, connexion anonyme (aucun compte).
+> Le nom de joueur se choisit dans une liste de prénoms : aucun texte libre, aucune messagerie, aucun contenu d'utilisateur.
+> Pour tester seul : touchez « Créer une partie » pour voir le salon et son code ; une partie demande au moins deux appareils
+> (le second rejoint avec le code). Données supprimées automatiquement quelques heures après la partie.
 
 ## Captures d'écran (obligatoires)
 

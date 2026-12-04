@@ -1,0 +1,118 @@
+rules_version = '2';
+
+// Règles Firestore de Nour.
+// - rooms : quiz multijoueur (connexion anonyme obligatoire). Un joueur ne peut ni modifier un score, ni répondre pour un autre,
+//   ni répondre deux fois, ni répondre hors temps. Le créateur de la salle corrige les questions.
+// - site_stats et feedbacks : usages déjà présents dans le site (compteur de visites anonyme, formulaire testeurs), en écriture seule.
+// - Tout le reste est fermé, y compris les anciens classements en ligne (quiz_leaderboard, story_xp_leaderboard, quiz_feedback).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+    function roomPath(code) {
+      return /databases/$(database)/documents/rooms/$(code);
+    }
+    function playerPath(code, uid) {
+      return /databases/$(database)/documents/rooms/$(code)/players/$(uid);
+    }
+    function roomData(code) {
+      return get(roomPath(code)).data;
+    }
+    function isHost(code) {
+      return signedIn() && roomData(code).hostUid == request.auth.uid;
+    }
+    function onlyChanges(keys) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys);
+    }
+
+    match /rooms/{code} {
+      // Pas de liste : on ne peut entrer que si on connaît le code.
+      allow get: if signedIn();
+      allow list: if false;
+
+      allow create: if signedIn()
+        && code.matches('[A-HJ-NP-Z2-9]{5}')
+        && request.resource.data.hostUid == request.auth.uid
+        && request.resource.data.status == 'lobby'
+        && request.resource.data.playerCount == 1
+        && request.resource.data.maxPlayers == 10
+        && request.resource.data.round == 0;
+
+      allow update: if signedIn() && (
+        // le créateur dirige la partie
+        resource.data.hostUid == request.auth.uid
+        // un joueur qui entre ou sort met à jour le nombre de joueurs (salon uniquement)
+        || (resource.data.status == 'lobby'
+            && onlyChanges(['playerCount'])
+            && request.resource.data.playerCount >= 0
+            && request.resource.data.playerCount <= resource.data.maxPlayers)
+        // un joueur reprend la salle si le créateur ne donne plus signe de vie depuis 45 secondes
+        || (onlyChanges(['hostUid'])
+            && request.resource.data.hostUid == request.auth.uid
+            && exists(playerPath(code, request.auth.uid))
+            && get(playerPath(code, resource.data.hostUid)).data.lastSeen < request.time - duration.value(45, 's'))
+      );
+
+      allow delete: if signedIn() && resource.data.hostUid == request.auth.uid;
+
+      match /players/{uid} {
+        allow read: if signedIn();
+
+        allow create: if signedIn()
+          && request.auth.uid == uid
+          && roomData(code).status == 'lobby'
+          && request.resource.data.keys().hasOnly(['pseudo', 'avatar', 'score', 'totalMs', 'ready', 'joinedAt', 'lastSeen', 'expireAt'])
+          && request.resource.data.score == 0
+          && request.resource.data.totalMs == 0
+          && request.resource.data.pseudo is string
+          && request.resource.data.pseudo.size() >= 1
+          && request.resource.data.pseudo.size() <= 16
+          && request.resource.data.avatar is string
+          && request.resource.data.avatar.size() <= 8;
+
+        allow update: if signedIn() && (
+          (request.auth.uid == uid && onlyChanges(['ready', 'lastSeen']))
+          || isHost(code)
+        );
+
+        allow delete: if signedIn() && (request.auth.uid == uid || isHost(code));
+      }
+
+      match /answers/{answerId} {
+        // Les réponses des autres ne sont lisibles que par le créateur, qui corrige.
+        allow read: if isHost(code);
+
+        allow create: if signedIn()
+          && request.resource.data.keys().hasOnly(['uid', 'round', 'qIndex', 'choice', 'answeredAt', 'expireAt'])
+          && request.resource.data.uid == request.auth.uid
+          && answerId == string(request.resource.data.round) + '_' + string(request.resource.data.qIndex) + '_' + request.auth.uid
+          && roomData(code).status == 'question'
+          && request.resource.data.qIndex == roomData(code).qIndex
+          && request.resource.data.round == roomData(code).round
+          && request.resource.data.choice is int
+          && request.resource.data.choice >= 0
+          && request.resource.data.choice <= 3
+          && request.resource.data.answeredAt == request.time
+          && request.time <= roomData(code).qStartedAt + duration.value(21, 's')
+          && exists(playerPath(code, request.auth.uid));
+
+        // Une réponse validée ne peut plus être modifiée ni supprimée.
+        allow update, delete: if false;
+      }
+    }
+
+    // Compteur de visites anonyme du site (src/utils/siteStats.ts) : écriture seule.
+    match /site_stats/{docId} {
+      allow create, update: if docId == 'global' || docId.matches('day_[0-9]{4}-[0-9]{2}-[0-9]{2}');
+      allow read, delete: if false;
+    }
+
+    // Formulaire testeurs de la page d'accueil : écriture seule.
+    match /feedbacks/{docId} {
+      allow create: if request.resource.data.size() <= 40;
+      allow read, update, delete: if false;
+    }
+  }
+}

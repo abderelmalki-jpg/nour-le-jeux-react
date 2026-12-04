@@ -612,7 +612,6 @@ export const CHAPTER_1_SCENES_EN: Scene[] = [
         type: 'dialogue',
         speaker: 'personnage',
         requiredNarrativeFlag: { flag: 'morning_gesture', value: 'sandals' },
-        arabicText: 'بِسْمِ اللَّهِ ، تَوَكَّلْتُ عَلَى اللَّهِ ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ',
         text: '« Bismillāh, tawakkaltu ʿalā Allāh... » My sandals are tied, my step is firm.',
         emotion: 'determined',
         actionVignette: {

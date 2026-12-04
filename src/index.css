@@ -1474,6 +1474,16 @@ html.theme-parchment select,
   .story-b .dialogue-next {
     margin-top: auto;
   }
+  /* invocations en arabe (douʿāʾ, salām…) : assez grandes pour être lues et prononcées */
+  .story-b .arabic-callout {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    padding-block: 0.25rem;
+    margin-block: 0;
+    text-align: center;
+    border-right-width: 0;
+    border-radius: 0.5rem;
+  }
   .story-b .dialogue-choices {
     gap: 0.55rem;
     padding-inline-start: 0.5rem;

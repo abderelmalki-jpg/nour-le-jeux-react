@@ -210,7 +210,8 @@
       <ul>
         <li><strong>Sauvegarde de Progression Locale (sur votre appareil) :</strong> Votre avancée dans les chapitres, vos points d'XP, vos badges, votre inventaire et vos choix de dialogue sont stockés exclusivement en local sur votre appareil (via le stockage local du navigateur ou la mémoire interne sécurisée de l'application). Aucune création de compte n'est requise.</li>
         <li><strong>Préférences Utilisateur :</strong> Vos paramètres de langue (Français, Arabe, Anglais) et vos préférences audio sont également conservés localement.</li>
-        <li><strong>Pseudo et records du quiz :</strong> le pseudo choisi et vos scores restent uniquement sur votre appareil. Ils ne sont pas envoyés en ligne et il n'existe pas de classement partagé entre joueurs.</li>
+        <li><strong>Pseudo et records du quiz (jeu solo) :</strong> le pseudo choisi et vos scores restent uniquement sur votre appareil. Ils ne sont pas envoyés en ligne et il n'existe pas de classement partagé entre joueurs.</li>
+        <li><strong>Quiz à plusieurs :</strong> si vous créez ou rejoignez une partie, votre nom de joueur, votre avatar, vos réponses et vos points sont envoyés à Firebase (Google) pour la synchroniser avec les autres joueurs de la salle, à l'aide d'une connexion anonyme (aucun compte, aucune adresse e-mail). Sur le site web, le nom est un pseudo libre ; dans les applications iOS et Android, il se choisit dans une liste de prénoms, sans aucun texte libre. Seules les personnes qui connaissent le code de la salle peuvent y entrer. Il n'y a ni messagerie, ni classement mondial, ni historique en ligne, et ces données sont supprimées automatiquement quelques heures après la partie. Dans les applications, un message rappelle aux enfants de demander l'accord d'un adulte avant de jouer en ligne.</li>
       </ul>
     </div>
 
@@ -221,8 +222,8 @@
         Pour mesurer l'intérêt pédagogique des différentes scènes et corriger les bugs, nous mesurons un usage minimal et anonyme du jeu :
       </p>
       <ul>
-        <li><strong>Applications iOS et Android :</strong> uniquement des événements anonymes d'usage (par exemple « scène terminée », « quiz terminé ») envoyés à <strong>PostHog</strong> (hébergé dans l'Union européenne). Aucun enregistrement d'écran, aucun profil de personne, aucun identifiant publicitaire, aucun suivi entre applications ou sites tiers.</li>
-        <li><strong>Site web :</strong> en plus, Google Analytics for Firebase et PostHog (mesure d'audience, après votre accord pour PostHog ; aucun enregistrement de session).</li>
+        <li><strong>Applications iOS et Android :</strong> uniquement des événements anonymes d'usage (par exemple « scène terminée », « quiz terminé ») envoyés à <strong>PostHog</strong> (hébergé dans l'Union européenne). En plus, la fonction « Quiz à plusieurs » (ci-dessus) n'envoie des données que si vous choisissez de jouer en ligne. Aucun enregistrement d'écran, aucun profil de personne, aucun identifiant publicitaire, aucun suivi entre applications ou sites tiers.</li>
+        <li><strong>Site web :</strong> en plus, Google Analytics for Firebase et PostHog (mesure d'audience et replays de session anonymisés avec masquage automatique des saisies, uniquement après votre accord explicite).</li>
         <li><strong>Site web uniquement :</strong> des compteurs anonymes de visites et de parties lancées (de simples totaux par jour, sans cookie ni identifiant), enregistrés sur Firebase. Le formulaire de retour des testeurs, destiné aux adultes, enregistre sur Firebase les informations que vous choisissez d'y saisir, y compris votre adresse e-mail si vous la donnez.</li>
       </ul>
       <p>

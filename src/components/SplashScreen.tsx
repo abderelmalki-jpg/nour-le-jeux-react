@@ -693,7 +693,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
         {/* BAS DE PAGE : VERSION PIXEL ART (v1.1.1 (12)) */}
         <div className="relative z-20 w-full flex items-center justify-between px-2 pb-1 pointer-events-auto">
           <span className="font-pixel text-xs sm:text-sm font-bold text-[#3c2311] drop-shadow-[0_1px_0_rgba(255,255,255,0.8)]">
-            v1.1.16 (26)
+            v1.1.18 (28)
           </span>
 
           <span className="font-pixel text-[11px] text-[#5c3a21] font-semibold hidden sm:inline">

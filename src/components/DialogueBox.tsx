@@ -689,7 +689,7 @@ export const DialogueBox: React.FC<DialogueBoxProps> = ({
 
             {/* Arabic Script callout if present — always high-contrast deep amber/brown on the light parchment dialogue box */}
             {fullArabicText && (
-              <div className="shrink-0 py-1.5 px-2.5 border-r-3 border-[#b45309] bg-[#f4ead5]/70 rounded-l-lg text-right font-amiri text-base sm:text-lg md:text-xl font-bold tracking-wide dir-rtl my-0.5 text-[#5c2d0c] leading-relaxed">
+              <div className="arabic-callout shrink-0 py-1.5 px-2.5 border-r-3 border-[#b45309] bg-[#f4ead5]/70 rounded-l-lg text-right font-amiri text-base sm:text-lg md:text-xl font-bold tracking-wide dir-rtl my-0.5 text-[#5c2d0c] leading-relaxed">
                 {fullArabicText}
               </div>
             )}

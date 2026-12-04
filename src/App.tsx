@@ -39,6 +39,8 @@ import { XpHarvestOverlay } from './components/XpHarvestOverlay';
 import { SupportModal } from './components/SupportModal';
 // Chargée à la demande : les joueurs qui arrivent sur /play ne téléchargent pas la landing
 const LandingPage = lazy(() => import('./components/landing/LandingPage').then((m) => ({ default: m.LandingPage })));
+// Quiz multijoueur (web) : chargé seulement quand on l'ouvre
+const MultiplayerModal = lazy(() => import('./features/multiplayer/MultiplayerModal'));
 import { soundManager } from './utils/audio';
 import { speechManager } from './utils/speech';
 import { refreshDailyReminder } from './utils/notifications';
@@ -194,6 +196,7 @@ export default function App() {
       path.startsWith('/play') ||
       path.startsWith('/jouer') ||
       path.startsWith('/game') ||
+      search.includes('salle=') ||
       search.includes('play') ||
       search.includes('game') ||
       hash === '#play' ||
@@ -295,6 +298,25 @@ export default function App() {
 
   const [showKnowledge, setShowKnowledge] = useState(false);
   const [showQuiz, setShowQuiz] = useState(false);
+  // Multijoueur : ouvert par le bouton du menu, ou par un lien d'invitation (?salle=ABCDE)
+  const [mpOpen, setMpOpen] = useState(false);
+  const [mpInitialCode, setMpInitialCode] = useState('');
+  useEffect(() => {
+    if (!WEB_ONLY_FEATURES_ENABLED) return;
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const salle = params.get('salle');
+      if (salle) {
+        setMpInitialCode(salle.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5));
+        setMpOpen(true);
+        params.delete('salle');
+        const rest = params.toString();
+        window.history.replaceState(null, '', window.location.pathname + (rest ? `?${rest}` : '') + window.location.hash);
+      }
+    } catch {
+      // lien illisible : on ignore
+    }
+  }, []);
   const [quizCategoryPreference, setQuizCategoryPreference] = useState<string | undefined>(undefined);
   const [showHistory, setShowHistory] = useState(false);
   const [showSupportModal, setShowSupportModal] = useState(false);
@@ -1861,6 +1883,18 @@ export default function App() {
         />
       )}
 
+      {mpOpen && (
+        <Suspense fallback={<div className="fixed inset-0 z-[250] bg-[#1a0f07]" />}>
+          <MultiplayerModal
+            initialCode={mpInitialCode}
+            onClose={() => {
+              setMpOpen(false);
+              setMpInitialCode('');
+            }}
+          />
+        </Suspense>
+      )}
+
       {/* Dedicated Islamic Quiz (+XP) Modal */}
       {showQuiz && (
         <IslamicQuizModal
@@ -1870,6 +1904,7 @@ export default function App() {
           initialCategory={quizCategoryPreference}
           storyQuizzes={ALL_QUIZZES}
           standalone={showSplash}
+          onOpenMultiplayer={() => setMpOpen(true)}
           onClose={() => {
             setShowQuiz(false);
             setQuizCategoryPreference(undefined);

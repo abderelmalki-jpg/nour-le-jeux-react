@@ -625,7 +625,6 @@ export const CHAPTER_1_SCENES: Scene[] = [
         type: 'dialogue',
         speaker: 'personnage',
         requiredNarrativeFlag: { flag: 'morning_gesture', value: 'sandals' },
-        arabicText: 'بِسْمِ اللَّهِ ، تَوَكَّلْتُ عَلَى اللَّهِ ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ',
         text: '« Bismillâh, tawakkaltu ʿalâ Allâh... » Mes sandales sont nouées, mon pas est assuré.',
         emotion: 'determined',
         actionVignette: {
@@ -644,6 +643,14 @@ export const CHAPTER_1_SCENES: Scene[] = [
         speaker: 'narration',
         text: 'Othmân prend son sac et le passe à l’épaule. Sa main se pose sur la poignée de fer. Le son du village revient, plus vivant.',
         emotion: 'thoughtful'
+      },
+      {
+        id: 's1_door_dua',
+        type: 'dialogue',
+        speaker: 'personnage',
+        arabicText: 'بِسْمِ اللَّهِ ، تَوَكَّلْتُ عَلَى اللَّهِ ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ',
+        text: '« Bismillâh, tawakkaltu ʿalâ Allâh, wa lâ hawla wa lâ quwwata illâ billâh. »\nAu nom d’Allah, je place ma confiance en Allah ; il n’y a de force ni de puissance qu’en Allah.',
+        emotion: 'determined'
       },
       {
         id: 's1_door_noura',

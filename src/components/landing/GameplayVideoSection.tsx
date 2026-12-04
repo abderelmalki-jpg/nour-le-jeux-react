@@ -9,7 +9,7 @@ interface GameplayVideoSectionProps {
 }
 
 export const GameplayVideoSection: React.FC<GameplayVideoSectionProps> = ({ onOpenGame }) => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const videoRef = useRef<HTMLVideoElement>(null);
   const progressRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -21,36 +21,14 @@ export const GameplayVideoSection: React.FC<GameplayVideoSectionProps> = ({ onOp
   const [isHovered, setIsHovered] = useState(false);
   const [showControls, setShowControls] = useState(true);
   const controlsTimeoutRef = useRef<number | null>(null);
-  const [selectedVideo, setSelectedVideo] = useState<'cinematic' | 'gameplay'>('cinematic');
 
-  const videoSources = {
-    cinematic: {
-      src: '/game-assets/cinematic_chapitre1.mp4',
-      poster: '/game-assets/hero_landing.png',
-      title: "NOUR — Teaser Officiel : L'Aventure Commence (1080p Anime)",
-      badge: "🎬 NOUVEAU TEASER",
-      tag: "1080p • 60 FPS"
-    },
-    gameplay: {
-      src: '/nour_le_jeu_trailer_25s.mp4',
-      poster: '/game-assets/play_games_cover_1920x1080.jpg',
-      title: "NOUR — Bande-annonce officielle (25 s)",
-      badge: "🎮 BANDE-ANNONCE",
-      tag: "Mobile & Web"
-    }
-  };
-
-  const handleSelectVideo = (type: 'cinematic' | 'gameplay') => {
-    if (selectedVideo === type) return;
-    setSelectedVideo(type);
-    setIsPlaying(false);
-    setCurrentTime(0);
-    setShowControls(true);
-    if (videoRef.current) {
-      videoRef.current.pause();
-      videoRef.current.src = videoSources[type].src;
-      videoRef.current.load();
-    }
+  // Teaser vertical (gameplay réel du site) : une version par langue, avec voix off et sous-titres
+  const teaserLang: 'fr' | 'en' | 'ar' = language === 'ar' || language === 'en' ? language : 'fr';
+  const teaser = {
+    src: `/nour_promo_teaser_${teaserLang}.mp4`,
+    poster: `/start_frame_nour_teaser_${teaserLang}.jpg`,
+    title: { fr: 'NOUR — Teaser officiel', en: 'NOUR — Official teaser', ar: 'نور — الفيديو التعريفي' }[teaserLang],
+    tag: '40 s'
   };
 
   // Auto-hide controls when playing and inactive
@@ -69,6 +47,9 @@ export const GameplayVideoSection: React.FC<GameplayVideoSectionProps> = ({ onOp
   const togglePlay = () => {
     if (!videoRef.current) return;
     if (videoRef.current.paused) {
+      // Le teaser a une voix off : le clic sur lecture vaut autorisation d'activer le son
+      videoRef.current.muted = false;
+      setIsMuted(false);
       videoRef.current.play().then(() => {
         setIsPlaying(true);
       }).catch(() => {
@@ -172,36 +153,8 @@ export const GameplayVideoSection: React.FC<GameplayVideoSectionProps> = ({ onOp
           </p>
         </div>
 
-        {/* Video Mode Switcher */}
-        <div className="flex justify-center mb-8">
-          <div className="inline-flex p-1.5 rounded-2xl bg-[#140f20]/90 border border-amber-500/40 backdrop-blur-md shadow-2xl gap-2">
-            <button
-              onClick={() => handleSelectVideo('cinematic')}
-              className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-cinzel font-bold flex items-center gap-2 transition-all cursor-pointer ${
-                selectedVideo === 'cinematic'
-                  ? 'bg-gradient-to-r from-amber-500 to-yellow-500 text-stone-950 shadow-[0_0_15px_rgba(245,158,11,0.5)] scale-102'
-                  : 'text-stone-300 hover:text-amber-200 hover:bg-white/5'
-              }`}
-            >
-              <Sparkles className="w-4 h-4" />
-              <span>🎬 Teaser Cinématique (1080p Anime)</span>
-            </button>
-            <button
-              onClick={() => handleSelectVideo('gameplay')}
-              className={`px-5 py-2.5 rounded-xl text-xs sm:text-sm font-cinzel font-bold flex items-center gap-2 transition-all cursor-pointer ${
-                selectedVideo === 'gameplay'
-                  ? 'bg-gradient-to-r from-amber-500 to-yellow-500 text-stone-950 shadow-[0_0_15px_rgba(245,158,11,0.5)] scale-102'
-                  : 'text-stone-300 hover:text-amber-200 hover:bg-white/5'
-              }`}
-            >
-              <Gamepad2 className="w-4 h-4" />
-              <span>🎮 Démo Gameplay (RPG)</span>
-            </button>
-          </div>
-        </div>
-
-        {/* Video Player Showcase Frame */}
-        <div className="relative max-w-4xl mx-auto">
+        {/* Video Player Showcase Frame : vidéo verticale, largeur limitée pour tenir dans l'écran */}
+        <div className="relative mx-auto w-full" style={{ maxWidth: 'min(400px, calc(74vh * 9 / 16))' }}>
           
           {/* Halo lighting behind the video */}
           <div className="absolute -inset-2 bg-gradient-to-r from-amber-500/30 via-emerald-600/20 to-purple-600/30 rounded-3xl blur-xl opacity-70 group-hover:opacity-100 transition duration-700 pointer-events-none" />
@@ -220,22 +173,22 @@ export const GameplayVideoSection: React.FC<GameplayVideoSectionProps> = ({ onOp
                 <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80 inline-block" />
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500/80 inline-block" />
                 <span className="ml-2 font-cinzel font-semibold text-amber-200 tracking-wide hidden sm:inline">
-                  {videoSources[selectedVideo].title}
+                  {teaser.title}
                 </span>
               </div>
               <div className="flex items-center gap-2 text-stone-400 font-mono text-[11px]">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>{videoSources[selectedVideo].tag}</span>
+                <span>{teaser.tag}</span>
               </div>
             </div>
 
             {/* Video Element & Overlay Container */}
-            <div className="relative aspect-video bg-black flex items-center justify-center cursor-pointer" onClick={togglePlay}>
+            <div className="relative aspect-[9/16] bg-black flex items-center justify-center cursor-pointer" onClick={togglePlay}>
               <video
                 ref={videoRef}
-                key={selectedVideo}
-                src={videoSources[selectedVideo].src}
-                poster={videoSources[selectedVideo].poster}
+                key={teaser.src}
+                src={teaser.src}
+                poster={teaser.poster}
                 playsInline
                 preload="none"
                 muted={isMuted}

@@ -1,7 +1,7 @@
 import { initializeApp } from "firebase/app";
 import { getAnalytics, isSupported, type Analytics } from "firebase/analytics";
 import { analyticsAllowed } from "./utils/consent";
-import { getFirestore } from "firebase/firestore";
+import { connectFirestoreEmulator, getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
   apiKey: "AIzaSyDH7lpQkqkSXVGpMaF4QXw_cWQL4hJEWUk",
@@ -18,6 +18,9 @@ export const app = initializeApp(firebaseConfig);
 
 // Initialize Firestore
 export const db = getFirestore(app);
+
+// Tests locaux du multijoueur : émulateur Firebase (build avec VITE_FIREBASE_EMULATOR=1, jamais en production)
+if (import.meta.env.VITE_FIREBASE_EMULATOR === '1') connectFirestoreEmulator(db, '127.0.0.1', 8080);
 
 // Simple inline bot check to prevent automatic session_start / first_visit from crawlers & bots
 const isBot = typeof window !== "undefined" && (
