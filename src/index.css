@@ -1630,19 +1630,38 @@ html.theme-parchment select,
 .splash-menu > .wood-plank svg {
   filter: drop-shadow(0 2px 0 #3a1a04);
 }
-/* planche principale plus dorée, planche du quiz peinte en vert */
+/* Couleur de chaque tuile : grain du bois teinté à la couleur de la tuile */
+.splash-menu > .wood-plank.pixel-tile-btn-primary { --tile-top: #ffd978; --tile-mid: #e7a53a; --tile-bottom: #bd761b; --tile-ink: #fffbe8; --tile-shadow: rgba(110, 55, 6, 0.6); }
+.splash-menu > .wood-plank.pixel-tile-btn-quiz { --tile-top: #4d9673; --tile-mid: #2f6f50; --tile-bottom: #1f5039; --tile-ink: #fff8e7; --tile-shadow: rgba(6, 36, 20, 0.85); }
+.splash-menu > .wood-plank.pixel-tile-btn-options { --tile-top: #2a7a92; --tile-mid: #1f5f73; --tile-bottom: #174a5a; --tile-ink: #fff8e7; --tile-shadow: rgba(10, 35, 44, 0.85); }
+.splash-menu > .wood-plank.pixel-tile-btn-chapters { --tile-top: #2a7a92; --tile-mid: #1f5f73; --tile-bottom: #174a5a; --tile-ink: #fff8e7; --tile-shadow: rgba(10, 35, 44, 0.85); }
+.splash-menu > .wood-plank.pixel-tile-btn-continue { --tile-top: #8ba052; --tile-mid: #6b7f3a; --tile-bottom: #53642c; --tile-ink: #fffbe8; --tile-shadow: rgba(40, 52, 18, 0.85); }
+.splash-menu > .wood-plank.pixel-tile-btn-about { --tile-top: #c76d43; --tile-mid: #a8532f; --tile-bottom: #843f22; --tile-ink: #fff3e0; --tile-shadow: rgba(70, 28, 10, 0.85); }
 .splash-menu > .wood-plank.pixel-tile-btn-primary,
-.splash-menu > .wood-plank.pixel-tile-btn-primary:hover {
-  background:
-    repeating-linear-gradient(180deg, transparent 0 11px, rgba(120, 66, 4, 0.2) 11px 13px),
-    linear-gradient(180deg, #ffd978 0%, #e7a53a 55%, #bd761b 100%);
-  color: #fffbe8;
-}
+.splash-menu > .wood-plank.pixel-tile-btn-primary:hover,
 .splash-menu > .wood-plank.pixel-tile-btn-quiz,
-.splash-menu > .wood-plank.pixel-tile-btn-quiz:hover {
+.splash-menu > .wood-plank.pixel-tile-btn-quiz:hover,
+.splash-menu > .wood-plank.pixel-tile-btn-options,
+.splash-menu > .wood-plank.pixel-tile-btn-options:hover,
+.splash-menu > .wood-plank.pixel-tile-btn-chapters,
+.splash-menu > .wood-plank.pixel-tile-btn-chapters:hover,
+.splash-menu > .wood-plank.pixel-tile-btn-continue,
+.splash-menu > .wood-plank.pixel-tile-btn-continue:hover,
+.splash-menu > .wood-plank.pixel-tile-btn-about,
+.splash-menu > .wood-plank.pixel-tile-btn-about:hover {
   background:
-    repeating-linear-gradient(180deg, transparent 0 11px, rgba(6, 36, 20, 0.28) 11px 13px),
-    linear-gradient(180deg, #4d9673 0%, #2f6f50 55%, #1f5039 100%);
+    repeating-linear-gradient(180deg, transparent 0 11px, rgba(20, 10, 4, 0.2) 11px 13px),
+    repeating-linear-gradient(90deg, transparent 0 37px, rgba(255, 240, 200, 0.12) 37px 61px, transparent 61px 83px),
+    linear-gradient(180deg, var(--tile-top) 0%, var(--tile-mid) 55%, var(--tile-bottom) 100%);
+  color: var(--tile-ink);
+  text-shadow: 0 2px 0 var(--tile-shadow);
+}
+/* Les tuiles secondaires sans couleur (crème) : seulement celles qui ne sont pas déjà teintées */
+.splash-menu > .wood-plank.pixel-tile-menu-item:not(.pixel-tile-btn-primary):not(.pixel-tile-btn-quiz):not(.pixel-tile-btn-options):not(.pixel-tile-btn-about):not(.pixel-tile-btn-continue):not(.pixel-tile-btn-chapters),
+.splash-menu > .wood-plank.pixel-tile-menu-item:not(.pixel-tile-btn-primary):not(.pixel-tile-btn-quiz):not(.pixel-tile-btn-options):not(.pixel-tile-btn-about):not(.pixel-tile-btn-continue):not(.pixel-tile-btn-chapters):hover {
+  background: linear-gradient(180deg, #fffdf7 0%, #f6ebd6 100%);
+  color: #3c2311;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
 }
 .splash-menu > .wood-plank:active {
   transform: translateY(3px);
