@@ -20,6 +20,8 @@ import { TravelMapScreen } from './components/screens/TravelMapScreen';
 import { InventoryScreen } from './components/screens/InventoryScreen';
 import { ProfileScreen } from './components/screens/ProfileScreen';
 import { SceneBackground } from './components/SceneBackground';
+import { AmbientLife } from './components/AmbientLife';
+import { getAmbiencePreset } from './utils/ambience';
 import { StoryShotOverlay } from './components/StoryShotOverlay';
 import { DialogueBox } from './components/DialogueBox';
 import { QuizModal } from './components/QuizModal';
@@ -533,6 +535,17 @@ export default function App() {
     }, 4500);
   };
 
+  // Ambiance naturelle de la scène pendant l'histoire (vent, oiseaux, foule ; jamais de musique)
+  useEffect(() => {
+    if (activeTab !== 'adventure') return;
+    const preset = viewMode === 'game' && !showSplash ? getAmbiencePreset(currentScene.backgroundTheme) : null;
+    if (preset) {
+      soundManager.startNatureAmbience(preset);
+    } else {
+      soundManager.stopAmbient();
+    }
+  }, [activeTab, viewMode, showSplash, currentScene.backgroundTheme]);
+
   const lastHandledWaswasBeatRef = useRef<string | null>(null);
   const isInitialBeatMountRef = useRef<boolean>(true);
 
@@ -550,7 +563,7 @@ export default function App() {
       } else {
         soundManager.stopAmbient();
       }
-    } else {
+    } else if (activeTab !== 'adventure') {
       soundManager.stopAmbient();
     }
 
@@ -1312,6 +1325,7 @@ export default function App() {
                 ...passedStoryActions(RAW_SCENES[progress.currentSceneIndex], currentBeat?.id)
               ]}
             />
+            <AmbientLife theme={currentScene.backgroundTheme} />
             <StoryShotOverlay scene={currentScene} currentBeat={currentBeat} isContemplating={!!contemplationState} />
             </div>
 
