@@ -21,7 +21,11 @@ class SoundEffects {
   }
 
   public setMuted(muted: boolean) {
+    if (muted === this.isMuted) return;
     this.isMuted = muted;
+    if (muted) {
+      this.stopAmbient();
+    }
   }
 
   public getMuted(): boolean {

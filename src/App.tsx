@@ -538,13 +538,14 @@ export default function App() {
   // Ambiance naturelle de la scène pendant l'histoire (vent, oiseaux, foule ; jamais de musique)
   useEffect(() => {
     if (activeTab !== 'adventure') return;
-    const preset = viewMode === 'game' && !showSplash ? getAmbiencePreset(currentScene.backgroundTheme) : null;
+    const preset =
+      progress.soundEnabled && viewMode === 'game' && !showSplash ? getAmbiencePreset(currentScene.backgroundTheme) : null;
     if (preset) {
       soundManager.startNatureAmbience(preset);
     } else {
       soundManager.stopAmbient();
     }
-  }, [activeTab, viewMode, showSplash, currentScene.backgroundTheme]);
+  }, [activeTab, viewMode, showSplash, currentScene.backgroundTheme, progress.soundEnabled]);
 
   const lastHandledWaswasBeatRef = useRef<string | null>(null);
   const isInitialBeatMountRef = useRef<boolean>(true);
