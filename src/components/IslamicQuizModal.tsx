@@ -661,9 +661,9 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   return (
     <div
       dir={isRtl ? 'rtl' : 'ltr'}
-      className="fixed inset-0 z-[200] flex items-center justify-center p-2 sm:p-4 bg-black/80 backdrop-blur-md select-none animate-in fade-in duration-200"
+      className="fixed inset-0 z-[200] flex flex-col bg-black select-none animate-in fade-in duration-200"
     >
-      <div className="w-full max-w-xl h-[92vh] sm:h-[86vh] max-h-[780px] wood-frame rounded-2xl flex flex-col overflow-hidden relative animate-in zoom-in-95 duration-200">
+      <div className="w-full h-full wood-frame flex flex-col overflow-hidden relative animate-in zoom-in-95 duration-200">
         {/* TOP BRAND BAR (Bois sculpté harmonisé avec le menu principal) */}
         <div className="wood-header px-4 py-2.5 flex items-center justify-between shrink-0 z-20">
           <div className="flex items-center gap-2">
