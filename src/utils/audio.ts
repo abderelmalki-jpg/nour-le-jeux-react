@@ -258,6 +258,25 @@ class SoundEffects {
   private ambientInterval: any = null;
   private currentAmbience: 'none' | 'fountain' | 'breeze' | 'contemplation' | 'nature' | 'market' = 'none';
   private ambientSources: AudioScheduledSourceNode[] = [];
+  // Niveau de base de l'ambiance (silence) et état "la voix parle" : pendant la voix, l'ambiance s'efface
+  private ambientBaseLevel: number = 0;
+  private ambientSpeaking: boolean = false;
+
+  /** Appelé quand la voix (synthèse ou enregistrement) commence ou s'arrête de parler. */
+  public setSpeechDucking(speaking: boolean) {
+    if (speaking === this.ambientSpeaking) return;
+    this.ambientSpeaking = speaking;
+    this.applyAmbientLevel(speaking ? 0.25 : 0.8);
+  }
+
+  private applyAmbientLevel(timeConstant: number) {
+    if (!this.ambientGain || !this.ctx || this.currentAmbience === 'none' || this.ambientBaseLevel <= 0) return;
+    const target = this.ambientBaseLevel * (this.ambientSpeaking ? 0.3 : 1);
+    const param = this.ambientGain.gain;
+    const now = this.ctx.currentTime;
+    param.cancelScheduledValues(now);
+    param.setTargetAtTime(target, now, timeConstant);
+  }
 
   public stopAmbient() {
     if (this.ambientInterval) {
@@ -297,11 +316,14 @@ class SoundEffects {
     const ctx = this.ctx;
     const now = ctx.currentTime;
 
+    // Ambiance bien présente pendant les silences ; elle s'efface sous la voix (setSpeechDucking)
+    this.ambientBaseLevel = preset === 'market' ? 0.14 : 0.12;
     const masterGain = ctx.createGain();
     masterGain.gain.setValueAtTime(0.001, now);
-    masterGain.gain.linearRampToValueAtTime(preset === 'market' ? 0.05 : 0.04, now + 2.0);
+    masterGain.gain.linearRampToValueAtTime(this.ambientBaseLevel, now + 2.0);
     masterGain.connect(ctx.destination);
     this.ambientGain = masterGain;
+    if (this.ambientSpeaking) this.applyAmbientLevel(0.25);
 
     const size = 4 * ctx.sampleRate;
     const noiseBuffer = ctx.createBuffer(1, size, ctx.sampleRate);
@@ -394,9 +416,10 @@ class SoundEffects {
     this.stopAmbient();
     this.currentAmbience = 'fountain';
 
+    this.ambientBaseLevel = 0.035;
     const masterGain = this.ctx.createGain();
     masterGain.gain.setValueAtTime(0.001, this.ctx.currentTime);
-    masterGain.gain.linearRampToValueAtTime(0.035, this.ctx.currentTime + 1.2);
+    masterGain.gain.linearRampToValueAtTime(this.ambientBaseLevel, this.ctx.currentTime + 1.2);
     masterGain.connect(this.ctx.destination);
     this.ambientGain = masterGain;
 
@@ -462,9 +485,10 @@ class SoundEffects {
     this.stopAmbient();
     this.currentAmbience = 'contemplation';
 
+    this.ambientBaseLevel = 0.04;
     const masterGain = this.ctx.createGain();
     masterGain.gain.setValueAtTime(0.001, this.ctx.currentTime);
-    masterGain.gain.linearRampToValueAtTime(0.04, this.ctx.currentTime + 2.0);
+    masterGain.gain.linearRampToValueAtTime(this.ambientBaseLevel, this.ctx.currentTime + 2.0);
     masterGain.connect(this.ctx.destination);
     this.ambientGain = masterGain;
 

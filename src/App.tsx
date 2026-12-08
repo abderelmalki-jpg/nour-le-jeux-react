@@ -547,6 +547,9 @@ export default function App() {
     }
   }, [activeTab, viewMode, showSplash, currentScene.backgroundTheme, progress.soundEnabled]);
 
+  // Pendant que la voix parle, l'ambiance s'efface ; dans les silences elle reste bien présente
+  useEffect(() => speechManager.onSpeakingChange((speaking) => soundManager.setSpeechDucking(speaking)), []);
+
   const lastHandledWaswasBeatRef = useRef<string | null>(null);
   const isInitialBeatMountRef = useRef<boolean>(true);
 
