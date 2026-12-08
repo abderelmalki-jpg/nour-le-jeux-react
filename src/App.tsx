@@ -1015,8 +1015,7 @@ export default function App() {
     }
     if (choice.id === 'c2' || choice.id === 'c2_chap2') {
       soundManager.playSelect();
-      const targetSceneId = currentScene.id === 10 ? 11 : 10;
-      const ch2Idx = ALL_SCENES.findIndex((s) => s.id === targetSceneId);
+      const ch2Idx = ALL_SCENES.findIndex((s) => s.id === 11);
       if (ch2Idx !== -1) {
         setProgress((prev) => ({
           ...prev,
@@ -1024,7 +1023,7 @@ export default function App() {
           currentSceneIndex: ch2Idx,
           currentBeatIndex: 0,
           selectedChapter: 2,
-          completedScenes: Array.from(new Set([...prev.completedScenes, currentScene.id]))
+          completedScenes: Array.from(new Set([...prev.completedScenes, currentScene.id, 10]))
         }));
         setIntroPrologueChapter(2);
         setActiveTab('adventure');
