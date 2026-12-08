@@ -9,7 +9,7 @@ import { useLanguage } from './context/LanguageContext';
 import { useTheme } from './context/ThemeContext';
 import { KNOWLEDGE_ITEMS } from './data/knowledge';
 import { INITIAL_STATS, INITIAL_QUESTS, INITIAL_BADGES, INITIAL_EQUIPMENT, INITIAL_APPEARANCE } from './data/rpgData';
-import { INITIAL_CHARACTER_TRAITS } from './utils/characterTraits';
+import { TRAIT_CONFIG, INITIAL_CHARACTER_TRAITS } from './utils/characterTraits';
 import { recordSiteVisit, recordGameStart } from './utils/siteStats';
 import { getLocalizedScene, getLocalizedHabitMessage } from './utils/narrativeI18n';
 import { PlayerProgress, DialogueChoice, TravelerAppearance, Scene, CharacterTraits } from './types';
@@ -115,6 +115,7 @@ export default function App() {
   const { isParchment } = useTheme();
   const [streakCelebration, setStreakCelebration] = useState<number | null>(null);
   const [habitToast, setHabitToast] = useState<string | null>(null);
+  const [traitChip, setTraitChip] = useState<{ id: number; gains: [keyof CharacterTraits, number][] } | null>(null);
 
   const [progress, setProgress] = useState<PlayerProgress>(() => {
     const today = getTodayDateString();
@@ -937,6 +938,10 @@ export default function App() {
           setHabitToast(null);
         }, 4000);
       }
+      const traitGainList = (Object.entries(choice.traitGains) as [keyof CharacterTraits, number][]).filter(([, value]) => (value || 0) > 0);
+      const chipId = Date.now();
+      setTraitChip({ id: chipId, gains: traitGainList });
+      setTimeout(() => setTraitChip((prev) => (prev && prev.id === chipId ? null : prev)), 1500);
       soundManager.playQuizSuccess();
     }
 
@@ -2009,18 +2014,30 @@ export default function App() {
         );
       })()}
 
-      {/* Subtle Habit & Moral Trait Notification Banner */}
-      {habitToast && (
-        <div className="fixed top-16 sm:top-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-2xl bg-[#fbf7ee]/95 border-2 border-[#8c5a2b] shadow-[0_4px_12px_rgba(0,0,0,0.25)] flex items-center gap-2.5 max-w-[90vw] sm:max-w-md animate-in fade-in slide-in-from-top-3 duration-300 pointer-events-none backdrop-blur-xs">
-          <span className="text-lg shrink-0">🌱</span>
-          <div className="flex flex-col text-left">
-            <span className="text-[10px] font-black uppercase text-[#8c5a2b] font-cinzel tracking-wider leading-none">
-              {language === 'ar' ? 'الْعَادَةُ وَالْخُلُقُ' : language === 'en' ? 'Habit & Character' : 'Habitude & Caractère'}
-            </span>
-            <span className="text-xs font-bold text-[#3a2312] leading-tight mt-0.5 font-cinzel">
-              {habitToast}
-            </span>
-          </div>
+      {(habitToast || traitChip) && (
+        <div className="fixed top-16 sm:top-20 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 max-w-[90vw] sm:max-w-md pointer-events-none">
+          {habitToast && (
+            <div className="px-4 py-2.5 rounded-2xl bg-[#fbf7ee]/95 border-2 border-[#8c5a2b] shadow-[0_4px_12px_rgba(0,0,0,0.25)] flex items-center gap-2.5 animate-in fade-in slide-in-from-top-3 duration-300 pointer-events-none backdrop-blur-xs">
+              <span className="text-lg shrink-0">🌱</span>
+              <div className="flex flex-col text-left">
+                <span className="text-[10px] font-black uppercase text-[#8c5a2b] font-cinzel tracking-wider leading-none">
+                  {language === 'ar' ? 'الْعَادَةُ وَالْخُلُقُ' : language === 'en' ? 'Habit & Character' : 'Habitude & Caractère'}
+                </span>
+                <span className="text-xs font-bold text-[#3a2312] leading-tight mt-0.5 font-cinzel">
+                  {habitToast}
+                </span>
+              </div>
+            </div>
+          )}
+          {traitChip && (
+            <div className="flex flex-wrap justify-center gap-1.5">
+              {traitChip.gains.map(([key, value]) => (
+                <span key={`${traitChip.id}-${key}`} className="px-3 py-1 rounded-full bg-[#fbf7ee] border border-[#8c5a2b] text-xs font-bold text-[#3a2312] shadow-[0_2px_8px_rgba(0,0,0,0.2)] animate-in fade-in slide-in-from-top-2 duration-300">
+                  {`${TRAIT_CONFIG[key].icon} +${value} ${TRAIT_CONFIG[key].label}`}
+                </span>
+              ))}
+            </div>
+          )}
         </div>
       )}
     </main>
