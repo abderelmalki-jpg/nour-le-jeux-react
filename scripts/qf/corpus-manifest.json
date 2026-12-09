@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-12-09T18:45:25.583Z",
+  "sources": {
+    "quran": "api.quran.com/v4 (API publique gratuite) — texte uthmani, trad. Hamidullah (fr, id 31), Sahih International (en, id 20)",
+    "hadith": "github.com/AhmedBaset/hadith-json v1.2.0 — 50 884 hadiths AR/EN extraits de sunnah.com ; textes classiques du domaine public ; DEGRÉS D'AUTHENTICITÉ À VÉRIFIER récit par récit (dorar.net) avant toute citation",
+    "tafsir": "api.quran.com/v4 — Tafsir Ibn Kathir arabe (id 14) et anglais abrégé (id 169)"
+  },
+  "files": [
+    {
+      "id": "quran-uthmani",
+      "file": "corpus/quran-uthmani.json",
+      "entries": 6236
+    },
+    {
+      "id": "quran-fr-hamidullah",
+      "file": "corpus/quran-fr-hamidullah.json",
+      "entries": 6236
+    },
+    {
+      "id": "quran-en-sahih-intl",
+      "file": "corpus/quran-en-sahih-intl.json",
+      "entries": 6236
+    },
+    {
+      "id": "hadith-bukhari",
+      "file": "corpus/hadith-bukhari.json",
+      "entries": 7277
+    },
+    {
+      "id": "hadith-muslim",
+      "file": "corpus/hadith-muslim.json",
+      "entries": 7459
+    },
+    {
+      "id": "hadith-abudawud",
+      "file": "corpus/hadith-abudawud.json",
+      "entries": 5276
+    },
+    {
+      "id": "hadith-tirmidhi",
+      "file": "corpus/hadith-tirmidhi.json",
+      "entries": 4053
+    },
+    {
+      "id": "hadith-nasai",
+      "file": "corpus/hadith-nasai.json",
+      "entries": 5768
+    },
+    {
+      "id": "hadith-ibnmajah",
+      "file": "corpus/hadith-ibnmajah.json",
+      "entries": 4345
+    },
+    {
+      "id": "hadith-musnad-ahmad",
+      "file": "corpus/hadith-musnad-ahmad.json",
+      "entries": 1374
+    },
+    {
+      "id": "hadith-muwatta",
+      "file": "corpus/hadith-muwatta.json",
+      "entries": 1985
+    },
+    {
+      "id": "hadith-nawawi40",
+      "file": "corpus/hadith-nawawi40.json",
+      "entries": 42
+    },
+    {
+      "id": "hadith-qudsi40",
+      "file": "corpus/hadith-qudsi40.json",
+      "entries": 40
+    },
+    {
+      "id": "hadith-adab-mufrad",
+      "file": "corpus/hadith-adab-mufrad.json",
+      "entries": 1326
+    },
+    {
+      "id": "hadith-riyad-salihin",
+      "file": "corpus/hadith-riyad-salihin.json",
+      "entries": 1896
+    },
+    {
+      "id": "hadith-bulugh-maram",
+      "file": "corpus/hadith-bulugh-maram.json",
+      "entries": 1767
+    }
+  ]
+}

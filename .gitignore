@@ -41,3 +41,6 @@ scratch/nour-zip-inspect/
 scratch/frise_v4_raw/
 scratch/patch-*.cjs
 scratch/nature_raw/
+
+# Corpus sourcé de la Question Factory (≈ 70 Mo, reconstruit par scripts/fetch_corpus.mjs)
+scripts/qf/corpus/
