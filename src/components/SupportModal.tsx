@@ -65,16 +65,16 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
   return (
     <div
       dir={isRtl ? 'rtl' : 'ltr'}
-      className="fixed inset-0 z-[200] flex items-center justify-center p-2.5 sm:p-5 bg-black/80 backdrop-blur-sm animate-in fade-in duration-200 select-none"
+      className="n-modal-backdrop n-root select-none"
     >
-      <div className="bg-[#fbf7ee] border-3 border-[#3a2312] rounded-3xl w-full max-w-xl shadow-[0_14px_40px_rgba(0,0,0,0.85)] flex flex-col overflow-hidden max-h-[88vh] relative">
+      <div className="n-card !max-w-xl flex max-h-[90dvh] flex-col overflow-hidden !p-0">
         {/* Header */}
-        <div className="flex items-center justify-between px-4 py-3 bg-[#f3ebd9] border-b-2 border-[#3a2312] shrink-0">
+        <div className="flex items-center justify-between border-b-2 border-[#e3cd9f] px-4 py-3 shrink-0">
           <div className="flex items-center gap-2.5">
-            <div className="p-2 rounded-xl bg-gradient-to-br from-[#d97c27] to-[#b45309] text-white border border-[#3a2312] shadow-xs">
+            <div className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-b from-[#1a7796] to-[#0c4a63] text-[#ffe9a8]">
               <Heart className="w-4 h-4 fill-current" />
             </div>
-            <h2 className="text-sm sm:text-base font-black text-[#3a2312] font-cinzel leading-tight">
+            <h2 className="text-base sm:text-lg font-extrabold text-[#0a3d56] leading-tight">
               {labels.title}
             </h2>
           </div>
@@ -86,14 +86,14 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
               onClose();
             }}
             aria-label={labels.close}
-            className="p-1.5 rounded-xl bg-[#ebdfc8] hover:bg-[#d9c7ab] text-[#3a2312] transition-colors cursor-pointer border border-[#3a2312]"
+            className="grid h-9 w-9 place-items-center rounded-full border-2 border-[#d9c397] bg-white text-[#6b5230] transition-colors cursor-pointer hover:bg-[#fff3cf]"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* 3-Tab Switcher Bar: Mot du développeur | FAQ | Support */}
-        <div className="grid grid-cols-3 gap-1.5 p-2 bg-[#ebdfc8] border-b-2 border-[#3a2312]/30 shrink-0">
+        <div className="grid grid-cols-3 gap-1.5 border-b-2 border-[#e3cd9f] p-2 shrink-0">
           {(
             [
               { id: 'dev' as const, label: labels.tabDev, icon: MessageCircleHeart },
@@ -111,10 +111,10 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
                   soundManager.playSelect();
                   setActiveTab(tab.id);
                 }}
-                className={`py-2 px-2 rounded-xl font-cinzel font-black text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-all ${
+                className={`py-2 px-2 rounded-full font-extrabold text-[11px] sm:text-xs flex items-center justify-center gap-1.5 cursor-pointer transition-all ${
                   active
-                    ? 'bg-[#3a2312] text-amber-200 shadow-sm'
-                    : 'bg-[#fbf7ee]/80 hover:bg-[#fbf7ee] text-[#5c3a21] border border-[#3a2312]/20'
+                    ? 'bg-[#0a3d56] text-[#ffe9a8]'
+                    : 'bg-white hover:bg-[#fff8e3] text-[#6b5230] border border-[#e3cd9f]'
                 }`}
               >
                 <Icon className="w-3.5 h-3.5 shrink-0" />
@@ -128,7 +128,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
         <div className="flex-1 overflow-y-auto custom-scrollbar p-4 sm:p-5">
           {/* TAB 1 : MOT DU DÉVELOPPEUR */}
           {activeTab === 'dev' && (
-            <section className="rounded-2xl bg-[#f3ebd9] border-2 border-[#d4a24c] p-4 flex flex-col gap-3 shadow-xs animate-in fade-in duration-150">
+            <section className="rounded-2xl bg-[#fff8e6] border-2 border-[#e3cd9f] p-4 flex flex-col gap-3">
               <div className={`space-y-2.5 text-xs sm:text-sm text-[#3a2312] leading-relaxed ${isRtl ? 'font-amiri text-base leading-loose' : 'font-serif'}`}>
                 <p className="font-bold text-[#8c5a2b]">
                   {t.creatorLetter.greeting} — {t.creatorLetter.dearParents}
@@ -136,7 +136,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
                 <p>{t.creatorLetter.p1}</p>
                 <p>{t.creatorLetter.p2}</p>
 
-                <div className="p-3 rounded-xl bg-[#fbf7ee] border-s-4 border-[#d97c27] text-[#3a2312] italic text-xs sm:text-sm">
+                <div className="p-3 rounded-xl bg-white border-s-4 border-[#f6b52e] text-[#3b2a14] italic text-xs sm:text-sm">
                   « {t.creatorLetter.calloutQuote} »
                 </div>
 
@@ -156,7 +156,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
                 return (
                   <div
                     key={idx}
-                    className="rounded-2xl bg-[#f3ebd9] border-2 border-[#3a2312]/30 overflow-hidden"
+                    className="rounded-2xl bg-[#fff8e6] border-2 border-[#e3cd9f] overflow-hidden"
                   >
                     <button
                       type="button"
@@ -164,10 +164,10 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
                         soundManager.playSelect();
                         setOpenFaqIdx(isOpen ? null : idx);
                       }}
-                      className="w-full px-3.5 py-3 flex items-center justify-between gap-3 text-start cursor-pointer hover:bg-[#ebdfc8]/70 transition-colors"
+                      className="w-full px-3.5 py-3 flex items-center justify-between gap-3 text-start cursor-pointer hover:bg-[#fff1c9] transition-colors"
                       aria-expanded={isOpen}
                     >
-                      <span className={`font-bold text-xs sm:text-sm text-[#3a2312] leading-snug ${isRtl ? 'font-amiri text-base' : 'font-cinzel'}`}>
+                      <span className={`font-bold text-xs sm:text-sm text-[#3a2312] leading-snug ${isRtl ? 'font-amiri text-base' : ''}`}>
                         {faq.q}
                       </span>
                       <ChevronDown
@@ -190,11 +190,11 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
           {/* TAB 3 : SUPPORT (EMAIL + CONFIDENTIALITÉ) */}
           {activeTab === 'support' && (
             <section className="flex flex-col gap-4 animate-in fade-in duration-150">
-              <div className="rounded-2xl bg-[#f3ebd9] border-2 border-[#d4a24c] p-4 sm:p-5 text-center flex flex-col items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#3a2312] text-amber-300 flex items-center justify-center shadow-sm">
+              <div className="rounded-2xl bg-[#fff8e6] border-2 border-[#e3cd9f] p-4 sm:p-5 text-center flex flex-col items-center gap-3">
+                <div className="w-12 h-12 rounded-full bg-gradient-to-b from-[#1a7796] to-[#0c4a63] text-[#ffe9a8] flex items-center justify-center">
                   <Mail className="w-6 h-6" />
                 </div>
-                <h3 className="font-cinzel font-black text-base text-[#3a2312]">
+                <h3 className="text-lg font-extrabold text-[#0a3d56]">
                   {labels.contactTitle}
                 </h3>
                 <p className={`text-xs sm:text-sm text-[#5c3a21] leading-relaxed max-w-sm ${isRtl ? 'font-amiri text-base leading-loose' : ''}`}>
@@ -203,7 +203,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
 
                 <a
                   href="mailto:elmalkidigital@gmail.com"
-                  className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-[#d97c27] to-[#b45309] hover:brightness-110 text-white font-cinzel font-black text-xs sm:text-sm border-2 border-[#3a2312] shadow-[0_3px_0_#3a2312] flex items-center justify-center gap-2 transition-all"
+                  className="n-btn n-btn-gold w-full !text-sm"
                 >
                   <Mail className="w-4 h-4 shrink-0" />
                   <span>elmalkidigital@gmail.com</span>
@@ -213,7 +213,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({ onClose }) => {
                   href="https://playnour.online/privacy.html"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3 px-4 rounded-2xl bg-[#2d6a4f] hover:bg-[#23543e] text-white font-cinzel font-bold text-xs sm:text-sm border-2 border-[#1b4332] shadow-[0_3px_0_#1b4332] flex items-center justify-center gap-2 transition-all"
+                  className="n-btn n-btn-green w-full !text-sm"
                 >
                   <ShieldCheck className="w-4 h-4 shrink-0" />
                   <span>{labels.privacyLabel}</span>

@@ -1,6 +1,6 @@
-// Gamification NOUR : jokers, bonus quotidien, succès — 100 % local (aucune donnée envoyée),
-// sans publicité ni achat intégré. La monnaie du jeu est constituée de jokers gagnés
-// par l'assiduité et les succès.
+// Gamification NOUR : étoiles, niveaux, jokers, bonus quotidien, succès — 100 % local (aucune donnée
+// envoyée), sans publicité ni achat intégré. Les étoiles se gagnent en jouant (jamais en payant) ;
+// les jokers se gagnent par l'assiduité et les succès.
 
 const JOKERS_KEY = 'nour_jokers_v1';
 const JOKERS_USED_KEY = 'nour_jokers_used_v1';
@@ -8,6 +8,10 @@ const DAILY_KEY = 'nour_daily_bonus_v1';
 const ACHIEVEMENTS_KEY = 'nour_achievements_v1';
 const TOTALS_KEY = 'nour_totals_v1';
 const MP_GAMES_KEY = 'nour_mp_games_v1';
+const STARS_KEY = 'nour_stars_v1';
+const GAMES_KEY = 'nour_games_v1';
+const ADVENTURE_KEY = 'nour_adventure_v1';
+const ONBOARDING_KEY = 'nour_onboarding_v1';
 
 export interface JokerStock {
   fifty: number;
@@ -60,7 +64,156 @@ export function loadJokersUsed(): { fifty: number; timePlus: number } {
   return read(JOKERS_USED_KEY, { fifty: 0, timePlus: 0 });
 }
 
-// ── Compteurs de réponses (entraînement + défi) ─────────────────────────
+// ── Étoiles : la monnaie unique du jeu ───────────────────────────────────
+export const STAR_REWARD = {
+  correct: 5, // par bonne réponse (aventure et quiz thématique)
+  passBonus: 10, // étape réussie (5 bonnes réponses ou plus sur 10)
+  familyGame: 10, // partie en famille terminée
+};
+
+export function loadStars(): number {
+  return read<number>(STARS_KEY, 0);
+}
+
+export function addStars(gain: number): number {
+  const next = Math.max(0, loadStars() + Math.max(0, Math.round(gain)));
+  write(STARS_KEY, next);
+  return next;
+}
+
+/** Étoiles gagnées à la fin d'un quiz de 10 questions. */
+export function quizStars(correct: number): number {
+  return correct * STAR_REWARD.correct + (correct >= PASS_CORRECT ? STAR_REWARD.passBonus : 0);
+}
+
+// ── Niveaux et titres (calculés à partir des étoiles) ────────────────────
+const LEVEL_STEPS = [0, 50, 130, 240, 380, 550, 760, 1000, 1300, 1650];
+const LEVEL_STEP_AFTER = 400;
+
+export const LEVEL_TITLES: Array<{ fr: string; ar: string; en: string }> = [
+  { fr: 'Curieux', ar: 'مُبْتَدِئٌ', en: 'Curious' },
+  { fr: 'Apprenti', ar: 'مُتَعَلِّمٌ', en: 'Apprentice' },
+  { fr: 'Petit Savant', ar: 'الطَّالِبُ الصَّغِيرُ', en: 'Little Scholar' },
+  { fr: 'Mémorisateur', ar: 'حَافِظٌ', en: 'Memorizer' },
+  { fr: 'Chercheur', ar: 'بَاحِثٌ', en: 'Seeker' },
+  { fr: 'Étudiant en science', ar: 'طَالِبُ الْعِلْمِ', en: 'Student of Knowledge' },
+  { fr: 'Sage', ar: 'حَكِيمٌ', en: 'Wise' },
+  { fr: 'Enseignant', ar: 'مُعَلِّمٌ', en: 'Teacher' },
+  { fr: 'Gardien du savoir', ar: 'حَافِظُ الْعِلْمِ', en: 'Guardian of Knowledge' },
+  { fr: 'Étoile de la lumière', ar: 'نَجْمُ النُّورِ', en: 'Star of Light' },
+];
+
+export interface PlayerLevel {
+  level: number;
+  title: { fr: string; ar: string; en: string };
+  /** Étoiles déjà acquises dans le niveau et étoiles nécessaires pour passer au suivant. */
+  inLevel: number;
+  need: number;
+  pct: number;
+}
+
+/** Cumul d'étoiles nécessaire pour atteindre le niveau n (1 = tout débutant). */
+function levelFloor(level: number): number {
+  if (level <= LEVEL_STEPS.length) return LEVEL_STEPS[level - 1];
+  return LEVEL_STEPS[LEVEL_STEPS.length - 1] + (level - LEVEL_STEPS.length) * LEVEL_STEP_AFTER;
+}
+
+export function getLevel(stars: number): PlayerLevel {
+  let level = 1;
+  while (stars >= levelFloor(level + 1)) level += 1;
+  const floor = levelFloor(level);
+  const need = levelFloor(level + 1) - floor;
+  const inLevel = stars - floor;
+  return {
+    level,
+    title: LEVEL_TITLES[Math.min(level, LEVEL_TITLES.length) - 1],
+    inLevel,
+    need,
+    pct: Math.max(0, Math.min(100, Math.round((inLevel / need) * 100))),
+  };
+}
+
+// ── Parties terminées (aventure, quiz thématique, défi) ──────────────────
+export function recordGame(): void {
+  write(GAMES_KEY, read<number>(GAMES_KEY, 0) + 1);
+}
+export function loadGames(): number {
+  return read<number>(GAMES_KEY, 0);
+}
+
+// ── Première ouverture (présentation et choix de la langue) ──────────────
+export function hasSeenOnboarding(): boolean {
+  return read<boolean>(ONBOARDING_KEY, false) === true;
+}
+export function markOnboardingSeen(): void {
+  write(ONBOARDING_KEY, true);
+}
+
+// ── Accord de la politique de confidentialité (donné à la première ouverture) ──
+const PRIVACY_KEY = 'nour_privacy_accepted_v1';
+export function loadPrivacyAccepted(): boolean {
+  return read<boolean>(PRIVACY_KEY, false) === true;
+}
+export function savePrivacyAccepted(accepted: boolean): void {
+  write(PRIVACY_KEY, accepted);
+}
+
+// ── Mode Aventure : étoiles gagnées par étape (le meilleur score est gardé) ──
+export const QUESTIONS_PER_LEVEL = 10;
+export const PASS_CORRECT = 5;
+
+/** 1 à 3 étoiles selon le score d'une étape (0 = étape non réussie). */
+export function levelStars(correct: number, total = QUESTIONS_PER_LEVEL): number {
+  if (correct >= total) return 3;
+  if (correct >= 7) return 2;
+  if (correct >= PASS_CORRECT) return 1;
+  return 0;
+}
+
+/** Forme « { adventureId: [étoiles de l'étape 1, …] } ». */
+export type AdventureProgress = Record<string, number[]>;
+
+export function loadAdventureProgress(): AdventureProgress {
+  const raw = read<Record<string, unknown>>(ADVENTURE_KEY, {});
+  const out: AdventureProgress = {};
+  for (const [id, levels] of Object.entries(raw)) {
+    if (Array.isArray(levels)) out[id] = levels.map((n) => (typeof n === 'number' && n > 0 ? Math.min(3, Math.floor(n)) : 0));
+  }
+  return out;
+}
+
+export function saveLevelStars(adventureId: string, levelIndex: number, stars: number): AdventureProgress {
+  const prog = loadAdventureProgress();
+  const levels = [...(prog[adventureId] || [])];
+  while (levels.length <= levelIndex) levels.push(0);
+  levels[levelIndex] = Math.max(levels[levelIndex] || 0, stars);
+  prog[adventureId] = levels;
+  write(ADVENTURE_KEY, prog);
+  return prog;
+}
+
+/** Somme des étoiles d'une aventure (15 au maximum : 5 étapes × 3 étoiles). */
+export function adventureStars(prog: AdventureProgress, adventureId: string): number {
+  return (prog[adventureId] || []).reduce((a, b) => a + b, 0);
+}
+
+/** Réinitialise toute la progression de cet appareil (étoiles, jokers, succès, records). */
+export function resetProgression(): void {
+  // Uniquement la progression : la langue, le son et les réglages du site sont conservés.
+  const keys = [
+    STARS_KEY, GAMES_KEY, ADVENTURE_KEY, ONBOARDING_KEY, TOTALS_KEY, MP_GAMES_KEY,
+    JOKERS_KEY, JOKERS_USED_KEY, DAILY_KEY, ACHIEVEMENTS_KEY,
+    'nour_quiz_streak_v1', 'nour_quiz_stats_v1', 'nour_quiz_pseudo_v1',
+    'nour_quiz_local_board_v1', 'nour_quiz_completed_v1', 'nour_story_xp_local_v1',
+  ];
+  try {
+    keys.forEach((k) => localStorage.removeItem(k));
+  } catch {
+    /* stockage indisponible */
+  }
+}
+
+// ── Compteurs de réponses (aventure, quiz, défi) ─────────────────────────
 export function recordAnswer(wasCorrect: boolean) {
   const t = read<{ answered: number; correct: number }>(TOTALS_KEY, { answered: 0, correct: 0 });
   t.answered += 1;
@@ -73,22 +226,22 @@ export function loadTotals(): { answered: number; correct: number } {
 
 // ── Parties multijoueur terminées ───────────────────────────────────────
 export function recordMpGame() {
-  const n = read<number>(MP_GAMES_KEY, 0);
-  write(MP_GAMES_KEY, n + 1);
+  write(MP_GAMES_KEY, read<number>(MP_GAMES_KEY, 0) + 1);
+  addStars(STAR_REWARD.familyGame);
 }
 export function loadMpGames(): number {
   return read<number>(MP_GAMES_KEY, 0);
 }
 
 // ── Bonus quotidien (cycle de 7 jours, jokers en récompense) ────────────
-export const DAILY_REWARDS: Array<{ fifty: number; timePlus: number }> = [
-  { fifty: 2, timePlus: 0 },
-  { fifty: 0, timePlus: 2 },
-  { fifty: 1, timePlus: 1 },
-  { fifty: 2, timePlus: 0 },
-  { fifty: 0, timePlus: 2 },
-  { fifty: 1, timePlus: 1 },
-  { fifty: 3, timePlus: 3 },
+export const DAILY_REWARDS: Array<{ fifty: number; timePlus: number; stars: number }> = [
+  { fifty: 2, timePlus: 0, stars: 5 },
+  { fifty: 0, timePlus: 2, stars: 5 },
+  { fifty: 1, timePlus: 1, stars: 10 },
+  { fifty: 2, timePlus: 0, stars: 10 },
+  { fifty: 0, timePlus: 2, stars: 15 },
+  { fifty: 1, timePlus: 1, stars: 15 },
+  { fifty: 3, timePlus: 3, stars: 30 },
 ];
 
 export interface DailyBonusState {
@@ -125,12 +278,13 @@ export function canClaimDailyBonus(): boolean {
 }
 
 /** Réclame le bonus du jour. Retourne null si déjà réclamé aujourd'hui. */
-export function claimDailyBonus(): { day: number; reward: { fifty: number; timePlus: number }; stock: JokerStock } | null {
+export function claimDailyBonus(): { day: number; reward: { fifty: number; timePlus: number; stars: number }; stock: JokerStock } | null {
   const st = loadDailyBonus();
   if (st.lastClaimDate === today()) return null;
   const day = Math.min(7, Math.max(1, st.day));
   const reward = DAILY_REWARDS[day - 1];
   grantJokers(reward);
+  addStars(reward.stars);
   const next: DailyBonusState = {
     lastClaimDate: today(),
     day: day === 7 ? 1 : day + 1,
@@ -155,6 +309,14 @@ export interface StatsSnapshot {
   dailyTotal: number;
   mpGames: number;
   hasPseudo: boolean;
+  /** Parties terminées en solo (aventure, quiz thématique, défi). */
+  soloGames: number;
+  /** Étapes d'aventure réussies et aventures terminées. */
+  adventureSteps: number;
+  adventuresDone: number;
+  /** Étoiles gagnées au total et niveau atteint. */
+  stars: number;
+  level: number;
 }
 
 export interface AchievementDef {
@@ -220,6 +382,17 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   A('family_1', '🏡', 1, (s) => s.mpGames, ['Première partie en famille', 'Termine une partie multijoueur'], ['First family game', 'Finish a multiplayer game'], ['أول لعبة عائلية', 'أكمل لعبة متعددة اللاعبين']),
   A('family_5', '🏘️', 5, (s) => s.mpGames, ['5 parties en famille', 'Termine 5 parties multijoueur'], ['5 family games', 'Finish 5 multiplayer games'], ['5 ألعاب عائلية', 'أكمل 5 ألعاب متعددة اللاعبين']),
   A('family_15', '🏰', 15, (s) => s.mpGames, ['15 parties en famille', 'Termine 15 parties multijoueur'], ['15 family games', 'Finish 15 multiplayer games'], ['15 لعبة عائلية', 'أكمل 15 لعبة متعددة اللاعبين']),
+  // Mode Aventure, niveaux et étoiles
+  A('adv_step_1', '🌿', 1, (s) => s.adventureSteps, ['Première étape', 'Réussis ta première étape en Mode Aventure'], ['First step', 'Pass your first Adventure Mode step'], ['أول مرحلة', 'أَجِزْ أَوَّلَ مَرْحَلَةٍ فِي نَمَطِ الرِّحْلَةِ']),
+  A('adv_steps_5', '⛺', 5, (s) => s.adventureSteps, ['5 étapes', 'Réussis 5 étapes en Mode Aventure'], ['5 steps', 'Pass 5 Adventure Mode steps'], ['5 مراحل', 'أَجِزْ 5 مَرَاحِلَ فِي نَمَطِ الرِّحْلَةِ']),
+  A('adv_steps_15', '🕌', 15, (s) => s.adventureSteps, ['15 étapes', 'Réussis 15 étapes en Mode Aventure'], ['15 steps', 'Pass 15 Adventure Mode steps'], ['15 مرحلة', 'أَجِزْ 15 مَرْحَلَةً فِي نَمَطِ الرِّحْلَةِ']),
+  A('adv_done_1', '🎓', 1, (s) => s.adventuresDone, ['Première aventure', 'Termine une aventure entière (5 étapes)'], ['First adventure', 'Finish a whole adventure (5 steps)'], ['أول رحلة', 'أَكْمِلْ رِحْلَةً كَامِلَةً (5 مَرَاحِلَ)']),
+  A('adv_done_3', '👑', 3, (s) => s.adventuresDone, ['3 aventures', 'Termine 3 aventures entières'], ['3 adventures', 'Finish 3 whole adventures'], ['3 رحلات', 'أَكْمِلْ 3 رِحْلَاتٍ كَامِلَةٍ']),
+  A('level_3', '🥇', 3, (s) => s.level, ['Petit Savant', 'Atteins le niveau 3'], ['Little Scholar', 'Reach level 3'], ['الطَّالِبُ الصَّغِيرُ', 'اِبْلُغِ الْمُسْتَوَى الثَّالِثَ']),
+  A('level_5', '🎖️', 5, (s) => s.level, ['Niveau 5', 'Atteins le niveau 5'], ['Level 5', 'Reach level 5'], ['الْمُسْتَوَى الْخَامِسُ', 'اِبْلُغِ الْمُسْتَوَى الْخَامِسَ']),
+  A('level_7', '⚜️', 7, (s) => s.level, ['Sage', 'Atteins le niveau 7'], ['Wise', 'Reach level 7'], ['الْحَكِيمُ', 'اِبْلُغِ الْمُسْتَوَى السَّابِعَ']),
+  A('stars_100', '💫', 100, (s) => s.stars, ['100 étoiles', 'Gagne 100 étoiles au total'], ['100 stars', 'Earn 100 stars in total'], ['100 نجمة', 'اِكْسِبْ 100 نَجْمَةٍ فِي الْمَجْمُوعِ']),
+  A('stars_500', '💠', 500, (s) => s.stars, ['500 étoiles', 'Gagne 500 étoiles au total'], ['500 stars', 'Earn 500 stars in total'], ['500 نجمة', 'اِكْسِبْ 500 نَجْمَةٍ فِي الْمَجْمُوعِ']),
 ];
 
 export interface AchievementRow extends AchievementDef {
@@ -247,6 +420,18 @@ export function buildSnapshot(
     themeMastered[p] = n >= (THEME_SIZES[p] || Number.MAX_SAFE_INTEGER);
     if (p === 'adab_') completedAdab = n;
   }
+  // Aventure : étapes réussies (au moins une étoile) et aventures entièrement terminées
+  let adventureSteps = 0;
+  let adventuresDone = 0;
+  for (const levels of Object.values(loadAdventureProgress())) {
+    let whole = true;
+    for (let i = 0; i < 5; i++) {
+      if ((levels[i] || 0) >= 1) adventureSteps += 1;
+      else whole = false;
+    }
+    if (whole) adventuresDone += 1;
+  }
+  const stars = loadStars();
   return {
     gamesPlayed: quizStats.gamesPlayed,
     bestScore: quizStats.bestScore,
@@ -261,6 +446,11 @@ export function buildSnapshot(
     dailyTotal: loadDailyBonus().totalClaimed,
     mpGames: loadMpGames(),
     hasPseudo: Boolean(quizStats.pseudo),
+    soloGames: loadGames(),
+    adventureSteps,
+    adventuresDone,
+    stars,
+    level: getLevel(stars).level,
   };
 }
 

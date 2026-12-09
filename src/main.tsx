@@ -6,6 +6,7 @@ import './utils/analytics.ts';
 import App from './App.tsx';
 import './fonts.css';
 import './index.css';
+import './game.css';
 import { LanguageProvider } from './context/LanguageContext';
 import { ThemeProvider } from './context/ThemeContext';
 import { posthogApiKey, posthogOptions } from './utils/posthogConfig';
@@ -46,20 +47,20 @@ class ErrorBoundary extends React.Component<Props, State> {
           flexDirection: 'column',
           alignItems: 'center',
           justifyContent: 'center',
-          backgroundColor: '#f6ebd7',
-          color: '#2b2118',
+          backgroundColor: '#0a3d56',
+          color: '#fff8e9',
           fontFamily: 'serif',
           padding: '24px',
           textAlign: 'center'
         }}>
           <h1 style={{ fontSize: '24px', fontWeight: 'bold', marginBottom: '12px' }}>
-            NOUR — Réinitialisation de session
+            NOUR — Un problème est survenu
           </h1>
           <p style={{ maxWidth: '420px', marginBottom: '20px', fontSize: '14px', lineHeight: '1.5' }}>
-            Une reprise de session a été détectée. Cliquez ci-dessous pour relancer l'aventure :
+            Clique ci-dessous pour relancer le jeu. Ta progression est conservée.
           </p>
           {this.state.error && (
-            <details style={{ marginBottom: '16px', fontSize: '12px', color: '#8c5a2b', textAlign: 'left', maxWidth: '400px' }}>
+            <details style={{ marginBottom: '16px', fontSize: '12px', color: '#ffe9a8', textAlign: 'left', maxWidth: '400px' }}>
               <summary style={{ cursor: 'pointer' }}>Détails techniques</summary>
               <pre style={{ whiteSpace: 'pre-wrap', wordBreak: 'break-all', marginTop: '8px' }}>
                 {this.state.error.message}
@@ -68,24 +69,22 @@ class ErrorBoundary extends React.Component<Props, State> {
           )}
           <button
             onClick={() => {
-              try {
-                localStorage.removeItem('nour_pixelio_rpg_progress_v2');
-              } catch {}
+              // La progression (étoiles, niveaux, succès) est conservée : on relance simplement le jeu.
               window.location.href = '/play';
             }}
             style={{
               padding: '12px 24px',
-              borderRadius: '16px',
-              backgroundColor: '#d97c27',
-              color: '#ffffff',
+              borderRadius: '999px',
+              backgroundColor: '#f5aa1c',
+              color: '#3d2606',
               fontWeight: 'bold',
               fontSize: '14px',
-              border: '2px solid #3a2312',
+              border: '2px solid #ffeaa6',
               cursor: 'pointer',
-              boxShadow: '0 4px 12px rgba(0,0,0,0.15)'
+              boxShadow: '0 4px 12px rgba(0,0,0,0.25)'
             }}
           >
-            Lancer le Chapitre 1
+            Relancer NOUR
           </button>
         </div>
       );

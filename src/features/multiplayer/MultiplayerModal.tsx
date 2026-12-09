@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, Copy, Crown, LogOut, Play, RotateCcw, Share2, Trophy, X } from 'lucide-react';
+import { Check, ChevronLeft, Copy, Crown, House, LogOut, Play, RotateCcw, Share2, Star, Trophy, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
 import { isNativeApp } from '../../utils/platform';
@@ -11,6 +11,7 @@ import { MP_TEXTS, type MpTexts } from './i18n';
 import { QUESTION_BY_ID, pickQuestionIds, toQuizLang } from './questions';
 import { createRoom, joinRoom, leaveRoom, normalizeCode, rematch, sanitizePseudo, setReady, startGame, submitAnswer } from './roomService';
 import { MpError, PlayerDoc } from './types';
+import { DecorBackdrop, Medal, useT, type DecorName } from '../../components/game/ui';
 
 interface Props {
   onClose: () => void;
@@ -18,11 +19,8 @@ interface Props {
   initialCode?: string;
 }
 
-const CARD = 'bg-[#fbf7ee] text-[#3a2312] border-[3px] border-[#3a2312] rounded-2xl shadow-[0_5px_0_#241407]';
-const BTN_GOLD =
-  'bg-gradient-to-b from-[#ffd978] to-[#e69a2c] border-[3px] border-[#4a2a0e] text-[#1c0e05] font-black rounded-xl shadow-[0_4px_0_#4a2a0e] active:translate-y-0.5 active:shadow-[0_2px_0_#4a2a0e] transition-all disabled:opacity-45 disabled:cursor-not-allowed cursor-pointer';
-const BTN_SAND =
-  'bg-[#ebdfc8] border-[3px] border-[#3a2312] text-[#3a2312] font-bold rounded-xl shadow-[0_3px_0_#3a2312] active:translate-y-0.5 transition-all cursor-pointer disabled:opacity-45';
+const LABEL = 'text-xs font-extrabold uppercase tracking-wide text-[#a2762c]';
+const ERROR_BOX = 'n-card-inset !bg-[#ffe3e0] !border-[#f3b4aa] px-3 py-2 text-sm font-bold text-[#a12a16]';
 
 function readSession(): string | null {
   try {
@@ -59,10 +57,46 @@ function errorText(e: unknown, L: MpTexts): string {
   }
 }
 
+/** Écran du jeu en famille : même charte que l'accueil (décor, parchemin, or), contenu centré. */
+function Shell({ decor, pos, title, closeLabel, onClose, children }: {
+  decor: DecorName;
+  pos?: string;
+  title: React.ReactNode;
+  closeLabel?: string;
+  onClose: () => void;
+  children: React.ReactNode;
+}) {
+  const { isRtl } = useLanguage();
+  return (
+    <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root z-[250] select-none" role="dialog" aria-modal="true" aria-label={typeof title === 'string' ? title : 'NOUR'}>
+      <DecorBackdrop name={decor} pos={pos} />
+      <div className="relative mx-auto flex min-h-full w-full max-w-md flex-col px-4 pb-4 pt-3">
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            className="n-icon-btn"
+            aria-label={closeLabel ?? 'Fermer'}
+            onClick={() => { soundManager.playSelect(); onClose(); }}
+          >
+            <ChevronLeft className="h-6 w-6 rtl:-scale-x-100" />
+          </button>
+          <span className="n-pill flex-1 justify-center text-base sm:text-lg">
+            <House className="h-5 w-5" />
+            {title}
+          </span>
+          <span className="w-11" />
+        </div>
+        <div className="my-auto flex flex-col gap-3 py-3">{children}</div>
+      </div>
+    </div>
+  );
+}
+
 export default function MultiplayerModal({ onClose, initialCode }: Props) {
-  const { language, isRtl } = useLanguage();
+  const { language } = useLanguage();
   const lang = toQuizLang(language);
   const L = MP_TEXTS[lang];
+  const t = useT();
 
   const [pseudo, setPseudo] = useState(() => {
     const saved = sanitizePseudo(loadSavedPseudo(), PSEUDO_MAX_LENGTH);
@@ -137,131 +171,102 @@ export default function MultiplayerModal({ onClose, initialCode }: Props) {
     setError(message);
   };
 
+  if (roomCode) {
+    return <RoomScreen code={roomCode} L={L} lang={lang} onLeft={leaveToHome} />;
+  }
+
   return (
-    <div
-      dir={isRtl ? 'rtl' : 'ltr'}
-      className="fixed inset-0 z-[250] bg-[#1a0f07] overflow-y-auto"
-      role="dialog"
-      aria-modal="true"
-      aria-label={L.title}
-    >
-      <div className="mx-auto w-full max-w-xl min-h-full px-3 py-3 sm:py-6 flex flex-col gap-3">
-        {roomCode ? (
-          <RoomScreen code={roomCode} L={L} lang={lang} onLeft={leaveToHome} />
-        ) : (
-          <>
-            <Header title={L.title} onClose={onClose} />
-            <div className={`${CARD} p-4 flex flex-col gap-4`}>
-              <p className="text-sm font-semibold leading-snug">{L.subtitle}</p>
+    <Shell decor="terrasse-croissant" pos="50% 38%" title={t.playFamily} onClose={onClose}>
+      <div className="n-card n-rise flex flex-col gap-4 p-4">
+        <p className="text-sm font-semibold leading-snug">{L.subtitle}</p>
 
-              {isNativeApp ? (
-                <div className="flex flex-col gap-1.5" data-mp-name-list>
-                  <span className="text-xs font-black uppercase tracking-wider text-[#8c5a2b]">{L.pickName}</span>
-                  <div className="grid grid-cols-4 gap-2">
-                    {NATIVE_NAMES.map((n) => (
-                      <button
-                        key={n}
-                        type="button"
-                        onClick={() => setPseudo(n)}
-                        aria-pressed={pseudo === n}
-                        dir="ltr"
-                        className={`rounded-xl border-[3px] px-1 py-2 text-sm font-black cursor-pointer transition-all ${
-                          pseudo === n ? 'border-[#d97c27] bg-[#ffe9b8] scale-105' : 'border-[#3a2312]/40 bg-white'
-                        }`}
-                      >
-                        {n}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              ) : (
-                <label className="flex flex-col gap-1.5">
-                  <span className="text-xs font-black uppercase tracking-wider text-[#8c5a2b]">{L.yourName}</span>
-                  <input
-                    value={pseudo}
-                    onChange={(e) => setPseudo(e.target.value.slice(0, PSEUDO_MAX_LENGTH))}
-                    placeholder={L.namePlaceholder}
-                    maxLength={PSEUDO_MAX_LENGTH}
-                    className="w-full rounded-xl border-[3px] border-[#3a2312] bg-white px-3 py-2.5 text-base font-bold outline-none focus:border-[#d97c27]"
-                  />
-                </label>
-              )}
-
-              <div className="flex flex-col gap-1.5">
-                <span className="text-xs font-black uppercase tracking-wider text-[#8c5a2b]">{L.chooseAvatar}</span>
-                <div className="grid grid-cols-5 gap-2">
-                  {AVATARS.map((a) => (
-                    <button
-                      key={a}
-                      type="button"
-                      onClick={() => setAvatar(a)}
-                      aria-pressed={avatar === a}
-                      className={`aspect-square rounded-xl border-[3px] text-2xl flex items-center justify-center cursor-pointer transition-all ${
-                        avatar === a ? 'border-[#d97c27] bg-[#ffe9b8] scale-105' : 'border-[#3a2312]/40 bg-white'
-                      }`}
-                    >
-                      {a}
-                    </button>
-                  ))}
-                </div>
-              </div>
-
-              <button type="button" onClick={handleCreate} disabled={busy} className={`${BTN_GOLD} py-3 text-base`}>
-                {L.create}
-              </button>
-
-              <div className="flex items-center gap-3 text-xs font-bold text-[#8c5a2b]">
-                <span className="h-px flex-1 bg-[#3a2312]/25" />
-                {L.orJoin}
-                <span className="h-px flex-1 bg-[#3a2312]/25" />
-              </div>
-
-              <div className="flex gap-2">
-                <input
-                  value={codeInput}
-                  onChange={(e) => setCodeInput(normalizeCode(e.target.value))}
-                  placeholder={L.codePlaceholder}
-                  maxLength={ROOM_CODE_LENGTH}
-                  inputMode="text"
-                  autoCapitalize="characters"
-                  autoComplete="off"
+        {isNativeApp ? (
+          <div className="flex flex-col gap-1.5" data-mp-name-list>
+            <span className={LABEL}>{L.pickName}</span>
+            <div className="grid grid-cols-4 gap-2">
+              {NATIVE_NAMES.map((n) => (
+                <button
+                  key={n}
+                  type="button"
+                  onClick={() => setPseudo(n)}
+                  aria-pressed={pseudo === n}
                   dir="ltr"
-                  className="min-w-0 flex-1 rounded-xl border-[3px] border-[#3a2312] bg-white px-3 py-2.5 text-center text-xl font-black tracking-[0.35em] outline-none focus:border-[#d97c27]"
-                />
-                <button type="button" onClick={handleJoin} disabled={busy || codeInput.length < ROOM_CODE_LENGTH} className={`${BTN_SAND} px-5`}>
-                  {L.join}
+                  className={`rounded-xl border-2 px-1 py-2 text-sm font-extrabold transition-all cursor-pointer ${
+                    pseudo === n ? 'border-[#f6b52e] bg-[#fff1c9] shadow-[0_0_0_3px_rgba(246,181,46,0.45)]' : 'border-[#e3cd9f] bg-white hover:bg-[#fff8e3]'
+                  }`}
+                >
+                  {n}
                 </button>
-              </div>
-
-              {error && (
-                <p role="alert" className="rounded-lg border-2 border-red-700/50 bg-red-50 px-3 py-2 text-sm font-bold text-red-800">
-                  {error}
-                </p>
-              )}
-
-              <p className="text-[11px] leading-snug text-[#6b4a2b]">{L.privacyNote}</p>
-              {isNativeApp && <p className="text-[11px] font-bold leading-snug text-[#6b4a2b]">{L.parentNote}</p>}
+              ))}
             </div>
-          </>
+          </div>
+        ) : (
+          <label className="flex flex-col gap-1.5">
+            <span className={LABEL}>{L.yourName}</span>
+            <input
+              value={pseudo}
+              onChange={(e) => setPseudo(e.target.value.slice(0, PSEUDO_MAX_LENGTH))}
+              placeholder={L.namePlaceholder}
+              maxLength={PSEUDO_MAX_LENGTH}
+              className="n-field"
+            />
+          </label>
         )}
-      </div>
-    </div>
-  );
-}
 
-function Header({ title, onClose, closeLabel }: { title: string; onClose: () => void; closeLabel?: string }) {
-  return (
-    <div className="flex items-center justify-between gap-3 px-1">
-      <h2 className="font-cinzel text-xl sm:text-2xl font-black text-[#ffd978] drop-shadow">{title}</h2>
-      <button
-        type="button"
-        onClick={onClose}
-        aria-label={closeLabel ?? 'Close'}
-        className="rounded-xl border-[3px] border-[#d9ae5f] bg-[#2a190f] p-2 text-[#ffd978] cursor-pointer"
-      >
-        <X className="h-5 w-5" />
-      </button>
-    </div>
+        <div className="flex flex-col gap-1.5">
+          <span className={LABEL}>{L.chooseAvatar}</span>
+          <div className="grid grid-cols-5 gap-2">
+            {AVATARS.map((a) => (
+              <button
+                key={a}
+                type="button"
+                onClick={() => { soundManager.playSelect(); setAvatar(a); }}
+                aria-pressed={avatar === a}
+                className={`grid aspect-square place-items-center rounded-2xl border-2 text-2xl transition-all cursor-pointer ${
+                  avatar === a
+                    ? 'border-[#f6b52e] bg-[#fff1c9] shadow-[0_0_0_3px_rgba(246,181,46,0.45),0_3px_8px_rgba(60,35,5,0.25)]'
+                    : 'border-[#e3cd9f] bg-white hover:bg-[#fff8e3]'
+                }`}
+              >
+                {a}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <button type="button" onClick={handleCreate} disabled={busy} className="n-btn n-btn-gold w-full text-lg">
+          {L.create}
+        </button>
+
+        <div className="flex items-center gap-3 text-xs font-extrabold text-[#a2762c]">
+          <span className="h-px flex-1 bg-[#e3cd9f]" />
+          {L.orJoin}
+          <span className="h-px flex-1 bg-[#e3cd9f]" />
+        </div>
+
+        <div className="flex gap-2">
+          <input
+            value={codeInput}
+            onChange={(e) => setCodeInput(normalizeCode(e.target.value))}
+            placeholder={L.codePlaceholder}
+            maxLength={ROOM_CODE_LENGTH}
+            inputMode="text"
+            autoCapitalize="characters"
+            autoComplete="off"
+            dir="ltr"
+            className="n-field min-w-0 flex-1 text-center text-xl font-extrabold tracking-[0.35em]"
+          />
+          <button type="button" onClick={handleJoin} disabled={busy || codeInput.length < ROOM_CODE_LENGTH} className="n-btn n-btn-teal shrink-0">
+            {L.join}
+          </button>
+        </div>
+
+        {error && <p role="alert" className={ERROR_BOX}>{error}</p>}
+
+        <p className="text-[11px] leading-snug text-[#8a6d45]">{L.privacyNote}</p>
+        {isNativeApp && <p className="text-[11px] font-bold leading-snug text-[#8a6d45]">{L.parentNote}</p>}
+      </div>
+    </Shell>
   );
 }
 
@@ -275,6 +280,7 @@ interface RoomScreenProps {
 }
 
 function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
+  const t = useT();
   const session = useRoomSession(code);
   useGameEngine(code, session);
   const { uid, room, players, offsetMs, error } = session;
@@ -308,44 +314,46 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
 
   if (error && !room) {
     return (
-      <>
-        <Header title={L.title} onClose={() => onLeft()} />
-        <p className={`${CARD} p-4 font-bold`}>{error === 'auth' ? L.errAuth : L.errNetwork}</p>
-      </>
+      <Shell decor="terrasse-croissant" title={t.playFamily} onClose={() => onLeft()}>
+        <p className={`${ERROR_BOX} font-extrabold`}>{error === 'auth' ? L.errAuth : L.errNetwork}</p>
+        <button type="button" onClick={() => onLeft()} className="n-btn n-btn-gold">{L.leave}</button>
+      </Shell>
     );
   }
   if (!room || !uid) {
     return (
-      <>
-        <Header title={L.title} onClose={() => onLeft()} />
-        <p className={`${CARD} p-4 font-bold`}>{L.loading}</p>
-      </>
+      <Shell decor="terrasse-croissant" title={t.playFamily} onClose={() => onLeft()}>
+        <p className="n-card p-4 text-center text-base font-extrabold">{L.loading}</p>
+      </Shell>
     );
   }
 
-  const title = room.status === 'lobby' ? L.lobby : room.status === 'finished' ? L.results : L.title;
+  const title = room.status === 'lobby' ? L.lobby : room.status === 'finished' ? L.results : t.playFamily;
+  const decor: DecorName = room.status === 'finished' ? 'esplanade-podium' : room.status === 'lobby' ? 'terrasse-croissant' : 'salle-lecture';
+  const pos = room.status === 'finished' ? '50% 70%' : room.status === 'lobby' ? '50% 38%' : '50% 58%';
   return (
-    <div className="contents" data-mp-phase={room.status} data-mp-q={room.qIndex} data-mp-round={room.round} data-mp-host={isHost ? '1' : '0'}>
-      <Header title={title} onClose={leave} closeLabel={L.leave} />
-      {room.status === 'lobby' && <Lobby code={code} L={L} players={players} uid={uid} hostUid={room.hostUid} isHost={isHost} activeUids={activeUids} onLeave={leave} />}
-      {(room.status === 'question' || room.status === 'reveal') && (
-        <Game code={code} L={L} lang={lang} session={session} me={me} activeUids={activeUids} />
-      )}
-      {room.status === 'finished' && <Finished code={code} L={L} players={players} uid={uid} isHost={isHost} round={room.round} hostUid={room.hostUid} onLeave={leave} />}
-    </div>
+    <Shell decor={decor} pos={pos} title={title} onClose={leave} closeLabel={L.leave}>
+      <div className="contents" data-mp-phase={room.status} data-mp-q={room.qIndex} data-mp-round={room.round} data-mp-host={isHost ? '1' : '0'}>
+        {room.status === 'lobby' && <Lobby code={code} L={L} players={players} uid={uid} hostUid={room.hostUid} isHost={isHost} activeUids={activeUids} onLeave={leave} />}
+        {(room.status === 'question' || room.status === 'reveal') && (
+          <Game code={code} L={L} lang={lang} session={session} me={me} activeUids={activeUids} />
+        )}
+        {room.status === 'finished' && <Finished code={code} L={L} players={players} uid={uid} isHost={isHost} round={room.round} hostUid={room.hostUid} onLeave={leave} />}
+      </div>
+    </Shell>
   );
 }
 
 const PlayerRow: React.FC<{ p: PlayerDoc; L: MpTexts; isMe: boolean; isHost: boolean; offline: boolean; extra?: React.ReactNode }> = ({ p, L, isMe, isHost, offline, extra }) => {
   return (
-    <li className={`flex items-center gap-3 rounded-xl border-2 px-3 py-2 ${isMe ? 'border-[#d97c27] bg-[#fff1cf]' : 'border-[#3a2312]/25 bg-white'} ${offline ? 'opacity-55' : ''}`}>
-      <span className="text-2xl leading-none">{p.avatar}</span>
-      <span className="min-w-0 flex-1 truncate font-bold">
+    <li className={`n-card-inset flex items-center gap-3 px-3 py-2 ${isMe ? '!border-[#f6b52e] !bg-[#fff1c9]' : ''} ${offline ? 'opacity-55' : ''}`}>
+      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white text-xl leading-none shadow-[0_1px_3px_rgba(60,35,5,0.25)]">{p.avatar}</span>
+      <span className="min-w-0 flex-1 truncate font-extrabold">
         {p.pseudo}
-        {isMe && <span className="ms-1 text-xs font-semibold text-[#8c5a2b]">({L.you})</span>}
+        {isMe && <span className="ms-1 text-xs font-bold text-[#a2762c]">({L.you})</span>}
       </span>
-      {isHost && <Crown className="h-4 w-4 shrink-0 text-[#d97c27]" aria-label={L.host} />}
-      {offline && <span className="text-[11px] font-bold text-red-700">{L.offline}</span>}
+      {isHost && <Crown className="h-4 w-4 shrink-0 fill-[#f6b52e] text-[#b86f0c]" aria-label={L.host} />}
+      {offline && <span className="text-[11px] font-bold text-[#a12a16]">{L.offline}</span>}
       {extra}
     </li>
   );
@@ -391,19 +399,17 @@ function Lobby({ code, L, players, uid, hostUid, isHost, activeUids, onLeave }: 
 
   return (
     <>
-      <div className={`${CARD} p-4 flex flex-col items-center gap-2`}>
-        <span className="text-xs font-black uppercase tracking-wider text-[#8c5a2b]">{L.codeLabel}</span>
-        <span dir="ltr" className="font-cinzel text-5xl font-black tracking-[0.3em] ps-[0.3em] text-[#3a2312]">
-          {code}
-        </span>
-        <button type="button" onClick={invite} className={`${BTN_SAND} mt-1 flex items-center gap-2 px-4 py-2 text-sm`}>
+      <div className="n-card n-rise flex flex-col items-center gap-2 p-4">
+        <span className={LABEL}>{L.codeLabel}</span>
+        <span dir="ltr" className="text-5xl font-extrabold tracking-[0.3em] ps-[0.3em] text-[#0a3d56]">{code}</span>
+        <button type="button" onClick={invite} className="n-btn n-btn-teal n-btn-sm mt-1">
           {copied ? <Check className="h-4 w-4" /> : navigator.share ? <Share2 className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
           {copied ? L.copied : L.invite}
         </button>
       </div>
 
-      <div className={`${CARD} p-4 flex flex-col gap-3`}>
-        <h3 className="text-sm font-black uppercase tracking-wider text-[#8c5a2b]">
+      <div className="n-card n-rise flex flex-col gap-3 p-4 [animation-delay:80ms]">
+        <h3 className={LABEL}>
           {L.players} ({players.length})
         </h3>
         <ul className="flex flex-col gap-2">
@@ -417,7 +423,7 @@ function Lobby({ code, L, players, uid, hostUid, isHost, activeUids, onLeave }: 
               offline={!activeUids.includes(p.uid)}
               extra={
                 p.uid !== hostUid ? (
-                  <span className={`rounded-md px-2 py-0.5 text-[11px] font-black ${p.ready ? 'bg-emerald-100 text-emerald-800' : 'bg-zinc-200 text-zinc-600'}`}>
+                  <span className={`rounded-full px-2 py-0.5 text-[11px] font-extrabold ${p.ready ? 'bg-[#dff5dc] text-[#1f7a2b]' : 'bg-[#ece4d2] text-[#8a6d45]'}`}>
                     {p.ready ? L.ready : L.notReady}
                   </span>
                 ) : null
@@ -440,26 +446,26 @@ function Lobby({ code, L, players, uid, hostUid, isHost, activeUids, onLeave }: 
                   setBusy(false);
                 }
               }}
-              className={`${BTN_GOLD} flex items-center justify-center gap-2 py-3 text-base`}
+              className="n-btn n-btn-gold w-full text-lg"
             >
-              <Play className="h-5 w-5" />
+              <Play className="h-5 w-5 fill-current" />
               {L.start}
             </button>
             {!canStart && (
-              <p className="text-center text-xs font-semibold text-[#6b4a2b]">{players.length < MIN_PLAYERS ? L.needPlayers : L.waitReady}</p>
+              <p className="text-center text-xs font-bold text-[#8a6d45]">{players.length < MIN_PLAYERS ? L.needPlayers : L.waitReady}</p>
             )}
           </>
         ) : (
           <>
-            <button type="button" onClick={() => setReady(code, !me?.ready)} className={`${me?.ready ? BTN_SAND : BTN_GOLD} py-3 text-base`}>
+            <button type="button" onClick={() => { soundManager.playSelect(); setReady(code, !me?.ready); }} className={`n-btn w-full text-lg ${me?.ready ? 'n-btn-teal' : 'n-btn-gold'}`}>
               {me?.ready ? L.cancelReady : L.imReady}
             </button>
-            <p className="text-center text-xs font-semibold text-[#6b4a2b]">{L.waitHost}</p>
+            <p className="text-center text-xs font-bold text-[#8a6d45]">{L.waitHost}</p>
           </>
         )}
       </div>
 
-      <button type="button" onClick={onLeave} className={`${BTN_SAND} flex items-center justify-center gap-2 py-2.5 text-sm`}>
+      <button type="button" onClick={onLeave} className="n-btn n-btn-teal n-btn-sm">
         <LogOut className="h-4 w-4" />
         {L.leave}
       </button>
@@ -505,92 +511,87 @@ function Game({ code, L, lang, session, me, activeUids }: {
   };
 
   const ranked = rankPlayers(players);
+  const secondsLeft = room.status === 'question' ? Math.ceil(remaining) : Math.max(0, REVEAL_SECONDS - Math.floor((now - revealAt) / 1000));
+  const total = room.status === 'question' ? room.qSeconds : REVEAL_SECONDS;
+  const urgent = room.status === 'question' && remaining <= 5;
+  const C = 2 * Math.PI * 24;
 
   return (
     <>
-      <div className="flex items-center justify-between rounded-xl border-[3px] border-[#d9ae5f] bg-[#2a190f] px-3 py-2 text-[#ffd978]">
-        <span className="text-sm font-black">
+      <div className="flex items-center gap-3">
+        <span className="n-pill flex-1 justify-center text-sm sm:text-base">
           {L.question} {room.qIndex + 1} {L.of} {room.questionIds.length}
         </span>
-        {room.status === 'question' ? (
-          <span dir="ltr" className={`font-cinzel text-xl font-black ${remaining <= 5 ? 'text-red-400' : ''}`}>
-            {Math.ceil(remaining)}
-            {L.seconds}
-          </span>
-        ) : (
-          <span className="text-sm font-black">{L.nextIn} {Math.max(0, REVEAL_SECONDS - Math.floor((now - revealAt) / 1000))}{L.seconds}</span>
-        )}
-        <span className="text-sm font-black">
+        <span className={`relative grid h-14 w-14 shrink-0 place-items-center rounded-full border-2 border-[#f6c85a]/80 bg-[#0a3d56]/95 ${urgent ? 'animate-pulse' : ''}`}>
+          <svg className="absolute inset-0 h-full w-full -rotate-90" viewBox="0 0 56 56">
+            <circle cx="28" cy="28" r="24" fill="none" stroke="rgba(255,255,255,0.18)" strokeWidth="5" />
+            <circle cx="28" cy="28" r="24" fill="none" stroke={urgent ? '#ef4444' : '#7bd06f'} strokeWidth="5" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - Math.max(0, Math.min(1, secondsLeft / total)))} />
+          </svg>
+          <span dir="ltr" className={`text-lg font-extrabold tabular-nums ${urgent ? 'text-red-300' : 'text-[#ffe9a8]'}`}>{secondsLeft}{L.seconds}</span>
+        </span>
+        <span className="n-pill tabular-nums text-sm sm:text-base">
+          <Star className="h-4 w-4 fill-[#ffd23f] text-[#b86f0c]" />
           {me?.score ?? 0} {L.pts}
         </span>
       </div>
 
-      {room.status === 'question' && (
-        <div className="h-2.5 w-full overflow-hidden rounded-full bg-[#3a2312]">
-          <div className="h-full rounded-full bg-gradient-to-r from-[#ffd978] to-[#e69a2c] transition-[width] duration-150" style={{ width: `${(remaining / room.qSeconds) * 100}%` }} />
-        </div>
-      )}
-
-      <div className={`${CARD} p-4 flex flex-col gap-3`}>
-        <span className="text-[11px] font-black uppercase tracking-wider text-[#8c5a2b]">{loc.category}</span>
-        <p dir={isAr ? 'rtl' : 'ltr'} className={`font-bold leading-snug ${isAr ? 'font-amiri text-2xl leading-[1.8]' : 'text-lg'}`}>
+      <div className="n-card n-rise relative p-4 pb-3 sm:p-5">
+        <span className="absolute -top-7 start-1/2 grid h-14 w-14 -translate-x-1/2 place-items-center rounded-full border-[3px] border-[#f6c85a] bg-gradient-to-b from-[#1a7796] to-[#0c4a63] text-[#ffe9a8] shadow-[0_4px_10px_rgba(2,22,36,0.4)] rtl:translate-x-1/2">
+          <House className="h-6 w-6" />
+        </span>
+        <p className="mt-4 text-center text-[11px] font-extrabold uppercase tracking-wide text-[#a2762c]">{loc.category}</p>
+        <p dir={isAr ? 'rtl' : 'ltr'} className={`mt-1 text-center font-extrabold leading-snug ${isAr ? 'font-amiri text-2xl leading-[1.8]' : 'text-lg'}`}>
           {loc.question}
         </p>
 
-        <div className="flex flex-col gap-2">
+        <div className="mt-3 flex flex-col gap-2">
           {loc.options.map((text, i) => {
             const isCorrect = reveal?.correctIndex === i;
             const isMine = myChoice === i;
             const wrongMine = isReveal && isMine && !isCorrect;
-            const style = isCorrect
-              ? 'border-emerald-700 bg-emerald-100'
-              : wrongMine
-              ? 'border-red-700 bg-red-100'
-              : isMine
-              ? 'border-[#d97c27] bg-[#ffe9b8]'
-              : 'border-[#3a2312]/60 bg-white';
+            const state = isCorrect ? 'right' : wrongMine ? 'wrong' : isReveal ? 'dim' : isMine ? 'selected' : undefined;
             return (
               <button
                 key={i}
                 type="button"
+                data-state={state}
+                data-selected={state === 'selected'}
                 disabled={room.status !== 'question' || myChoice !== null || timeUp}
                 onClick={() => answer(i)}
-                className={`flex items-center gap-3 rounded-xl border-[3px] px-3 py-2.5 text-start transition-all cursor-pointer disabled:cursor-default ${style} ${
-                  room.status === 'question' && myChoice === null && !timeUp ? 'active:translate-y-0.5 hover:border-[#d97c27]' : ''
-                }`}
+                className="n-option"
               >
-                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#3a2312] text-sm font-black text-[#ffd978]">{'ABCD'[i]}</span>
-                <span dir={isAr ? 'rtl' : 'ltr'} className={`min-w-0 flex-1 font-semibold ${isAr ? 'font-amiri text-xl leading-[1.7]' : 'text-[15px] leading-snug'}`}>
-                  {text}
-                </span>
-                {isReveal && isCorrect && <Check className="h-5 w-5 shrink-0 text-emerald-700" />}
-                {wrongMine && <X className="h-5 w-5 shrink-0 text-red-700" />}
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-[#0a3d56] text-sm font-extrabold text-[#ffe9a8]">{'ABCD'[i]}</span>
+                <span dir={isAr ? 'rtl' : 'ltr'} className={`min-w-0 flex-1 ${isAr ? 'font-amiri text-xl leading-[1.7]' : ''}`}>{text}</span>
+                {isReveal && isCorrect && <Check className="h-5 w-5 shrink-0 text-[#1f7a2b]" strokeWidth={3.5} />}
+                {wrongMine && <X className="h-5 w-5 shrink-0 text-[#a12a16]" strokeWidth={3.5} />}
               </button>
             );
           })}
         </div>
-
-        {room.status === 'question' && myChoice !== null && <p className="text-center text-sm font-bold text-[#6b4a2b]">{L.answerSent}</p>}
-        {timeUp && myChoice === null && <p className="text-center text-sm font-bold text-red-800">{L.timeUp}</p>}
       </div>
+
+      {room.status === 'question' && myChoice !== null && (
+        <p className="n-pill self-center text-sm">{L.answerSent}</p>
+      )}
+      {timeUp && myChoice === null && (
+        <p className="n-pill self-center !border-[#ff9a8a] !text-[#ffd3cb] text-sm">{L.timeUp}</p>
+      )}
 
       {isReveal && (
         <>
-          <div className={`${CARD} p-4 flex flex-col gap-2`}>
-            <p className={`text-base font-black ${myChoice === reveal?.correctIndex ? 'text-emerald-800' : 'text-red-800'}`}>
+          <div className="n-card n-rise flex flex-col gap-2 p-4">
+            <p className={`text-base font-extrabold ${myChoice === reveal?.correctIndex ? 'text-[#1f7a2b]' : 'text-[#a12a16]'}`}>
               {myChoice === null ? L.noAnswer : myChoice === reveal?.correctIndex ? `${L.correct} +${gain} ${L.pts}` : L.wrong}
             </p>
-            <p dir={isAr ? 'rtl' : 'ltr'} className={`leading-snug ${isAr ? 'font-amiri text-lg leading-[1.8]' : 'text-sm'}`}>
-              {loc.explanation}
-            </p>
+            <p dir={isAr ? 'rtl' : 'ltr'} className={`leading-snug ${isAr ? 'font-amiri text-lg leading-[1.8]' : 'text-sm'}`}>{loc.explanation}</p>
             {loc.ref && (
-              <p dir={isAr ? 'rtl' : 'ltr'} className="text-xs font-semibold text-[#8c5a2b]">
+              <p dir={isAr ? 'rtl' : 'ltr'} className="rounded-lg bg-[#fff3cf] px-2.5 py-1.5 text-xs font-bold text-[#7a4603]">
                 {L.source} : {loc.ref}
               </p>
             )}
           </div>
 
-          <ul className={`${CARD} p-3 flex flex-col gap-2`}>
+          <ul className="n-card flex flex-col gap-2 p-3">
             {ranked.map((p) => (
               <PlayerRow
                 key={p.uid}
@@ -600,8 +601,8 @@ function Game({ code, L, lang, session, me, activeUids }: {
                 isHost={p.uid === room.hostUid}
                 offline={!activeUids.includes(p.uid)}
                 extra={
-                  <span className="flex items-center gap-2 text-sm font-black">
-                    {(reveal?.gains[p.uid] ?? 0) > 0 && <span className="text-emerald-700">+{reveal?.gains[p.uid]}</span>}
+                  <span className="flex items-center gap-2 text-sm font-extrabold tabular-nums">
+                    {(reveal?.gains[p.uid] ?? 0) > 0 && <span className="text-[#1f7a2b]">+{reveal?.gains[p.uid]}</span>}
                     <span>{p.score}</span>
                   </span>
                 }
@@ -613,6 +614,12 @@ function Game({ code, L, lang, session, me, activeUids }: {
     </>
   );
 }
+
+const PODIUM = [
+  'from-[#ffe08a] to-[#f3a91f]',
+  'from-[#f1f3f7] to-[#b9c0cc]',
+  'from-[#f8d2ae] to-[#c07a3e]',
+];
 
 function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
   code: string;
@@ -632,24 +639,22 @@ function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
 
   return (
     <>
-      <div className={`${CARD} p-4 flex flex-col items-center gap-3`}>
-        <Trophy className="h-8 w-8 text-[#d97c27]" />
+      <div className="n-card n-rise flex flex-col items-center gap-3 p-4">
+        <Medal tone="gold" size="h-16 w-16"><Trophy className="h-8 w-8" /></Medal>
         {ranked[0] && (
-          <p className="text-center text-lg font-black">
+          <p className="text-center text-lg font-extrabold">
             {L.winner} : {ranked[0].avatar} {ranked[0].pseudo}
           </p>
         )}
-        <div className="flex w-full items-end justify-center gap-2 pt-2">
+        <div className="flex w-full items-end justify-center gap-2 pt-1">
           {order.map((idx) => {
             const p = podium[idx];
             return (
               <div key={p.uid} className="flex w-1/3 max-w-[8rem] flex-col items-center gap-1">
-                <span className="text-3xl">{p.avatar}</span>
-                <span className="w-full truncate text-center text-sm font-black">{p.pseudo}</span>
-                <span className="text-xs font-bold text-[#8c5a2b]">
-                  {p.score} {L.pts}
-                </span>
-                <div className={`flex w-full items-start justify-center rounded-t-lg border-[3px] border-[#4a2a0e] bg-gradient-to-b from-[#ffd978] to-[#e69a2c] pt-1 font-cinzel text-xl font-black ${heights[idx]}`}>
+                <span className="grid h-12 w-12 place-items-center rounded-full bg-white text-2xl shadow-[0_2px_6px_rgba(60,35,5,0.3)]">{p.avatar}</span>
+                <span className="w-full truncate text-center text-sm font-extrabold">{p.pseudo}</span>
+                <span className="text-xs font-bold text-[#8a6d45] tabular-nums">{p.score} {L.pts}</span>
+                <div className={`flex w-full items-start justify-center rounded-t-xl border-2 border-white/70 bg-gradient-to-b pt-1 text-xl font-extrabold text-[#3b2a14] shadow-[0_4px_10px_rgba(60,35,5,0.3)] ${PODIUM[idx]} ${heights[idx]}`}>
                   {idx + 1}
                 </div>
               </div>
@@ -658,7 +663,7 @@ function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
         </div>
       </div>
 
-      <ul className={`${CARD} p-3 flex flex-col gap-2`}>
+      <ul className="n-card flex flex-col gap-2 p-3">
         {ranked.map((p, i) => (
           <PlayerRow
             key={p.uid}
@@ -668,8 +673,8 @@ function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
             isHost={p.uid === hostUid}
             offline={false}
             extra={
-              <span className="flex items-center gap-2 text-sm font-black">
-                <span className="text-[#8c5a2b]">#{i + 1}</span>
+              <span className="flex items-center gap-2 text-sm font-extrabold tabular-nums">
+                <span className="text-[#a2762c]">#{i + 1}</span>
                 <span>{p.score}</span>
               </span>
             }
@@ -684,21 +689,22 @@ function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
             disabled={busy}
             onClick={async () => {
               setBusy(true);
+              soundManager.playSelect();
               try {
                 await rematch(code, hostUid, round);
               } finally {
                 setBusy(false);
               }
             }}
-            className={`${BTN_GOLD} flex items-center justify-center gap-2 py-3 text-base`}
+            className="n-btn n-btn-gold w-full text-lg"
           >
             <RotateCcw className="h-5 w-5" />
             {L.rematch}
           </button>
         ) : (
-          <p className="text-center text-sm font-semibold text-[#ebdfc8]">{L.waitRematch}</p>
+          <p className="n-pill self-center text-sm">{L.waitRematch}</p>
         )}
-        <button type="button" onClick={onLeave} className={`${BTN_SAND} flex items-center justify-center gap-2 py-2.5 text-sm`}>
+        <button type="button" onClick={onLeave} className="n-btn n-btn-teal n-btn-sm">
           <LogOut className="h-4 w-4" />
           {L.leave}
         </button>

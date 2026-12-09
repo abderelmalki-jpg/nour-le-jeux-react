@@ -178,7 +178,7 @@ export const translations: Record<Language, Translations> = {
       sourcesTitle: 'Réponses sourcées',
       sourcesDesc:
         'Chaque explication cite sa source : verset du Coran ou hadith authentique avec sa référence. On apprend en vérifiant.',
-      cta: 'Lancer l’entraînement'
+      cta: 'Découvrir les modes de jeu'
     },
     familySection: {
       badge: 'Pour les familles',
@@ -198,7 +198,7 @@ export const translations: Record<Language, Translations> = {
       items: [
         {
           q: 'NOUR est-il toujours un jeu d’histoire ?',
-          a: 'Non. Le mode histoire en cinq chapitres a été définitivement abandonné. NOUR est désormais un quiz islamique éducatif et familial : multijoueur en salons privés, entraînement par thème, défi chronométré et classement personnel.'
+          a: 'Non. Le mode histoire en cinq chapitres a été définitivement abandonné. NOUR est désormais un quiz islamique éducatif et familial : quatre modes de jeu (Mode Aventure, Défis Rapides, Quiz Thématique, Mon Parcours) et des parties en famille dans des salons privés.'
         },
         {
           q: 'Pourquoi n’y a-t-il plus de personnages ni d’images ?',
