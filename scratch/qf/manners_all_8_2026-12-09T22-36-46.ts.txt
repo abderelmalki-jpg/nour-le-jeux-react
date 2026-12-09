@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-36-46)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "mn_SALAM_ETHIQUE_101",
+  difficulty: "facile",
+  arabic: "أَفْشُوا السَّلَامَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle est l\’une des recommandations prophétiques les plus importantes pour répandre l\’amour entre les musulmans ?",
+    options: [
+      "Répandre le Salam (salutation)",
+      "Parler très fort dans les assemblées",
+      "Ne saluer que les personnes que l\’on connaît",
+      "Éviter de sourire aux étrangers"
+    ],
+    explanation: "Le Prophète ﷺ nous a encouragés à propager le Salam afin de développer l\’affection mutuelle au sein de la communauté.",
+    ref: "Sahih Muslim 54"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هي إحدى الوصايا النبوية العظيمة لنشر المحبة بين المسلمين؟",
+    options: [
+      "إفشاء السلام بين الناس",
+      "رفع الصوت في المجالس",
+      "السلام على المعارف فقط",
+      "تجنب الابتسام للغرباء"
+    ],
+    explanation: "حثنا النبي ﷺ على إفشاء السلام لما يورثه من المحبة والألفة بين أفراد المجتمع.",
+    ref: "صحيح مسلم 54"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is one of the most important prophetic recommendations to spread love among Muslims?",
+    options: [
+      "Spreading the greeting of Salaam",
+      "Speaking very loudly in gatherings",
+      "Only greeting people you already know",
+      "Avoiding smiling at strangers"
+    ],
+    explanation: "The Prophet ﷺ encouraged us to spread Salaam to foster mutual affection within the community.",
+    ref: "Sahih Muslim 54"
+  }
+},
+{
+  id: "mn_REPAS_BISMILLAH_102",
+  difficulty: "facile",
+  arabic: "كُلْ بِيَمِينِكَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que doit dire un musulman avant de commencer à manger ?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismillah",
+      "Subhanallah",
+      "Allahu Akbar"
+    ],
+    explanation: "Il est Sunnah de prononcer le nom d\’Allah (Bismillah) au début du repas.",
+    ref: "Sahih al-Bukhari 5376"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا يقول المسلم قبل أن يبدأ في الطعام؟",
+    options: [
+      "الحمد لله",
+      "بِسْمِ اللَّهِ",
+      "سبحان الله",
+      "الله أكبر"
+    ],
+    explanation: "من السنة أن يُسمي العبد الله في أول طعامه.",
+    ref: "صحيح البخاري 5376"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What should a Muslim say before beginning to eat?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismillah",
+      "Subhanallah",
+      "Allahu Akbar"
+    ],
+    explanation: "It is the Sunnah to mention the name of Allah (Bismillah) at the beginning of a meal.",
+    ref: "Sahih al-Bukhari 5376"
+  }
+},
+{
+  id: "mn_SORTIE_MAISON_103",
+  difficulty: "moyen",
+  arabic: "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation est recommandée en sortant de chez soi ?",
+    options: [
+      "Bismillah al-Rahman al-Rahim",
+      "Subhanallahi wa bihamdihi",
+      "Bismillah, tawakkaltu \’ala Allah, la hawla wa la quwwata illa billah",
+      "Al-Hamdulillah alladhi at\’amana"
+    ],
+    explanation: "Cette invocation enseignée par le Prophète ﷺ place notre sortie sous la protection d\’Allah.",
+    ref: "Sunan Abu Dawud 5095"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الذكر المستحب عند الخروج من البيت؟",
+    options: [
+      "بسم الله الرحمن الرحيم",
+      "سبحان الله وبحمده",
+      "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "الحمد لله الذي أطعمنا"
+    ],
+    explanation: "هذا الدعاء الذي علمه لنا النبي ﷺ يضع خروجنا في حفظ الله ورعايته.",
+    ref: "سنن أبي داود 5095"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "Which supplication is recommended when leaving one\’s home?",
+    options: [
+      "Bismillah al-Rahman al-Rahim",
+      "Subhanallahi wa bihamdihi",
+      "Bismillah, tawakkaltu \’ala Allah, la hawla wa la quwwata illa billah",
+      "Al-Hamdulillah alladhi at\’amana"
+    ],
+    explanation: "This supplication taught by the Prophet ﷺ places our departure under Allah\’s protection.",
+    ref: "Sunan Abu Dawud 5095"
+  }
+},
+{
+  id: "mn_SOMMEIL_ADHKAR_104",
+  difficulty: "moyen",
+  arabic: "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que disait généralement le Prophète ﷺ au moment de s\’allonger pour dormir ?",
+    options: [
+      "Al-Hamdulillah",
+      "Astaghfirullah",
+      "Allahu Akbar",
+      "Bismika Allahumma amutu wa ahya"
+    ],
+    explanation: "Le Prophète ﷺ invoquait Allah avant de dormir en remettant son âme entre Ses mains.",
+    ref: "Sahih al-Bukhari 6314"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا كان النبي ﷺ يقول غالباً إذا أخذ مضجعه للنوْم؟",
+    options: [
+      "الحمد لله",
+      "أستغفر الله",
+      "الله أكبر",
+      "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا"
+    ],
+    explanation: "كان النبي ﷺ يدعو الله قبل النوم مستودعاً روحه بين يديه سبحانه.",
+    ref: "صحيح البخاري 6314"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What did the Prophet ﷺ typically say when lying down to sleep?",
+    options: [
+      "Al-Hamdulillah",
+      "Astaghfirullah",
+      "Allahu Akbar",
+      "Bismika Allahumma amutu wa ahya"
+    ],
+    explanation: "The Prophet ﷺ would invoke Allah before sleeping, entrusting his soul into His hands.",
+    ref: "Sahih al-Bukhari 6314"
+  }
+},
+{
+  id: "mn_VISITE_MALADE_105",
+  difficulty: "moyen",
+  arabic: "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle parole réconfortante le Prophète ﷺ prononçait-il en visitant une personne malade ?",
+    options: [
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Kul khayran aw li táskut",
+      "Baraka Allahu fik",
+      "Inna lillahi wa inna ilayhi raji\’un"
+    ],
+    explanation: "Cette belle invocation rappelle que la maladie est une purification des péchés, par la volonté d\’Allah.",
+    ref: "Sahih al-Bukhari 5656"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هي الكلمات الطيبة التي كان النبي ﷺ يقولها عند عيادة المريض؟",
+    options: [
+      "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "قل خيراً أو ليصمت",
+      "بارك الله فيك",
+      "إنا لله وإنا إليه راجعون"
+    ],
+    explanation: "هذا الدعاء الجميل يذكر المريض بأن المرض طهرة للذنوب بمشيئة الله.",
+    ref: "صحيح البخاري 5656"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What comforting words did the Prophet ﷺ say when visiting a sick person?",
+    options: [
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Kul khayran aw li táskut",
+      "Baraka Allahu fik",
+      "Inna lillahi wa inna ilayhi raji\’un"
+    ],
+    explanation: "This beautiful invocation reminds us that illness serves as a purification from sins, by Allah\’s will.",
+    ref: "Sahih al-Bukhari 5656"
+  }
+},
+{
+  id: "mn_PAROLE_BIEN_106",
+  difficulty: "facile",
+  arabic: "فَلْيَقُلْ خَيْراً أَوْ لِيَصْمُتْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Selon un hadith authentique, que doit faire une personne qui croit en Allah et au Jour dernier lorsqu\’elle veut parler ?",
+    options: [
+      "Parler le plus longtemps possible",
+      "Dire du bien ou garder le silence",
+      "Hausser la voix pour se faire entendre",
+      "Critiquer les autres en secret"
+    ],
+    explanation: "Le Prophète ﷺ nous enseigne que la maîtrise de la langue est un signe de foi et de sagesse.",
+    ref: "Sahih al-Bukhari 6018"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "بحسب حديث صحيح، ماذا يجب على من يؤمن بالله واليوم الآخر أن يفعل إذا أراد الكلام؟",
+    options: [
+      "أن يتكلم بأكبر قدر ممكن",
+      "فَلْيَقُلْ خَيْراً أَوْ لِيَصْمُتْ",
+      "أن يرفع صوته ليسمعه الجميع",
+      "أن ينتقد الآخرين في السر"
+    ],
+    explanation: "يعلمنا النبي ﷺ أن حفظ اللسان من علامات الإيمان والحكمة.",
+    ref: "صحيح البخاري 6018"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "According to an authentic hadith, what should a person who believes in Allah and the Last Day do when they want to speak?",
+    options: [
+      "Speak for as long as possible",
+      "Say something good or remain silent",
+      "Raise their voice to be heard",
+      "Criticize others secretly"
+    ],
+    explanation: "The Prophet ﷺ teaches us that controlling one\’s tongue is a sign of faith and wisdom.",
+    ref: "Sahih al-Bukhari 6018"
+  }
+},
+{
+  id: "mn_PLUIE_ADHKAR_107",
+  difficulty: "difficile",
+  arabic: "اللَّهُمَّ صَيِّباً نَافِعاً",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation le Prophète ﷺ prononçait-il lorsqu\’il voyait la pluie tomber ?",
+    options: [
+      "Allahu Akbar, quelle belle tempête",
+      "Subhanallah alladhi yusabbihu al-ra\’d",
+      "Allahumma sayyiban nafi\’an",
+      "Al-Hamdulillah \’ala kulli hal"
+    ],
+    explanation: "Cette invocation demande à Allah que cette pluie soit abondante et profitable, source de bienfaits.",
+    ref: "Sahih al-Bukhari 1032"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الدعاء الذي كان النبي ﷺ يقوله عندما ينزل المطر؟",
+    options: [
+      "الله أكبر، يا لها من عاصفة جميلة",
+      "سبحان الله الذي يسبح الرعد بحمده",
+      "اللَّهُمَّ صَيِّباً نَافِعاً",
+      "الحمد لله على كل حال"
+    ],
+    explanation: "هذا الدعاء يطلب من الله أن يجعل هذا المطر نافعاً وخيراً للعباد والبلاد.",
+    ref: "صحيح البخاري 1032"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What supplication did the Prophet ﷺ make when he saw rain falling?",
+    options: [
+      "Allahu Akbar, what a lovely storm",
+      "Subhanallah alladhi yusabbihu al-ra\’d",
+      "Allahumma sayyiban nafi\’an",
+      "Al-Hamdulillah \’ala kulli hal"
+    ],
+    explanation: "This supplication asks Allah for beneficial and abundant rain that brings goodness.",
+    ref: "Sahih al-Bukhari 1032"
+  }
+},
+{
+  id: "mn_COMMERCE_HONNETETE_108",
+  difficulty: "difficile",
+  arabic: "التَّاجِرُ الصَّدُوقُ الأَمِينُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Avec qui le commerçant honnête et digne de confiance sera-t-il rassemblé le Jour de la Résurrection, selon le hadith ?",
+    options: [
+      "Uniquement avec les riches de ce monde",
+      "Avec les rois et les sultans",
+      "Seul dans un rang à part",
+      "Avec les prophètes, les véridiques et les martyrs"
+    ],
+    explanation: "Le Prophète ﷺ a mis en valeur l\’éthique professionnelle en plaçant le commerçant honnête à un rang spirituel exceptionnel.",
+    ref: "Sunan Tirmidhi 1209"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مع من يُحشر التاجر الصدوق الأمين يوم القيامة بحسب ما ورد في الحديث؟",
+    options: [
+      "مع أغنياء الدنيا فقط",
+      "مع الملوك والسلاطين",
+      "وحده في صف خاص",
+      "مَعَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ"
+    ],
+    explanation: "أبرز النبي ﷺ أهمية الأمانة والأخلاق في التجارة برفع منزلة التاجر الأمين.",
+    ref: "سنن الترمذي 1209"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "With whom will the honest and trustworthy merchant be gathered on the Day of Resurrection, according to the hadith?",
+    options: [
+      "Only with the wealthy of this world",
+      "With kings and sultans",
+      "Alone in a separate rank",
+      "With the prophets, the truthful, and the martyrs"
+    ],
+    explanation: "The Prophet ﷺ highlighted business ethics by elevating the honest merchant to a remarkable spiritual rank.",
+    ref: "Sunan Tirmidhi 1209"
+  }
+},

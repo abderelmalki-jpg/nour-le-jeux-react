@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-01-02)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILIERS_ISLAM_627709",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le célèbre hadith rapporté par Ibn Umar, combien de piliers composent l\’édifice de l\’islam, dont la prière fait partie ?",
+    options: [
+      "Quatre piliers",
+      "Cinq piliers",
+      "Six piliers",
+      "Sept piliers"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que l\’islam est bâti sur cinq piliers : l\’attestation de foi, l\’accomplissement de la prière, l\’acquittement de la zakat, le pèlerinage et le jeûne du ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "على كم مبنى أو أساس بُني الإسلام، كما ورد في الحديث الشريف الذي رواه ابن عمر رضي الله عنهما؟",
+    options: [
+      "أربعة أركان",
+      "خمسة أركان",
+      "ستة أركان",
+      "سبعة أركان"
+    ],
+    explanation: "أخبر النبي ﷺ أن الإسلام بني على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، والحج، وصوم رمضان.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the famous hadith narrated by Ibn Umar, upon how many fundamental principles is Islam built, with the prayer being one of them?",
+    options: [
+      "Four pillars",
+      "Five pillars",
+      "Six pillars",
+      "Seven pillars"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built on five pillars: testifying to faith, establishing prayer, giving zakat, performing Hajj, and fasting Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_QIBLA_MADINA_627709",
+  difficulty: "moyen",
+  arabic: "وَكَانَ يُعْجِبُهُ أَنْ تَكُونَ قِبْلَتُهُ قِبَلَ الْكَعْبَةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "En arrivant à Médine, vers quelle direction le Prophète ﷺ et les compagnons ont-ils d\’abord prié pendant une période d\’environ seize à dix-sept mois ?",
+    options: [
+      "Vers la Kaaba à La Mecque",
+      "Vers l\’Est",
+      "Vers Bayt al-Maqdis à Jérusalem",
+      "Vers Médine"
+    ],
+    explanation: "Le Prophète ﷺ a prié en direction de Bayt al-Maqdis (Jérusalem) pendant seize ou dix-sept mois après son arrivée à Médine, tout en souhaitant secrètement que sa qibla devienne la Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "إلى أي جهة كان النبي ﷺ يصلي في بداية مقدمه إلى المدينة المنورة لمدة ستة عشر أو سبعة عشر شهراً؟",
+    options: [
+      "إلى الكعبة المشرفة في مكة",
+      "إلى جهة الشرق",
+      "إلى بيت المقدس",
+      "إلى المدينة"
+    ],
+    explanation: "صلى النبي ﷺ نحو بيت المقدس ستة عشر أو سبعة عشر شهراً، وكان يحب أن تكون قبلته نحو الكعبة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Upon arriving in Medina, in which direction did the Prophet ﷺ and the companions initially pray for a period of about sixteen to seventeen months?",
+    options: [
+      "Towards the Kaaba in Mecca",
+      "Towards the East",
+      "Towards Bayt al-Maqdis in Jerusalem",
+      "Towards Medina"
+    ],
+    explanation: "The Prophet ﷺ prayed facing Bayt al-Maqdis (Jerusalem) for sixteen or seventeen months after arriving in Medina, while desiring to face the Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLATUL_QADR_627709",
+  difficulty: "facile",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle est la promesse faite à celui qui veille la nuit du destin (Laylat al-Qadr) en prière, avec foi et espérance de la récompense divine ?",
+    options: [
+      "Ses péchés antérieurs lui sont pardonnés",
+      "Il obtient une immense richesse ici-bas",
+      "Il est assuré d\’entrer directement au paradis sans jugement",
+      "Ses invocations de la nuit sont toutes refusées"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a dit que quiconque se lève en prière la nuit du destin avec foi et en espérant la récompense d\’Allah, ses péchés passés lui sont pardonnés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما الجزاء المترتب لمن قام ليلة القدر إيماناً واحتساباً، كما جاء في حديث أبي هريرة رضي الله عنه؟",
+    options: [
+      "غفر له ما تقدم من ذنبه",
+      "رزق مالاً وخيرًا كثيراً في الدنيا",
+      "حُشر مع الأنبياء مباشرة",
+      "استُجيبت دعوته فقط عند طلوع الفجر"
+    ],
+    explanation: "قال رسول الله ﷺ: «من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه».",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the reward promised to the one who spends the night of Al-Qadr in prayer with sincere faith and seeking Allah\’s reward?",
+    options: [
+      "All his past sins are forgiven",
+      "He is granted immense worldly wealth",
+      "He enters Paradise instantly without any accountability",
+      "His night supplications are all rejected"
+    ],
+    explanation: "Allah\’s Messenger ﷺ said that whoever establishes prayers on the Night of Qadr out of sincere faith and hoping for Allah\’s reward, all his past sins will be forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_WUDU_FARD_627709",
+  difficulty: "moyen",
+  arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans le noble Coran (Sourate Al-Ma\’idah, verset 6), avant d\’accomplir la prière, quels membres du corps l\’on nous ordonne-t-il notamment de laver ?",
+    options: [
+      "Les yeux et les oreilles",
+      "Le visage, les mains jusqu\’aux coudes, passer les mains sur la tête, et laver les pieds jusqu\’aux chevilles",
+      "Uniquement le visage et les mains",
+      "Le corps entier obligatoirement à chaque prière"
+    ],
+    explanation: "Le verset des ablutions ordonne aux croyants de laver leur visage, leurs mains jusqu\’aux coudes, de s\’essuyer la tête et de laver leurs pieds jusqu\’aux chevilles lorsqu\’ils se lèvent pour la prière.",
+    ref: "Coran 5:6"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هي الأعضاء التي أُمر بغسلها أو مسحها في آية الوضوء الكريمة في سورة المائدة عند القيام إلى الصلاة؟",
+    options: [
+      "العينان والأذنان فقط",
+      "الوجه، والأيدي إلى المرافق، ومسح الرأس، والأرجل إلى الكعبين",
+      "الوجه واليدان فقط",
+      "الجسم كله وجوباً لكل صلاة"
+    ],
+    explanation: "يقول الله تعالى: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾.",
+    ref: "سورة المائدة 6"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In the Noble Quran (Surah Al-Ma\’idah, verse 6), before performing the prayer, which parts of the body are specifically commanded to be washed or wiped?",
+    options: [
+      "The eyes and ears",
+      "The face, arms up to the elbows, wiping the head, and washing the feet up to the ankles",
+      "Only the face and hands",
+      "The entire body mandatory for every prayer"
+    ],
+    explanation: "The verse of ablution instructs believers to wash their faces, hands up to the elbows, wipe their heads, and wash their feet up to the ankles when preparing for prayer.",
+    ref: "Quran 5:6"
+  }
+},
+{
+  id: "pr_RAMADAN_QIYAM_627709",
+  difficulty: "facile",
+  arabic: "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le hadith d\’Abû Hurayrah rapporté dans Sahih al-Bukhari, que gagne celui qui accomplit les prières de nuit (Tarawih/Qiyam) durant le mois de Ramadan avec foi et espérance de la récompense ?",
+    options: [
+      "Un voyage gratuit",
+      "Un titre honorifique",
+      "Le pardon de ses péchés antérieurs",
+      "L\’exaucement immédiat de tous ses vœux matériels"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « Quiconque prie la nuit pendant le Ramadan avec foi et en espérant la récompense divine, ses péchés passés lui sont pardonnés. »",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما فضل قيام شهر رمضان إيماناً واحتساباً كما ورد في الحديث الصحيح عن أبي هريرة رضي الله عنه؟",
+    options: [
+      "زيادة في الرزق المادي فقط",
+      "بناء بيت في الجنة فوراً",
+      "غفر له ما تقدم من ذنبه",
+      "الحصول على أجر حجتين"
+    ],
+    explanation: "قال رسول الله ﷺ: «من قام رمضان إيماناً واحتساباً غفر له ما تقدم من ذنبه».",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the hadith narrated by Abu Hurayrah in Sahih al-Bukhari, what does the person who establishes night prayers during Ramadan with faith and seeking reward receive?",
+    options: [
+      "A free journey",
+      "An honorary title",
+      "Forgiveness for his past sins",
+      "Immediate fulfillment of all material wishes"
+    ],
+    explanation: "The Prophet ﷺ said: \’Whoever establishes prayers during the nights of Ramadan faithfully out of sincere faith and hoping to attain Allah\’s rewards, all his past sins will be forgiven.\’",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_ADAB_MOSQUE_627709",
+  difficulty: "moyen",
+  arabic: "فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+  correctIndex: 3,
+  needsVerification: true,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quel comportement est recommandé par le Prophète ﷺ à toute personne qui entre dans la mosquée avant de s\’asseoir ?",
+    options: [
+      "De saluer tout le monde à haute voix",
+      "De boire de l\’eau",
+      "De rester debout en silence",
+      "De prier deux unités de prière (Tahiyyat al-masjid)"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que lorsque l\’un d\’entre vous entre dans la mosquée, il ne doit pas s\’asseoir avant d\’avoir accompli deux rak\’as (Salat at-Tahiyyah).",
+    ref: "Sahih al-Bukhari 1163"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما السنة النبوية لمن دخل المسجد قبل أن يجلس، كما ورد في السنة الصحيحة؟",
+    options: [
+      "أن يسلم بصوت مرتفع على الحاضرين",
+      "أن يشرب من الماء أولاً",
+      "أن يبقى واقفاً صامتاً حتى يؤذن",
+      "أن يصلي ركعتين (تحية المسجد) قبل أن يجلس"
+    ],
+    explanation: "قال النبي ﷺ: «إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين».",
+    ref: "صحيح البخاري ١١٦٣"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What behavior is recommended by the Prophet ﷺ for anyone who enters the mosque before sitting down?",
+    options: [
+      "To greet everyone out loud",
+      "To drink water",
+      "To stand in silence",
+      "To pray two units of prayer (Tahiyyat al-masjid)"
+    ],
+    explanation: "The Prophet ﷺ taught that when anyone of you enters the mosque, he should not sit down until he has prayed two rak\’as.",
+    ref: "Sahih al-Bukhari 1163"
+  }
+},
+{
+  id: "pr_JAMA_A_REWARD_627709",
+  difficulty: "moyen",
+  arabic: "صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "D\’après le hadith rapporté par Abdullah ibn Umar, de combien de degrés la prière en groupe (jama\’a) dépasse-t-elle la prière individuelle ?",
+    options: [
+      "De vingt-cinq ou vingt-sept degrés",
+      "De dix degrés",
+      "De deux degrés seulement",
+      "D\’une centaine de degrés"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la prière en commun dépasse la prière accomplie seul de vingt-sept degrés (ou vingt-cinq selon les versions).",
+    ref: "Sahih al-Bukhari 645"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "كم تضاعف صلاة الجماعة صلاة الفذ (المنفرد)، بحسب ما جاء في الحديث الصحيح عن ابن عمر رضي الله عنهما؟",
+    options: [
+      "بسبع وعشرين درجة (أو خمس وعشرين)",
+      "بعشر درجات تماماً",
+      "بدرجتين فقط لا غير",
+      "بمئة درجة كاملة"
+    ],
+    explanation: "قال رسول الله ﷺ: «صلاة الجماعة تفضل صلاة الفذ بسبع وعشرين درجة».",
+    ref: "صحيح البخاري ٦٤٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the hadith narrated by Abdullah ibn Umar, by how many degrees does congregational prayer (jama\’a) surpass praying alone?",
+    options: [
+      "By twenty-seven or twenty-five degrees",
+      "By ten degrees",
+      "By only two degrees",
+      "By a hundred degrees"
+    ],
+    explanation: "The Prophet ﷺ stated that the prayer in congregation excels prayer done individually by twenty-seven degrees.",
+    ref: "Sahih al-Bukhari 645"
+  }
+},
+{
+  id: "pr_SIWAK_WUDU_627709",
+  difficulty: "difficile",
+  arabic: "لَوْلا أَنْ أَشُقَّ عَلَى أُمَّتِي",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le hadith d\’Abû Hurayrah dans Sahih al-Bukhari, qu\’est-ce que le Prophète ﷺ aurait aimé rendre obligatoire lors de chaque prière (ou de chaque ablution) s\’il n\’avait pas craint de surcharger sa communauté ?",
+    options: [
+      "Le port d\’un turban blanc",
+      "L\’utilisation du siwak (bâtonnet d\’arak pour les dents)",
+      "L\’accomplissement de douze rak\’as surérogatoires",
+      "Le jeûne quotidien"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a dit : « Si je ne craignais pas d\’imposer une difficulté à ma communauté, je leur aurais ordonné d\’utiliser le siwak lors de chaque prière (ou de chaque ablution). »",
+    ref: "Sahih al-Bukhari 887"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما الأمر الذي تمنى النبي ﷺ أن يفرضه على أمته مع كل صلاة (أو كل وضوء) لو لم يخف المشقة عليهم، كما في صحيح البخاري؟",
+    options: [
+      "لباس العمامة البيضاء",
+      "السواك عند كل صلاة",
+      "صلاة اثنتي عشرة ركعة نافلة",
+      "صيام اليوم التالي مباشرة"
+    ],
+    explanation: "قال رسول الله ﷺ: «لولا أن أشق على أمتي - أو على الناس - لأمرتهم بالسواك مع كل صلاة».",
+    ref: "صحيح البخاري ٨٨٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the hadith of Abu Hurayrah in Sahih al-Bukhari, what did the Prophet ﷺ wish he could have made obligatory for every prayer (or ablution) had he not feared burdening his community?",
+    options: [
+      "Wearing a white turban",
+      "Using the siwak (tooth-cleaning stick)",
+      "Performing twelve extra voluntary rak\’as",
+      "Fasting every single day"
+    ],
+    explanation: "The Messenger of Allah ﷺ said: \’If I had not feared hardship for my ummah, I would have commanded them to use the siwak with every prayer.\’",
+    ref: "Sahih al-Bukhari 887"
+  }
+},

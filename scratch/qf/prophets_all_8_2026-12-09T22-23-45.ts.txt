@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-23-45)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOUSSA_RENDEZ_VOUS_01",
+  difficulty: "facile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de nuits le Prophète Moussa (Moïse) a-t-il reçu comme rendez-vous pour recevoir la révélation sur le mont Tur ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Le Coran mentionne dans la sourate Al-Baqarah que Le Très-Haut a donné rendez-vous à Moussa pendant quarante nuits.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم ليلة واعد الله سبحانه وتعالى موسى عليه السلام في الجبل؟",
+    options: [
+      "ثلاثين ليلة",
+      "أربعين ليلة",
+      "خمسين ليلة",
+      "عشر ليالٍ"
+    ],
+    explanation: "يذكر القرآن الكريم في سورة البقرة أن الله واعد موسى عليه السلام أربعين ليلة.",
+    ref: "القرآن 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "For how many nights was Prophet Musa (Moses) given an appointment by Allah to receive His guidance?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "The Quran mentions in Surah Al-Baqarah that Allah appointed forty nights for Musa.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOUSSA_LIVRE_02",
+  difficulty: "moyen",
+  arabic: "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel nom est donné au Livre et au Discernement accordés au Prophète Moussa (Moïse) selon le Coran ?",
+    options: [
+      "L\’Évangile",
+      "Les Psaumes",
+      "La Torah (At-Tawrah)",
+      "Le Coran"
+    ],
+    explanation: "Le Livre et le Discernement (Al-Furqan) donnés à Moussa font référence à la Torah, qui guide les croyants.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الكتاب والفرقان الذي أنزله الله على موسى عليه السلام لتهتدي به بني إسرائيل؟",
+    options: [
+      "الإنجيل",
+      "الزبور",
+      "التوراة",
+      "القرآن"
+    ],
+    explanation: "الكتاب والفرقان الذي أُوتي موسى عليه السلام هو التوراة التي أُنزل فيها الهدى والنور.",
+    ref: "القرآن 2:53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What is the Book and Criterion (Al-Furqan) given to Prophet Musa (Moses) referred to in Islamic tradition?",
+    options: [
+      "The Gospel",
+      "The Psalms",
+      "The Torah",
+      "The Quran"
+    ],
+    explanation: "The Book and Criterion given to Musa is the Torah (At-Tawrah), sent down as guidance.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_MOUSSA_VEAU_03",
+  difficulty: "difficile",
+  arabic: "فَتُوبُوٓا۟ إِلَىٰ بَارِئِكُمْ فَٱقْتُلُوٓا۟ أَنفُسَكُمْ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle épreuve le peuple de Moussa a-t-il traversée en son absence lorsqu\’il est allé sur la montagne ?",
+    options: [
+      "Ils ont adoré un veau d\’or",
+      "Ils ont refusé de manger la manne",
+      "Ils ont quitté l\’Égypte trop tôt",
+      "Ils ont construit un temple interdit"
+    ],
+    explanation: "En l\’absence de Moussa, le peuple s\’est égaré en prenant le veau d\’or pour idole, avant de se repentir auprès de leur Créateur.",
+    ref: "Coran 2:54"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هي الفتنة الكبرى التي وقع فيها قوم موسى عليه السلام أثناء ذهابه لميقات ربه؟",
+    options: [
+      "عبادة العجل الذهبي",
+      "رفضهم أكل المن والسلوى",
+      "خروجهم من مصر بغير إذن",
+      "بناؤهم لبرج هامان"
+    ],
+    explanation: "في غياب موسى عليه السلام، فتن السامري قومه باتخاذهم العجل جسداً لها حوار، ثم أمرهم الله بالتوبة النصوح.",
+    ref: "القرآن 2:54"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What grave trial did the people of Musa fall into during his absence on the mountain?",
+    options: [
+      "They worshipped a golden calf",
+      "They refused to eat the heavenly food",
+      "They abandoned their journey to the Promised Land",
+      "They built a forbidden monument"
+    ],
+    explanation: "While Musa was away, his people committed a grave wrong by taking a calf as an object of worship, before seeking sincere repentance.",
+    ref: "Quran 2:54"
+  }
+},
+{
+  id: "pp_MOUSSA_FOUDRE_04",
+  difficulty: "moyen",
+  arabic: "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Qu\’ont demandé certains membres du peuple de Moussa qui a provoqué leur saisie par la foudre sous leurs yeux ?",
+    options: [
+      "De l\’or et de l\’argent",
+      "De changer de prophète",
+      "De voir les anges descendre",
+      "De voir Allah clairement"
+    ],
+    explanation: "Le Coran rapporte leur demande excessive de voir Allah clairement (en public et de leurs propres yeux), ce qui leur a valu d\’être saisis par la foudre.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الطلب المتعنت الذي قاله قوم موسى لنبيه وسبب لهم أخذ الصاعقة؟",
+    options: [
+      "أن يخرج لهم طعاماً من الأرض",
+      "أن يأتيهم بالملائكة جهرة",
+      "أن يبدل لهم الطعام الطيب",
+      "أن يروا الله جهرةً عياناً"
+    ],
+    explanation: "طلبوا من موسى رؤية الله سبحانه وتعالى جهرةً، فأخذتهم الصاعقة بسبب تعنتهم وجرأتهم.",
+    ref: "القرآن 2:55"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What demanding request did some of Musa\’s people make that brought about a blinding thunderbolt upon them?",
+    options: [
+      "To bring them treasures from the earth",
+      "To replace the Prophet with another",
+      "To show them the angels",
+      "To see Allah manifestly"
+    ],
+    explanation: "They insolently asked to see Allah plainly with their own eyes, whereupon a thunderbolt struck them while they were watching.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_GENERAL_QASAS_05",
+  difficulty: "facile",
+  arabic: "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel est le principal ouvrage de référence classique écrit par l\’Imam Ibn Kathir qui rassemble les récits des prophètes ?",
+    options: [
+      "Qasas al-Anbiya (Les Récits des Prophètes)",
+      "Al-Muwatta",
+      "Ar-Rahiq al-Makhtum",
+      "Riyad as-Salihin"
+    ],
+    explanation: "L\’Imam Ibn Kathir est mondialement connu pour son livre \’Qasas al-Anbiya\’ qui détaille la vie des prophètes à partir du Coran et des hadiths authentiques.",
+    ref: "Qasas al-Anbiya, Ibn Kathir"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الكتاب الشهير للإمام ابن كثير الذي يُعنى بجمع قصص الأنبياء عليهم السلام؟",
+    options: [
+      "قصص الأنبياء",
+      "الموطأ",
+      "الرحيق المختوم",
+      "رياض الصالحين"
+    ],
+    explanation: "كتاب \’قصص الأنبياء\’ للحافظ ابن كثير يعد من أبرز المصنفات التي جمعت تفاصيل سير الأنبياء مستندة إلى الكتاب والسنة.",
+    ref: "قصص الأنبياء، ابن كثير"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What is the famous classical reference book written by Imam Ibn Kathir that compiles the stories of the prophets?",
+    options: [
+      "Qasas al-Anbiya (Stories of the Prophets)",
+      "Al-Muwatta",
+      "Ar-Rahiq al-Makhtum",
+      "Riyad as-Salihin"
+    ],
+    explanation: "Imam Ibn Kathir\’s \’Qasas al-Anbiya\’ is a renowned work detailing the lives of the prophets based on the Quran and authentic narrations.",
+    ref: "Qasas al-Anbiya, Ibn Kathir"
+  }
+},
+{
+  id: "pp_IBRAHIM_AMIH_06",
+  difficulty: "moyen",
+  arabic: "وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel titre honorifique particulier le Coran attribue-t-il au Prophète Ibrahim (Abraham) en raison de son amour exclusif pour Allah ?",
+    options: [
+      "Kalimullah (Celui à qui Allah a parlé)",
+      "Ruhullah (L\’Esprit d\’Allah)",
+      "Khalilullah (L\’Ami intime d\’Allah)",
+      "Habibullah (L\’Bien-aimé d\’Allah)"
+    ],
+    explanation: "Allah a pris Ibrahim comme \’Khalil\’ (ami intime), ce qui représente le degré le plus élevé d\’amour et de soumission.",
+    ref: "Coran 4:125 et Sahih al-Bukhari"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو اللقب العظيم الذي وصف الله به إبراهيم عليه السلام في القرآن الكريم؟",
+    options: [
+      "كليم الله",
+      "روح الله",
+      "خليل الله",
+      "حبيب الله"
+    ],
+    explanation: "اتخذ الله إبراهيم خليلاً، وهو أعلى مرتبة في المحبة والاتباع الخالص.",
+    ref: "القرآن 4:125"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What special title does the Quran give to Prophet Ibrahim (Abraham), denoting his supreme devotion to Allah?",
+    options: [
+      "Kalimullah (The one spoken to by Allah)",
+      "Ruhullah (The Spirit of Allah)",
+      "Khalilullah (The Close Friend of Allah)",
+      "Habibullah (The Beloved of Allah)"
+    ],
+    explanation: "Allah took Ibrahim as a \’Khalil\’ (close friend), reflecting the highest level of sincere love and dedication.",
+    ref: "Quran 4:125"
+  }
+},
+{
+  id: "pp_NOUH_PATIENCE_07",
+  difficulty: "facile",
+  arabic: "لَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de temps le Prophète Nouh (Noé) a-t-il appelé son peuple à l\’adoration d\’Allah avant le déluge, selon le Coran ?",
+    options: [
+      "500 ans",
+      "950 ans",
+      "100 ans",
+      "40 ans"
+    ],
+    explanation: "Le Coran mentionne dans la sourate Al-Ankabut que Nouh est demeuré parmi son peuple neuf cent cinquante ans à les appeler vers le bien.",
+    ref: "Coran 29:14"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم سنة لبث نوح عليه السلام يدعو قومه إلى توحيد الله قبل أن يأتي الطوفان؟",
+    options: [
+      "خمسمائة سنة",
+      "ألف سنة إلا خمسين عاما (950 سنة)",
+      "مائة سنة",
+      "أربعون سنة"
+    ],
+    explanation: "يخبرنا القرآن الكريم في سورة العنكبوت أن نوحاً لبث في قومه ألف سنة إلا خمسين عاماً يدعوهم ليلاً ونهاراً.",
+    ref: "القرآن 29:14"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "For how many years did Prophet Nuh (Noah) call his people to worship Allah before the flood, according to the Quran?",
+    options: [
+      "500 years",
+      "950 years",
+      "100 years",
+      "40 years"
+    ],
+    explanation: "The Quran states in Surah Al-Ankabut that Nuh remained among his people calling them to faith for nine hundred and fifty years.",
+    ref: "Quran 29:14"
+  }
+},
+{
+  id: "pp_YUNUS_POISSON_08",
+  difficulty: "moyen",
+  arabic: "فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle invocation le Prophète Younous (Jonas) a-t-il prononcée depuis le ventre du grand poisson dans les ténèbres ?",
+    options: [
+      "Rabbana atina fid-dunya hasanah",
+      "Hasbunallahu wa ni\’mal wakil",
+      "La ilaha illa anta subhanaka inni kuntu minaz-zalimin",
+      "Rabbi inni zhalamtu nafsi faghfir li"
+    ],
+    explanation: "Younous a invoqué Allah en t\’exprimant Sa pureté et en reconnaissant son tort, ce qui a causé sa délivrance.",
+    ref: "Coran 21:87"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الدعاء العظيم الذي دعا به يونس عليه السلام في بطن الحوت؟",
+    options: [
+      "رَبنا آتنا في الدنيا حسنة",
+      "حسبنا الله ونعم الوكيل",
+      "لا إله إلا أنت سبحانك إني كنت من الظالمين",
+      "رب إني ظلمت نفسي فاغفر لي"
+    ],
+    explanation: "دعا يونس عليه السلام في ظلمات بطن الحوت بهذه الكلمات الطيبة التي استجاب الله له بها ونجاه.",
+    ref: "القرآن 21:87"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What famous supplication did Prophet Yunus (Jonah) make from inside the belly of the great fish?",
+    options: [
+      "Our Lord, give us in this world that which is good",
+      "Sufficient for us is Allah, and [He is] the best Disposer of affairs",
+      "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+      "My Lord, indeed I have wronged myself, so forgive me"
+    ],
+    explanation: "Yunus called upon Allah declaring His perfection and acknowledging his human frailty, leading to his rescue.",
+    ref: "Quran 21:87"
+  }
+},

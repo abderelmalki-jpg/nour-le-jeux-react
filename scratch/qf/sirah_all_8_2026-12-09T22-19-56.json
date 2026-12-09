@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "sirah",
+  "generatedAt": "2026-12-09T22:19:56.716Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "sr_INTENTION_784917",
+      "difficulty": "facile",
+      "arabic": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Selon le célèbre hadith rapporté par Omar ibn al-Khattab, sur quoi repose principalement la valeur de nos actions auprès d'Allah ?",
+        "options": [
+          "Les intentions",
+          "La fatigue ressentie",
+          "Le moment de la journée",
+          "L'avis des autres"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la valeur des actes dépend de l'intention sincère que l'on y met.",
+        "ref": "Sahih al-Bukhari 1"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "على ماذا يعتمد قبول الأعمال عند الله تعالى بحسب الحديث الشهير الذي رواه عمر بن الخطاب رضي الله عنه؟",
+        "options": [
+          "النيات",
+          "مقدار التعب",
+          "وقت النهار",
+          "رأي الآخرين"
+        ],
+        "explanation": "أوضح النبي ﷺ أن الأعمال تُقاس بالنيات الخالصة لله عز وجل.",
+        "ref": "صحيح البخاري 1"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "According to the famous hadith narrated by Umar ibn al-Khattab, what determines the reward of our deeds?",
+        "options": [
+          "Intentions",
+          "The physical effort",
+          "The time of day",
+          "The opinion of others"
+        ],
+        "explanation": "The Prophet ﷺ taught that the reward of deeds depends upon the intentions.",
+        "ref": "Sahih al-Bukhari 1"
+      }
+    },
+    {
+      "id": "sr_BROTHERHOOD_784918",
+      "difficulty": "moyen",
+      "arabic": "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "D'après Anas ibn Malik, que doit souhaiter un croyant pour son frère selon l'enseignement du Prophète ﷺ ?",
+        "options": [
+          "Qu'il devienne plus riche que lui",
+          "Ce qu'il aime pour lui-même",
+          "Qu'il réussisse tous ses voyages",
+          "Qu'il suive exactement ses conseils"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué qu'aimer pour son frère ce que l'on aime pour soi-même est un pilier de la foi.",
+        "ref": "Sahih al-Bukhari 13"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ماذا يجب على المؤمن أن يحب لأخيه بحسب توجيه النبي ﷺ الذي رواه أنَس بن مالك؟",
+        "options": [
+          "أن يصبح أغنى منه",
+          "ما يحب لنفسه",
+          "أن ينجح في كل أسفاره",
+          "أن يتبع نصائحه دائماً"
+        ],
+        "explanation": "بين النبي ﷺ أن كمال الإيمان يظهر عندما يحب المسلم لأخيه الخير الذي يحبه لنفسه.",
+        "ref": "صحيح البخاري 13"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "According to Anas ibn Malik, what should a believer wish for his brother based on the Prophet's ﷺ teaching?",
+        "options": [
+          "To become richer than him",
+          "What he loves for himself",
+          "To succeed in all his journeys",
+          "To follow his personal advice"
+        ],
+        "explanation": "The Prophet ﷺ stated that true faith requires wishing for your brother what you love for yourself.",
+        "ref": "Sahih al-Bukhari 13"
+      }
+    },
+    {
+      "id": "sr_CAVE_HIRA_784919",
+      "difficulty": "facile",
+      "arabic": "الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Sous quelle forme a débuté la Révélation (Wahy) auprès du Prophète ﷺ avant la venue de l'ange ?",
+        "options": [
+          "Par un message écrit dans le ciel",
+          "Par une voix mystérieuse en plein jour",
+          "Par de bons rêves véridiques semblables à l'aube",
+          "Par un signe survenu lors d'un voyage à Médine"
+        ],
+        "explanation": "Selon Aïcha, les débuts de la Révélation se sont manifestés par des visions nocturnes véridiques.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "كيف كانت بداية الوحي لنبينا محمد ﷺ قبل مجيء الملك؟",
+        "options": [
+          "برسالة مكتوبة في السماء",
+          "صوت غامض في النهار",
+          "رؤيا صادقة في النوم مثل فلق الصبح",
+          "علامة ظهرت أثناء رحلة إلى المدينة"
+        ],
+        "explanation": "أخبرت أم المؤمنين عائشة رضي الله عنها أن أول ما بُدئ به الوحي كان الرؤيا الصادقة.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "In what form did the Divine Revelation first begin for the Prophet ﷺ before the angel came?",
+        "options": [
+          "A written message in the sky",
+          "A mysterious voice in broad daylight",
+          "True good dreams that came like bright daylight",
+          "A sign during a journey to Medina"
+        ],
+        "explanation": "Aisha reported that the commencement of the Divine Inspiration was in the form of good dreams.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "sr_QURAN_RECITATION_784920",
+      "difficulty": "difficile",
+      "arabic": "لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Pourquoi le Prophète ﷺ remuait-il rapidement ses lèvres lors de la descente de la Révélation, tel que l'explique Ibn Abbas ?",
+        "options": [
+          "Pour répéter les versets à ses compagnons",
+          "Parce qu'il avait mémorisé le texte par cœur",
+          "Pour s'entraîner à la prononciation des lettres",
+          "Pour s'empresser d'apprendre le Coran par peur de l'oublier"
+        ],
+        "explanation": "Le Prophète ﷺ craignait d'oublier ou se hâtait de répéter le texte, d'où le rappel divin de ne point hâter sa langue.",
+        "ref": "Sahih al-Bukhari 5"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "لماذا كان النبي ﷺ يحرك شفتيه بسرعة أثناء نزول الوحي بحسب تفسير ابن عباس رضي الله عنهما؟",
+        "options": [
+          "ليُعلم الآيات لأصحابه",
+          "لأنه حفظ النص عن ظهر قلب",
+          "ليتدرب على مخارج الحروف",
+          "لكي يعجل بحفظ القرآن خوفاً من تفلته"
+        ],
+        "explanation": "كان النبي ﷺ يعالج من التنزيل شدة ويحرك شفتيه ليتعجل به، فنزلت الآية مطمئنة له.",
+        "ref": "صحيح البخاري 5"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "Why did the Prophet ﷺ move his lips quickly when receiving the Revelation, as explained by Ibn Abbas?",
+        "options": [
+          "To teach the verses to his companions",
+          "Because he had memorized the text beforehand",
+          "To practice proper pronunciation",
+          "To hasten to memorize the Quran out of fear of forgetting it"
+        ],
+        "explanation": "The Prophet ﷺ used to bear the revelation with great trouble and move his lips quickly to make haste with it.",
+        "ref": "Sahih al-Bukhari 5"
+      }
+    },
+    {
+      "id": "sr_HERACLIUS_784921",
+      "difficulty": "difficile",
+      "arabic": "أَرْسَلَ إِلَيْهِ فِي رَكْبٍ مِنْ قُرَيْشٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "À quel empereur Abou Sufyan a-t-il raconté l'histoire du Prophète ﷺ alors qu'il se trouvait en voyage de commerce au Sham ?",
+        "options": [
+          "Héraclius (Empereur romain/byzantin)",
+          "Le Négus (Roi d'Abyssinie)",
+          "Chosroès (Roi de Perse)",
+          "César d'Égypte"
+        ],
+        "explanation": "Héraclius avait convoqué Abou Sufyan et sa caravane pour l'interroger sur le Messager d'Allah ﷺ durant la période de trêve.",
+        "ref": "Sahih al-Bukhari 7"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "من هو الإمبراطور الذي التقى بأبي سفيان وسأله عن النبي ﷺ عندما كان في تجارة بالشام؟",
+        "options": [
+          "هرقل (إمبراطور الروم)",
+          "النجاشي (ملك الحبشة)",
+          "كسرى (ملك فارس)",
+          "مقوقس مصر"
+        ],
+        "explanation": "أرسل هرقل إلى أبي سفيان وركب من قريش ليسألهم عن صفات النبي ﷺ وأتعابه.",
+        "ref": "صحيح البخاري 7"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "Which emperor did Abu Sufyan speak to about the Prophet ﷺ while on a trade journey in Sham?",
+        "options": [
+          "Heraclius (Roman Emperor)",
+          "The Negus (King of Abyssinia)",
+          "Chosroes (King of Persia)",
+          "The Governor of Egypt"
+        ],
+        "explanation": "Heraclius sent for Abu Sufyan and his caravan companions to question them about the Prophet ﷺ during a time of truce.",
+        "ref": "Sahih al-Bukhari 7"
+      }
+    },
+    {
+      "id": "sr_JABIR_ANGEL_784922",
+      "difficulty": "moyen",
+      "arabic": "جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Qu'a vu Jabir ibn Abdillah racontant le moment où la Révélation a repris après une interruption ?",
+        "options": [
+          "Une lumière immense sur la montagne",
+          "L'ange qui était venu à Hira assis sur un siège entre le ciel et la terre",
+          "Un groupe d'anges descendre avec des livres",
+          "Un nuage blanc protéger le Prophète ﷺ"
+        ],
+        "explanation": "Jabir rapporte qu'en levant les yeux, il aperçut l'ange assis entre le ciel et la terre, ce qui l'effraya au point de demander qu'on l'enveloppe.",
+        "ref": "Sahih al-Bukhari 4"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ماذا رأى جابر بن عبد الله رضي الله عنه عندما حدث عن فترة الوحي ورأى الملك؟",
+        "options": [
+          "نوراً عظيماً يملأ الجبل",
+          "الملك الذي جاءه بحراء جالساً على كرسي بين السماء والأرض",
+          "مجموعة من الملائكة تحمل صحفاً",
+          "سحابة بيضاء تظلل النبي ﷺ"
+        ],
+        "explanation": "رأى جابر الملك جالساً بين السماء والأرض فرُعِب من ذلك ورجع يقول دثروني.",
+        "ref": "صحيح البخاري 4"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "What did Jabir ibn Abdillah see when describing the resumption of the Revelation after a break?",
+        "options": [
+          "An immense light over the mountain",
+          "The angel who visited him at Hira sitting on a chair between the sky and the earth",
+          "A group of angels descending with books",
+          "A white cloud sheltering the Prophet ﷺ"
+        ],
+        "explanation": "Jabir reported seeing the same angel who visited him at Hira sitting on a chair between the sky and the earth, which filled him with awe.",
+        "ref": "Sahih al-Bukhari 4"
+      }
+    },
+    {
+      "id": "sr_TESTAMENT_784923",
+      "difficulty": "moyen",
+      "arabic": "ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Selon la sourate Al-Baqarah (verset 180), qu'est-il prescrit à une personne lorsque la mort s'approche et qu'elle laisse des biens ?",
+        "options": [
+          "De distribuer toute sa fortune aux pauvres immédiatement",
+          "De confier ses enfants au dirigeant de la ville",
+          "De faire un testament en règle pour ses parents et ses plus proches",
+          "De brûler ses biens pour ne pas attiser les convoitises"
+        ],
+        "explanation": "Le Coran enjoint de rédiger un testament équitable envers ses proches et parents avant que la mort ne survienne.",
+        "ref": "Coran 2:180"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ما الذي كُتِب على الإنسان إذا حضره الموت وترك خيراً بحسب سورة البقرة (الآية 180)؟",
+        "options": [
+          "أن يتصدق بكل ماله فوراً",
+          "أن يسلم أولاده لحاكم المدينة",
+          "الوصية للوالدين والأقربين بالمعروف",
+          "أن يحرق ماله لئلا يتنافس فيه الورثة"
+        ],
+        "explanation": "أمر الله تعالى بالمغادرة مع ترك وصية عادلة للوالدين والأقارب المتقين.",
+        "ref": "القرآن الكريم 2:180"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "According to Surah Al-Baqarah (verse 180), what is prescribed when death approaches someone who leaves wealth?",
+        "options": [
+          "To give away all wealth to the poor instantly",
+          "To entrust children to the city leader",
+          "To make a proper bequest in favor of parents and near relatives",
+          "To burn possessions so no one fights over them"
+        ],
+        "explanation": "The Quran prescribes making a fair will for parents and close relatives for those who leave wealth.",
+        "ref": "Quran 2:180"
+      }
+    },
+    {
+      "id": "sr_PROPHETS_BELIEF_784924",
+      "difficulty": "facile",
+      "arabic": "لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Quelle attitude les musulmans doivent-ils adopter envers l'ensemble des prophètes d'Allah, comme l'enseigne le Coran ?",
+        "options": [
+          "Croire en tous sans en rejeter un seul",
+          "N'honorer que les derniers prophètes",
+          "Choisir un seul prophète à suivre",
+          "Considérer que leurs histoires sont des légendes"
+        ],
+        "explanation": "Les croyants affirment leur foi en tous les prophètes envoyés par Allah sans faire de distinction entre eux.",
+        "ref": "Coran 2:136"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ما هو موقف المسلمين تجاه جميع أنبياء الله ورسله بحسب تعاليم القرآن الكريم؟",
+        "options": [
+          "الإيمان بهم جميعاً دون تفريق بين أحد منهم",
+          "تكريم الأنبياء المتأخرين فقط",
+          "اختيار نبي واحد واتباعه",
+          "اعتبار قصصهم أساطير قديمة"
+        ],
+        "explanation": "يقول المؤمنون: لا نفرق بين أحد منهم ونحن له مسلمون.",
+        "ref": "القرآن الكريم 2:136"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "What attitude should Muslims have toward all of Allah's prophets, as taught in the Quran?",
+        "options": [
+          "To believe in all of them without making a distinction between any",
+          "To honor only the final prophets",
+          "To choose just one prophet to follow",
+          "To consider their stories as legends"
+        ],
+        "explanation": "Believers declare their faith in all prophets sent by Allah without making any distinction between them.",
+        "ref": "Quran 2:136"
+      }
+    }
+  ],
+  "rejected": []
+}

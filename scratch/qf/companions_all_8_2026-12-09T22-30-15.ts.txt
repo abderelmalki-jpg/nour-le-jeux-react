@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-30-15)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_401799",
+  difficulty: "facile",
+  arabic: "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel est le surnom (laqab) célèbre donné par le Prophète ﷺ à Abu Bakr en raison de sa foi inébranlable ?",
+    options: [
+      "As-Siddiq (Le Très Véridique)",
+      "Al-Farooq (Celui qui distingue le vrai du faux)",
+      "Dhun-Nurayn (Aux deux lumières)",
+      "Saifullah (L\’épée d\’Allah)"
+    ],
+    explanation: "Abu Bakr a été surnommé As-Siddiq pour avoir immédiatement cru au Prophète ﷺ, notamment lors du voyage nocturne (Al-Isra wal-Mi\’raj).",
+    ref: "Sahih al-Bukhari 3656"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الشهير الذي أطلقه النبي ﷺ على أبي بكر رضي الله عنه بسبب صدقه وإيمانه؟",
+    options: [
+      "الصِّدِّيق",
+      "الفَارُوق",
+      "ذُو النُّورَيْن",
+      "سَيْفُ اللَّهِ"
+    ],
+    explanation: "لقب أبو بكر بالصديق لتصديقه المطلق للنبي ﷺ وخاصة في حادثة الإسراء والمعراج.",
+    ref: "صحيح البخاري 3656"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the famous title given to Abu Bakr by the Prophet ﷺ due to his unwavering faith and truthfulness?",
+    options: [
+      "As-Siddiq (The Truthful)",
+      "Al-Farooq (The Distinguisher)",
+      "Dhun-Nurayn (Possessor of Two Lights)",
+      "Saifullah (Sword of Allah)"
+    ],
+    explanation: "Abu Bakr was given the title As-Siddiq because he immediately believed the Prophet ﷺ without any hesitation, especially regarding the Night Journey.",
+    ref: "Sahih al-Bukhari 3656"
+  }
+},
+{
+  id: "cp_UMAR_401799",
+  difficulty: "facile",
+  arabic: "عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel est le surnom (laqab) donné par le Prophète ﷺ à \’Umar ibn al-Khattab, signifiant \’celui qui distingue le vrai du faux\’ ?",
+    options: [
+      "As-Siddiq",
+      "Al-Farooq",
+      "Dhun-Nurayn",
+      "Asadullah"
+    ],
+    explanation: "Le Prophète ﷺ a nommé \’Umar \’Al-Farooq\’ car Allah a manifesté par lui la vérité et a séparé la foi de la mécréance.",
+    ref: "Sahih al-Bukhari 3683"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الذي أطلقه النبي ﷺ على عمر بن الخطاب رضي الله عنه، والذي يعنى الفرق بين الحق والباطل؟",
+    options: [
+      "الصديق",
+      "الفاروق",
+      "ذو النورين",
+      "أسد الله"
+    ],
+    explanation: "لقب النبي ﷺ عمر بالفاروق لأن الله أظهر به الإسلام وفرق به بين الحق والباطل.",
+    ref: "صحيح البخاري 3683"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What was the title given by the Prophet ﷺ to \’Umar ibn al-Khattab, meaning \’the one who distinguishes between truth and falsehood\’?",
+    options: [
+      "As-Siddiq",
+      "Al-Farooq",
+      "Dhun-Nurayn",
+      "Asadullah"
+    ],
+    explanation: "The Prophet ﷺ called \’Umar \’Al-Farooq\’ because through him, Allah made truth distinct from falsehood.",
+    ref: "Sahih al-Bukhari 3683"
+  }
+},
+{
+  id: "cp_UTHMAN_401799",
+  difficulty: "moyen",
+  arabic: "عُثْمَانُ بْنُ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Pourquoi \’Uthman ibn \’Affan est-il surnommé \’Dhun-Nurayn\’ (Celui aux deux lumières) ?",
+    options: [
+      "Il a mémorisé les deux moitiés du Coran séparément",
+      "Il priait la nuit et jeûnait le jour sans interruption",
+      "Il a épousé successivement deux des filles du Prophète ﷺ",
+      "Il a illuminé deux villes par sa générosité"
+    ],
+    explanation: "\’Uthman a épousé Ruqayya, puis, après son décès, sa sœur Umm Kulthum, toutes deux filles du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 3698"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "لماذا لقب عثمان بن عفان رضي الله عنه بـ \’ذي النورين\’؟",
+    options: [
+      "لأنه حفظ نصف القرآن ثم النصف الآخر",
+      "لأنه كان يصوم النهار ويقوم الليل دائماً",
+      "لأنه تزوج ابنتَي النبي ﷺ تباعاً",
+      "لأنه أضاء مدينتين بصدقاته"
+    ],
+    explanation: "لقب عثمان رضي الله عنه بذي النورين لأنه تزوج رقية ثم أم كلثوم رضي الله عنهما بنتي رسول الله ﷺ.",
+    ref: "صحيح البخاري 3698"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Why was \’Uthman ibn \’Affan given the title \’Dhun-Nurayn\’ (The Possessor of Two Lights)?",
+    options: [
+      "He memorized two halves of the Quran separately",
+      "He prayed all night and fasted every day",
+      "He married two daughters of the Prophet ﷺ one after the other",
+      "He lit up two cities with his charity"
+    ],
+    explanation: "\’Uthman married Ruqayya and, after her passing, her sister Umm Kulthum, both daughters of the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari 3698"
+  }
+},
+{
+  id: "cp_ALI_401799",
+  difficulty: "moyen",
+  arabic: "عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel lien familial unissait \’Ali ibn Abi Talib au Prophète Muhammad ﷺ ?",
+    options: [
+      "Il était son cousin germain et son gendre",
+      "Il était son oncle maternel",
+      "Il était son frère de lait",
+      "Il était son beau-père"
+    ],
+    explanation: "\’Ali était le fils d\’Abu Talib (l\’oncle du Prophète) et l\’époux de Fatima, la fille bien-aimée du Prophète ﷺ.",
+    ref: "Sahih Muslim 2404"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي القرابة التي كانت بين علي بن أبي طالب والنبي محمد ﷺ؟",
+    options: [
+      "كان ابن عمه وزوجه ابنته",
+      "كان خاله من الرضاعة",
+      "كان أخاه من الرضاعة",
+      "كان والد زوجته"
+    ],
+    explanation: "كان علي بن أبي طالب ابن عم النبي ﷺ (ابن أبي طالب) وتزوج ابنته فاطمة رضي الله عنها.",
+    ref: "صحيح مسلم 2404"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What family relation did \’Ali ibn Abi Talib have with the Prophet Muhammad ﷺ?",
+    options: [
+      "He was his paternal cousin and son-in-law",
+      "He was his maternal uncle",
+      "He was his foster brother",
+      "He was his father-in-law"
+    ],
+    explanation: "\’Ali was the son of Abu Talib (the Prophet\’s uncle) and the husband of Fatima, the Prophet\’s daughter.",
+    ref: "Sahih Muslim 2404"
+  }
+},
+{
+  id: "cp_BILAL_401799",
+  difficulty: "facile",
+  arabic: "بِلَالُ بْنُ رَبَاحٍ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel rôle éminent Bilal ibn Rabah a-t-il tenu auprès du Prophète ﷺ à Médine ?",
+    options: [
+      "Il était le scribe de la révélation",
+      "Il était le premier muadhin (muezzin) de l\’Islam",
+      "Il était le commandant de l\’armée",
+      "Il était le juge suprême"
+    ],
+    explanation: "Bilal était chargé d\’appeler les musulmans à la prière (l\’adhan) en raison de sa magnifique voix.",
+    ref: "Sahih al-Bukhari 603"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي المهمة الجليلة التي عُرف بها بلال بن رباح رضي الله عنه مع النبي ﷺ؟",
+    options: [
+      "كاتب الوحي",
+      "مؤذن النبي ﷺ الأول",
+      "قائد جيش المسلمين",
+      "قاضي المدينة"
+    ],
+    explanation: "كان بلال رضي الله عنه مؤذن رسول الله ﷺ في المدينة المنورة لصوته الندي ومعاناته الصابرة.",
+    ref: "صحيح البخاري 603"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What prominent role did Bilal ibn Rabah hold alongside the Prophet ﷺ in Medina?",
+    options: [
+      "He was the scribe of revelation",
+      "He was the first muadhin (caller to prayer) in Islam",
+      "He was the army commander",
+      "He was the supreme judge"
+    ],
+    explanation: "Bilal was entrusted with calling the Muslims to prayer (adhan) due to his beautiful voice and steadfast faith.",
+    ref: "Sahih al-Bukhari 603"
+  }
+},
+{
+  id: "cp_KHADIJA_401799",
+  difficulty: "facile",
+  arabic: "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ رَضِيَ اللَّهُ عَنْهَا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quelle fut la réaction de Khadija bint Khuwaylid lorsque le Prophète ﷺ rentra chez lui effrayé après la première révélation dans la grotte de Hira ?",
+    options: [
+      "Elle lui conseilla de consulter un médecin",
+      "Elle lui demanda de quitter La Mecque",
+      "Elle le réorta et le rassura en lui rappelant ses belles qualités",
+      "Elle douta de son message"
+    ],
+    explanation: "Elle le rassura en disant qu\’Allah ne l\’humilierait jamais, car il aidait les nécessiteux, accueillait les hôtes et soutenait la vérité.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "كيف كانت ردة فعل خديجة بنت خويلد رضي الله عنها عندما عاد النبي ﷺ يرتجف بعد نزول الوحي أول مرة؟",
+    options: [
+      "نصحته باستشارة طبيب",
+      "طلبت منه ترك مكة فوراً",
+      "ثبتته وقالت: كلا والله ما يخزيك الله أبداً",
+      "شككت في أمره"
+    ],
+    explanation: "قالت له خديجة رضي الله عنها: كلا والله ما يخزيك الله أبداً، إنك لتصل الرحم، وتحمل الكل، وتكسو المعدوم، وتقري الضيف...",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "How did Khadija bint Khuwaylid react when the Prophet ﷺ returned home shaken after the first revelation in the cave of Hira?",
+    options: [
+      "She advised him to see a doctor",
+      "She asked him to leave Mecca",
+      "She comforted and reassured him by recalling his noble character",
+      "She doubted his experience"
+    ],
+    explanation: "She reassured him, saying that Allah would never humiliate him because he maintained family ties, helped the poor, and supported the truth.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "cp_PARADISE_10_401799",
+  difficulty: "moyen",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Comment appelle-t-on le groupe de dix Compagnons éminents auxquels le Prophète ﷺ a annoncé de leur vivant qu\’ils iraient au Paradis ?",
+    options: [
+      "Al-\’Ashara al-Mubasharun bil-Jannah",
+      "Ahl as-Suffah",
+      "Les Ansars de la première heure",
+      "Les Compagnons de Badr uniquement"
+    ],
+    explanation: "Ce groupe comprend notamment les quatre califes, Talha, Zubayr, \’Abd al-Rahman ibn \’Awf, Sa\’d ibn Abi Waqqas, Sa\’id ibn Zayd et Abu \’Ubaidah ibn al-Jarrah.",
+    ref: "Riyad as-Salihin 548"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو الاسم الذي يطلق على الصحابة العشرة الذين بشّرهم النبي ﷺ بالجنة في مجلس واحد؟",
+    options: [
+      "العشرة المبشرون بالجنة",
+      "أهل الصفة",
+      "المهاجرون الأولون",
+      "أهل بدر الكبرى"
+    ],
+    explanation: "هم الخلفاء الأربعة بالإضافة إلى طلحة، الزبير، عبد الرحمن بن عوف، سعد بن أبي وقاص، سعيد بن زيد، وأبو عبيدة بن الجراح رضي الله عنهم.",
+    ref: "رياض الصالحين 548"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the collective title given to the ten prominent Companions whom the Prophet ﷺ explicitly assured of Paradise during their lifetime?",
+    options: [
+      "Al-\’Ashara al-Mubasharun bil-Jannah (The Ten Promised Paradise)",
+      "Ahl as-Suffah",
+      "The Early Emigrants",
+      "The Companions of Badr"
+    ],
+    explanation: "This group includes the four caliphs along with Talha, Zubayr, \’Abd al-Rahman ibn \’Awf, Sa\’d ibn Abi Waqqas, Sa\’id ibn Zayd, and Abu \’Ubaidah ibn al-Jarrah.",
+    ref: "Riyad as-Salihin 548"
+  }
+},
+{
+  id: "cp_UMMSALAMA_401799",
+  difficulty: "difficile",
+  arabic: "أُمُّ سَلَمَةَ رَضِيَ اللَّهُ عَنْهَا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel conseil judicieux Umm Salama (Hind bint Abi Umayya) a-t-elle donné au Prophète ﷺ lors du traité d\’Hudaybiyya ?",
+    options: [
+      "De refuser catégoriquement de signer le traité",
+      "De repartir immédiatement à Médine sans faire le sacrifice",
+      "De consulter les païens de La Mecque",
+      "D\’agir le premier en se rasant et en sacrifiant sa bête pour dénouer l\’hésitation des compagnons"
+    ],
+    explanation: "Voyant les compagnons hésiter à se raser la tête (pensant que le traité pouvait changer), elle conseilla au Prophète de commencer lui-même ; en le voyant faire, ils l\’ont tous imités immédiatement.",
+    ref: "Sahih al-Bukhari 2731"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو الرأي الحكيم الذي مشت عليه أم سلمة رضي الله عنها وأشارت به على النبي ﷺ يوم صلح الحديبية؟",
+    options: [
+      "رفض توقيع المعاهدة نهائياً",
+      "العودة إلى المدينة دون أداء النسك",
+      "مفاوضة قريش من جديد",
+      "أن يبادر النبي ﷺ بنحر هَدْيه وحلق رأسه لقتداء الصحابة به"
+    ],
+    explanation: "لما تأخر الصحابة في النحر والحلق لشدة حزنهم على شروط الصلح، أشارت أم سلمة على النبي ﷺ أن يبادر هو بفعل ذلك، ففعلوا فور اقتداءً به.",
+    ref: "صحيح البخاري 2731"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What wise advice did Umm Salama (Hind bint Abi Umayya) give to the Prophet ﷺ during the Treaty of Hudaybiyya?",
+    options: [
+      "To completely refuse the treaty terms",
+      "To return to Medina immediately without sacrificing",
+      "To consult the pagan leaders",
+      "To take the lead by shaving his head and sacrificing his animal so the companions would follow"
+    ],
+    explanation: "Seeing the companions hesitant to shave their heads due to sadness over the treaty, she advised the Prophet ﷺ to act first; seeing him, they immediately followed suit.",
+    ref: "Sahih al-Bukhari 2731"
+  }
+},

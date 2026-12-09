@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-20-34)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "sr_INTENTION_101",
+  difficulty: "facile",
+  arabic: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon le célèbre hadith rapporté par Omar ibn al-Khattab, par quoi les actions sont-elles jugées auprès d\’Allah ?",
+    options: [
+      "Par les intentions",
+      "Par la vitesse d\’exécution",
+      "Par la quantité d\’argent dépensée",
+      "Par le lieu où elles sont accomplies"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la valeur et la récompense de nos actions dépendent de l\’intention sincère que nous y mettons pour Allah.",
+    ref: "Sahih al-Bukhari 1"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "على ماذا تُبنى الأعمال وتُجازى عند الله بحسب الحديث الشهير الذي رواه عمر بن الخطاب؟",
+    options: [
+      "بالنيات",
+      "بسرعة التنفيذ",
+      "بكمية المال المنفق",
+      "بالمكان الذي تُؤدى فيه"
+    ],
+    explanation: "علمنا النبي ﷺ أن قيمة أعمالنا وثوابها يعتمدان على النية الخالص لوجه الله تعالى.",
+    ref: "صحيح البخاري 1"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to the famous hadith narrated by Umar ibn al-Khattab, actions are judged by what?",
+    options: [
+      "Intentions",
+      "Speed of execution",
+      "Amount of money spent",
+      "Location of performance"
+    ],
+    explanation: "The Prophet ﷺ taught that the reward for deeds depends upon the sincere intentions behind them.",
+    ref: "Sahih al-Bukhari 1"
+  }
+},
+{
+  id: "sr_HIRA_102",
+  difficulty: "moyen",
+  arabic: "غَارُ حِرَاء",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans quel lieu le Prophète ﷺ avait-il l\’habitude de se retirer pour méditer et adorer Allah avant le début de la révélation ?",
+    options: [
+      "La grotte de Thawr",
+      "La grotte de Hira",
+      "Le mont Ouhoud",
+      "La mosquée Al-Aqsa"
+    ],
+    explanation: "Avant que la révélation ne commence, le Prophète ﷺ aimait la solitude et se retirait dans la grotte de Hira, sur le mont An-Nour.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هو المكان الذي كان النبي ﷺ يعتاد الخلوة فيه للتعبد والتفكر قبل نزول الوحي؟",
+    options: [
+      "غار ثور",
+      "غار حراء",
+      "جبل أحد",
+      "المسجد الأقصى"
+    ],
+    explanation: "قبل بدء الوحي، حبب إلى النبي ﷺ الخلوة فكان يتعبد الليالي ذوات العدد في غار حراء على جبل النور.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In which place did the Prophet ﷺ use to go in seclusion to worship Allah before the start of the revelation?",
+    options: [
+      "Cave of Thawr",
+      "Cave of Hira",
+      "Mount Uhud",
+      "Al-Aqsa Mosque"
+    ],
+    explanation: "Before revelation began, the love of seclusion was bestowed upon the Prophet ﷺ and he used to worship in the cave of Hira.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_FRATERNITY_103",
+  difficulty: "moyen",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon un enseignement majeur du Prophète ﷺ rapporté par Anas ibn Malik, que doit-on souhaiter à son frère en Islam ?",
+    options: [
+      "D\’avoir plus de richesses que tout le monde",
+      "De réussir uniquement dans sa vie professionnelle",
+      "Ce que l\’on aime pour soi-même",
+      "De ne jamais rencontrer d\’épreuves"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « N\’est pas [pleinement] croyant l\’un de vous jusqu\’à ce qu\’il aime pour son frère ce qu\’il aime pour lui-même. »",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "وفقاً لتوجيه نبوي شريف رواه أنس بن Malik، ماذا يجب أن يتمنى المسلم لأخيه؟",
+    options: [
+      "أن يملك أموالاً أكثر من الجميع",
+      "النجاح في العمل فقط",
+      "ما يحبه لنفسه من الخير",
+      "ألا يبتلى أبداً في حياته"
+    ],
+    explanation: "قال النبي ﷺ: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه».",
+    ref: "صحيح البخاري 13"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to a major teaching of the Prophet ﷺ narrated by Anas ibn Malik, what should a Muslim wish for their brother/sister?",
+    options: [
+      "To have more wealth than anyone else",
+      "To succeed only in professional life",
+      "What one likes for oneself",
+      "To never face any trials"
+    ],
+    explanation: "The Prophet ﷺ said: \’None of you will have faith till he wishes for his (Muslim) brother what he likes for himself.\’",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "sr_QURAN_REVELATION_104",
+  difficulty: "difficile",
+  arabic: "لاَ تُحَرِّكْ بِهِ لِسَانَكَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Comment le Prophète ﷺ réagissait-il au début de la descente du Coran lorsqu\’il récitait les versets en même temps que l\’ange Jibril (Gabriel) ?",
+    options: [
+      "Il remuait rapidement ses lèvres avec intensité pour ne pas l\’oublier",
+      "Il s\’endormait profondément sous l\’effet de la fatigue",
+      "Il restait totalement immobile sans émettre aucun son",
+      "Il quittait immédiatement la grotte pour prier seul"
+    ],
+    explanation: "D\’après Ibn Abbas, le Prophète ﷺ supportait une grande difficulté lors de la Révélation et bouquait rapidement ses lèvres, ce qui a motivé le verset 16 de la sourate Al-Qiyamah.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "كيف كان النبي ﷺ يتعامل مع الوحي في بدايته عندما كان يردد القرآن مع جبريل عليه السلام خوفاً من نسيانه؟",
+    options: [
+      "كان يحرك شفتيه بسرعة ومشقة ليتعجل بحفظه",
+      "كان ينام طوال نزول الوحي من شدة التعب",
+      "كان يصمت تماماً ولا يحرّ ساكناً",
+      "كان يترك المكان فوراً ويسرع إلى أهله"
+    ],
+    explanation: "عن ابن عباس رضي الله عنهما في تفسير قوله تعالى {لا تحرك به لسانك لتعجل به}، كان النبي ﷺ يعالج من التنزيل شدة وكان يحرك شفتيه.",
+    ref: "صحيح البخاري 5"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "How did the Prophet ﷺ react at the beginning of the revelation when reciting the Quran along with the angel Gabriel?",
+    options: [
+      "He used to move his lips quickly with great effort not to forget it",
+      "He would fall into a deep sleep due to fatigue",
+      "He remained completely motionless without making a sound",
+      "He immediately left the place to pray alone"
+    ],
+    explanation: "According to Ibn \’Abbas, the Prophet ﷺ used to bear the revelation with great trouble and used to move his lips quickly.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "sr_DREAMS_105",
+  difficulty: "facile",
+  arabic: "الرُّؤْيَا الصَّالِحَةُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Sous quelle forme particulière ont débuté les premières manifestations de la révélation divine auprès du Prophète ﷺ ?",
+    options: [
+      "Une voix venant du ciel sans aucun signe préalable",
+      "Un message écrit trouvé dans la grotte",
+      "L\’apparition de l\’ange Jibril sous sa vraie forme",
+      "De bonnes visions (rêves véridiques) claires comme la clarté de l\’aube"
+    ],
+    explanation: "Selon Aïcha رضي الله عنها, les débuts de la Révélation se sont manifestés par de pieux rêves véridiques qui se réalisaient toujours exactement comme la clarté matinale.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هي العلامة أو البداية التي سبق بها الوحي النبوي قبل مجيء الملك في الغار؟",
+    options: [
+      "صوت هائل يأتي من السماء المفاجئة",
+      "رسالة مكتوبة وجدت داخل الغار",
+      "ظهور الملك جبريل بصورته الحقيقية",
+      "الرؤيا الصادقة الواضحة مثل فلق الصبح"
+    ],
+    explanation: "عن عائشة رضي الله عنها قالت: أول ما بُدئ به رسول الله ﷺ من الوحي الرؤيا الصادقة في النوم فكان لا يرى رؤيا إلا جاءت مثل فلق الصبح.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In what specific form did the divine revelation initially begin for the Prophet ﷺ?",
+    options: [
+      "A voice from the sky without any prior signs",
+      "A written message found inside the cave",
+      "The appearance of Angel Gabriel in his true form",
+      "Good righteous dreams that came true like bright daylight"
+    ],
+    explanation: "According to Aisha رضي الله عنها, the commencement of the Divine Inspiration was in the form of good dreams which came true like bright daylight.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_HERACLIUS_106",
+  difficulty: "difficile",
+  arabic: "هِرَقْلُ عَظِيمُ الرُّومِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel souverain romain (byzantin) a interrogé Abou Sufyan au sujet des caractéristiques et de l\’enseignement du Prophète ﷺ pendant la trêve de Hudaybiyya ?",
+    options: [
+      "César Auguste",
+      "Héraclius",
+      "Constantin le Grand",
+      "Justinien"
+    ],
+    explanation: "C\’est l\’empereur Héraclius qui a fait venir Abou Sufyan et ses compagnons alors qu\’ils étaient des marchands au Sham, afin de l\’interroger sur le Messager d\’Allah ﷺ.",
+    ref: "Sahih al-Bukhari 7"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من هو عظيم الروم الذي أرسل في طلب أبي سفيان وقريش ليسألهم عن صفات النبي ﷺ أثناء فترة الهدنة؟",
+    options: [
+      "قيصر أغسطس",
+      "هِرَقْل",
+      "قسطنطين الكبير",
+      "جستنيان"
+    ],
+    explanation: "أرسل هرقليوس (هِرَقْل) في طلب أبي سفيان وكانوا تجاراً بالشام لیسأله عن حال النبي ﷺ وأمره.",
+    ref: "صحيح البخاري 7"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Which Roman (Byzantine) ruler questioned Abu Sufyan about the attributes and teachings of the Prophet ﷺ during a truce?",
+    options: [
+      "Caesar Augustus",
+      "Heraclius",
+      "Constantine the Great",
+      "Justinian"
+    ],
+    explanation: "Heraclius sent for Abu Sufyan and his caravan companions while they were trading in Sham to ask them about the Messenger of Allah ﷺ.",
+    ref: "Sahih al-Bukhari 7"
+  }
+},
+{
+  id: "sr_ANGEL_CHAIR_107",
+  difficulty: "moyen",
+  arabic: "الْمَلَكُ عَلَى كُرْسِيٍّ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Que vit le Prophète ﷺ assis sur un trône entre le ciel et la terre, le remportant à sa maison en demandant qu\’on l\’enveloppe (Daththiruni) ?",
+    options: [
+      "Un nuage étincelant de lumière",
+      "Un groupe d\’anges protecteurs",
+      "L\’ange (Jibril) qui était venu le voir à Hira",
+      "Une lumière aveuglante semblable au soleil"
+    ],
+    explanation: "D\’après Jabir ibn Abdallah, alors qu\’il marchait, il entendit une voix et vit l\’ange qui lui était apparu à Hira assis sur un siège entre le ciel et la terre, ce qui l\’effraya avant de rentrer chez lui.",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من الذي رآه النبي ﷺ جالساً على كرسي بين السماء والأرض، ففزع منه ورجع يقول «دثروني»؟",
+    options: [
+      "سحابة عظيمة من النور",
+      "مجموعة من الملائكة الحارسين",
+      "الملك الذي جاءه بحراء",
+      "نور ساطع يشبه الشمس"
+    ],
+    explanation: "عن جابر بن عبد الله رضي الله عنهما قال: بينا أنا أمشي إذ سمعت صوتاً من السماء فرفعْت بصري فإذا الملك الذي جاءني بحراء جالس على كرسي بين السماء والأرض.",
+    ref: "صحيح البخاري 4"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Who did the Prophet ﷺ see sitting on a chair between the sky and the earth, causing him to feel awe/fear and ask to be wrapped in blankets?",
+    options: [
+      "A cloud shining with intense light",
+      "A group of guardian angels",
+      "The angel who had visited him at Hira",
+      "A blinding light resembling the sun"
+    ],
+    explanation: "According to Jabir ibn Abdallah, while walking he heard a voice, looked up, and saw the same angel who had visited him at Hira sitting on a chair between the sky and earth.",
+    ref: "Sahih al-Bukhari 4"
+  }
+},
+{
+  id: "sr_ISRA_TEST_108",
+  difficulty: "facile",
+  arabic: "خُلُقُهُ الْقُرْآنُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel était le comportement général du Prophète ﷺ dans sa vie de tous les jours avec sa famille et ses compagnons ?",
+    options: [
+      "Il était sévère et distant",
+      "Il était doux, souriant, bienveillant et d\’une noble éducation",
+      "Il parlait rarement et restait toujours isolé",
+      "Il s\’énervait facilement face aux erreurs des enfants"
+    ],
+    explanation: "Le Prophète ﷺ était connu pour son immense douceur, sa bienveillance légendaire et son caractère exceptionnel (son comportement était le Coran).",
+    ref: "Riyad as-Salihin (fondé sur les hadiths authentiques de Bukhari et Muslim)"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "كيف كان تعامل النبي ﷺ وأخلاقه العامة في حياته اليومية مع أهله وأصحابه؟",
+    options: [
+      "كان قاسياً وشديد الصرامة",
+      "كان رحيماً بشوشاً صاحب خلق عظيم",
+      "كان قليل الكلام ومنعزلاً دائماً",
+      "كان يغضب سريعاً لأتفه الأسباب"
+    ],
+    explanation: "عرف عن النبي ﷺ حسن الخلق واللين والرحمة بالناس، وكان خلقه القرآن.",
+    ref: "رياض الصالحين (أحاديث صحيحة متفق عليها)"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What was the overall character and daily behavior of the Prophet ﷺ with his family and companions?",
+    options: [
+      "He was harsh and distant",
+      "He was gentle, smiling, caring, and of noble character",
+      "He rarely spoke and always stayed isolated",
+      "He easily got angry at people\’s mistakes"
+    ],
+    explanation: "The Prophet ﷺ was well known for his immense gentleness, kindness, and noble manners, as his character was the Quran.",
+    ref: "Riyad as-Salihin (based on authentic Sahih traditions)"
+  }
+},

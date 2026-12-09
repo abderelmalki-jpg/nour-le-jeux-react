@@ -1,0 +1,316 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T21:59:12.883Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 7,
+    "generated": 7,
+    "valid": 7,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_101",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "De quelle sourate est tiré le verset décrivant la terre tremblant d'un violent tremblement ?",
+        "options": [
+          "Sourate Az-Zalzalah",
+          "Sourate Al-Baqarah",
+          "Sourate Al-Fatihah",
+          "Sourate An-Nas"
+        ],
+        "explanation": "Ce verset d'ouverture de la sourate Az-Zalzalah (99:1) annonce les grands bouleversements du Jour dernier.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من أي سورة أُخذت الآية الكريمة: (إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا)؟",
+        "options": [
+          "سورة الزلزلة",
+          "سورة البقرة",
+          "سورة الفاتحة",
+          "سورة الناس"
+        ],
+        "explanation": "هذه الآية الأولى من سورة الزلزلة (99:1) تصف أهوال يوم القيامة وما يقع للأرض من زلزال عظيْم.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "From which Surah is the verse describing the earth shaken with its final convulsion taken?",
+        "options": [
+          "Surah Az-Zalzalah",
+          "Surah Al-Baqarah",
+          "Surah Al-Fatihah",
+          "Surah An-Nas"
+        ],
+        "explanation": "This opening verse of Surah Az-Zalzalah (99:1) describes the momentous events of the Day of Judgment.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_SOLEIL_TRONE_102",
+      "difficulty": "moyen",
+      "arabic": "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le Prophète ﷺ, rapporté par Muslim d'après Abou Dhar, quel est le lieu où le soleil se rend pour se prosterner ?",
+        "options": [
+          "Sous une source boueuse",
+          "Derrière les sept cieux",
+          "Sous le Trône d'Allah",
+          "Dans l'univers infini"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué que le soleil poursuit sa course jusqu'à atteindre son lieu de repos situé sous le Trône divin (Sahih Muslim 7584).",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بحسب ما رواه مسلم عن أبي ذر رضي الله عنه، أين تستقر الشمس تحت العرش؟",
+        "options": [
+          "في عين حمئة",
+          "وراء السماوات السبع",
+          "تحت العرش",
+          "في الكون الفسيح"
+        ],
+        "explanation": "سأل أبو ذر النبي صلى الله عليه وسلم عن قول الله تعالى (والشمس تجري لمستقر لها)، فأجاب: (مستقرها تحت العرش).",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to the Prophet ﷺ in Sahih Muslim, where does the sun go to prostrate beneath the Throne?",
+        "options": [
+          "Beneath a muddy spring",
+          "Beyond the seven heavens",
+          "Under the Throne of Allah",
+          "In the boundless universe"
+        ],
+        "explanation": "When asked about the verse {The sun glides to its appointed resting place}, the Prophet ﷺ replied that its resting place is under the Throne (Sahih Muslim 7584).",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_VOISIN_103",
+      "difficulty": "facile",
+      "arabic": "لَا يَدْخُلُ الْجَنَّةَ مَنْ لَا يَأْمَنُ جَارُهُ بَوَائِقَهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans ce hadith authentique de Sahih Muslim, qu'est-ce qui est reproché à la personne qui ne rentrera pas au Paradis ?",
+        "options": [
+          "De ne pas jeuner le lundi",
+          "De nuire à son voisin et de le menacer par ses méfaits",
+          "De ne pas réciter le Coran en public",
+          "De voyager sans permission"
+        ],
+        "explanation": "Le Prophète ﷺ met en garde contre le fait de porter préjudice à son voisinage : « Ne rentrera pas au Paradis celui dont le voisin n'est pas à l'abri de ses méfaits » (Sahih Muslim 7356).",
+        "ref": "Sahih Muslim 7356"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في هذا الحديث الصحيح، ما هو الصفة المذمومة لمن لا يدخل الجنة بحسب رواية مسلم؟",
+        "options": [
+          "من لا يصوم أيام البيض",
+          "من لا يأمن جاره بوائقَه وشره",
+          "من لا يختم القرآن شهرياً",
+          "من يسافر بغير إذن"
+        ],
+        "explanation": "يحذر النبي صلى الله عليه وسلم من إيذاء الجار، حيث قال: (لا يدخل الجنة من لا يأمن جاره بوائقه).",
+        "ref": "صحيح مسلم 7356"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In this authentic Hadith from Sahih Muslim, what behavior prevents a person from entering Paradise?",
+        "options": [
+          "Failing to fast on Mondays",
+          "Harmful conduct from which one's neighbor is not secure",
+          "Not reciting the Quran aloud",
+          "Traveling without permission"
+        ],
+        "explanation": "The Prophet ﷺ warned against harming neighbors, stating that the one whose neighbor is not secure from his wrongful conduct will not enter Paradise (Sahih Muslim 7356).",
+        "ref": "Sahih Muslim 7356"
+      }
+    },
+    {
+      "id": "qr_REVELATION_104",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَيَّ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "D'après ce hadith de Sahih Muslim, quel est le miracle et la révélation principale conférée au Prophète ﷺ par excellence par rapport aux autres prophètes ?",
+        "options": [
+          "Le bâton qui se transforme en serpent",
+          "La guérison des aveugles de naissance",
+          "La soumission des djinns et du vent",
+          "Le Noble Coran révélé par Allah"
+        ],
+        "explanation": "Le Prophète ﷺ explique que chaque prophète a reçu des miracles adaptés à son peuple, tandis que ce qui lui a été conféré est une Révélation divine (le Coran) qu'Allah lui a inspirée (Sahih Muslim 7568).",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "حسب هذا الحديث في صحيح مسلم، ما هو أعظم ما أُعطي النبي صلى الله عليه وسلم مقارنة بالأنبياء قبله؟",
+        "options": [
+          "العصا التي تبدو حية تسعى",
+          "إبراء الأكمه والأبرص بإذن الله",
+          "تسخير الريح والجن",
+          "القرآن الكريم الذي أوحاه الله إليه"
+        ],
+        "explanation": "يبين النبي صلى الله عليه وسلم أن الأنبياء أُعطوا من الآيات ما آمن به البشر، وأن الذي أُوتيه هو وحي أوحاه الله إليه (القرآن العظيم).",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to this Hadith in Sahih Muslim, what was the primary divine gift and revelation granted to the Prophet ﷺ compared to previous prophets?",
+        "options": [
+          "A staff turning into a serpent",
+          "Healing the blind and lepers",
+          "Subduing the wind and the jinn",
+          "The Noble Quran revealed by Allah"
+        ],
+        "explanation": "The Prophet ﷺ explained that every prophet was given signs that people believed in, whereas what he was given was divine revelation (the Quran) revealed to him by Allah (Sahih Muslim 7568).",
+        "ref": "Sahih Muslim 7568"
+      }
+    },
+    {
+      "id": "qr_DEUIL_JAHILIYA_105",
+      "difficulty": "difficile",
+      "arabic": "لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ أَوْ شَقَّ الْجُيُوبَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Que désignaient les pratiques réprouvées dans ce hadith de Sahih Muslim (« frapper les joues, déchirer ses vêtements... ») ?",
+        "options": [
+          "Des attitudes de deuil excessif issues de la période préislamique (Jahiliya)",
+          "Des rituels obligatoires lors des grands pèlerinages",
+          "Des manières de saluer les invités de marque",
+          "Des exercices physiques pratiqués par les guerriers"
+        ],
+        "explanation": "Le Prophète ﷺ désavoue ceux qui manifestent leur peine lors d'un malheur en adoptant les cris et les gestes de désespoir de la Jahiliya (période d'ignorance) (Sahih Muslim 7468).",
+        "ref": "Sahih Muslim 7468"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "إلى ماذا تشير الأفعال المنهي عنها في الحديث: (من ضرب الخدود أو شق الجيوب ودعا بدعوى الجاهلية)؟",
+        "options": [
+          "إلى مظاهر الجزع والاعتراض المنافية للصبر في المصائب",
+          "إلى تقاليد الاستقبال في الأعراس والأفراح",
+          "إلى مناسك العمرة الواجبة",
+          "إلى تدريبات الفروسية والقتال"
+        ],
+        "explanation": "يتبرأ النبي صلى الله عليه وسلم ممن يفعلك أفعال الجاهلية عند المصائب كضرب الخدود وشق الثياب والدعوى بالويل والثبور.",
+        "ref": "صحيح مسلم 7468"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What do the prohibited practices mentioned in this Sahih Muslim hadith ('striking cheeks, tearing garments...') refer to?",
+        "options": [
+          "Excessive grief expressions inherited from the pre-Islamic period of ignorance (Jahiliya)",
+          "Mandatory rituals during major pilgrimages",
+          "Traditional greetings for esteemed guests",
+          "Physical training exercises for warriors"
+        ],
+        "explanation": "The Prophet ﷺ disassociates himself from those who react to calamities with the wailing, cheek-striking, and garment-tearing characteristic of the pre-Islamic era (Sahih Muslim 7468).",
+        "ref": "Sahih Muslim 7468"
+      }
+    },
+    {
+      "id": "qr_TAFSIR_SAHDI_106",
+      "difficulty": "moyen",
+      "arabic": "تَيْسِيرُ الْكَرِيمِ الرَّحْمَنِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel grand ouvrage de référence en exégèse (Tafsir), très apprécié pour sa clarté et sa simplicité, a été rédigé par le Shaykh 'Abd ar-Rahman as-Sa'di ?",
+        "options": [
+          "Tafsir Ibn Kathir",
+          "Tafsir al-Qurtubi",
+          "Taysir al-Karim ar-Rahman",
+          "Fath al-Bari"
+        ],
+        "explanation": "Le Shaykh 'Abd ar-Rahman as-Sa'di est l'auteur du célèbre Tafsir intitulé « Taysir al-Karim ar-Rahman fi Tafsir Kalam al-Manan ».",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di)"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو اسم كتاب التفسير الشهير والميسر الذي ألفه الشيخ عبد الرحمن السعدي رحمه الله؟",
+        "options": [
+          "تفسير ابن كثير",
+          "تفسير القرطبي",
+          "تيسير الكريم الرحمن في تفسير كلام المنان",
+          "فتح الباري شرح صحيح البخاري"
+        ],
+        "explanation": "يُعد كتاب (تيسير الكريم الرحمن) للشيخ السعدي من أفسح كتب التفسير وأسهلها عبارة وأقربها لفهم المعاني.",
+        "ref": "تيسير الكريم الرحمن (تفسير السعدي)"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the famous, highly accessible book of Tafsir authored by Shaykh 'Abd ar-Rahman as-Sa'di?",
+        "options": [
+          "Tafsir Ibn Kathir",
+          "Tafsir al-Qurtubi",
+          "Taysir al-Karim ar-Rahman",
+          "Fath al-Bari"
+        ],
+        "explanation": "Shaykh 'Abd ar-Rahman as-Sa'di authored the renowned and reader-friendly exegesis entitled 'Taysir al-Karim ar-Rahman' (Tafsir as-Sa'di).",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di)"
+      }
+    },
+    {
+      "id": "qr_NOMBRE_SOURATES_107",
+      "difficulty": "facile",
+      "arabic": "الْقُرْآنُ الْعَظِيمُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Combien de sourates composent le Noble Coran du début à la fin ?",
+        "options": [
+          "99 sourates",
+          "114 sourates",
+          "120 sourates",
+          "144 sourates"
+        ],
+        "explanation": "Le Coran contient 114 sourates, allant de la sourate Al-Fatihah jusqu'à la sourate An-Nas.",
+        "ref": "Structure officielle du Mushaf"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "كم عدد سور القرآن الكريم كاملة في المصحف الشريف؟",
+        "options": [
+          "99 سورة",
+          "114 سورة",
+          "120 سورة",
+          "144 سورة"
+        ],
+        "explanation": "يحتوي القرآن الكريم على 114 سورة مباركة، تبدأ بسورة الفاتحة وتنتهي بسورة الناس.",
+        "ref": "ترتيب المصحف الشريف"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "How many Surahs make up the Noble Quran from beginning to end?",
+        "options": [
+          "99 Surahs",
+          "114 Surahs",
+          "120 Surahs",
+          "144 Surahs"
+        ],
+        "explanation": "The Quran consists of 114 Surahs, starting with Surah Al-Fatihah and concluding with Surah An-Nas.",
+        "ref": "Official Mushaf Structure"
+      }
+    }
+  ],
+  "rejected": []
+}

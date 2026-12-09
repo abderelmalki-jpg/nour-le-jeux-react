@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-57-34)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_101",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "De quelle sourate est tiré le verset décrivant la terre tremblant d\’un violent tremblement ?",
+    options: [
+      "Sourate Az-Zalzalah",
+      "Sourate Al-Qariah",
+      "Sourate Al-Zukhruf",
+      "Sourate Al-Inshiqaq"
+    ],
+    explanation: "Ce verset d\’ouverture de la sourate Az-Zalzalah (Coran 99:1) annonce le grand séisme qui marquera le début des événements de l\’Heure.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "من أي سورة أُخذت الآية الكريمة التي تصف الأرض وهي تزلزل زلزالها؟",
+    options: [
+      "سورة الزلزلة",
+      "سورة القارعة",
+      "سورة الزخرف",
+      "سورة الانشقاق"
+    ],
+    explanation: "هذه الآية الكريمة هي مستهل سورة الزلزلة (القرآن 99:1)، وهي تصف أهوال يوم القيامة وما يقع للأرض من زلزال عظيم.",
+    ref: "القرآن 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "From which Surah is the verse describing the earth shaken with its final earthquake taken?",
+    options: [
+      "Surah Az-Zalzalah",
+      "Surah Al-Qariah",
+      "Surah Al-Zukhruf",
+      "Surah Al-Inshiqaq"
+    ],
+    explanation: "This opening verse of Surah Az-Zalzalah (Quran 99:1) describes the great convulsion of the earth at the onset of the Day of Judgment.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_TAFSIR_SUN_7584",
+  difficulty: "moyen",
+  arabic: "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le Hadith authentique rapporté dans Sahih Muslim, où le Soleil se rend-il pour s\’incliner sous le Trône divin ?",
+    options: [
+      "Au centre du système solaire",
+      "Dans l\’univers lointain",
+      "À son  lieu de repos (Mustaqarr) sous le Trône",
+      "Dans l\’océan céleste"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que le \’lieu de repos\’ (Mustaqarr) du soleil se trouve sous le Trône d\’Allah, où il se prosterne chaque nuit.",
+    ref: "Sahih Muslim 7584"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بحسب الحديث الصحيح في صحيح مسلم، إلى أين تذهب الشمس لتسجد تحت العرش؟",
+    options: [
+      "إلى مركز المجموعة الشمسية",
+      "إلى أطراف الكون",
+      "إلى مستقرها تحت العرش",
+      "إلى البحر السماوي"
+    ],
+    explanation: "بين النبي ﷺ أن مستقر الشمس المذكور في قوله تعالى (والشمس تجري لمستقر لها) هو تحت العرش الإلهي حيث تستأذن بالسجود.",
+    ref: "صحيح مسلم 7584"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to the authentic Hadith in Sahih Muslim, where does the sun go to prostrate under the Divine Throne?",
+    options: [
+      "To the center of the solar system",
+      "To the edge of the universe",
+      "To its resting place under the Throne",
+      "To the celestial ocean"
+    ],
+    explanation: "The Prophet ﷺ explained that the sun\’s \’resting place\’ (Mustaqarr) is beneath the Throne of Allah, where it falls in prostration.",
+    ref: "Sahih Muslim 7584"
+  }
+},
+{
+  id: "qr_NEIGHBOR_7356",
+  difficulty: "facile",
+  arabic: "لاَ يَدْخُلُ الْجَنَّةَ مَنْ لاَ يَأْمَنُ جَارُهُ بَوَائِقَهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel avertissement le Prophète ﷺ a-t-il formulé concernant celui dont le voisin n\’est pas à l\’abri des méfaits ?",
+    options: [
+      "Il perdra tous ses biens ici-bas",
+      "Il n\’entrera pas au Paradis",
+      "Son jeûne ne sera pas accepté",
+      "Il devra déménager immédiatement"
+    ],
+    explanation: "Le Prophète ﷺ a insisté sur l\’importance majeure du bon comportement envers le voisinage, au point de lier la sécurité du voisin à l\’accès au Paradis.",
+    ref: "Sahih Muslim 7356"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو الوعيد النبوي الشريف لمن لا يأمن جاره بوائقَه (شره وأذاه)؟",
+    options: [
+      "يخسر أمواله في الدنيا",
+      "لا يدخل الجنة",
+      "لا يُقبل صيامه",
+      "يجب عليه الانتقال فوراً"
+    ],
+    explanation: "شدد النبي ﷺ على عظم حق الجوار، محذراً من أن من آذى جاره ولم يأمن بوائقه يعرض نفسه لعدم دخول الجنة.",
+    ref: "صحيح مسلم 7356"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What warning did the Prophet ﷺ give regarding the person whose neighbor is not safe from his wrongful conduct?",
+    options: [
+      "He will lose all his wealth in this world",
+      "He will not enter Paradise",
+      "His fasting will not be accepted",
+      "He must move immediately"
+    ],
+    explanation: "The Prophet ﷺ emphasized the immense rights of neighbors, warning that harming one\’s neighbor puts entry into Paradise at great risk.",
+    ref: "Sahih Muslim 7356"
+  }
+},
+{
+  id: "qr_PROPHET_REVELATION_7568",
+  difficulty: "difficile",
+  arabic: "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَيَّ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le recueil de Sahih Muslim, quelle est la nature principale du miracle permanent accordé au Prophète Muhammad ﷺ par rapport aux autres prophètes ?",
+    options: [
+      "La capacité de fendre la lune à volonté",
+      "Un bâton qui se transforme en serpent",
+      "La guérison de tous les malades",
+      "La Révélation divine (le Coran) qu\’Allah lui a inspirée"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que chaque prophète a reçu des miracles adaptés à son peuple, mais que son miracle majeur et constant est la Révélation du Coran.",
+    ref: "Sahih Muslim 7568"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "وفقاً لصحيح مسلم، ما هو المعجزة الكبرى المستمرة التي خُص بها النبي محمد ﷺ مقارنة بالأنبياء قبله؟",
+    options: [
+      "قدرته على انشقاق القمر متى شاء",
+      "عصا تتحول إلى ثعبان",
+      "شفاء جميع المرضى بإذن الله",
+      "الوحي الذي أوحاه الله إليه (القرآن الكريم)"
+    ],
+    explanation: "بين النبي ﷺ أن الأنبياء أُعطوا من الآيات ما آمن به البشر، وأن ما أُوتي هو الوحي الإلهي العظيم ليكون حجة باقية.",
+    ref: "صحيح مسلم 7568"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to Sahih Muslim, what was the primary enduring miracle bestowed upon the Prophet Muhammad ﷺ compared to previous prophets?",
+    options: [
+      "The ability to split the moon at will",
+      "A staff that turns into a snake",
+      "Healing all the sick people",
+      "The divine Revelation (the Quran) revealed to him by Allah"
+    ],
+    explanation: "The Prophet ﷺ explained that previous prophets were given various signs, while his primary unique bestowal was the Divine Revelation of the Quran.",
+    ref: "Sahih Muslim 7568"
+  }
+},
+{
+  id: "qr_JAHILIYYAH_PRACTICES_7468",
+  difficulty: "moyen",
+  arabic: "لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ أَوْ شَقَّ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel comportement lors d\’un deuil ou d\’un malheur le Prophète ﷺ a-t-il sévèrement réprouvé dans ce hadith de Sahih Muslim ?",
+    options: [
+      "Se frapper les joues et déchirer ses vêtements",
+      "Pleurer en silence avec des larmes",
+      "Faire un rappel religieux aux proches",
+      "Invoquer Allah pour la patience"
+    ],
+    explanation: "Le Prophète ﷺ désavoue ceux qui, par impatience excessive face au malheur, adoptent des attitudes de la période préislamique (Jahiliya) comme se frapper le visage ou déchirer ses vêtements.",
+    ref: "Sahih Muslim 7468"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو الفعل المنافي للصبر الذي نهى عنه النبي ﷺ أشد النهي في هذا الحديث الشريف من صحيح مسلم؟",
+    options: [
+      "لطم الخدود وشق الجيوب عند المصيبة",
+      "البكاء بصمت مع نزول الدموع",
+      "تذكير الأهل بالصبر والاحتساب",
+      "الدفاع عن المظلوم بالحق"
+    ],
+    explanation: "يبين الحديث برء النبي ﷺ ممن يظهر الجزع المذموم كاللطم وشق الثياب على طريقة الجاهلية عند نزول المصائب.",
+    ref: "صحيح مسلم 7468"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What behavior during a calamity did the Prophet ﷺ strongly condemn in this narration from Sahih Muslim?",
+    options: [
+      "Beating the cheeks and tearing garments in grief",
+      "Weeping quietly with tears flowing",
+      "Reminding family members to have patience",
+      "Making supplication to Allah for relief"
+    ],
+    explanation: "The Prophet ﷺ disassociated from those who display uncontrolled grief through un-Islamic customs of the Jahiliya, such as striking one\’s face or tearing clothes.",
+    ref: "Sahih Muslim 7468"
+  }
+},
+{
+  id: "qr_FAITH_PROTECTION_7309",
+  difficulty: "difficile",
+  arabic: "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا لاَ إِلَهَ إِلاَّ اللَّهُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans le contexte de ce hadith de Sahih Muslim, que garantit prononcer la Shahada (\’La ilaha illa Allah\’) concernant la vie et les biens d\’une personne ?",
+    options: [
+      "L\’immunité totale contre toute épreuve terrestre",
+      "La protection de ses biens et de sa vie, sauf en cas de droit légitime",
+      "L\’entrée automatique au Paradis sans jugement",
+      "L\’exemption de toute obligation religieuse ultérieure"
+    ],
+    explanation: "Le Prophète ﷺ indique que proclamer l\’unicité divine accorde la protection de la vie et des biens, hormis les droits prescrits par la justice de l\’Islam.",
+    ref: "Sahih Muslim 7309"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "وفقاً لهذا الحديث في صحيح مسلم، ماذا يترتب على نطق الشهادتين بالنسبة لدم الإنسان وماله؟",
+    options: [
+      "الحصانة التامة من كل أمراض الدنيا",
+      "العصمة التامة المطلقة بلا استثناء",
+      "حفظ الدم والمال إلا بحقهما الشرعي",
+      "دخول الجنة مباشرة دون حساب"
+    ],
+    explanation: "يبين الحديث الشريف أن من قال لا إله إلا الله عصم به دمه وماله، إلا بحق الإسلام الذي توجبه أحكام الشريعة.",
+    ref: "صحيح مسلم 7309"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to this Hadith in Sahih Muslim, what does declaring \’There is no god but Allah\’ secure regarding a person\’s life and property?",
+    options: [
+      "Total immunity from any worldly test or trial",
+      "Protection of life and property except for a legitimate legal right",
+      "Direct and unconditional entry into Paradise",
+      "Exemption from all subsequent religious duties"
+    ],
+    explanation: "The Prophet ﷺ stated that proclaiming Tawhid grants protection over one\’s life and wealth, save for the due rights established by Islamic law.",
+    ref: "Sahih Muslim 7309"
+  }
+},
+{
+  id: "qr_QURAN_BASICS_GEN",
+  difficulty: "facile",
+  arabic: "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelle fut la toute première sourate du Coran révélée au Prophète Muhammad ﷺ dans la grotte de Hira ?",
+    options: [
+      "Sourate Al-Fatihah",
+      "Sourate Al-Alaq",
+      "Sourate Al-Muzammil",
+      "Sourate Al-Muddathir"
+    ],
+    explanation: "Les premiers versets révélés au Prophète ﷺ par l\’ange Jibril furent les cinq premiers de la sourate Al-Alaq (Coran 96:1-5).",
+    ref: "Coran 96:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي أول سورة نزلت من القرآن الكريم على النبي محمد ﷺ في غار حراء؟",
+    options: [
+      "سورة الفاتحة",
+      "سورة العلق",
+      "سورة المزمل",
+      "سورة المدثر"
+    ],
+    explanation: "أول ما نزل من القرآن العظيم كان صدر سورة العلق (القرآن 96:1-5) على يد الملك جبريل عليه السلام.",
+    ref: "القرآن 96:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What was the very first Surah of the Quran revealed to the Prophet Muhammad ﷺ in the Cave of Hira?",
+    options: [
+      "Surah Al-Fatihah",
+      "Surah Al-Alaq",
+      "Surah Al-Muzammil",
+      "Surah Al-Muddathir"
+    ],
+    explanation: "The very first verses revealed to the Prophet ﷺ by the Angel Jibril were the opening verses of Surah Al-Alaq (Quran 96:1-5).",
+    ref: "Quran 96:1"
+  }
+},
+{
+  id: "qr_FATIHAH_VIRTUE_GEN",
+  difficulty: "moyen",
+  arabic: "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel autre nom célèbre est attribué à la sourate Al-Fatihah en raison de sa place fondamentale dans la prière et le Coran ?",
+    options: [
+      "An-Nur (La Lumière)",
+      "Al-Waqiah (L\’Événement)",
+      "Al-Ikhlas (La Sincérité)",
+      "Umm al-Quran (La Mère du Coran)"
+    ],
+    explanation: "La sourate Al-Fatihah est appelée \’Umm al-Quran\’ ou \’Sab\’an min al-Mathani\’ (les sept versets souvent répétés) car elle résume les thèmes essentiels du Coran.",
+    ref: "Tafsir as-Sa\’di / Coran 1:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو الاسم العظيم الآخر الذي يُطلق على سورة الفاتحة نظراً لمكانتها وأهميتها الكبرى في الصلاة والقرآن؟",
+    options: [
+      "النور",
+      "الواقععة",
+      "الإخلاص",
+      "أم القرآن"
+    ],
+    explanation: "تُسمى سورة الفاتحة بـ \’أم القرآن\’ وبـ \’السبع المثاني\’ لأنها تحتوي على معاني التوحيد والعبادة والثناء على الله عز وجل.",
+    ref: "تفسير السعدي / القرآن 1:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is another famous title given to Surah Al-Fatihah due to its foundational importance in prayer and the Quran?",
+    options: [
+      "An-Nur (The Light)",
+      "Al-Waqiah (The Event)",
+      "Al-Ikhlas (The Sincerity)",
+      "Umm al-Quran (The Mother of the Quran)"
+    ],
+    explanation: "Surah Al-Fatihah is known as \’Umm al-Quran\’ (The Mother of the Quran) and \’Sab\’an min al-Mathani\’ (The Seven Often-Repeated Verses) because it encapsulates the core themes of the entire Book.",
+    ref: "Tafsir as-Sa\’di / Quran 1:1"
+  }
+},

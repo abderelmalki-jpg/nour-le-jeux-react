@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-37-08)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "mn_SALAM_FAM_816994",
+  difficulty: "facile",
+  arabic: "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Parmi les actions suivantes, laquelle le Prophète ﷺ nous a-t-il encouragé à propager pour répandre l\’amour entre nous ?",
+    options: [
+      "Répandre le Salam (salutation)",
+      "Parler à haute voix dans la rue",
+      "Courir dans les mosquées",
+      "Ignorer ses voisins"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que propager le Salam en saluant les gens qu\’on connaît et qu\’on ne connaît pas renforce les liens d\’affection et la fraternité.",
+    ref: "Sahih Muslim 54"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مِنْ بَيْنِ الْأَفْعَالِ الْآتِيَةِ، مَاذَا حَثَّنَا النَّبِيُّ ﷺ عَلَى إِشَاعَتِهِ لِتَبَادُلِ الْمَحَبَّةِ؟",
+    options: [
+      "إِفْشَاءُ السَّلَامِ",
+      "التَّكَلُّمُ بِصَوْتٍ عَالٍ فِي الطَّرِيقِ",
+      "الرَّكْضُ دَاخِلَ الْمَسَاجِدِ",
+      "تَجَاهُلُ الْجِيرَانِ"
+    ],
+    explanation: "حَثَّ النَّبِيُّ ﷺ عَلَى إِفْشَاءِ السَّلَامِ بَيْنَ الْمُسْلِمِينَ لِمَا فِي ذَلِكَ مِنْ نَشْرِ الْمَحَبَّةِ وَالتَّآلُفِ.",
+    ref: "صحيح مسلم 54"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "Among the following actions, which one did the Prophet ﷺ encourage us to spread in order to increase love among us?",
+    options: [
+      "Spreading the greeting of Salam",
+      "Speaking loudly in the street",
+      "Running inside the mosques",
+      "Ignoring one\’s neighbors"
+    ],
+    explanation: "The Prophet ﷺ taught that spreading the greeting of Salam to those we know and those we do not know strengthens bonds of affection and brotherhood.",
+    ref: "Sahih Muslim 54"
+  }
+},
+{
+  id: "mn_REPAS_BIS_816994",
+  difficulty: "facile",
+  arabic: "بِسْمِ اللَّهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation est-il recommandé de prononcer avant de commencer à manger ?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismillah",
+      "Subhanallah",
+      "Allahu Akbar"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné à un jeune garçon de dire \’Bismillah\’, de manger de sa main droite et de manger de ce qui est près de lui.",
+    ref: "Sahih al-Bukhari 5376"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَا هو الذِّكْرُ الْمُسْتَحَبُّ قَوْلُهُ قَبْلَ الشُّرُوعِ فِي الطَّعَامِ؟",
+    options: [
+      "الْحَمْدُ لِلَّهِ",
+      "بِسْمِ اللَّهِ",
+      "سُبْحَانَ اللَّهِ",
+      "اللَّهُ أَكْبَرُ"
+    ],
+    explanation: "عَلَّمَ النَّبِيُّ ﷺ الْغُلَامَ أَنْ يَقُولَ \’بِسْمِ اللَّهِ\’ وَيَأْكُلَ بِيَمِينِهِ وَمِمَّا يَلِيهِ.",
+    ref: "صحيح البخاري 5376"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "Which remembrance is it recommended to say before starting to eat?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismillah",
+      "Subhanallah",
+      "Allahu Akbar"
+    ],
+    explanation: "The Prophet ﷺ taught a young boy to say \’Bismillah\’, to eat with his right hand, and to eat from what is directly in front of him.",
+    ref: "Sahih al-Bukhari 5376"
+  }
+},
+{
+  id: "mn_SORTIE_MAISON_816994",
+  difficulty: "moyen",
+  arabic: "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que dit-on traditionnellement en sortant de chez soi, selon la Sunnah ?",
+    options: [
+      "Al-Hamdulillah pour le foyer",
+      "Subhanallah wa bi-hamdihi",
+      "Bismillah, tawakkaltu \’ala Allah",
+      "As-salamu \’alayna wa \’ala \’ibadillah"
+    ],
+    explanation: "En sortant de chez soi, il est sunnah de dire : \’Bismillah, tawakkaltu \’ala Allah, wa la hawla wa la quwwata illa billah\’.",
+    ref: "Sunan Abi Dawud 5095"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَاذَا يَقُولُ الْمَرْءُ عَادَةً عِنْدَ الْخُرُوجِ مِنْ بَيْتِهِ وِفْقاً لِلسُّنَّةِ؟",
+    options: [
+      "الْحَمْدُ لِلَّهِ عَلَى الْمَسْكَنِ",
+      "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+      "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ",
+      "السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ"
+    ],
+    explanation: "عِنْدَ الْخُرُوجِ مِنَ الْبَيْتِ، يُسْتَحَبُّ أَنْ يَقُولَ: «بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ».",
+    ref: "سنن أبي داود 5095"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is traditionally said when leaving one\’s home, according to the Sunnah?",
+    options: [
+      "Al-Hamdulillah for the home",
+      "Subhanallah wa bi-hamdihi",
+      "Bismillah, tawakkaltu \’ala Allah",
+      "As-salamu \’alayna wa \’ala \’ibadillah"
+    ],
+    explanation: "When leaving the house, it is the Sunnah to say: \’Bismillah, tawakkaltu \’ala Allah, wa la hawla wa la quwwata illa billah\’.",
+    ref: "Sunan Abi Dawud 5095"
+  }
+},
+{
+  id: "mn_VISITE_MALADE_816994",
+  difficulty: "moyen",
+  arabic: "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation le Prophète ﷺ prononçait-il lorsqu\’il visitait une personne malade ?",
+    options: [
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Allahumma baarik lana fihi",
+      "Al-hamdu lillahi alladhi at\’amana",
+      "Astaghfirullaha wa atubu ilayh"
+    ],
+    explanation: "Le Prophète ﷺ disait au malade : \’La ba\’sa tahurun in sha\’ Allah\’ (Ne t\’inquiète pas, c\’est une purification si Allah le veut).",
+    ref: "Sahih al-Bukhari 5656"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَا الدُّعَاءُ الَّذِي كَانَ يَقُولُهُ النَّبِيُّ ﷺ عِنْدَ عِيَادَةِ الْمَرِيضِ؟",
+    options: [
+      "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "اللَّهُمَّ بَارِكْ لَنَا فِيهِ",
+      "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا",
+      "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ"
+    ],
+    explanation: "كَانَ النَّبِيُّ ﷺ إِذَا دَخَلَ عَلَى مَرِيضٍ يَعُودُهُ قَالَ: «لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ».",
+    ref: "صحيح البخاري 5656"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What supplication did the Prophet ﷺ make when visiting a sick person?",
+    options: [
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Allahumma baarik lana fihi",
+      "Al-hamdu lillahi alladhi at\’amana",
+      "Astaghfirullaha wa atubu ilayh"
+    ],
+    explanation: "The Prophet ﷺ would say to the sick person: \’La ba\’sa tahurun in sha\’ Allah\’ (Do not worry, it is a purification, if Allah wills).",
+    ref: "Sahih al-Bukhari 5656"
+  }
+},
+{
+  id: "mn_SALAT_DUA_816994",
+  difficulty: "difficile",
+  arabic: "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Selon un hadith authentique rapporté par Muslim, dans quelle position du Salah le serviteur est-il le plus proche de son Seigneur, et où il est donc recommandé de multiplier les invocations ?",
+    options: [
+      "Durant le Qiyam (station debout)",
+      "Durant le Sujood (prosternation)",
+      "Durant le Ruku\’ (inclinaison)",
+      "Durant l\’assise du Tashahhud"
+    ],
+    explanation: "Le Prophète ﷺ a dit : \’Le moment où le serviteur est le plus proche de son Seigneur est lorsqu\’il est en prosternation (Sujood), invoquez donc abondamment.\’",
+    ref: "Sahih Muslim 482"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "حَسَبَ حَدِيثٍ صَحِيحٍ رَوَاهُ مُسْلِمٌ، فِي أَيِّ هَيْئَةٍ مِنَ الصَّلَاةِ يَكُونُ الْعَبْدُ أَقْرَبَ إِلَى رَبِّهِ؟",
+    options: [
+      "أَثْنَاءَ الْقِيَامِ",
+      "أَثْنَاءَ السُّجُودِ",
+      "أَثْنَاءَ الرُّكُوعِ",
+      "أَثْنَاءَ الْجُلُوسِ لِالتَّشَهُّدِ"
+    ],
+    explanation: "قَالَ النَّبِيُّ ﷺ: «أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ».",
+    ref: "صحيح مسلم 482"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "According to an authentic hadith reported by Muslim, in which position of the Salah is the servant closest to his Lord, and where it is recommended to make many supplications?",
+    options: [
+      "During Qiyam (standing)",
+      "During Sujood (prostration)",
+      "During Ruku\’ (bowing)",
+      "During the sitting for Tashahhud"
+    ],
+    explanation: "The Prophet ﷺ said: \’The closest a servant is to his Lord is when he is in prostration (Sujood), so make plenty of supplications then.\’",
+    ref: "Sahih Muslim 482"
+  }
+},
+{
+  id: "mn_PLUIE_DUA_816994",
+  difficulty: "moyen",
+  arabic: "اللَّهُمَّ صَيِّبًا نَافِعًا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que disait le Prophète ﷺ lorsqu\’il voyait la pluie tomber ?",
+    options: [
+      "Allahumma inni as\’aluka khayraha",
+      "Subhanallahi wa bi-hamdihi",
+      "Al-hamdu lillahi \’ala kulli hal",
+      "Allahumma sayyiban nafi\’an"
+    ],
+    explanation: "Lorsque la pluie tombait, le Prophète ﷺ disait : \’Allahumma sayyiban nafi\’an\’ (O Allah, fais qu\’elle soit une pluie abondante et bénéfique).",
+    ref: "Sahih al-Bukhari 1032"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَاذَا كَانَ يَقُولُ النَّبِيُّ ﷺ إِذَا رَأَى الْمَطَرَ يَنْزِلُ؟",
+    options: [
+      "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا",
+      "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+      "الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ",
+      "اللَّهُمَّ صَيِّبًا نَافِعًا"
+    ],
+    explanation: "كَانَ النَّبِيُّ ﷺ إِذَا رَأَى الْمَطَرَ يَقُولُ: «اللَّهُمَّ صَيِّبًا نَافِعًا».",
+    ref: "صحيح البخاري 1032"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What would the Prophet ﷺ say when he saw rain falling?",
+    options: [
+      "Allahumma inni as\’aluka khayraha",
+      "Subhanallahi wa bi-hamdihi",
+      "Al-hamdu lillahi \’ala kulli hal",
+      "Allahumma sayyiban nafi\’an"
+    ],
+    explanation: "When the rain fell, the Prophet ﷺ would say: \’Allahumma sayyiban nafi\’an\’ (O Allah, make it a beneficial downpour).",
+    ref: "Sahih al-Bukhari 1032"
+  }
+},
+{
+  id: "mn_ADAB_COMMERCE_816994",
+  difficulty: "difficile",
+  arabic: "مَنْ غَشَّ فَلَيْسَ مِنَّا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Dans le domaine de l\’éthique et du commerce, quelle parole célèbre le Prophète ﷺ a-t-il prononcée au sujet de la tromperie ?",
+    options: [
+      "Le commerce est interdit sans un serment.",
+      "Celui qui nous trompe n\’est pas des nôtres.",
+      "Le vendeur et l\’acheteur ont le choix tant qu\’ils ne se séparent pas.",
+      "Celui qui gagne licitement n\’aura aucune récompense."
+    ],
+    explanation: "Le Prophète ﷺ a dit : \’Celui qui trompe (ou fraude) n\’est pas des nôtres\’, soulignant l\’importance absolue de l\’honnêteté dans les transactions.",
+    ref: "Sahih Muslim 101"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "فِي مَجَالِ الْأَخْلَاقِ وَالْمُعَامَلَاتِ، مَا الْقَوْلُ النَّبَوِيُّ الشَّهِيرُ فِي شَأْنِ الْغِشِّ؟",
+    options: [
+      "التِّجَارَةُ حَرَامٌ بِدُونِ حَلِفٍ.",
+      "مَنْ غَشَّ فَلَيْسَ مِنَّا.",
+      "الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا.",
+      "مَنْ كَسَبَ حَلَالًا فَلَا أَجْرَ لَهُ."
+    ],
+    explanation: "قَالَ النَّبِيُّ ﷺ: «مَنْ غَشَّ فَلَيْسَ مِنَّا»، مُبَيِّناً عِظَمَ خَطَرِ الْغِشِّ وَأَهَمِّيَّةَ الصِّدْقِ فِي الْمُعَامَلَاتِ.",
+    ref: "صحيح مسلم 101"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "In matters of ethics and commerce, what famous statement did the Prophet ﷺ make regarding deception?",
+    options: [
+      "Commerce is forbidden without an oath.",
+      "He who cheats is not of us.",
+      "The buyer and seller have the option as long as they do not separate.",
+      "Whoever earns lawfully will have no reward."
+    ],
+    explanation: "The Prophet ﷺ said: \’He who cheats is not of us\’, emphasizing the absolute importance of honesty in transactions.",
+    ref: "Sahih Muslim 101"
+  }
+},
+{
+  id: "mn_SOMMEIL_DUA_816994",
+  difficulty: "facile",
+  arabic: "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation le Prophète ﷺ disait-il au moment de s\’allonger pour dormir la nuit ?",
+    options: [
+      "Bismika Allahumma amutu wa ahya",
+      "Al-hamdu lillahi alladhi at\’amana",
+      "Allahumma inni as\’aluka al-jannah",
+      "Subhanallahi wa bi-hamdihi"
+    ],
+    explanation: "Avant de dormir, le Prophète ﷺ posait sa main sous sa joue et disait : \’Bismika Allahumma amutu wa ahya\’ (C\’est en Ton nom, ô Allah, que je meurs et que je vis).",
+    ref: "Sahih al-Bukhari 6314"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَا الدُّعَاءُ الَّذِي كَانَ يَقُولُهُ النَّبِيُّ ﷺ عِنْدَ الْخُلُودِ إِلَى النَّوْمِ لَيْلاً؟",
+    options: [
+      "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا",
+      "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ",
+      "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ"
+    ],
+    explanation: "عِنْدَ النَّوْمِ، كَانَ النَّبِيُّ ﷺ يَقُولُ: «بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا».",
+    ref: "صحيح البخاري 6314"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What supplication did the Prophet ﷺ say when lying down to sleep at night?",
+    options: [
+      "Bismika Allahumma amutu wa ahya",
+      "Al-hamdu lillahi alladhi at\’amana",
+      "Allahumma inni as\’aluka al-jannah",
+      "Subhanallahi wa bi-hamdihi"
+    ],
+    explanation: "Before sleeping, the Prophet ﷺ would place his hand under his cheek and say: \’Bismika Allahumma amutu wa ahya\’ (In Your name, O Allah, I die and I live).",
+    ref: "Sahih al-Bukhari 6314"
+  }
+},

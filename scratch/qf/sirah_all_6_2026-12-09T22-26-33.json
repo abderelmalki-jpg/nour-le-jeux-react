@@ -1,0 +1,273 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "sirah",
+  "generatedAt": "2026-12-09T22:26:33.240Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 6,
+    "generated": 6,
+    "valid": 6,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "sr_BUKHARI_3_183287",
+      "difficulty": "facile",
+      "arabic": "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Par quelle forme la Révélation a-t-elle commencé pour le Prophète ﷺ avant la venue de l'ange Jibril dans la grotte de Hira ?",
+        "options": [
+          "Des rêves véridiques et lumineux",
+          "Un message écrit dans le ciel",
+          "Une voix venant de la terre",
+          "Un son de cloche permanent"
+        ],
+        "explanation": "La Révélation a débuté par des visions pieuses et véridiques dans le sommeil, qui se réalisaient telles la clarté de l'aube, avant qu'il ne se retire dans la grotte de Hira.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "بماذا بدأت الوحي لرَسُولِ اللَّهِ صلى الله عليه وسلم قبل نزول الملك في غار حراء؟",
+        "options": [
+          "الرؤيا الصالحة الصادقة",
+          "رسالة مكتوبة في السماء",
+          "صوت من الأرض",
+          "صوت جرس متواصل"
+        ],
+        "explanation": "كان أول ما بُدئ به رسول الله صلى الله عليه وسلم من الوحي الرؤيا الصالحة في النوم فكانت تأتي مثل فلق الصبح.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "In what form did the Divine Inspiration (Wahy) first begin for the Prophet ﷺ before Angel Jibril came to him in the Cave of Hira?",
+        "options": [
+          "True and bright righteous dreams",
+          "A written message in the sky",
+          "A voice coming from the earth",
+          "A continuous ringing sound"
+        ],
+        "explanation": "The commencement of the Divine Inspiration was in the form of good and true dreams which came true like bright daylight.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "sr_INTENTIONS_183288",
+      "difficulty": "moyen",
+      "arabic": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Quel célèbre hadith rapporté par le Calife Omar ibn al-Khattab enseigne que la valeur de nos actes dépend de ce qui les motive ?",
+        "options": [
+          "Le hadith sur l'aumône et la pudeur",
+          "Le hadith sur les interdictions alimentaires",
+          "Le hadith « Les actes ne valent que par les intentions »",
+          "Le hadith sur la construction de la mosquée"
+        ],
+        "explanation": "Ce hadith fondamental enseigne que chaque personne recevra la rétribution correspondant à son intention, que ce soit pour une cause noble ou mondaine.",
+        "ref": "Sahih al-Bukhari 1"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ما هو الحديث الشهير الذي رواه عمر بن الخطاب رضي الله عنه والذي يبين أن قيمة الأعمال مبنية على ما تقصده القلوب؟",
+        "options": [
+          "حديث الصدقة والحياء",
+          "حديث المحرمات في الطعام",
+          "حديث «إنما الأعمال بالنيات»",
+          "حديث بناء المسجد"
+        ],
+        "explanation": "هذا الحديث العظيم يعتبر أساساً في قبول الأعمال، حيث يُجزى المرء بحسب نيته وقصده.",
+        "ref": "صحيح البخاري 1"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "Which famous hadith narrated by Caliph Umar ibn al-Khattab teaches that the value of our deeds depends on our intentions?",
+        "options": [
+          "The hadith about charity and modesty",
+          "The hadith about dietary prohibitions",
+          "The hadith \"Actions are but by intentions\"",
+          "The hadith about building the mosque"
+        ],
+        "explanation": "This fundamental hadith teaches that the reward of deeds depends upon intentions and every person will get what they intended.",
+        "ref": "Sahih al-Bukhari 1"
+      }
+    },
+    {
+      "id": "sr_BROTHERHOOD_183289",
+      "difficulty": "moyen",
+      "arabic": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Selon le Prophète ﷺ dans ce hadith rapporté par Anas ibn Malik, que doit-on souhaiter à son frère pour parfaire sa foi ?",
+        "options": [
+          "De réussir tous ses examens scolaires",
+          "Ce que l'on aime pour soi-même",
+          "De voyager dans de nombreux pays",
+          "D'avoir plus de richesses que les autres"
+        ],
+        "explanation": "Le Prophète ﷺ indique que la plénitude de la foi passe par l'altruisme et le désir du bien pour autrui, exactement comme pour sa propre personne.",
+        "ref": "Sahih al-Bukhari 13"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "حسب حديث أنس بن مالك رضي الله عنه، ماذا يجب على المسلم أن يتمنى لأخيه لكي يكتمل إيمانه؟",
+        "options": [
+          "التفوق في جميع الدراسات",
+          "ما يحبه لنفسه من الخير",
+          "السفر إلى بلدان كثيرة",
+          "حيازة ثروة أكبر من الآخرين"
+        ],
+        "explanation": "يوضح النبي صلى الله عليه وسلم أن كمال الإيمان يرتبط بحب الخير للآخرين كما يحبه الإنسان لنفسه.",
+        "ref": "صحيح البخاري 13"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "According to the Prophet ﷺ in this narration by Anas ibn Malik, what should a Muslim wish for their brother in order to perfect their faith?",
+        "options": [
+          "To pass all school exams easily",
+          "What they love for themselves",
+          "To travel to many different countries",
+          "To possess more wealth than others"
+        ],
+        "explanation": "The Prophet ﷺ taught that true faith is achieved when a person loves for their brother what they love for their own self.",
+        "ref": "Sahih al-Bukhari 13"
+      }
+    },
+    {
+      "id": "sr_HERACLIUS_183290",
+      "difficulty": "difficile",
+      "arabic": "سَأَلَ هِرَقْلُ عَنْ صِفَةِ النَّبِيِّ صلى الله عليه وسلم",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Dans le long récit d'Abu Sufyan devant l'empereur Héraclius, à quelle occasion cette délégation de Quraysh se trouvait-elle au Sham (Syrie) ?",
+        "options": [
+          "Pour participer à une grande alliance militaire",
+          "Pour pèleriner dans les églises de la région",
+          "Pour rendre visite à des membres de leur famille",
+          "Pour mener une activité de commerce"
+        ],
+        "explanation": "Abu Sufyan et ses compagnons étaient des marchands effectuant un voyage d'affaires au Sham pendant la trêve conclue avec le Prophète ﷺ.",
+        "ref": "Sahih al-Bukhari 7"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "في قصة أبي سفيان الطويلة مع الإمبراطور هرقل، ما سبب وجود قافلة قريش في أرض الشام آنذاك؟",
+        "options": [
+          "للمشاركة في تحالف عسكري كبير",
+          "لزيارة الكنائس التاريخية في المنطقة",
+          "لزيارة أقارب لهم يقيمون هناك",
+          "للقيام بالتجارة والبيع والشراء"
+        ],
+        "explanation": "كان أبو سفيان ورجال قريش تجاراً في الشام في المدة التي كانت فيها هدنة بين النبي صلى الله عليه وسلم وكفار قريش.",
+        "ref": "صحيح البخاري 7"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "In the long narration of Abu Sufyan before Emperor Heraclius, why was the delegation of Quraish currently in Sham (Syria)?",
+        "options": [
+          "To participate in a major military alliance",
+          "To make a pilgrimage to regional churches",
+          "To visit extended family members",
+          "To conduct trade and business"
+        ],
+        "explanation": "Abu Sufyan and his companions were merchants doing business in Sham during the period of truce between the Prophet ﷺ and the disbelievers of Quraish.",
+        "ref": "Sahih al-Bukhari 7"
+      }
+    },
+    {
+      "id": "sr_REVELATION_WEIGHT_183291",
+      "difficulty": "difficile",
+      "arabic": "لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Comment le Prophète ﷺ réagissait-il au début de la descente de la Révélation coranique, selon l'explication d'Ibn 'Abbas rapportée dans Bukhari ?",
+        "options": [
+          "Il éprouvait une grande difficulté et remuait rapidement ses lèvres",
+          "Il restait totalement immobile sans émettre aucun son",
+          "Il oubliait immédiatement les versets récités",
+          "Il demandait à Jibril de répéter plusieurs fois"
+        ],
+        "explanation": "Ibn 'Abbas explique que le Prophète ﷺ peinait lors de la descente de la Révélation et bougeait promptement ses lèvres pour retenir le Coran par hâte avant son achèvement par l'ange.",
+        "ref": "Sahih al-Bukhari 5"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "كيف كان النبي صلى الله عليه وسلم يتلقى الوحي في بدايته، بحسب تفسير ابن عباس رضي الله عنهما؟",
+        "options": [
+          "كان يعالج من التنزيل شدة ويحرك شفتيه بسرعة",
+          "كان يبقى هادئاً تماماً دون أي حركة",
+          "كان ينسى الآيات التي تتنزل عليه فوراً",
+          "كان يطلب من جبريل إعادة الآيات مراراً"
+        ],
+        "explanation": "كان النبي صلى الله عليه وسلم يعالج من التنزيل شدة وكان يحرك شفتيه بالقرآن لكي يعجل بحفظه قبل تمام نزوله.",
+        "ref": "صحيح البخاري 5"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "How did the Prophet ﷺ react during the descent of the Quranic revelation in its early stages, according to Ibn 'Abbas in Sahih al-Bukhari?",
+        "options": [
+          "He bore great trouble and quickly moved his lips",
+          "He remained completely still without making a sound",
+          "He immediately forgot the verses that were recited",
+          "He asked Jibril to repeat the verses multiple times"
+        ],
+        "explanation": "Ibn 'Abbas explained that the Prophet ﷺ used to bear the revelation with great difficulty and moved his lips quickly in haste to learn it.",
+        "ref": "Sahih al-Bukhari 5"
+      }
+    },
+    {
+      "id": "sr_ANGEL_CHAIR_183292",
+      "difficulty": "moyen",
+      "arabic": "الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Que vit le Prophète ﷺ dans le ciel entre la terre et le ciel lors de la période d'interruption temporaire de la Révélation (Fatrat al-Wahy) ?",
+        "options": [
+          "Une immense étoile filante traversant l'horizon",
+          "L'ange Jibril assis sur un siège entre le ciel et la terre",
+          "Une nuée blanche recouvrant toute la vallée de la Mecque",
+          "Des éclairs lumineux sans aucun nuage de pluie"
+        ],
+        "explanation": "Jabir ibn Abdillah rapporte que le Prophète ﷺ, en marchant, entendit une voix du ciel, leva les yeux et aperçut l'ange qui était venu à Hira assis sur un trône entre le ciel et la terre, ce qui l'effraya d'abord.",
+        "ref": "Sahih al-Bukhari 4"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ماذا رأى النبي صلى الله عليه وسلم بعد فترة انقطاع الوحي عندما سمع صوتاً من السماء رفع بصره إليه؟",
+        "options": [
+          "شهاباً عظيماً يمر في الأفق",
+          "الملك الذي جاءه بحراء جالساً على كرسي بين السماء والأرض",
+          "سحابة بيضاء تظلل جبل حراء بأكمله",
+          "أنواراً ساطعة بلا سحاب ولا مطر"
+        ],
+        "explanation": "عن جابر بن عبد الله رضي الله عنه في حديث فترة الوحي: «فَرَفَعْتُ بَصَرِي فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ».",
+        "ref": "صحيح البخاري 4"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "What did the Prophet ﷺ see between the sky and the earth during the period when the revelation temporarily paused (Fatrat al-Wahy)?",
+        "options": [
+          "A huge shooting star crossing the horizon",
+          "The angel who visited him at Hira sitting on a chair between the sky and the earth",
+          "A white cloud covering the entire valley of Makkah",
+          "Bright flashes of light without any rain clouds"
+        ],
+        "explanation": "Jabir ibn Abdillah narrated that while walking, the Prophet ﷺ heard a voice from the sky, looked up, and saw the same angel who had visited him at Hira sitting on a chair between the sky and the earth.",
+        "ref": "Sahih al-Bukhari 4"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-01-54)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILLIERS_ISLAM_714201",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le célèbre hadith sur les piliers de l\’Islam, à quelle place se trouve l\’accomplissement de la prière parmi les fondations après l\’attestation de foi ?",
+    options: [
+      "En deuxième position",
+      "En troisième position",
+      "En quatrième position",
+      "En cinquième position"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’Islam est bâti sur cinq piliers, plaçant la prière juste après la double attestation de foi (Shahada).",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "وفقاً للحديث الشريف حول أركان الإسلام، في أي مرتبة تأتي إقامة الصلاة بعد الشهادتين؟",
+    options: [
+      "في المرتبة الثانية",
+      "في المرتبة الثالثة",
+      "في المرتبة الرابعة",
+      "في المرتبة الخامسة"
+    ],
+    explanation: "بنى النبي ﷺ الإسلام على خمس، وجعل إقامة الصلاة بعد شهادة أن لا إله إلا وأن محمداً رسول الله مباشرة.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the famous hadith about the pillars of Islam, in which position is the establishment of prayer listed right after the testimony of faith?",
+    options: [
+      "In the second position",
+      "In the third position",
+      "In the fourth position",
+      "In the fifth position"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built on five pillars, placing the prayer immediately after the testimony of faith.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_DIRECTION_QIBLA_714202",
+  difficulty: "moyen",
+  arabic: "كَانَ صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Avant que la direction de la prière ne soit fixée vers la Kaaba à La Mecque, vers quel endroit le Prophète ﷺ a-t-il prié pendant environ seize ou dix-sept mois à Médine ?",
+    options: [
+      "Vers la Mosquée al-Aqsa à Damas",
+      "Vers Bayt al-Maqdis (Jérusalem)",
+      "Vers le mont Sinaï",
+      "Vers la mosquée de Qouba"
+    ],
+    explanation: "À son arrivée à Médine, le Prophète ﷺ priait en direction de Bayt al-Maqdis (Jérusalem) avant que le verset n\’ordonne de se tourner vers la Mosquée sacrée.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "قبل أن يتم توجيه القبلة نحو الكعبة في مكة، إلى أي مكان كان النبي ﷺ يصلي لمدة ستة عشر أو سبعة عشر شهراً في المدينة؟",
+    options: [
+      "نحو المسجد الأقصى في دمشق",
+      "نحو بيت المقدس (القدس)",
+      "نحو جبل الطور",
+      "نحو مسجد قباء"
+    ],
+    explanation: "لما قدم النبي ﷺ المدينة صلى نحو بيت المقدس ستة عشر أو سبعة عشر شهراً، وكان يحب أن تكون قبلته نحو الكعبة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Before the direction of prayer was turned towards the Kaaba in Makkah, towards which place did the Prophet ﷺ pray for about sixteen or seventeen months in Madinah?",
+    options: [
+      "Towards the Al-Aqsa Mosque in Damascus",
+      "Towards Bayt al-Maqdis (Jerusalem)",
+      "Towards Mount Sinai",
+      "Towards Quba Mosque"
+    ],
+    explanation: "Upon arriving in Madinah, the Prophet ﷺ prayed facing Bayt al-Maqdis (Jerusalem) before being commanded to face the Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLATUL_QADR_714203",
+  difficulty: "facile",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que nous promet le Prophète ﷺ pour celui qui veille la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+    options: [
+      "L\’augmentation immédiate de ses biens sur terre",
+      "La réussite assurée à tous ses examens",
+      "Le pardon de ses péchés passés",
+      "Le titre de savant reconnu"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que quiconque passe la nuit du destin en prière avec foi et sincérité se voit pardonner ses péchés antérieurs.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا وعدنا النبي ﷺ لمن قام ليلة القدر إيماناً واحتساباً؟",
+    options: [
+      "الزيادة الفورية في المال والرزق",
+      "النجاح التام في جميع الامتحانات الدنيوية",
+      "غفران ما تقدم من ذنبه",
+      "الحصول على لقب عالم جليل"
+    ],
+    explanation: "أخبر النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does the Prophet ﷺ promise for the one who spends the Night of Decree (Laylat al-Qadr) in prayer with faith and seeking reward?",
+    options: [
+      "An immediate increase in worldly wealth",
+      "Guaranteed success in all worldly exams",
+      "Forgiveness of his past sins",
+      "The title of a recognized scholar"
+    ],
+    explanation: "The Prophet ﷺ stated that whoever establishes prayers on the Night of Decree with faith and sincerity will have all their past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_RAMADAN_QIYAM_714204",
+  difficulty: "moyen",
+  arabic: "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le hadith authentique rapporté par Abou Hourayra, quel est le mérite d\’accomplir les prières de nuit (Tarawih / Qiyam) durant le mois de Ramadan avec foi et piété ?",
+    options: [
+      "Obtenir un voyage gratuit pour la Omra",
+      "Devenir imam de sa communauté",
+      "Ne plus jamais ressentir la fatigue",
+      "Le pardon de ses péchés passés"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a dit : \’Quiconque établit les prières de nuit du Ramadan avec foi et en espérant la récompense divine, ses péchés passés lui seront pardonnés.\’",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "وفقاً للحديث الصحيح عن أبي هريرة، ما هو فضل قيام شهر رمضان إيماناً واحتساباً؟",
+    options: [
+      "الحصول على رحلة مجانية لأداء العمرة",
+      "أن يصبح إماماً لمجتمعه",
+      "ألا يشعر بالتعب أبداً طوال حياته",
+      "غفران ما تقدم من ذنبه"
+    ],
+    explanation: "قال رسول الله ﷺ: «من قام رمضان إيماناً واحتساباً غفر له ما تقدم من ذنبه».",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the authentic hadith narrated by Abu Hurayrah, what is the reward of performing night prayers (Qiyam) during Ramadan with faith and seeking reward?",
+    options: [
+      "Getting a free trip for Umrah",
+      "Becoming the imam of the community",
+      "Never feeling tired again",
+      "Forgiveness of one\’s past sins"
+    ],
+    explanation: "The Messenger of Allah ﷺ said: \’Whoever establishes prayers during the nights of Ramadan faithfully and seeking Allah\’s reward, all his past sins will be forgiven.\’",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_WUDU_FARD_714205",
+  difficulty: "facile",
+  arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans le noble Coran, quelle sourate détaille les obligations principales des ablutions (wudu) comme le lavage du visage, des mains et des pieds ?",
+    options: [
+      "Sourate Al-Ma\’idah (5:6)",
+      "Sourate Al-Baqarah (2:255)",
+      "Sourate Al-Ikhlas (112:1)",
+      "Sourate Al-Asr (103:1)"
+    ],
+    explanation: "Le verset 6 de la sourate Al-Ma\’idah énonce clairement les piliers des ablutions : se laver le visage, les mains jusqu\’aux coudes, s\’essuyer la tête et se laver les pieds jusqu\’aux chevilles.",
+    ref: "Coran 5:6"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "في القرآن الكريم، أي سورة تفصل الفرائض الأساسية للوضوء مثل غسل الوجه واليدين والرجلين؟",
+    options: [
+      "سورة المائدة (٥:٦)",
+      "سورة البقرة (٢:٢٥٥)",
+      "سورة الإخلاص (١١٢:١)",
+      "سورة العصر (١٠٣:١)"
+    ],
+    explanation: "قوله تعالى في سورة المائدة الآية ٦ يوضح تماماً فرائض الوضوء: غسل الوجوه، والأيدي إلى المرافق، مسح الرؤوس، وأرجلكم إلى الكعبين.",
+    ref: "القرآن الكريم ٥:٦"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In the Noble Quran, which Surah details the main obligations of wudu (ablution) such as washing the face, hands, and feet?",
+    options: [
+      "Surah Al-Ma\’idah (5:6)",
+      "Surah Al-Baqarah (2:255)",
+      "Surah Al-Ikhlas (112:1)",
+      "Surah Al-Asr (103:1)"
+    ],
+    explanation: "Verse 6 of Surah Al-Ma\’idah clearly outlines the obligations of ablution: washing the face, arms to the elbows, wiping the head, and washing the feet to the ankles.",
+    ref: "Quran 5:6"
+  }
+},
+{
+  id: "pr_ADAB_MASJID_714206",
+  difficulty: "moyen",
+  arabic: "فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que recommande vivement le Prophète ﷺ à toute personne qui entre dans la mosquée avant de s\’asseoir ?",
+    options: [
+      "De saluer tout le monde à haute voix",
+      "D\’accomplir deux unités de prière (Tahiyyat al-Masjid)",
+      "De boire de l\’eau de Zamzam",
+      "De réciter la sourate Al-Kahf entière"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que lorsque l\’un d\’entre vous entre dans la mosquée, il ne doit pas s\’asseoir avant d\’avoir prié deux unités (rak\’atayn).",
+    ref: "Sahih al-Bukhari 444"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما الذي يوصي به النبي ﷺ من دخل المسجد قبل أن يجلس؟",
+    options: [
+      "أن يسلم بصوت عال على الجميع",
+      "أن يصلي ركعتين (تحية المسجد)",
+      "أن يشرب من ماء زمزم",
+      "أن يقرأ سورة الكهف كاملة"
+    ],
+    explanation: "عن أبي قتادة السلمي رضي الله عنه أن رسول الله ﷺ قال: «إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين».",
+    ref: "صحيح البخاري ٤٤٤"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does the Prophet ﷺ strongly encourage a person to do upon entering the mosque before sitting down?",
+    options: [
+      "To greet everyone out loud",
+      "To pray two units of prayer (Tahiyyat al-Masjid)",
+      "To drink Zamzam water",
+      "To recite the whole Surah Al-Kahf"
+    ],
+    explanation: "The Prophet ﷺ taught that when any of you enters the mosque, you should not sit down until you have prayed two units of prayer.",
+    ref: "Sahih al-Bukhari 444"
+  }
+},
+{
+  id: "pr_TAYAMMUM_714207",
+  difficulty: "difficile",
+  arabic: "فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Sur quel élément pur (Sa\’id) le Prophète ﷺ a-t-il indiqué que l\’on pouvait accomplir le tayammum (ablution sèche) en l\’absence d\’eau ?",
+    options: [
+      "Uniquement sur du tissu en coton pur",
+      "Sur de la neige fondue",
+      "Sur de la terre propre ou de la poussière pure",
+      "Sur du bois vernis"
+    ],
+    explanation: "Le tayammum se fait avec une terre propre (ou poussière/sable pur), selon l\’usage établi dans la Sunna et le Coran.",
+    ref: "Sahih al-Bukhari 335"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "على أي عنصر طاهر (صعيد) بيّن النبي ﷺ أنه يمكن أداء التيمم عند عدم وجود الماء؟",
+    options: [
+      "فقط على قماش القطن الخالص",
+      "على الثلج المذاب",
+      "على التراب الطاهر أو الصعيد الطيب",
+      "على الخشب المصقول"
+    ],
+    explanation: "التيمم يكون بالصعيد الطيب (التراب الطاهر)، كما ورد في القرآن والسنة النبوية الصحيحة.",
+    ref: "صحيح البخاري ٣٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "On what pure substance (Sa\’id) did the Prophet ﷺ indicate that tayammum (dry ablution) can be performed when water is not available?",
+    options: [
+      "Only on pure cotton fabric",
+      "On melted snow",
+      "On clean earth or pure soil/dust",
+      "On varnished wood"
+    ],
+    explanation: "Tayammum is performed using clean earth or pure dust/sand, as established in the Quran and authentic Sunnah.",
+    ref: "Sahih al-Bukhari 335"
+  }
+},
+{
+  id: "pr_JUMUAH_BATH_714208",
+  difficulty: "moyen",
+  arabic: "غُسْلُ يَوْمِ الْجُمُعَةِ وَاجِبٌ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Concernant le bain rituel (ghusl) le jour du vendredi, que disent les hadiths authentiques rapportés dans les recueils de référence ?",
+    options: [
+      "Il est strictement interdit avant midi",
+      "Il remplace complètement les ablutions de la prière",
+      "Il n\’est recommandé que pour les enfants",
+      "Il est fortement recommandé (et qualifié d\’insistant) pour tout musulman pubère se rendant à la prière"
+    ],
+    explanation: "Le ghusl du vendredi est un acte fortement recommandé (Sunnah mu\’akkadah) que le Prophète ﷺ a encouragé pour se purger des odeurs et venir propre à la mosquée.",
+    ref: "Sahih al-Bukhari 877"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "فيما يتعلق بالاغتسال يوم الجمعة، ماذا تفيد الأحاديث الصحيحة الواردة في الكتب المعتمدة؟",
+    options: [
+      "هو محرم قطعاً قبل وقت الظهر",
+      "هو يغني تماماً عن الوضوء طوال اليوم",
+      "هو مستحب للأطفال فقط دون الكبار",
+      "هو مؤكد ومستحب بشدة لكل بالغ يذهب لصلاة الجمعة"
+    ],
+    explanation: "غسل يوم الجمعة سنة مؤكدة حث عليها النبي ﷺ ليتطهر المسلم ويأتي المسجد برائحة طيبة ونظافة تامة.",
+    ref: "صحيح البخاري ٨٧٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Regarding the ritual bath (ghusl) on Friday, what do the authentic hadiths in the reference collections indicate?",
+    options: [
+      "It is strictly forbidden before noon",
+      "It completely replaces wudu for the whole day",
+      "It is only recommended for children",
+      "It is strongly recommended (emphasized Sunnah) for every adult Muslim attending the prayer"
+    ],
+    explanation: "Friday ghusl is an emphasized Sunnah that the Prophet ﷺ encouraged for cleanliness and attending the congregational gathering.",
+    ref: "Sahih al-Bukhari 877"
+  }
+},

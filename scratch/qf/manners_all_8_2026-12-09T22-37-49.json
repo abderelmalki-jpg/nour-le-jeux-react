@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:37:49.571Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_ETIQUETTE_854491",
+      "difficulty": "facile",
+      "arabic": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon l'enseignement prophétique, qui doit saluer en premier lorsqu'on rencontre quelqu'un ?",
+        "options": [
+          "Le piéton salue celui qui est assis, et le petit groupe salue le grand groupe",
+          "Le plus âgé salue toujours le plus jeune en premier",
+          "Celui qui est monté sur un animal salue celui qui marche",
+          "Il n'y a pas de règle précise pour saluer"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le piéton salue celui qui est assis, le petit groupe salue le grand groupe, et le petit salue le grand.",
+        "ref": "Sahih al-Bukhari 6231"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "من الذي يبدأ بالسلام حسب التوجيه النبوي الشريف؟",
+        "options": [
+          "الْمَاشِي عَلَى الْقَاعِدِ، وَالْقَلِيلُ عَلَى الْكَثِيرِ",
+          "الْكَبِيرُ يَبْدَأُ الصَّغِيرَ دَائِمًا",
+          "الرَّاكِبُ يَبْدَأُ الْمَاشِيَ بِلَا شَرْطٍ",
+          "لَا تُوجَدُ قَاعِدَةٌ مُحَدَّدَةٌ لِلتَّسْلِيمِ"
+        ],
+        "explanation": "عَلَّمَنَا النَّبِيُّ ﷺ أَنْ يُسَلِّمَ الْمَاشِي عَلَى الْقَاعِدِ، وَالْقَلِيلُ عَلَى الْكَثِيرِ، وَالصَّغِيرُ عَلَى الْكَبِيرِ.",
+        "ref": "صحيح البخاري ٦٢٣١"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to the prophetic teaching, who should initiate the greeting (Salam)?",
+        "options": [
+          "The one walking greets the one sitting, and the small group greets the large group",
+          "The oldest person always greets the younger one first",
+          "The rider greets the person walking",
+          "There is no specific rule for giving greetings"
+        ],
+        "explanation": "The Prophet ﷺ taught that the pedestrian should greet the one sitting, the small group should greet the large group, and the young should greet the elder.",
+        "ref": "Sahih al-Bukhari 6231"
+      }
+    },
+    {
+      "id": "mn_EAT_ADAB_854492",
+      "difficulty": "facile",
+      "arabic": "يَا غُلَامُ, سَمِّ اللَّهَ, وَكُلْ بِيَمِينِكَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelles bonnes manières le Prophète ﷺ a-t-il enseignées au jeune Umar ibn Abi Salamah en mangeant ?",
+        "options": [
+          "Manger rapidement et en silence",
+          "Mentionner le nom d'Allah (Bismillah), manger de la main droite et manger de ce qui est près de soi",
+          "Manger de toutes les parties du plat en même temps",
+          "Utiliser exclusivement la main gauche pour les aliments chauds"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Ô jeune homme, prononce le nom d'Allah, mange de ta main droite et mange de ce qui est près de toi. »",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي الآداب التي علمها النبي ﷺ لِعُمَرَ بْنِ أَبِي سَلَمَةَ رضي الله عنه أثناء الأكل؟",
+        "options": [
+          "الْأَكْلُ بِسُرْعَةٍ وَدُونَ كَلَامٍ",
+          "تَسْمِيَةُ اللَّهِ، وَالْأَكْلُ بِالْيَمِينِ، وَالْأَكْلُ مِمَّا يَلِيكَ",
+          "الْأَكْلُ مِنْ جَمِيعِ جَوَانِبِ الصَّحْفَةِ مَعًا",
+          "اسْتِخْدَامُ الْيَدِ الْيُسْرَى لِلْأَطْعِمَةِ السَّاخِنَةِ"
+        ],
+        "explanation": "قَالَ النَّبِيُّ ﷺ: «يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ».",
+        "ref": "صحيح البخاري ٥٣٧٦"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What good manners did the Prophet ﷺ teach young Umar ibn Abi Salamah while eating?",
+        "options": [
+          "Eat quickly and in complete silence",
+          "Mention Allah's name, eat with your right hand, and eat from what is directly in front of you",
+          "Take food from all sides of the dish at once",
+          "Use your left hand exclusively for hot foods"
+        ],
+        "explanation": "The Prophet ﷺ said: 'O boy, mention Allah's Name (say Bismillah), eat with your right hand, and eat from what is near you.'",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_SLEEP_ADHAKR_854493",
+      "difficulty": "moyen",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ disait-il généralement au moment de s'allonger pour dormir ?",
+        "options": [
+          "Alhamdulillah alladhi at'amana wa saqana",
+          "Bismillah tawakkaltu 'alal-Lah",
+          "Bismika Allahumma amutu wa ahya",
+          "Rana atina fid-dunya hasanatan"
+        ],
+        "explanation": "D'après Hudhaifah (qu'Allah l'agrée), lorsque le Prophète ﷺ voulait dormir, il disait : « Bismika Allahumma amutu wa ahya » (C'est en Ton nom, ô Allah, que je meurs et que je vis).",
+        "ref": "Sahih al-Bukhari 6314"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما الذِّكْرُ الذي كان النبي ﷺ يَقُولُهُ غالباً إذا أهوى إلى فراشه للنوْمِ؟",
+        "options": [
+          "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا",
+          "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+          "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً"
+        ],
+        "explanation": "عَنْ حُذَيْفَةَ رَضِيَ اللَّهُ عَنْهُ، أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ قَالَ: «بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا».",
+        "ref": "صحيح البخاري ٦٣١٤"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication did the Prophet ﷺ usually say when lying down to sleep?",
+        "options": [
+          "Alhamdulillah alladhi at'amana wa saqana",
+          "Bismillah tawakkaltu 'alal-Lah",
+          "Bismika Allahumma amutu wa ahya",
+          "Rabbana atina fid-dunya hasanatan"
+        ],
+        "explanation": " Hudhaifah (may Allah be pleased with him) reported that when the Prophet ﷺ intended to go to sleep, he would say: 'Bismika Allahumma amutu wa ahya' (In Your name, O Allah, I die and I live).",
+        "ref": "Sahih al-Bukhari 6314"
+      }
+    },
+    {
+      "id": "mn_LEAVING_HOME_854494",
+      "difficulty": "moyen",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que répond-on spirituellement aux Anges selon la Sunna lorsqu'on sort de chez soi en prononçant l'invocation de sortie ?",
+        "options": [
+          "On nous répond : « Tu as été guidé et protégé »",
+          "Il nous est dit : « Tu as été suﬃt, protégé et préservé », et le Shaytan s'écarte de nous",
+          "Rien de particulier n'est mentionné dans les hadiths authentiques",
+          "Les Anges demandent pardon pour nos péchés de la journée"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que lorsqu'on sort en disant « Bismillah, tawakkaltu 'alal-Lah... », il est dit : « Tu es suﬃt, protégé et guidé », et le diable s'éloigne de lui.",
+        "ref": "Sunan Abu Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما الذي يُقال لمن يخرج من بيته ذاكراً دعاء الخروج، حسب ما جاء في السنة؟",
+        "options": [
+          "يُقَالُ لَهُ: هُدِيتَ وَصُنْتَ",
+          "يُقَالُ لَهُ: كُفِيتَ وَوُقِيتَ وَهُدِيتَ، وَيَتَنَحَّى عَنْهُ الشَّيْطَانُ",
+          "لَا يُوجَدُ ذِكْرٌ لِهَذَا فِي الأَحَادِيثِ الصَّحِيحَةِ",
+          "تَسْتَغْفِرُ لَهُ الْمَلَائِكَةُ طُولَ نَهَارِهِ"
+        ],
+        "explanation": "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ مَنْ قَالَ عِنْدَ خُرُوجِهِ: «بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ...» يُقَالُ لَهُ: «كُفِيتَ وَوُقِيتَ وَهُدِيتَ»، وَيَتَنَحَّى عَنْهُ الشَّيْطَانُ.",
+        "ref": "سنن أبي داود ٥٠٩٥"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to the Sunnah, what is said to a person who leaves their home reciting the proper exit supplication?",
+        "options": [
+          "It is said to you: You have been guided and protected",
+          "It is said: You have been sufficed, protected, and guided, and Satan distances himself from you",
+          "Nothing specific is mentioned in authentic hadiths regarding this",
+          "The angels ask forgiveness for your sins throughout the day"
+        ],
+        "explanation": "The Prophet ﷺ taught that when someone leaves home saying 'Bismillahi, tawakkaltu 'alal-Lah...', it is said to them: 'You have been sufficed, protected, and guided,' and the devil moves away from him.",
+        "ref": "Sunan Abu Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_VISITING_SICK_854495",
+      "difficulty": "moyen",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il lorsqu'il visitait une personne malade ?",
+        "options": [
+          "« La ba'sa tahurun in sha' Allah » (Ne t'inquiète pas, c'est une purification si Allah le veut)",
+          "« Ash-shifa' min 'indika ya Rabb »",
+          "« Allahumma inni as'aluka al-'afiyah »",
+          "« Hasbiyallahu la ilaha illa Huwa »"
+        ],
+        "explanation": "Ibn 'Abbas (qu'Allah l'agrée) rapporte que le Prophète ﷺ entrait chez un malade pour le visiter et lui disait : « La ba'sa tahurun in sha' Allah ».",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما الدعاء الذي كان النبي ﷺ يقوله إذا دخل على مريض يعوده؟",
+        "options": [
+          "«لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ»",
+          "«الشِّفَاءُ مِنْ عِنْدِكَ يَا رَبُّ»",
+          "«اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ»",
+          "«حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ»"
+        ],
+        "explanation": "عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا، أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا دَخَلَ عَلَى مَرِيضٍ يَعُودُهُ قَالَ: «لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ».",
+        "ref": "صحيح البخاري ٥٦٥٦"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication did the Prophet ﷺ say when visiting a sick person?",
+        "options": [
+          "« La ba'sa tahurun in sha' Allah » (Do not worry, it is a purification, if Allah wills)",
+          "« Ash-shifa' min 'indika ya Rabb »",
+          "« Allahumma inni as'aluka al-'afiyah »",
+          "« Hasbiyallahu la ilaha illa Huwa »"
+        ],
+        "explanation": "Ibn 'Abbas (may Allah be pleased with them) reported that when the Prophet ﷺ visited a sick person, he would say: 'La ba'sa tahurun in sha' Allah.'",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_SNEEZING_ADAB_854496",
+      "difficulty": "facile",
+      "arabic": "يَرْحَمُكَ اللَّهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que doit répondre la personne qui éternue après avoir loué Allah en disant 'Alhamdulillah' ?",
+        "options": [
+          "Yarhamukallah",
+          "Yahdikumullahu wa yuslih balakum (Qu'Allah vous guide et améliore votre situation)",
+          "Amin ya Rabb",
+          "Jazakallahu khayran"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que lorsque l'un d'entre vous éternue et dit 'Alhamdulillah', celui qui l'entend doit dire 'Yarhamukallah', et l'éternueur répond alors : 'Yahdikumullahu wa yuslih balakum'.",
+        "ref": "Sahih al-Bukhari 6224"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "بماذا يَرُدُّ العاطس على من قال له «يَرْحَمُكَ اللَّهُ» بعد أن حمد الله؟",
+        "options": [
+          "يَرْحَمُكَ اللَّهُ",
+          "يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+          "آمِينَ يَا رَبَّ الْعَالَمِينَ",
+          "جَزَاكَ اللَّهُ خَيْرًا"
+        ],
+        "explanation": "عَلَّمَنَا النَّبِيُّ ﷺ أنه إذا عَطَسَ أَحَدُكُمْ فَحَمِدَ اللَّهَ, قَالَ لَهُ مُسْلِمُهُ: «يَرْحَمُكَ اللَّهُ»، فَيَرُدُّ هُوَ قَائِلاً: «يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ».",
+        "ref": "صحيح البخاري ٦٢٢٤"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What should the person who sneezed reply after someone says 'Yarhamukallah' (May Allah have mercy on you) to them?",
+        "options": [
+          "Yarhamukallah",
+          "Yahdikumullahu wa yuslih balakum (May Allah guide you and set your affairs straight)",
+          "Amin ya Rabb",
+          "Jazakallahu khayran"
+        ],
+        "explanation": "The Prophet ﷺ taught that when someone sneezes and praises Allah, those listening should say 'Yarhamukallah', and the one who sneezed should reply: 'Yahdikumullahu wa yuslih balakum'.",
+        "ref": "Sahih al-Bukhari 6224"
+      }
+    },
+    {
+      "id": "mn_TRADING_HONESTY_854497",
+      "difficulty": "difficile",
+      "arabic": "البَيِّعَانِ بِالخِيَارِ مَا لَمْ يَتَفَرَّقَا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle règle fondamentale d'éthique commerciale le Prophète ﷺ a-t-il établie concernant la sincérité et la transparence dans les transactions ?",
+        "options": [
+          "Il est interdit de vendre des marchandises un jour de vendredi",
+          "Le vendeur doit fixer un prix unique sans jamais négocier",
+          "L'acheteur et le vendeur ont le choix d'annuler la vente tant qu'ils ne se sont pas séparés, à condition d'être honnêtes et d'exposer les défauts",
+          "Le commerce en ligne est totalement réprouvé en Islam"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « L'acheteur et le vendeur ont le choix tant qu'ils ne se sont pas séparés. S'ils sont véridiques et exposent (les défauts), leur vente est bénie ; s'ils mentent et cachent, la bénédiction de leur vente est effacée. »",
+        "ref": "Sahih al-Bukhari 2079"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما القاعدة الأساسية في أخلاق التجارة والصدق التي أرشد إليها النبي ﷺ؟",
+        "options": [
+          "يَحْرُمُ بَيْعُ السِّلَعِ فِي يَوْمِ الْجُمُعَةِ مُطْلَقًا",
+          "يَجِبُ عَلَى الْبَائِعِ تَحْدِيدُ سِعْرٍ وَاحِدٍ دُونَ مُفَاوَضَةٍ",
+          "الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا، فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا",
+          "التِّجَارَةُ الْإِلِكْتُرُونِيَّةُ مَكْرُوهَةٌ كَرَاهَةً تَحْرِيمِيَّةً"
+        ],
+        "explanation": "قَالَ النَّبِيُّ ﷺ: «الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا -أَوْ قَالَ حَتَّى يَتَفَرَّقَا- فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا، وَإِنْ كَتَمَا وَكَذَبَا مُحِقَتْ بَرَكَةُ بَيْعِهِمَا».",
+        "ref": "صحيح البخاري ٢٠٧٩"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What fundamental rule of commercial ethics and transparency did the Prophet ﷺ establish regarding business transactions?",
+        "options": [
+          "It is forbidden to sell any goods on Fridays",
+          "The seller must fix a single price without any negotiation",
+          "The buyer and seller have the option to annul the sale as long as they haven't parted, provided they are truthful and clear about defects",
+          "Online commerce is strictly prohibited in Islam"
+        ],
+        "explanation": "The Prophet ﷺ said: 'The buyer and the seller have the option (to cancel the sale) as long as they have not separated... if they are truthful and clarify, their transaction will be blessed, but if they tell lies and conceal anything, the blessing of their transaction will be erased.'",
+        "ref": "Sahih al-Bukhari 2079"
+      }
+    },
+    {
+      "id": "mn_RAIN_DUA_854498",
+      "difficulty": "moyen",
+      "arabic": "اللَّهُمَّ صَيِّباً نَافِعاً",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait le Prophète ﷺ lorsqu'il voyait la pluie descendre ?",
+        "options": [
+          "« Allahumma sayyiban nafi'an » (Ô Allah, répands une pluie bénéfique)",
+          "« Subhanalladhi yusabbihu ar-ra'du bi-hamdihi »",
+          "« Allahumma hawalayna wa la 'alayna »",
+          "« Alhamdulillah 'ala kuli ni'mah »"
+        ],
+        "explanation": "Selon 'Aïcha (qu'Allah l'agrée), lorsque le Prophète ﷺ voyait la pluie tomber, il disait : « Allahumma sayyiban nafi'an ».",
+        "ref": "Sahih al-Bukhari 1032"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان النبي ﷺ يقول إذا رأى المطر ينزل؟",
+        "options": [
+          "«اللَّهُمَّ صَيِّبًا نَافِعًا»",
+          "«سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ»",
+          "«اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا»",
+          "«الْحَمْدُ لِلَّهِ عَلَى كُلِّ نِعْمَةٍ»"
+        ],
+        "explanation": "عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ إِذَا رَأَى الْمَطَرَ قَالَ: «اللَّهُمَّ صَيِّبًا نَافِعًا».",
+        "ref": "صحيح البخاري ١٠٣٢"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What would the Prophet ﷺ say when he saw the rain descending?",
+        "options": [
+          "« Allahumma sayyiban nafi'an » (O Allah, make it a beneficial rain)",
+          "« Subhanalladhi yusabbihu ar-ra'du bi-hamdihi »",
+          "« Allahumma hawalayna wa la 'alayna »",
+          "« Alhamdulillah 'ala kuli ni'mah »"
+        ],
+        "explanation": "Aisha (may Allah be pleased with her) reported that when the Messenger of Allah ﷺ saw the rain falling, he would say: 'Allahumma sayyiban nafi'an.'",
+        "ref": "Sahih al-Bukhari 1032"
+      }
+    }
+  ],
+  "rejected": []
+}

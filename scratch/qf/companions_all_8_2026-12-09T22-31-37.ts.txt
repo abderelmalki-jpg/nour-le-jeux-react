@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-31-37)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_01",
+  difficulty: "facile",
+  arabic: "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel est le surnom célèbre d\’Abu Bakr رضي الله عنه, qui signifie \’le véridique\’ ?",
+    options: [
+      "As-Siddiq",
+      "Al-Farooq",
+      "Dhun-Nurayn",
+      "Amir al-Mu\’minin"
+    ],
+    explanation: "Abu Bakr a été surnommé As-Siddiq (le véridique) en raison de sa foi inébranlable et immédiate en toutes les paroles du Prophète ﷺ, notamment lors du voyage nocturne (Al-Isra wal-Mi\’raj).",
+    ref: "Sahih al-Bukhari 3661"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الشهير لأبي بكر رضي الله عنه الذي يَعني المصدِّق دائماً؟",
+    options: [
+      "الصِّدِّيق",
+      "الفاروق",
+      "ذو الن النورين",
+      "أمير المؤمنين"
+    ],
+    explanation: "لقب أبو بكر بالصديق لتصديقه المطلق والسريع للنبي صلى الله عليه وسلم في كل ما أتى به، لا سيما في حادثة الإسراء والمعراج.",
+    ref: "صحيح البخاري 3661"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the famous title of Abu Bakr (may Allah be pleased with him), which means \’the truthful\’?",
+    options: [
+      "As-Siddiq",
+      "Al-Farooq",
+      "Dhun-Nurayn",
+      "Amir al-Mu\’minin"
+    ],
+    explanation: "Abu Bakr was titled As-Siddiq (the truthful) because of his immediate and unwavering belief in everything the Prophet ﷺ said, especially regarding the Night Journey.",
+    ref: "Sahih al-Bukhari 3661"
+  }
+},
+{
+  id: "cp_UMAR_02",
+  difficulty: "facile",
+  arabic: "عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel surnom, signifiant \’celui qui distingue le vrai du faux\’, a été donné à \’Umar ibn al-Khattab رضي الله عنه ?",
+    options: [
+      "As-Siddiq",
+      "Al-Farooq",
+      "Asadullah",
+      "Sayfullah"
+    ],
+    explanation: "Le Prophète ﷺ et les musulmans ont appelé \’Umar ibn al-Khattab \’Al-Farooq\’ car Allah a manifesté la vérité et distingué l\’islam de la mécréance grâce à sa conversion.",
+    ref: "Sahih al-Bukhari 3684"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الذي أُطلق على عمر بن الخطاب رضي الله عنه لأنه يفرق بين الحق والباطل؟",
+    options: [
+      "الصِّدِّيق",
+      "الفاروق",
+      "أسد الله",
+      "سيف الله"
+    ],
+    explanation: "سُمي عمر بن الخطاب رضي الله عنه بالفاروق لأن الله أظهر به الإسلام وفرق به بين الحق والباطل.",
+    ref: "صحيح البخاري 3684"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What title meaning \’the one who distinguishes between truth and falsehood\’ was given to \’Umar ibn al-Khattab (may Allah be pleased with him)?",
+    options: [
+      "As-Siddiq",
+      "Al-Farooq",
+      "Asadullah",
+      "Sayfullah"
+    ],
+    explanation: "Umar ibn al-Khattab was called Al-Farooq because through his Islam, Allah made the truth manifest and separated truth from falsehood.",
+    ref: "Sahih al-Bukhari 3684"
+  }
+},
+{
+  id: "cp_UTHMAN_03",
+  difficulty: "moyen",
+  arabic: "عُثْمَانُ بْنُ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Pourquoi \’Uthman ibn \’Affan رضي الله عنه est-il surnommé \’Dhun-Nurayn\’ (l\’homme aux deux lumières) ?",
+    options: [
+      "Il a unifié le Coran en deux exemplaires",
+      "Il priait la nuit et jeûnait le jour",
+      "Il a épousé deux des filles du Prophète ﷺ l\’une après l\’autre",
+      "Il possédait deux immenses jardins lumineux"
+    ],
+    explanation: "\’Uthman رضي الله عنه a épousé Ruqayyah, puis, après son décès, Ummu Kulthum, toutes deux filles du Prophète ﷺ. Aucun autre homme n\’a eu cet honneur.",
+    ref: "Sahih al-Bukhari 3698"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "لماذا قيل لعثمان بن عفان رضي الله عنه \’ذو النورين\’؟",
+    options: [
+      "لأنه جمع القرآن في مصحفين",
+      "لأنه كان يصلي الليل ويصوم النهار",
+      "لأنه تزوج ابنتَي النبي صلى الله عليه وسلم الواحدة تلو الأخرى",
+      "لأنه بنى مسجدين منيرين"
+    ],
+    explanation: "لأن عثمان رضي الله عنه تزوج رقية ثم أم كلثوم رضي الله عنهما، ابنتَي رسول الله صلى الله عليه وسلم، ولم يثبت هذا الفضل لغيره.",
+    ref: "صحيح البخاري 3698"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Why was \’Uthman ibn \’Affan (may Allah be pleased with him) nicknamed \’Dhun-Nurayn\’ (The Possessor of Two Lights)?",
+    options: [
+      "He compiled the Quran into two copies",
+      "He prayed all night and fasted all day",
+      "He married two of the Prophet\’s ﷺ daughters one after the other",
+      "He owned two glowing orchards"
+    ],
+    explanation: "Uthman married Ruqayyah and, after her passing, Umm Kulthum, both daughters of the Prophet ﷺ. No other person was granted the honor of marrying two daughters of a prophet.",
+    ref: "Sahih al-Bukhari 3698"
+  }
+},
+{
+  id: "cp_ALI_04",
+  difficulty: "moyen",
+  arabic: "عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel parenté proche unissait \’Ali ibn Abi Talib رضي الله عنه au Prophète ﷺ avant même l\’islam ?",
+    options: [
+      "C\’était son frère aîné",
+      "C\’était son cousin germain et son fils adoptif/adopté par son foyer",
+      "C\’était son oncle maternel",
+      "C\’était son grand-père"
+    ],
+    explanation: "\’Ali était le fils d\’Abu Talib, l\’oncle du Prophète ﷺ. Le Prophète ﷺ l\’a pris en charge dès son plus jeune âge pour soulager son oncle.",
+    ref: "Sahih Muslim 2404"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي صلة القرابة القريبة التي كانت تربط علي بن أبي طالب رضي الله عنه بالنبي صلى الله عليه وسلم؟",
+    options: [
+      "كان أخاه الأكبر",
+      "كان ابن عمه وتولى تربيته في بيته",
+      "كان خاله من أمه",
+      "كان جده"
+    ],
+    explanation: "علي بن أبي طالب هو ابن عم النبي صلى الله عليه وسلم (أبي طالب)، وقد تكفل النبي صلى الله عليه وسلم بتربيته وهو صغير تخفيفاً عن عمه.",
+    ref: "صحيح مسلم 2404"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What close family relation did \’Ali ibn Abi Talib (may Allah be pleased with him) have with the Prophet ﷺ?",
+    options: [
+      "He was his older brother",
+      "He was his first cousin and raised in his household",
+      "He was his maternal uncle",
+      "He was his grandfather"
+    ],
+    explanation: "Ali was the son of Abu Talib, the Prophet\’s uncle. The Prophet ﷺ took Ali into his home when he was young to help ease his uncle\’s financial burden.",
+    ref: "Sahih Muslim 2404"
+  }
+},
+{
+  id: "cp_BILAL_05",
+  difficulty: "facile",
+  arabic: "بِلَالُ بْنُ رَبَاحٍ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel rôle très important Bilal ibn Rabah رضي الله عنه a-t-il exercé auprès du Prophète ﷺ à Médine ?",
+    options: [
+      "Il était le scribe du Coran",
+      "Il était le commandant de l\’armée",
+      "Il était le premier muadhin (muezzin) de l\’islam",
+      "Il était le trésorier de l\’État"
+    ],
+    explanation: "Bilal رضي الله عنه était connu pour sa voix magnifique et a été désigné par le Prophète ﷺ comme le premier muezzin pour appeler les musulmans à la prière.",
+    ref: "Sahih al-Bukhari 603"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي الوظيفة الجليلة التي عُرف بها بلال بن رباح رضي الله عنه مع النبي صلى الله عليه وسلم؟",
+    options: [
+      "كاتب الوحي",
+      "قائد الجيش",
+      "أول مؤذن في الإسلام",
+      "خازن بيت المال"
+    ],
+    explanation: "عُرف بلال رضي الله عنه بصوته العذب، واختاره النبي صلى الله عليه وسلم ليكون أول مؤذن يرفع الأذان للصلاة في الإسلام.",
+    ref: "صحيح البخاري 603"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What very important role did Bilal ibn Rabah (may Allah be pleased with him) perform for the Prophet ﷺ?",
+    options: [
+      "He was the scribe of the Quran",
+      "He was the army commander",
+      "He was the first muezzin (caller to prayer) in Islam",
+      "He was the treasurer"
+    ],
+    explanation: "Bilal was famous for his beautiful voice and was chosen by the Prophet ﷺ to be the first muezzin, calling the believers to prayer.",
+    ref: "Sahih al-Bukhari 603"
+  }
+},
+{
+  id: "cp_KHADIJA_06",
+  difficulty: "moyen",
+  arabic: "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ رَضِيَ اللَّهُ عَنْهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quelle grande nouvelle l\’ange Jibril (Gabriel) a-t-il demandée au Prophète ﷺ de transmettre à Khadija رضي الله عنها de la part d\’Allah ?",
+    options: [
+      "Il lui a transmis le سلام (salutation) d\’Allah et l\’a informé d\’un palais de perles au Paradis",
+      "Il lui a annoncé qu\’elle serait calife après lui",
+      "Il lui a promis la richesse sur terre",
+      "Il lui a demandé de quitter la Mecque"
+    ],
+    explanation: "Le Prophète ﷺ a dit à Khadija : « Ô Khadija, voici Jibril qui te transmet le salut de ton Seigneur et d\’Allah... et te fait la glad ttidings d\’un palais en perles au Paradis. »",
+    ref: "Sahih al-Bukhari 3821"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي البشارة العظيمة التي أبلغها جبريل عليه السلام للنبي صلى الله عليه وسلم ليخبرها خديجة رضي الله عنها من ربها؟",
+    options: [
+      "أقرأها السلام من ربها وبشرها ببيت في الجنة من قصب (لؤلؤ)",
+      "بشرها بأنها ستكون خليفة المسلمين",
+      "وعدها بالكنوز في الأرض",
+      "أمرها بالهجرة الفورية"
+    ],
+    explanation: "قال النبي صلى الله عليه وسلم لخديجة: «يا خديجة، هذا جبريل يقرأ عليكِ السلام من ربك... وبشريها ببيت في الجنة من لؤلؤ لا صخب فيه ولا نصب».",
+    ref: "صحيح البخاري 3821"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What glad tidings did Angel Gabriel ask the Prophet ﷺ to convey to Khadija (may Allah be pleased with her) from Allah?",
+    options: [
+      "He conveyed Allah\’s greeting to her and gave her glad tidings of a palace of pearls in Paradise",
+      "He announced she would be a leader of women on Earth",
+      "He promised her eternal worldly wealth",
+      "He instructed her to move to Madinah immediately"
+    ],
+    explanation: "The Prophet ﷺ told Khadija: \’O Khadija, this is Jibril conveying greetings to you from your Lord... and giving you glad tidings of a palace of pearl in Paradise where there will be no noise or fatigue.\’",
+    ref: "Sahih al-Bukhari 3821"
+  }
+},
+{
+  id: "cp_PARADISE_10_07",
+  difficulty: "difficile",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Parmi les dix compagnons aînés explicitement promis au Paradis dans un même célèbre hadith (Al-Ashara al-Mubashshirun bil-Jannah), lequel trouve-t-on ?",
+    options: [
+      "Hamza ibn \’Abd al-Muttalib",
+      "Abbas ibn \’Abd al-Muttalib",
+      "Abdullah ibn Umar",
+      "Sa\’id ibn Zayd"
+    ],
+    explanation: "Le hadith rapporté par At-Tirmidhi et Abu Dawud cite nommément dix compagnons, parmi lesquels figure Sa\’id ibn Zayd رضي الله عنه, ainsi que les quatre califes, Talha, Zubayr, Abdur-Rahman ibn Awf, Sa\’d ibn Abi Waqqas, Abu Ubaidah ibn al-Jarrah.",
+    ref: "Sunan At-Tirmidhi 3747"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو أحد الصحابة العشرة المذكورين معاً في حديث المبشرين بالجنة الشهير؟",
+    options: [
+      "حمزة بن عبد المطلب",
+      "العباس بن عبد المطلب",
+      "عبد الله بن عمر",
+      "سعيد بن زيد"
+    ],
+    explanation: "ورد في الحديث الصحيح (عند الترمذي وغيره) تسمية العشرة المبشرين بالجنة، ومنهم سعيد بن زيد رضي الله عنه، بالإضافة إلى الخلفاء الأربعة وطلحة والزبير وعبد الرحمن بن عوف وسعد بن أبي وقاص وأبو عبيدة بن الجراح.",
+    ref: "سنن الترمذي 3747"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Among the ten prominent companions explicitly promised Paradise in a single famous hadith (Al-Ashara al-Mubashshirun bil-Jannah), who is included?",
+    options: [
+      "Hamza ibn \’Abd al-Muttalib",
+      "Abbas ibn \’Abd al-Muttalib",
+      "Abdullah ibn Umar",
+      "Sa\’id ibn Zayd"
+    ],
+    explanation: "The hadith recorded by At-Tirmidhi and Abu Dawud names ten companions, which includes Sa\’id ibn Zayd (may Allah be pleased with him), alongside the four caliphs, Talha, Zubayr, Abdur-Rahman ibn Awf, Sa\’d ibn Abi Waqqas, and Abu Ubaidah ibn al-Jarrah.",
+    ref: "Sunan At-Tirmidhi 3747"
+  }
+},
+{
+  id: "cp_AISHA_08",
+  difficulty: "moyen",
+  arabic: "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ رَضِيَ اللَّهُ عَنْهَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel rôle scientifique majeur \’Aïcha bint Abi Bakr رضي الله عنها a-t-elle joué après la mort du Prophète ﷺ ?",
+    options: [
+      "Elle a dirigé les armées en personne",
+      "Elle a été l\’une des plus grandes sources de transmission des hadiths et de la science religieuse",
+      "Elle a rédigé le premier livre de médecine prophétique",
+      "Elle est devenue la juge suprême de Médine"
+    ],
+    explanation: "\’Aïcha رضي الله عنها a transmis des milliers de hadiths et de précieux enseignements sur la Sunnah et le fiqh, consultée par les grands compagnons pour ses connaissances.",
+    ref: "Sahih al-Bukhari 845"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو الدور العلمي العظيم الذي قامت به أم المؤمنين عائشة رضي الله عنها بعد وفاته صلى الله عليه وسلم؟",
+    options: [
+      "قادت الجيوش بنفسها في كل المعارك",
+      "كانت مرجعاً أساسياً وكبيراً لرواية الحديث الشريف والفقه والعلم",
+      "ألفَت أول كتاب في الطب النبوي",
+      "تولت قضاء المدينة المنورة رسمياً"
+    ],
+    explanation: "روَت عائشة رضي الله عنها آلاف الأحاديث وكانت مرجعاً لكبار الصحابة في معرفة أحكام الدين والسنن.",
+    ref: "صحيح البخاري 845"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What major scholarly role did \’Aisha bint Abi Bakr (may Allah be pleased with her) play after the passing of the Prophet ﷺ?",
+    options: [
+      "She led the military expeditions herself",
+      "She became one of the greatest sources for transmitting hadiths and religious knowledge",
+      "She wrote the first medical textbook",
+      "She served as the supreme judge of Madinah"
+    ],
+    explanation: "Aisha transmitted thousands of hadiths and deep legal rulings, and senior companions regularly consulted her regarding the Sunnah and Islamic law.",
+    ref: "Sahih al-Bukhari 845"
+  }
+},

@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:36:02.123Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_FAMILLE_751240",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle action le Prophète ﷺ nous a-t-il conseillé de propager largement entre nous pour répandre l'amour ?",
+        "options": [
+          "Offrir des cadeaux chaque jour",
+          "Répandre le salam (la salutation)",
+          "Partager les repas de fête",
+          "S'entraider pour les devoirs"
+        ],
+        "explanation": "Le Prophète ﷺ a encouragé à propager le salam, qui est une invocation de paix et une clé pour tisser l'amour entre les croyants.",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي الفعلة التي نصحنا النبي ﷺ بنشرها بيننا لنشر المحبة؟",
+        "options": [
+          "إهداء الهدايا كل يوم",
+          "إفشاء السلام بينكم",
+          "مشاركة وجبات العيد",
+          "التعاون في الواجبات المدرسية"
+        ],
+        "explanation": "شجع النبي ﷺ على إفشاء السلام، وهو دعاء بالسلام ومفتاح لنشر المحبة بين المؤمنين.",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which action did the Prophet ﷺ advise us to spread widely among one another to foster love?",
+        "options": [
+          "Giving gifts every day",
+          "Spreading As-Salam (the greeting of peace)",
+          "Sharing festive meals",
+          "Helping each other with homework"
+        ],
+        "explanation": "The Prophet ﷺ encouraged spreading the greeting of peace (Salam), which is a supplication and a key to generating love among believers.",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "mn_REPAS_BISMILLAH_751241",
+      "difficulty": "facile",
+      "arabic": "كُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que doit dire un musulman avant de commencer à manger ?",
+        "options": [
+          "Al-Hamdulillah",
+          "SubhanAllah",
+          "Bismillah",
+          "Allahu Akbar"
+        ],
+        "explanation": "Il est recommandé de prononcer le nom d'Allah (Bismillah) au début du repas, et de dire Al-Hamdulillah à la fin.",
+        "ref": "Riyad as-Salihin 738"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا يجب على المسلم أن يقول قبل أن يبدأ في الأكل؟",
+        "options": [
+          "الحمد لله",
+          "سبحان الله",
+          "بسم الله",
+          "الله أكبر"
+        ],
+        "explanation": "يُستحب أن يُسمي المسلم الله (بسم الله) في أول طعامه، وأن يحمده في نهايته.",
+        "ref": "رياض الصالحين 738"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What should a Muslim say before starting to eat?",
+        "options": [
+          "Al-Hamdulillah",
+          "SubhanAllah",
+          "Bismillah",
+          "Allahu Akbar"
+        ],
+        "explanation": "It is recommended to mention Allah's name (Bismillah) at the beginning of the meal and say Al-Hamdulillah at the end.",
+        "ref": "Riyad as-Salihin 738"
+      }
+    },
+    {
+      "id": "mn_SOMMEIL_ADHKAR_751242",
+      "difficulty": "moyen",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ disait-il traditionnellement au moment de s'allonger pour dormir ?",
+        "options": [
+          "Bismika Allahumma amutu wa ahya",
+          "Bismillah tawakkaltu 'alal-Lah",
+          "Al-hamdulillahil-ladhi at'amana",
+          "Rana atina fi dunya hasanah"
+        ],
+        "explanation": "Avant de dormir, le Prophète ﷺ invoquait Allah en disant 'Bismika Allahumma amutu wa ahya' (C'est en Ton nom, ô Allah, que je meurs et que je vis).",
+        "ref": "Sahih al-Bukhari 6314"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر الذي كان النبي ﷺ يقوله تقليدياً عند الاستعداد للنوم؟",
+        "options": [
+          "باسمك اللهم أموت وأحيا",
+          "بسم الله توكلت على الله",
+          "الحمد لله الذي أطعمنا",
+          "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً"
+        ],
+        "explanation": "قبل النوم، كان النبي ﷺ يدعو قائلاً: «باسمك اللهم أموت وأحيا».",
+        "ref": "صحيح البخاري 6314"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication did the Prophet ﷺ traditionally say when lying down to sleep?",
+        "options": [
+          "Bismika Allahumma amutu wa ahya",
+          "Bismillah tawakkaltu 'alal-Lah",
+          "Al-hamdulillahil-ladhi at'amana",
+          "Rabbana atina fi dunya hasanah"
+        ],
+        "explanation": "Before sleeping, the Prophet ﷺ would supplicate by saying: 'In Your name, O Allah, I die and I live.'",
+        "ref": "Sahih al-Bukhari 6314"
+      }
+    },
+    {
+      "id": "mn_SORTIE_MAISON_751243",
+      "difficulty": "moyen",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que prononce-t-on de préférence en quittant son domicile pour placer sa journée sous la protection d'Allah ?",
+        "options": [
+          "SubhanAllah wal-hamdulillah",
+          "Bismillah, tawakkaltu 'alal-Lah, wa la hawla wa la quwwata illa billah",
+          "Astaghfirullahal-'azim",
+          "La ilaha illa Anta subhanaka"
+        ],
+        "explanation": "En sortant de chez soi, cette belle invocation confie notre protection à Allah et rappelle qu'il n'y a de force qu'en Lui.",
+        "ref": "Sunan Abu Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا يُستحب أن يقول الشخص عند خروجه من منزله لطلب حفظ الله؟",
+        "options": [
+          "سبحان الله والحمد لله",
+          "بسم الله، توكلت على الله، ولا حول ولا قوة إلا بالله",
+          "أستغفر الله العظيم",
+          "لا إله إلا أنت سبحانك"
+        ],
+        "explanation": "عند الخروج من المنزل، يعهد المسلم بحفظه إلى الله ويقر بأنه لا حول ولا قوة إلا به.",
+        "ref": "سنن أبي داود 5095"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What is recommended to say when leaving one's home to place oneself under Allah's protection?",
+        "options": [
+          "SubhanAllah wal-hamdulillah",
+          "Bismillah, tawakkaltu 'alal-Lah, wa la hawla wa la quwwata illa billah",
+          "Astaghfirullahal-'azim",
+          "La ilaha illa Anta subhanaka"
+        ],
+        "explanation": "When leaving home, this beautiful supplication entrusts our protection to Allah and affirms that there is no power except with Him.",
+        "ref": "Sunan Abu Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_VISITE_MALADE_751244",
+      "difficulty": "moyen",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle parole réconfortante le Prophète ﷺ enseignait-il de prononcer en visitant une personne malade ?",
+        "options": [
+          "Que la guérison vienne vite",
+          "Prends bien tes médicaments",
+          "Patience, c'est un grand mal",
+          "La ba'sa tahurun in sha' Allah"
+        ],
+        "explanation": "Le Prophète ﷺ disait au malade 'La ba'sa tahurun in sha' Allah' (Pas de mal, c'eût été une purification si Allah le veut).",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي العبارة المريحة التي علّمها النبي ﷺ لقولها عند عيادة المريض؟",
+        "options": [
+          "عسى أن تشفي سريعا",
+          "تناول دواءك بانتظام",
+          "اصبر فهذا ابتلاء عظيم",
+          "لا بأس طهور إن شاء الله"
+        ],
+        "explanation": "كان النبي ﷺ يقول للمريض: «لا بأس طهور إن شاء الله»، دعاءً له بالشفاء وتخفيفاً عنه.",
+        "ref": "صحيح البخاري 5656"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What comforting phrase did the Prophet ﷺ teach to say when visiting a sick person?",
+        "options": [
+          "May healing come quickly",
+          "Take your medicine well",
+          "Be patient, this is a heavy trial",
+          "La ba'sa tahurun in sha' Allah"
+        ],
+        "explanation": "The Prophet ﷺ would say to the sick person: 'La ba'sa tahurun in sha' Allah' (Do not worry, it is a purification, if Allah wills).",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_PLUIE_INVOCATION_751245",
+      "difficulty": "difficile",
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation prophétique est-il sunna de prononcer lorsque la pluie commence à tomber ?",
+        "options": [
+          "Allahumma sayyiban nafi'an",
+          "Allahumma ajirni fi musibati",
+          "Allahumma inni as'aluka 'ilman nafi'an",
+          "Subhanallahi wa bihamdihi"
+        ],
+        "explanation": "Lorsque la pluie tombe, le Prophète ﷺ invoquait Allah en disant 'Allahumma sayyiban nafi'an' (Ô Allah, fais qu'elle soit une pluie abondante et utile).",
+        "ref": "Sahih al-Bukhari 1032"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الدعاء المستحب قوله عند نزول المطر؟",
+        "options": [
+          "اللهم صيباً نافعاً",
+          "اللهم آجرني في مصيبتي",
+          "اللهم إني أسألك علماً نافعاً",
+          "سبحان الله وبحمده"
+        ],
+        "explanation": "عند نزول المطر، كان النبي ﷺ يدعو قائلاً: «اللهم صيباً نافعاً».",
+        "ref": "صحيح البخاري 1032"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which prophetic supplication is it Sunnah to say when rain begins to fall?",
+        "options": [
+          "Allahumma sayyiban nafi'an",
+          "Allahumma ajirni fi musibati",
+          "Allahumma inni as'aluka 'ilman nafi'an",
+          "Subhanallahi wa bihamdihi"
+        ],
+        "explanation": "When rain fell, the Prophet ﷺ would supplicate: 'O Allah, (make it) a beneficial downpour.'",
+        "ref": "Sahih al-Bukhari 1032"
+      }
+    },
+    {
+      "id": "mn_ETHIQUE_COMMERCE_751246",
+      "difficulty": "difficile",
+      "arabic": "مَنْ غَشَّ فَلَيْسَ مِنَّا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle mise en garde importante le Prophète ﷺ a-t-il formulée concernant l'honnêteté dans le commerce et les échanges ?",
+        "options": [
+          "Interdiction de vendre le vendredi",
+          "Obligation de donner tout son stock",
+          "Celui qui triche ou trompe n'est pas des nôtres",
+          "Il est interdit de faire du profit"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Celui qui nous trompe n'est pas des nôtres », soulignant l'importance majeure de la loyauté et de la transparence.",
+        "ref": "Sahih Muslim 101"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو التحذير النبوي الشديد حول الأمانة والصدق في التجارة والمعاملات؟",
+        "options": [
+          "حظر البيع يوم الجمعة",
+          "وجوب التبرع بكل البضاعة",
+          "من غش فليس منا",
+          "يحرم تحقيق أي ربح مالي"
+        ],
+        "explanation": "قال النبي ﷺ: «من غش فليس منا»، مؤكداً على عِظم الأمانة والوضوح في التعاملات.",
+        "ref": "صحيح مسلم 101"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What important warning did the Prophet ﷺ issue regarding honesty in trade and transactions?",
+        "options": [
+          "It is forbidden to trade on Fridays",
+          "One must give away all inventory",
+          "He who cheats or deceives is not one of us",
+          "Making any profit is prohibited"
+        ],
+        "explanation": "The Prophet ﷺ said: 'He who deceives us is not one of us,' highlighting the utmost importance of honesty and transparency.",
+        "ref": "Sahih Muslim 101"
+      }
+    },
+    {
+      "id": "mn_PAROLE_BIEN_751247",
+      "difficulty": "moyen",
+      "arabic": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon un célèbre conseil prophétique sur l'éthique de la parole, que doit faire une personne qui croit en Allah et au Jour dernier ?",
+        "options": [
+          "Parler le plus possible pour enseigner",
+          "Dire du bien ou garder le silence",
+          "Ne jamais exprimer son désaccord",
+          "Donner son avis sur tout"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la maîtrise de la langue est un signe de foi : dire une bonne parole ou se taire.",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "وفقاً لتوجيه نبوي شريف حول أخلاقيات الكلام، ماذا يجب على من كان يؤمن بالله واليوم الآخر أن يفعل؟",
+        "options": [
+          "الكثير من الكلام لنشر العلم",
+          "فليقل خيراً أو ليصمت",
+          "ألا يعترض أبداً على أي رأي",
+          "إبداء الرأي في كل شأن"
+        ],
+        "explanation": "علّم النبي ﷺ أن حفظ اللسان من علامات الإيمان: إما نطق بخير أو التزام الصمت.",
+        "ref": "صحيح البخاري 6018"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to a famous prophetic advice on the ethics of speech, what should a person who believes in Allah and the Last Day do?",
+        "options": [
+          "Speak as much as possible to teach",
+          "Speak a good word or remain silent",
+          "Never express any disagreement",
+          "Give an opinion on everything"
+        ],
+        "explanation": "The Prophet ﷺ taught that guarding one's tongue is a sign of faith: either speak goodness or keep silent.",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    }
+  ],
+  "rejected": []
+}

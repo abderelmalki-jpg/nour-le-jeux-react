@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-11-24)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pl_ISLAM_CINQ_263001",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Parmi les cinq piliers de l\’islam mentionnés par le Prophète ﷺ, lesquels concernent le jeûne et l\’aumône obligatoire ?",
+    options: [
+      "La prière et le pèlerinage",
+      "La profession de foi et la prière",
+      "Le jeûne de Ramadan et l\’acquittement de la Zakât",
+      "Le pèlerinage et la profession de foi"
+    ],
+    explanation: "L\’islam est bâti sur cinq piliers fondamentaux, parmi lesquels figurent l\’obligation du jeûne du mois de Ramadan et le versement de la Zakât.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "من بين أركان الإسلام الخمسة التي ذكرها النبي ﷺ، ما هما الركنان المتعلقان بالصيام والصدقة المفروضة؟",
+    options: [
+      "الصلاة والحج",
+      "الشهادتان والصلاة",
+      "صيام رمضان وإيتاء الزكاة",
+      "الحج والشهادتان"
+    ],
+    explanation: "بُنِيَ الإسلام على خمسة أركان، منها صيام شهر رمضان المبارك وإيتاء الزكاة لمستحقيها.",
+    ref: "صحيح البخاري 8"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "Among the five pillars of Islam mentioned by the Prophet ﷺ, which two relate to fasting and obligatory charity?",
+    options: [
+      "Prayer and pilgrimage",
+      "The testimony of faith and prayer",
+      "Fasting in Ramadan and paying Zakât",
+      "Pilgrimage and the testimony of faith"
+    ],
+    explanation: "Islam is built upon five foundational pillars, which include fasting during the month of Ramadan and giving obligatory charity (Zakât).",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pl_LAYLAT_QADR_263002",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Quelle est la récompense promise par le Prophète ﷺ à celui qui passe la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance en la récompense divine ?",
+    options: [
+      "Il obtient une immense richesse ici-bas",
+      "Tous ses péchés antérieurs sont pardonnés",
+      "Il est assuré d\’entrer directement au Paradis sans aucun compte",
+      "Il reçoit la science de tous les savants"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a indiqué que quiconque veille la nuit d\’al-Qadr dans la prière avec une foi sincère verra ses péchés passés pardonnés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ما الجزاء الذي وعد به النبي ﷺ لمن قيام ليلة القدر إيماناً واحتساباً؟",
+    options: [
+      "ينال ثروة عظيمة في الدنيا",
+      "غُفر له ما تقدم من ذنبه",
+      "يُكتب من الصديقين بلا حساب",
+      "يُرزق علم الأولين والآخرين"
+    ],
+    explanation: "أخبر النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً لله عز وجل، غُفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري 35"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What is the reward promised by the Prophet ﷺ to the one who spends Laylat al-Qadr (the Night of Decree) in prayer with sincere faith and seeking Allah\’s reward?",
+    options: [
+      "He attains great wealth in this world",
+      "All his past sins are forgiven",
+      "He enters Paradise directly without any account",
+      "He is granted the knowledge of all scholars"
+    ],
+    explanation: "The Messenger of Allah ﷺ stated that whoever establishes prayers on the Night of Decree with sincere faith and seeking reward will have all their past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pl_RAMADAN_CORAN_263003",
+  difficulty: "facile",
+  arabic: "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Selon le verset 185 de la sourate al-Baqarah, quel événement majeur rend le mois de Ramadan si particulier ?",
+    options: [
+      "La descente (révélation) du Coran",
+      "La construction de la Kaaba",
+      "L\’émigration vers Médine",
+      "La victoire de la bataille de Badr"
+    ],
+    explanation: "Allah mentionne dans le Coran que le mois de Ramadan est celui au cours duquel le Coran a été descendu comme guide pour l\’humanité.",
+    ref: "Coran 2:185"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "بحسب الآية 185 من سورة البقرة، ما هو الحدث العظيم الذي يُميّز شهر رمضان؟",
+    options: [
+      "إنزال القرآن الكريم",
+      "بناء الكعبة المشرفة",
+      "الهجرة النبوية الشريفة",
+      "انتصار غزوة بدر الكبرى"
+    ],
+    explanation: "يبيّن الله سبحانه وتعالى في كتابه الكريم أن شهر رمضان هو الشهر الذي أُنزل فيه القرآن هدىً للناس وبينات من الهدى والفرقان.",
+    ref: "القرآن الكريم، سورة البقرة 2:185"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "According to Surah Al-Baqarah (verse 185), what major event makes the month of Ramadan so special?",
+    options: [
+      "The revelation (descent) of the Quran",
+      "The construction of the Kaaba",
+      "The migration to Medina",
+      "The victory of the Battle of Badr"
+    ],
+    explanation: "Allah mentions in the Quran that the month of Ramadan is the one in which the Quran was revealed as guidance for mankind and clear proofs of guidance and criterion.",
+    ref: "Quran 2:185"
+  }
+},
+{
+  id: "pl_GENEROSITE_RAMADAN_263004",
+  difficulty: "moyen",
+  arabic: "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "De quelle manière la générosité du Prophète ﷺ changeait-elle ou s\’intensifiait-elle durant le mois de Ramadan ?",
+    options: [
+      "Il jeûnait toute l\’année sans s\’arrêter",
+      "Il ne recevait plus aucun visiteur",
+      "Il devenait encore plus généreux, tel le vent envoyé",
+      "Il voyageait pour enseigner dans d\’autres villes"
+    ],
+    explanation: "D\’après Ibn Abbas (qu\’Allah l\’agrée), le Messager d\’Allah ﷺ était l\’homme le plus généreux, et sa générosité atteignait son paroxysme pendant Ramadan lorsqu\’Jibril le rencontrait.",
+    ref: "Sahih al-Bukhari 6"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "كيف كان جواد النبي ﷺ وكرمه يرتفع أو يتضاعف خلال شهر رمضان المبارك؟",
+    options: [
+      "كان يصوم الدهر كله بلا فطور",
+      "كان يمتنع عن استقبال الناس تماماً",
+      "كان أجود ما يكون في رمضان كالريح المرسلة",
+      "كان يسافر لتعليم الناس في البلدان البعيدة"
+    ],
+    explanation: "كان رسول الله ﷺ أجود الناس، وكان أشد ما يكون جوداً في شهر رمضان حين يلقاه جبريل فيدارسه القرآن.",
+    ref: "صحيح البخاري 6"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "How did the generosity of the Prophet ﷺ change or intensify during the month of Ramadan?",
+    options: [
+      "He would fast continuously throughout the year",
+      "He would stop receiving any visitors",
+      "He became even more generous than the blowing wind",
+      "He would travel to teach in other cities"
+    ],
+    explanation: "According to Ibn Abbas, Allah\’s Messenger ﷺ was the most generous of people, and he reached the peak of generosity in Ramadan when Gabriel met him to study the Quran.",
+    ref: "Sahih al-Bukhari 6"
+  }
+},
+{
+  id: "pl_EXCUSE_ VOYAGE_263005",
+  difficulty: "facile",
+  arabic: "وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Que doit faire, selon le Coran, une personne qui est malade ou en voyage pendant le mois de Ramadan ?",
+    options: [
+      "Elle doit donner un mouton en offrande",
+      "Elle doit rattraper ces jours manqués plus tard",
+      "Elle n\’a absolument rien à faire",
+      "Elle doit doubler ses prières obligatoires"
+    ],
+    explanation: "Allah facilite les choses aux croyants en permettant à la personne malade ou en voyage de rompre son jeûne et de le rattraper un nombre égal de jours ultérieurement.",
+    ref: "Coran 2:185"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ماذا يجب على المريض أو المسافر فعله خلال شهر رمضان بحسب توجيه القرآن الكريم؟",
+    options: [
+      "أن يذبح شاة فدية عن كل يوم",
+      "أن يصوم عدداً من أيام أخر لاحقاً",
+      "ليس عليه أي قضاء أو تعويض",
+      "أن يضاعف عدد الصلوات المفروضة"
+    ],
+    explanation: "بيّن الله تعالى يسر الشريعة بإباحة الفطر للمريض والمسافر، على أن يتماثل الصيام بقضاء أيام أخر بعد رمضان.",
+    ref: "القرآن الكريم، سورة البقرة 2:185"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "According to the Quran, what should a person who is ill or on a journey during Ramadan do regarding fasting?",
+    options: [
+      "They must offer a sheep as charity",
+      "They must fast an equal number of other days later",
+      "They do not need to do anything at all",
+      "They must double their obligatory prayers"
+    ],
+    explanation: "Allah brings ease by permitting the sick person or traveler to break their fast and make up for those missed days during other days.",
+    ref: "Quran 2:185"
+  }
+},
+{
+  id: "pl_OBJECTIF_ZAKAT_263006",
+  difficulty: "moyen",
+  arabic: "وَإِيتَاءِ الزَّكَاةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Quel est le rôle principal de la Zakât dans la société musulmane tel qu\’enseigné dans la sunna et le Coran ?",
+    options: [
+      "Financer la construction des palais des dirigeants",
+      "Constituer un trésor personnel pour le calife",
+      "Purifier les biens du donateur et aider les pauvres",
+      "Payer les impôts des commerçants étrangers"
+    ],
+    explanation: "La Zakât est un pilier de l\’islam qui permet de purifier la richesse de celui qui la donne tout en subvenant aux besoins des catégories de bénéficiaires mentionnées par la loi divine.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ما هي الغاية الأساسية من تشريع الزكاة في المجتمع المسلم كما دلّت النصوص الشرعية؟",
+    options: [
+      "تمويل بناء القصور الفخمة للحكام",
+      "تكوين خزانة مالية خاصة بالخلفاء",
+      "تطهير أموال المزكي ومساعدة المحتاجين",
+      "دفع ضرائب التجار الوافدين من الخارج"
+    ],
+    explanation: "الزكاة ركن عظيم تُطهر أموال المسلم وتكفل سدّ حاجات الفقراء والمحتاجين وفق المصارف الشرعية المحددة.",
+    ref: "صحيح البخاري 8"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What is the primary purpose of Zakât in Muslim society as taught by the Quran and Sunnah?",
+    options: [
+      "To finance the construction of rulers\’ palaces",
+      "To accumulate personal wealth for the treasury",
+      "To purify the donor\’s wealth and help the needy",
+      "To pay taxes for foreign merchants"
+    ],
+    explanation: "Zakât is a pillar of Islam that purifies the wealth of the giver while fulfilling the needs of the rightful beneficiaries specified by Islamic law.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pl_MEilleur_oeuvRE_263007",
+  difficulty: "difficile",
+  arabic: "أَىُّ الْعَمَلِ أَفْضَلُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Lorsqu\’on interrogea le Prophète ﷺ sur la meilleure action (parmi les fondements après la foi), que répondit-il en premier dans ce hadith rapporté par Abou Hurayra ?",
+    options: [
+      "La foi en Allah et en Son Messager, puis le Jihad",
+      "Le jeûne de trois jours chaque mois",
+      "L\’accomplissement de la Omra à chaque Ramadan",
+      "La lecture quotidienne de tout le Coran"
+    ],
+    explanation: "Le Prophète ﷺ a classé la foi en Allah et Son Messager comme la meilleure des actions, suivie de la lutte (le Jihad) dans le sentier d\’Allah, puis du pèlerinage agréé.",
+    ref: "Sahih al-Bukhari 26"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "عندما سُئل النبي ﷺ عن أي العمل أفضل، ماذا كان الجواب الأول في حديث أبي هريرة رضي الله عنه؟",
+    options: [
+      "إيمان بالله ورسوله ثم الجهاد في سبيله",
+      "صيام ثلاثة أيام من كل شهر قمري",
+      "أداء العمرة في شهر رمضان المبارك",
+      "ختم القرآن الكريم كاملاً كل أسبوع"
+    ],
+    explanation: "بيّن رسول الله ﷺ أن أفضل الأعمال هو الإيمان بالله ورسوله، يليه الجهاد في سبيل الله، ثم الحج المبرور.",
+    ref: "صحيح البخاري 26"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "When the Prophet ﷺ was asked about the best deed, what did he place first in the narration transmitted by Abu Hurayra?",
+    options: [
+      "Belief in Allah and His Messenger, then Jihad",
+      "Fasting three days of every month",
+      "Performing Umrah in every Ramadan",
+      "Reciting the entire Quran daily"
+    ],
+    explanation: "The Prophet ﷺ replied that the best deed is belief in Allah and His Messenger, followed by striving (Jihad) in Allah\’s cause, and then an accepted pilgrimage.",
+    ref: "Sahih al-Bukhari 26"
+  }
+},
+{
+  id: "pl_DISTRIBUTION_ZAKAT_263008",
+  difficulty: "difficile",
+  arabic: "أَعْطَى رَهْطًا وَسَعْدٌ جَالِسٌ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Dans le récit où le Prophète ﷺ distribua la Zakât à un groupe de personnes tout en en omettant une qui semblait pieuse à Sa\’d ibn Abi Waqqas, que lui enseigna le Prophète ﷺ ?",
+    options: [
+      "Qu\’il ne faut jamais donner aux pauvres des tribus éloignées",
+      "Que le Prophète donne parfois à un homme par craintes qu\’il ne chute, alors qu\’Allah le dispense",
+      "Que la Zakât ne doit être distribuée qu\’aux savants",
+      "Qu\’il faut obligatoirement consulter tous ses compagnons avant chaque don"
+    ],
+    explanation: "Le Prophète ﷺ expliqua qu\’il donnait parfois à certaines personnes pour raffermir leur cœur ou les préserver, tout en ayant une haute estime pour d\’autres croyants.",
+    ref: "Sahih al-Bukhari 27"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "في القصة التي قسم فيها النبي ﷺ الصدقة وترك رجلاً أعجب سعد بن أبي ماذا، ماذا علّمه النبي ﷺ؟",
+    options: [
+      "أنه لا يجوز إعطاء الصدقة إلا للأقارب حصراً",
+      "أنه قد يعطي الرجل خوفاً من كفره أو تأليفاً لقلبه مع ثقته بغيره",
+      "أنه يجب توزيع الزكاة على العلماء حصراً",
+      "أنه لا بد من استشارة جميع الصحابة قبل أي توزيع"
+    ],
+    explanation: "أوضح النبي ﷺ أنه يعطي بعض الناس تأليفاً لقلوبهم أو لحمايتهم من الفتنة، رغم محبته وإيمانه بالآخرين.",
+    ref: "صحيح البخاري 27"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "In the narration where the Prophet ﷺ distributed charity while leaving out a man whom Sa\’d ibn Abi Waqqas admired, what did the Prophet ﷺ teach him?",
+    options: [
+      "That charity should only be given to close relatives",
+      "That he sometimes gives to a man out of concern for his faith, while trusting others completely",
+      "That Zakat must only be distributed to scholars",
+      "That all companions must be consulted before any distribution"
+    ],
+    explanation: "The Prophet ﷺ explained that he sometimes gives to certain individuals to reconcile their hearts or protect them from temptation, while holding strong faith in others.",
+    ref: "Sahih al-Bukhari 27"
+  }
+},

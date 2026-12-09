@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-05-26)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_101",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Comment commence la sourate Az-Zalzalah (99) ?",
+    options: [
+      "Quand la terre tremblera d’un violent tremblement,",
+      "Louange à Allah, Maître des mondes,",
+      "Dis : Il est Allah, Unique.",
+      "Par l\’aube !"
+    ],
+    explanation: "La sourate Az-Zalzalah s\’ouvre sur l\’évocation du grand tremblement de terre qui marquera les prémices de l\’Heure.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "كيف تبدأ سورة الزلزلة؟",
+    options: [
+      "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+      "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "وَالْفَجْرِ"
+    ],
+    explanation: "تفتتح سورة الزلزلة بذكر زلزلة الأرض العظيمة التي تحدث عند قيام الساعة.",
+    ref: "القرآن الكريم 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "How does Surah Az-Zalzalah begin?",
+    options: [
+      "When the earth is shaken with its [final] earthquake,",
+      "[All] praise is [due] to Allah, Lord of the worlds -",
+      "Say, \"He is Allah, [who is] One,\"",
+      "By the dawn"
+    ],
+    explanation: "Surah Az-Zalzalah begins by describing the mighty tremor of the earth that precedes the Day of Judgement.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_SUN_THRONE_7584",
+  difficulty: "moyen",
+  arabic: "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le Prophète ﷺ, quel est le \’lieu de repos\’ (mustaqarr) de l\’orbe du soleil lorsqu\’il accomplit sa course ?",
+    options: [
+      "Au centre de la galaxie",
+      "Sous le Trône d\’Allah",
+      "Au-dessus des sept cieux",
+      "Dans l\’océan cosmique"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a expliqué, en interrogeant ses Compagnons, que le soleil se rend sous le Trône (al-\’Arsh) pour se prosterner et demander la permission de repartir.",
+    ref: "Sahih Muslim 7584"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "على حسب بيان النبي ﷺ، أين مستقر الشمس عندما تجري لمستقر لها؟",
+    options: [
+      "في مركز المجرة",
+      "تحت العرش",
+      "فوق السماوات السبع",
+      "في المحيط الكونى"
+    ],
+    explanation: "بين النبي ﷺ أن الشمس تسجد تحت العرش وتستأذن بالرجوع كل يوم كما جاء في الحديث الصحيح.",
+    ref: "صحيح مسلم 7584"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to the Prophet ﷺ, what is the resting place of the sun when it glides to its appointed destination?",
+    options: [
+      "At the center of the galaxy",
+      "Under the Throne of Allah",
+      "Above the seven heavens",
+      "In the cosmic ocean"
+    ],
+    explanation: "The Prophet ﷺ explained that the sun travels until it reaches its resting place under the Throne to prostrate and seek permission to rise again.",
+    ref: "Sahih Muslim 7584"
+  }
+},
+{
+  id: "qr_TAFSIR_SADI_14_7",
+  difficulty: "difficile",
+  arabic: "وَلَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans le Tafsir de l\’imam As-Sa\’di, comment est généralement interprété le surplus promis dans le verset \’Si vous êtes reconnaissants, très certainement J\’augmenterai [mes bienfaits] pour vous\’ ?",
+    options: [
+      "Uniquement par une augmentation des richesses matérielles ici-bas",
+      "Par la promesse du pardon des péchés majeurs",
+      "Par l\’accroissement des bienfaits d\’ici-bas et de l\’au-delà, ainsi que par la constance dans la foi",
+      "Par l\’extension du territoire des croyants"
+    ],
+    explanation: "L\’imam As-Sa\’di explicite que la reconnaissance (shukr) englobe l\’obéissance à Allah, ce qui entraîne l\’augmentation des bienfaits spirituels et temporels.",
+    ref: "Taysir al-Karim ar-Rahman (Tafsir as-Sa\’di), Coran 14:7"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في تفسير الإام السعدي، كيف يُفسر عادةً قوله تعالى: {وَلَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ}؟",
+    options: [
+      "بزيادة الأموال المادية فقط في الدنيا",
+      "بالوعد بمغفرة الكبائر",
+      "بزيادة نعم الدنيا والآخرة والثبات على الإيمان",
+      "باتساع رقعة أراضي المؤمنين"
+    ],
+    explanation: "يوضح الإمام السعدي أن شكر النعم بطاعة المنعم يوجب دوامها وزيادتها في الدين والدنيا.",
+    ref: "تيسير الكريم الرحمن في تفسير كلام المنان (تفسير السعدي)، سورة إبراهيم 14:7"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In the Tafsir of Imam As-Sa\’di, how is the increase promised in the verse \’If you are grateful, I will surely increase you [in favor]\’ generally understood?",
+    options: [
+      "Solely through an increase in worldly wealth",
+      "Through the promise of forgiveness for major sins",
+      "Through the increase of blessings in this world and the Hereafter, along with steadfastness in faith",
+      "Through the geographical expansion of the believers"
+    ],
+    explanation: "Imam As-Sa\’di explains that gratitude (shukr) by obeying Allah results in the continuous increase of both spiritual and material blessings.",
+    ref: "Taysir al-Karim ar-Rahman (Tafsir as-Sa\’di), Quran 14:7"
+  }
+},
+{
+  id: "qr_MESSENGERS_SIGNS_7568",
+  difficulty: "moyen",
+  arabic: "مَا مِنَ الْأَنْبِيَاءِ مِنْ نَبِيٍّ إِلَّا قُدِّرَ لَهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon un hadith rapporté dans Sahih Muslim, par quoi le Prophète ﷺ se distingue-t-il principalement des autres prophètes quant aux miracles reçus ?",
+    options: [
+      "Il a reçu la Révélation (le Coran) qu\’Allah lui a révélée, espérant avoir le plus de suiveurs",
+      "Il a reçu la capacité de fendre la lune en deux comme unique miracle permanent",
+      "Il n\’a reçu aucun miracle physique contrairement à eux",
+      "Il pouvait ressusciter les morts par la permission d\’Allah"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que chaque prophète a reçu des miracles qui ont fait croire les hommes, mais que ce qui lui a été confié est principalement la Révélation (le Coran).",
+    ref: "Sahih Muslim 7568"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "حسب حديث في صحيح مسلم، بماذا خصّ الله النبي ﷺ أكثر من غيره من الأنبياء من حيث المعجزات؟",
+    options: [
+      "أُعطي الوحي (القرآن) الذي أوحاه الله إليه، ويرجو أن يكون أكثرهم تابعاً",
+      "أُعطي معجزة انشقاق القمر كمعجزة وحيدة",
+      "لم يُعطَ أي معجزة حسية بخلافهم",
+      "كان يحيي الموتى بإذن الله"
+    ],
+    explanation: "بين النبي ﷺ أن الله أعطى كل نبي من الآيات ما آمن به البشر، وأن الذي أوتيَه هو الوحي العظيم (القرآن الكريم).",
+    ref: "صحيح مسلم 7568"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to a hadith in Sahih Muslim, how does the Prophet ﷺ distinguish his primary sign from those given to previous prophets?",
+    options: [
+      "He was given the Revelation (the Quran) revealed by Allah, hoping to have the most followers",
+      "He was given the splitting of the moon as his only permanent miracle",
+      "He was given no physical signs unlike them",
+      "He could revive the dead by Allah\’s permission"
+    ],
+    explanation: "The Prophet ﷺ explained that every prophet was given signs that people believed in, but what he was specifically conferred with was the divine Revelation (the Quran).",
+    ref: "Sahih Muslim 7568"
+  }
+},
+{
+  id: "qr_UMM_AL_QURAN",
+  difficulty: "facile",
+  arabic: "فاتحة الكتاب",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel est un des noms célèbres de la sourate Al-Fatihah, qui signifie \’la Mère du Coran\’ ?",
+    options: [
+      "Al-Mu\’awwidhatayn",
+      "Ayat al-Kursi",
+      "Surat al-Mulk",
+      "Umm al-Quran"
+    ],
+    explanation: "Al-Fatihah est appelée Umm al-Quran (la Mère du Coran) car elle contient l\’essentiel des sens généraux du Livre saint.",
+    ref: "Tafsir as-Sa\’di / Sahih al-Bukhari"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو أحد الأسماء الشهيرة لسورة الفاتحة والذي يعني \’أم القرآن\’؟",
+    options: [
+      "المعوذتان",
+      "آية الكرسي",
+      "سورة الملك",
+      "أم القرآن"
+    ],
+    explanation: "تسمى الفاتحة بأم القرآن لاحتوائها على معاني الكتاب الأساسية.",
+    ref: "تفسير السعدي / صحيح البخاري"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is one of the famous names of Surah Al-Fatihah, meaning \’the Mother of the Quran\’?",
+    options: [
+      "Al-Mu\’awwidhatayn",
+      "Ayat al-Kursi",
+      "Surat al-Mulk",
+      "Umm al-Quran"
+    ],
+    explanation: "Al-Fatihah is called Umm al-Quran (the Mother of the Quran) because it encompasses the foundational meanings of the Holy Book.",
+    ref: "Tafsir as-Sa\’di / Sahih al-Bukhari"
+  }
+},
+{
+  id: "qr_AYAT_AL_KURSI_REF",
+  difficulty: "moyen",
+  arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans quelle sourate se trouve le verset majestueux connu sous le nom d\’Ayat al-Kursi ?",
+    options: [
+      "Ali \’Imran",
+      "Al-Baqarah",
+      "An-Nisa",
+      "Al-Ma\’idah"
+    ],
+    explanation: "Ayat al-Kursi est le verset 255 de la sourate Al-Baqarah, le plus grand verset du Coran.",
+    ref: "Coran 2:255"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في أي سورة توجد الآية العظيمة المعروفة بآية الكرسي؟",
+    options: [
+      "آل عمران",
+      "البقرة",
+      "النساء",
+      "المائدة"
+    ],
+    explanation: "آية الكرسي هي الآية رقم 255 من سورة البقرة، وهي أعظم آية في كتاب الله.",
+    ref: "القرآن الكريم 2:255"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In which Surah is the magnificent verse known as Ayat al-Kursi found?",
+    options: [
+      "Ali \’Imran",
+      "Al-Baqarah",
+      "An-Nisa",
+      "Al-Ma\’idah"
+    ],
+    explanation: "Ayat al-Kursi is verse 255 of Surah Al-Baqarah, recognized as the greatest verse in the Quran.",
+    ref: "Quran 2:255"
+  }
+},
+{
+  id: "qr_SURAH_NUMBERS_BAQARAH",
+  difficulty: "facile",
+  arabic: "سُورَةُ الْبَقَرَةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel est le rang (numéro) de la sourate Al-Baqarah dans l\’ordre officiel du Coran ?",
+    options: [
+      "Première sourate",
+      "Dixième sourate",
+      "Deuxième sourate",
+      "Dernière sourate"
+    ],
+    explanation: "La sourate Al-Baqarah est la plus longue sourate du Coran et vient immédiatement après Al-Fatihah, occupant la deuxième position.",
+    ref: "Ordre traditionnel du Mushaf"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو ترتيب سورة البقرة في المصحف الشريف؟",
+    options: [
+      "السورة الأولى",
+      "السورة العاشرة",
+      "السورة الثانية",
+      "السورة الأخيرة"
+    ],
+    explanation: "سورة البقرة هي أطول سور القرآن الكريم وتأتي في المرتبة الثانية بعد سورة الفاتحة مباشرة.",
+    ref: "الترتيب التوقيفي للمصحف الشريف"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is the numerical order of Surah Al-Baqarah in the Mushaf?",
+    options: [
+      "The first Surah",
+      "The tenth Surah",
+      "The second Surah",
+      "The final Surah"
+    ],
+    explanation: "Surah Al-Baqarah is the longest Surah in the Quran and immediately follows Al-Fatihah as the second Surah.",
+    ref: "Traditional Mushaf Order"
+  }
+},
+{
+  id: "qr_PATIENCE_SADI_2_153",
+  difficulty: "moyen",
+  arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon l\’exégèse d\’As-Sa\’di, comment le croyant doit-il comprendre l\’association entre \’la patience\’ (as-sabr) et \’la prière\’ (as-salah) dans le verset 2:153 ?",
+    options: [
+      "La prière est le plus grand secours spirituel, soutenue par la patience face aux épreuves",
+      "Elles ne concernent que les prophètes et non la communauté",
+      "Il s\’agit uniquement de prier la nuit en période de guerre",
+      "La patience remplace complètement la prière en voyage"
+    ],
+    explanation: "L\’imam As-Sa\’di explique qu\’Allah ordonne aux croyants de chercher aide et réconfort à travers la patience de l\’âme et la pratique assidue de la prière.",
+    ref: "Taysir al-Karim ar-Rahman (Tafsir as-Sa\’di), Coran 2:153"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "وفقاً لتفسير السعدي، كيف يفهم المؤمن الجمع بين الصبر والصلاة في قوله تعالى: {اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ}؟",
+    options: [
+      "الصلاة أكبر مدد روحي يعينها الصبر على ثقل التكاليف والمصائب",
+      "هما خاصتان بالأنبياء فقط دون الأمة",
+      "المقصود بهما صلاة الليل حصراً وقت الحروب",
+      "الصبر يغني عن الصلاة تماماً في السفر"
+    ],
+    explanation: "يوضح الإمام السعدي أن الله أمر عباده بالاستعانة على أمورهم الدينية والدنيوية بالصبر بحبس النفس وبالصلاة التي تنهى عن الفحشاء وتصل العبد بربه.",
+    ref: "تيسير الكريم الرحمن (تفسير السعدي)، سورة البقرة 2:153"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to As-Sa\’di\’s exegesis, how should the believer understand the pairing of \’patience\’ and \’prayer\’ in verse 2:153?",
+    options: [
+      "Prayer is the greatest spiritual aid, supported by patience in facing hardships",
+      "They apply exclusively to prophets and not the community",
+      "It refers strictly to praying at night during times of war",
+      "Patience completely replaces the need for prayer while traveling"
+    ],
+    explanation: "Imam As-Sa\’di explains that Allah commands believers to seek assistance and inner strength through spiritual patience and steadfastness in prayer.",
+    ref: "Taysir al-Karim ar-Rahman (Tafsir as-Sa\’di), Quran 2:153"
+  }
+},

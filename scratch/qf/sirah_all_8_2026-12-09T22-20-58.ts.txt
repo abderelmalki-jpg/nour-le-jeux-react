@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-20-58)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "sr_INTENTIONS_101",
+  difficulty: "facile",
+  arabic: "إِنَّمَا الأَعْمَالُ بِالنَّيَّاتِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon le célèbre hadith rapporté par Omar ibn al-Khattâb, par quoi les actions sont-elles jugées auprès d\’Allah ?",
+    options: [
+      "Par les intentions",
+      "Uniquement par la parole",
+      "Par la vitesse d\’exécution",
+      "Par la fatigue ressentie"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la valeur et l\’acceptation de nos actions dépendent de l\’intention sincère qui se trouve dans notre cœur.",
+    ref: "Sahih al-Bukhari 1"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "على ماذا تُبنى الأعمال وتُقاس قيمتها عند الله تعالى بحسب الحديث الشهير؟",
+    options: [
+      "بالنيات",
+      "بالأقوال فقط",
+      "بسرعة العمل",
+      "بمقدار التعب"
+    ],
+    explanation: "أخبر النبي ﷺ أن الأعمال بالنيات، وأن لكل امرئ ما نوى.",
+    ref: "صحيح البخاري 1"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to the famous hadith narrated by Umar ibn al-Khattab, how are actions judged by Allah?",
+    options: [
+      "By intentions",
+      "Only by spoken words",
+      "By the speed of execution",
+      "By physical tiredness"
+    ],
+    explanation: "The Prophet ﷺ taught that deeds are judged by intentions, and every person will get the reward according to what they intended.",
+    ref: "Sahih al-Bukhari 1"
+  }
+},
+{
+  id: "sr_REVELATION_102",
+  difficulty: "moyen",
+  arabic: "الرُّؤْيَا الصَّالِحَةُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Sous quelle forme la Révélation a-t-elle commencé pour le Prophète ﷺ avant la venue de l\’ange Jibril à la grotte de Hira ?",
+    options: [
+      "Par des messages écrits dans le ciel",
+      "Par des visions (rêves véridiques) claires comme l\’aube",
+      "Par une voix mystérieuse en plein jour",
+      "Par des révélations à ses compagnons"
+    ],
+    explanation: "Selon Aïcha (qu\’Allah l\’agrée), les débuts de la Révélation se sont manifestés par de bons rêves véridiques qui se réalisait toujours avec exactitude.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "بماذا بداء الوحي لرسول الله ﷺ في أول الأمر قبل مجيء الملك في غار حراء؟",
+    options: [
+      "برسائل مكتوبة في السماء",
+      "بالرؤيا الصادقة الصالحة مثل فلق الصبح",
+      "صوت غامض في النهار",
+      "وحي ينزل على أصحابه"
+    ],
+    explanation: "أوضحت أم المؤمنين عائشة رضي الله عنها أن أول ما بُدئ به رسول الله ﷺ من الوحي هو الرؤيا الصادقة في النوم.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In what form did the Divine Inspiration (Wahy) first begin for the Prophet ﷺ before the angel came to Cave Hira?",
+    options: [
+      "Through written messages in the sky",
+      "Through true, clear dreams resembling bright daylight",
+      "Through a mysterious voice in broad daylight",
+      "Through revelations given to his companions"
+    ],
+    explanation: "According to Aisha (may Allah be pleased with her), the commencement of the revelation was in the form of good, true dreams that always came true like bright daylight.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_FRATERNITY_103",
+  difficulty: "facile",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "D\’après un hadith rapporté par Anas ibn Malik, que doit souhaiter un vrai croyant pour son frère en islam ?",
+    options: [
+      "D\’avoir plus de richesses que lui",
+      "De réussir sans effort",
+      "Ce qu\’il aime pour lui-même",
+      "De vivre loin de lui"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « N\’est pas [pleinement] croyant l\’un de vous jusqu\’à ce qu\’il aime pour son frère ce qu\’il aime pour lui-même. »",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما الذي يجب على المسلم أن يتمناه لأخيه المسلم بحسب توجيه النبي ﷺ؟",
+    options: [
+      "أن يكون أكثر منه مالاً",
+      "أن ينجح بلا تعب",
+      "ما يحبه لنفسه من الخير",
+      "أن يعيش بعيداً عنه"
+    ],
+    explanation: "قال النبي ﷺ: «لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ» رواه البخاري.",
+    ref: "صحيح البخاري 13"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to a hadith narrated by Anas ibn Malik, what should a true believer wish for their fellow Muslim brother or sister?",
+    options: [
+      "To have more wealth than themselves",
+      "To succeed without any effort",
+      "What they love for themselves",
+      "To live far away from them"
+    ],
+    explanation: "The Prophet ﷺ said: «None of you will have faith till he wishes for his (Muslim) brother what he likes for himself.»",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "sr_QURAN_RECITATION_104",
+  difficulty: "difficile",
+  arabic: "لاَ تُحَرِّكْ بِهِ لِسَانَكَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Pourquoi le Prophète ﷺ remuait-il rapidement ses lèvres lors de la descente du Coran au début ?",
+    options: [
+      "Il craignait d\’oublier le texte et voulait s\’empresser de le répéter",
+      "Il transmettait immédiatement le verset à ses compagnons",
+      "Il récitait une prière personnelle en même temps",
+      "Il essayait de parler avec l\’ange Jibril"
+    ],
+    explanation: "Ibn Abbas a expliqué le verset « Ne remue pas ta langue pour hâter sa récital » en montrant que le Prophète ﷺ subissait une grande difficulté au début et s\’empressait de répéter la révélation.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "لماذا كان النبي ﷺ يعجل ويحرك شفتيه بسرعة عند نزول الوحي بالقرآن في بدايته؟",
+    options: [
+      "حرصاً على حفظه وخوفاً من تفلته",
+      "ليبلغه لأصحابه فوراً",
+      "لكثرة دعائه واستغفاره",
+      "للتحدث مع الملك جبريل"
+    ],
+    explanation: "بين ابن عباس في تفسير قول الله تعالى {لا تحرك به لسانك لتعجل به} أن النبي ﷺ كان يعالج من التنزيل شدة وكان يحرك شفتيه حرصاً على حفظه.",
+    ref: "صحيح البخاري 5"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Why did the Prophet ﷺ move his lips quickly when the Quranic revelation was descending upon him initially?",
+    options: [
+      "He wanted to rush and repeat it quickly so he wouldn\’t forget it",
+      "He was immediately teaching it to his companions",
+      "He was reciting personal prayers at the same time",
+      "He was trying to converse directly with the angel"
+    ],
+    explanation: "Ibn Abbas explained the verse «Move not your tongue concerning (the Quran) to make haste therewith» by noting that the Prophet ﷺ used to bear the revelation with great effort and move his lips quickly to retain it.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "sr_HERACLIUS_105",
+  difficulty: "difficile",
+  arabic: "هِرَقْلُ عَظِيمُ الرُّومِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "À qui l\’empereur romain Héraclius a-t-il posé des questions précises sur le Prophète ﷺ lorsqu\’il était en voyage de commerce au Sham ?",
+    options: [
+      "À Abou Bakr as-Siddiq",
+      "À un moine chrétien",
+      "À Abou Sufyan ibn Harb",
+      "À Ali ibn Abi Talib"
+    ],
+    explanation: "Héraclius a interrogé Abou Sufyan (qui n\’était pas encore musulman à l\’époque) et sa caravane de Quraych pour en savoir plus sur le caractère et l\’enseignement du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 7"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من هو الشخص الذي أرسل الإمبراطور هرققل في طلبه ليسأله عن صفات النبي ﷺ وأخلاقه أثناء وجوده بالشام؟",
+    options: [
+      "أبو بكر الصديق",
+      "راهب نصراني",
+      "أبو سفيان بن حرب",
+      "علي بن أبي طالب"
+    ],
+    explanation: "أرسل هرققل إلى أبي سفيان بن حرب في ركب من قريش وكانوا تجاراً بالشام ليسأله عن نسب النبي وأفعاله.",
+    ref: "صحيح البخاري 7"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Whom did the Roman Emperor Heraclius summon and question regarding the characteristics of the Prophet ﷺ while they were trading in Sham?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "A Christian monk",
+      "Abu Sufyan ibn Harb",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Heraclius sent for Abu Sufyan bin Harb and his Quraishi merchant companions to ask them detailed questions about the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari 7"
+  }
+},
+{
+  id: "sr_KAVE_HIRA_106",
+  difficulty: "facile",
+  arabic: "غَارُ حِرَاءٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans quel lieu le Prophète ﷺ aimait-il se retirer pour adorer Allah et méditer avant de recevoir la première Révélation ?",
+    options: [
+      "Dans la mosquée de La Mecque",
+      "Dans la grotte de Hira",
+      "Sur le mont Uhud",
+      "Dans une oasis de Médine"
+    ],
+    explanation: "Le Prophète ﷺ aimait la solitude et passait de nombreuses nuits en adoration exclusive dans la grotte de Hira, située sur le mont An-Nour.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هو المكان الذي كان يحب النبي ﷺ الخلوة فيه والعبادة قبل نزول الوحي عليه؟",
+    options: [
+      "مسجد مكة",
+      "غار حراء",
+      "جبل أحد",
+      "واحة في المدينة"
+    ],
+    explanation: "حُبّب إلى النبي ﷺ الخلاء، فكان يذهب إلى غار حراء فيعبد الله فيه الليالي ذوات العدد.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Where did the Prophet ﷺ love to go into seclusion to worship Allah and reflect before receiving the first Revelation?",
+    options: [
+      "In the mosque of Makkah",
+      "In the cave of Hira",
+      "On Mount Uhud",
+      "In an oasis near Madinah"
+    ],
+    explanation: "The love of seclusion was bestowed upon the Prophet ﷺ, and he used to worship continuously in seclusion in the cave of Hira.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_ANGEL_CHAIR_107",
+  difficulty: "moyen",
+  arabic: "بَيْنَ السَّمَاءِ وَالأَرْضِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Que vit le Prophète ﷺ assis sur un trône entre le ciel et la terre après la période d\’interruption de la Révélation (Fatrat al-Wahy) ?",
+    options: [
+      "Un nuage lumineux gigantesque",
+      "Une armée d\’anges protecteurs",
+      "Une lumière aveuglante sans forme",
+      "L\’ange (Jibril) qui était venu le voir à Hira"
+    ],
+    explanation: "Jabir ibn Abdillah rapporte que le Prophète ﷺ vit à nouveau le même ange qui était venu le voir à Hira, assis sur un siège entre le ciel et la terre, ce qui l\’impressionna vivement.",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من الذي رآه النبي ﷺ جالساً على كرسي بين السماء والأرض بعد فترة انقطاع الوحي؟",
+    options: [
+      "سحابة ضخمة من النور",
+      "جيش من الملائكة الحارسين",
+      "نور ساطع بلا شكل محدد",
+      "الملك الذي جاءه في حراء"
+    ],
+    explanation: "روى جابِرُ بنُ عَبْدِ اللَّهِ رضي الله عنه أنه رأى الملك الذي جاءه بحراء جالساً على كرسي بين السماء والأرض.",
+    ref: "صحيح البخاري 4"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Who did the Prophet ﷺ see sitting on a chair between the sky and the earth after the period of pause in revelation (Fatrat al-Wahy)?",
+    options: [
+      "A giant luminous cloud",
+      "An army of protective angels",
+      "A blinding light with no specific form",
+      "The same angel who had visited him at Hira"
+    ],
+    explanation: "Jabir ibn Abdullah narrated that the Prophet ﷺ looked up and saw the same angel who had visited him at Hira sitting on a chair between the sky and the earth.",
+    ref: "Sahih al-Bukhari 4"
+  }
+},
+{
+  id: "sr_HIJRA_ADAB_108",
+  difficulty: "facile",
+  arabic: "إِنَّ اللَّهَ مَعَنَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quelle fut la belle parole de réconfort prononcée par le Prophète ﷺ à Abou Bakr alors qu\’ils étaient cachés dans la grotte de Thawr ?",
+    options: [
+      "« Ne t\’afflige point, certes Allah est avec nous. »",
+      "« Ne crains rien, l\’armée arrive pour nous secourir. »",
+      "« Ils ne pourront jamais trouver cette grotte. »",
+      "« Repose-toi, je vais monter la garde toute la nuit. »"
+    ],
+    explanation: "Durant la Hijra, face aux poursuivants de Quraych postés près de l\’entrée de la grotte, le Prophète ﷺ a fait preuve d\’une confiance absolue en Allah en prononçant ces mots rapportés dans le Coran.",
+    ref: "Coran 9:40"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هي الكلمات العظيمة التي قالها النبي ﷺ لأبي بكر رضي الله عنه وهما في غار ثور وخاف المشركون من وصولهم إليهما؟",
+    options: [
+      "لا تحزن إن الله معنا",
+      "لا تخف فالجيش في طريقهم إلينا",
+      "لن يتمكن أحد من اكتشاف هذا الغار",
+      "نم، فسأحرسك طوال الليل"
+    ],
+    explanation: "أثناء الهجرة النبوية وعندما كان المشركون على باب الغار، طمأن النبي ﷺ صاحبه بقوله: {لا تحزن إن الله معنا} كما ورد في سورة التوبة.",
+    ref: "التوبة 9:40"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What comforting words did the Prophet ﷺ say to Abu Bakr while they were hiding in the Cave of Thawr during the migration?",
+    options: [
+      "« Do not grieve; indeed Allah is with us. »",
+      "« Do not fear; our army is coming to rescue us. »",
+      "« They will never be able to find this cave. »",
+      "« Rest now, I will keep watch all night long. »"
+    ],
+    explanation: "During the Hijra, when the pursuers were right outside the cave, the Prophet ﷺ showed complete trust in Allah and reassured Abu Bakr with these famous words mentioned in the Quran.",
+    ref: "Quran 9:40"
+  }
+},

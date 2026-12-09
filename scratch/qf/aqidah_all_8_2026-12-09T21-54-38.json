@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "aqidah",
+  "generatedAt": "2026-12-09T21:54:38.378Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "aq_BUNYAN_ISLAM_01",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Sur combien de piliers fondamentaux l'Islam est-il bâti, selon le hadith du Prophète ﷺ ?",
+        "options": [
+          "Cinq piliers",
+          "Quatre piliers",
+          "Six piliers",
+          "Sept piliers"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que l'Islam repose sur cinq fondements principaux : l'attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "على كم أركان أساسية بُني الإسلام بحسب حديث النبي ﷺ؟",
+        "options": [
+          "خمسة أركان",
+          "أربعة أركان",
+          "ستة أركان",
+          "سبعة أركان"
+        ],
+        "explanation": "بين النبي ﷺ أن الإسلام بني على خمسة: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، والحج، وصوم رمضان.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "Upon how many fundamental pillars is Islam built, according to the Prophet's ﷺ hadith?",
+        "options": [
+          "Five pillars",
+          "Four pillars",
+          "Six pillars",
+          "Seven pillars"
+        ],
+        "explanation": "The Prophet ﷺ explained that Islam is based on five essential foundations: testifying to faith, prayer, zakat, fasting Ramadan, and pilgrimage.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "aq_IMAN_BRANCHES_02",
+      "difficulty": "moyen",
+      "arabic": "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "D'après le hadith rapporté par Abou Hourayra (qu'Allah l'agrée), de combien de branches (environ) se compose la foi (al-îmân) ?",
+        "options": [
+          "Plus de trente branches",
+          "Plus de soixante branches",
+          "Exactement dix branches",
+          "Exactement cent branches"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante ou soixante-dix branches, dont la plus haute est le Tawhîd et la plus modeste est d'écarter un obstacle du chemin.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "بحسب الحديث الذي رواه أبو هريرة رضي الله عنه، من كم شعبة يتكون الإيمان تقريبا؟",
+        "options": [
+          "أكثر من ثلاثين شعبة",
+          "بضع وستون شعبة",
+          "عشر شعب בדיוק",
+          "مائة شعبة בדיוק"
+        ],
+        "explanation": "بيّن النبي ﷺ أن الإيمان بضع وستون أو بضع وسعون شعبة، أعلاها قول لا إله إلا الله وأدناها إماطة الأذى عن الطريق.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the hadith narrated by Abu Hurairah (may Allah be pleased with him), faith consists of approximately how many branches?",
+        "options": [
+          "More than thirty branches",
+          "More than sixty branches",
+          "Exactly ten branches",
+          "Exactly one hundred branches"
+        ],
+        "explanation": "The Prophet ﷺ stated that faith consists of more than sixty or seventy branches, the highest of which is the declaration of Tawhid and the lowest is removing an obstacle from the road.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "aq_HUB_BROTHER_03",
+      "difficulty": "facile",
+      "arabic": "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Que doit souhaiter le croyant pour son frère selon le hadith authentique du Prophète ﷺ ?",
+        "options": [
+          "Qu'il devienne plus riche que lui",
+          "Qu'il réussisse sans effort",
+          "Ce qu'il aime pour lui-même",
+          "Qu'il habite dans la même ville"
+        ],
+        "explanation": "La perfection de la foi fraternelle réside dans le fait de ressentir pour son prochain le même bien que l'on désire pour sa propre personne.",
+        "ref": "Sahih al-Bukhari 13"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ماذا ينبغي للمؤمن أن يحب لأخيه بحسب حديث النبي ﷺ الصحيح؟",
+        "options": [
+          "أن يصبح أغنى منه",
+          "أن ينجح بلا جهد",
+          "ما يحب لنفسه",
+          "أن يسكن في نفس المدينة"
+        ],
+        "explanation": "كمال الإيمان الأخوي يكمن في أن يتمنى المسلم لأخيه الخير الذي يحبه لنفسه من طاعة وخير.",
+        "ref": "صحيح البخاري ١٣"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What should a believer wish for his brother according to the authentic hadith of the Prophet ﷺ?",
+        "options": [
+          "That he becomes richer than him",
+          "That he succeeds without effort",
+          "What he loves for himself",
+          "That he lives in the same city"
+        ],
+        "explanation": "The perfection of faith and brotherhood is found when a person desires for their fellow Muslim the same goodness they desire for themselves.",
+        "ref": "Sahih al-Bukhari 13"
+      }
+    },
+    {
+      "id": "aq_HUB_PROPHET_04",
+      "difficulty": "moyen",
+      "arabic": "حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Selon le serment du Prophète ﷺ, nul ne complète sa foi tant que le Messager d'Allah n'est pas plus cher à son cœur que...",
+        "options": [
+          "Ses amis et ses voisins",
+          "Ses biens et son travail",
+          "Son pays et sa maison",
+          "Ses parents, ses enfants et tous les hommes"
+        ],
+        "explanation": "Cet amour authentique envers le Prophète ﷺ se traduit par le suivi de sa Sunna, la mise en pratique de son enseignement et la priorisation de son commandement.",
+        "ref": "Sahih al-Bukhari 14"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "بحسب قسم النبي ﷺ، لا يكتمل إيمان العبد حتى يكون رسول الله أحب إليه من...",
+        "options": [
+          "أصدقائه وجيرانه",
+          "أمواله وعمله",
+          "بلده ومنزله",
+          "والده وولده والناس أجمعين"
+        ],
+        "explanation": "هذا الحب الصادق للنبي ﷺ يتحقق باتباع سنته، وتطبيق هديه، وتقديم محبته وطاعته على كل حب دنيوي.",
+        "ref": "صحيح البخاري ١٤"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the oath of the Prophet ﷺ, no one perfects their faith until the Messenger of Allah is more beloved to them than...",
+        "options": [
+          "His friends and neighbors",
+          "His wealth and job",
+          "His country and house",
+          "His parents, children, and all people"
+        ],
+        "explanation": "This genuine love for the Prophet ﷺ is demonstrated by following his Sunnah, practicing his teachings, and prioritizing his guidance.",
+        "ref": "Sahih al-Bukhari 14"
+      }
+    },
+    {
+      "id": "aq_TAWHID_BASE_05",
+      "difficulty": "difficile",
+      "arabic": "الأُصُولُ الثَّلاثَةُ وَأَدِلَّتُهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quels sont les trois fondements essentiels que tout musulman doit impérativement connaître dans sa tombe, selon l'enseignement de l'Imam Muhammad ibn Abd al-Wahhab ?",
+        "options": [
+          "Connaître son Seigneur, sa religion et son Prophète Muhammad ﷺ",
+          "Connaître les cinq piliers, les six piliers de la foi et le Coran",
+          "Connaître la Mecque, Médine et Jérusalem",
+          "Connaître le fiqh, le hadith et le tafsir"
+        ],
+        "explanation": "L'ouvrage 'Al-Usul ath-Thalatha' expose ces trois questions fondamentales posées à chaque être humain après son enterrement : Qui est ton Seigneur ? Quelle est ta religion ? Qui est ton prophète ?",
+        "ref": "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هي الأصول الثلاثة العظيمة التي يجب على كل مسلم معرفتها في قبره بحسب إمام الدعوة محمد بن عبد الوهاب؟",
+        "options": [
+          "معرفة العبد ربه، ودينه، ونبيه محمداً ﷺ",
+          "معرفة أركان الإسلام، وأركان الإيمان، والقرآن الكريم",
+          "معرفة مكة، والمدينة، والقدس الشريف",
+          "معرفة الفقه، والحديث، والتفسير"
+        ],
+        "explanation": "يوضح كتاب 'الأصول الثلاثة' المسائل التي يُسأل عنها الإنسان في قبره: من ربك؟ وما دينك؟ ومن نبيك؟",
+        "ref": "الأصول الثلاثة (محمد بن عبد الوهاب)"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What are the three essential foundations that every Muslim must know in the grave, according to Imam Muhammad ibn Abd al-Wahhab?",
+        "options": [
+          "Knowing one's Lord, one's religion, and one's Prophet Muhammad ﷺ",
+          "Knowing the five pillars, the six pillars of faith, and the Quran",
+          "Knowing Makkah, Madinah, and Jerusalem",
+          "Knowing fiqh, hadith, and tafsir"
+        ],
+        "explanation": "The book 'Al-Usul ath-Thalatha' outlines these three fundamental questions asked of every human after burial: Who is your Lord? What is your religion? Who is your prophet?",
+        "ref": "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+      }
+    },
+    {
+      "id": "aq_QAWAID_ARBA_06",
+      "difficulty": "difficile",
+      "arabic": "الْقَوَاعِدُ الْأَرْبَعُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quel est le sujet principal traité dans le livre 'Al-Qawa'id al-Arba' (Les Quatre Règles) de l'Imam Muhammad ibn Abd al-Wahhab ?",
+        "options": [
+          "Les règles du pèlerinage et de la omra",
+          "La définition du Tawhîd et la compréhension du shirk des mécréants",
+          "Les règles de l'héritage en Islam",
+          "L'étiquette des repas et de l'hospitalité"
+        ],
+        "explanation": "Cet épineux traité enseigne quatre règles fondamentales permettant de distinguer le monothéisme authentique de l'associationnisme (shirk) pratiqué par les anciens polythéistes.",
+        "ref": "Al-Qawa'id al-Arba' (Muhammad ibn Abd al-Wahhab)"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هو الموضوع الأساسي الذي يناقشه كتاب 'القواعد الأربع' للإمام محمد بن عبد الوهاب؟",
+        "options": [
+          "أحكام الحج والعمرة",
+          "معرفة التوحيد وفهم الشرك الذي وقع فيه الكفار",
+          "أحكام المواريث في الإسلام",
+          "آداب الطعام والضيافة"
+        ],
+        "explanation": "يشرح هذا الرسالة المختصرة قواعد أربع تساعد المسلم على معرفة التوحيد وحقيقة الشرك الذي كان عليه المشركون الأوائل.",
+        "ref": "القواعد الأربع (محمد بن عبد الوهاب)"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What is the main subject covered in the book 'Al-Qawa'id al-Arba' (The Four Rules) by Imam Muhammad ibn Abd al-Wahhab?",
+        "options": [
+          "The rules of Hajj and Umrah",
+          "The definition of Tawhid and understanding the shirk of the disbelievers",
+          "The rules of inheritance in Islam",
+          "The etiquette of meals and hospitality"
+        ],
+        "explanation": "This concise treatise teaches four fundamental rules that help distinguish authentic monotheism from the polytheism practiced by past disbelievers.",
+        "ref": "Al-Qawa'id al-Arba' (Muhammad ibn Abd al-Wahhab)"
+      }
+    },
+    {
+      "id": "aq_WASITIYYA_07",
+      "difficulty": "difficile",
+      "arabic": "الْعَقِيدَةُ الْوَاسِطِيَّةُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "L'ouvrage 'Al-Aqida al-Wasitiyya', référence majeure de la croyance sunnite, a été rédigé par quel grand savant ?",
+        "options": [
+          "L'Imam Malik ibn Anas",
+          "L'Imam An-Nawawi",
+          "L'Imam Ibn Taymiyya",
+          "L'Imam Al-Bukhari"
+        ],
+        "explanation": "Ibn Taymiyya a rédigé cette épître concise à la demande d'un juge de Wasit (Irak) pour résumer la croyance du groupe sauvé (Ahl as-Sunnah wa-l-Jamâ'ah) concernant les noms, les attributs d'Allah et la foi.",
+        "ref": "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "كتاب 'العقيدة الواسطية'، وهو مرجع أساسي في العقيدة السنية، من هو مؤلفه؟",
+        "options": [
+          "الإمام مالك بن أنس",
+          "الإمام النووي",
+          "الإمام ابن تيمية",
+          "الإمام البخاري"
+        ],
+        "explanation": "كتب ابن تيمية هذه العقيدة تلبيتاً لطلب قاضٍ من واسط بالعراق، ليبين فيها عقيدة أهل السنة والجماعة في أسماء الله وصفاته والإيمان.",
+        "ref": "العقيدة الواسطية (ابن تيمية)"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "The book 'Al-Aqida al-Wasitiyya', a major reference in Sunni creed, was authored by which great scholar?",
+        "options": [
+          "Imam Malik ibn Anas",
+          "Imam An-Nawawi",
+          "Imam Ibn Taymiyya",
+          "Imam Al-Bukhari"
+        ],
+        "explanation": "Ibn Taymiyya wrote this concise treatise at the request of a judge from Wasit (Iraq) to summarize the creed of Ahl as-Sunnah wa-l-Jamâ'ah regarding Allah's names, attributes, and faith.",
+        "ref": "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+      }
+    },
+    {
+      "id": "aq_WAHHY_MODE_08",
+      "difficulty": "moyen",
+      "arabic": "أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "D'après le hadith de 'Aïcha (qu'Allah l'agrée) concernant la venue de la révélation, comment le Prophète ﷺ décrivait-il la forme la plus difficile de réception du wahi ?",
+        "options": [
+          "Comme une brise légère au coucher du soleil",
+          "Comme une écriture directe sur le sable",
+          "Comme un son de trompette lointain",
+          "Comme le tintement d'une cloche"
+        ],
+        "explanation": "Le Messager d'Allah ﷺ expliquait que la révélation lui venait parfois sous forme de tintement de cloche, ce qui était la modalité la plus lourde et difficile pour lui.",
+        "ref": "Sahih al-Bukhari 2"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "بحسب حديث عائشة رضي الله عنها في بدء الوحي، كيف وصف النبي ﷺ أشد صور نزول الوحي عليه؟",
+        "options": [
+          "كنسيم خفيف عند غروب الشمس",
+          "ككتابة مباشرة على الرمل",
+          "كصوت بوق بعيد",
+          "مثل صلصلة الجرس"
+        ],
+        "explanation": "بين النبي ﷺ أن الوحي كان يأتيه أحياناً مثل صلصلة الجرس، وهذا أشد أنواع الوحي عليه وأثقلها.",
+        "ref": "صحيح البخاري ٢"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the hadith of Aisha (may Allah be pleased with him) regarding the revelation, how did the Prophet ﷺ describe its hardest form of arrival?",
+        "options": [
+          "Like a gentle breeze at sunset",
+          "Like direct writing on sand",
+          "Like a distant trumpet sound",
+          "Like the ringing of a bell"
+        ],
+        "explanation": "The Messenger of Allah ﷺ explained that revelation sometimes came to him like the ringing of a bell, which was the hardest and heaviest form upon him.",
+        "ref": "Sahih al-Bukhari 2"
+      }
+    }
+  ],
+  "rejected": []
+}

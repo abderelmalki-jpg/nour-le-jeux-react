@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-24-26)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "sr_BUKHARI_03_001",
+  difficulty: "facile",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Sous quelle forme la révélation a-t-elle commencé pour le Prophète ﷺ avant l\’arrivée de l\’ange Jibril dans la grotte de Hira ?",
+    options: [
+      "Par un message écrit dans le ciel",
+      "Par des rêves véridiques et lumineux",
+      "Par une voix venue de la terre",
+      "Par une vision en plein jour"
+    ],
+    explanation: "Le début de la révélation s\’est manifesté par des rêves pieux et véridiques qui se réalisait avec clarté, semblables à la clarté de l\’aube.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "كيف بدأت الوحي والرسالة لرسول الله صلى الله عليه وسلم قبل نزول الملك في غار حراء؟",
+    options: [
+      "برسالة مكتوبة في السماء",
+      "بالرؤيا الصادقة الصالحة في النوم",
+      "صوت يأتي من الأرض",
+      "برؤية واضحة في النهار"
+    ],
+    explanation: "كان أول ما بُدئ به رسول الله صلى الله عليه وسلم من الوحي الرؤيا الصادقة التي تأتي مثل فلق الصبح.",
+    ref: "صحيح البخاري ٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In what form did the Divine Inspiration (Revelation) begin for the Prophet ﷺ before the angel appeared in the cave of Hira\’?",
+    options: [
+      "Through a written message in the sky",
+      "Through true and clear righteous dreams",
+      "Through a voice coming from the earth",
+      "Through a daytime vision"
+    ],
+    explanation: "The commencement of the Divine Inspiration was in the form of good dreams which came true like bright daylight.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_BUKHARI_03_002",
+  difficulty: "moyen",
+  arabic: "وَكُحِّبَ إِلَيْهِ الْخَلَاءُ فَكَانَ يَخْلُو بِغَارِ حِرَاءٍ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans quel endroit le Prophète ﷺ aimait-il se retirer pour méditer et adorer Allah avant le début de la prophétie ?",
+    options: [
+      "Dans la mosquée al-Haram",
+      "Sur le mont Uhud",
+      "Dans la grotte de Hira",
+      "Dans l\’oasis de Médine"
+    ],
+    explanation: "Le Prophète ﷺ aimait la solitude et se retirait dans la grotte de Hira pour s\’isoler et adorer Allah.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "في أي مكان كان النبي صلى الله عليه وسلم يحب أن يخلو بنفسه للعبادة والتفكر قبل النبوة؟",
+    options: [
+      "في المسجد الحرام",
+      "على جبل أحد",
+      "في غار حراء",
+      "في واحة المدينة"
+    ],
+    explanation: "حُبِّبَ إلى النبي صلى الله عليه وسلم الخلاء، فكان يخلو بغار حراء يتعبّد فيه.",
+    ref: "صحيح البخاري ٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Where did the Prophet ﷺ love to go in seclusion to worship Allah before the revelation began?",
+    options: [
+      "In Al-Masjid Al-Haram",
+      "On Mount Uhud",
+      "In the cave of Hira\’",
+      "In the oasis of Medina"
+    ],
+    explanation: "The love of seclusion was bestowed upon him, and he used to go into seclusion in the cave of Hira\’.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_BUKHARI_04_003",
+  difficulty: "moyen",
+  arabic: "رَفَعْتُ بَصَرِي فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon le récit de Jabir ibn Abdillah rapporté par Bukhari, qu\’a vu le Prophète ﷺ entre le ciel et la terre lors de la reprise de la révélation (Fatrah al-Wahy) ?",
+    options: [
+      "L\’ange Jibril assis sur un siège entre le ciel et la terre",
+      "Une lumière immense qui éclairait toute La Mecque",
+      "Un nuage blanc en forme de dôme",
+      "Des étoiles filantes traversant le ciel"
+    ],
+    explanation: "Le Prophète ﷺ a vu l\’ange qui lui était apparu à Hira, assis sur un siège entre le ciel et la terre, ce qui l\’a impressionné au point de demander qu\’on le couvre.",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "حسب حديث جابِرِ بنِ عَبدِ الله في الصحيح، ماذا رأى النبي صلى الله عليه وسلم في السماء بعد فترة الوحي؟",
+    options: [
+      "الملك الذي جاءه بحراء جالسًا على كرسي بين السماء والأرض",
+      "نورًا عظيمًا يضيء مكة المكرمة",
+      "سحابة بيضاء على شكل قبة",
+      "شهبًا تسقط من السماء"
+    ],
+    explanation: "رأى النبي صلى الله عليه وسلم الملَك الذي جاءه بحراء جالسًا على كرسي بين السماء والأرض فرُعِب منه.",
+    ref: "صحيح البخاري ٤"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to Jabir ibn Abdillah\’s narration in Bukhari, what did the Prophet ﷺ see between the sky and the earth when revelation resumed?",
+    options: [
+      "The angel sitting on a chair between the sky and the earth",
+      "An immense light illuminating all of Mecca",
+      "A white dome-shaped cloud",
+      "Shooting stars crossing the sky"
+    ],
+    explanation: "The Prophet ﷺ saw the same angel who had visited him at Hira\’ sitting on a chair between the sky and the earth.",
+    ref: "Sahih al-Bukhari 4"
+  }
+},
+{
+  id: "sr_BUKHARI_05_004",
+  difficulty: "difficile",
+  arabic: "لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Pourquoi le Prophète ﷺ bougeait-il rapidement ses lèvres lors de la descente du Coran, ce qui a motivé la révélation du verset 16 de la sourate Al-Qiyamah ?",
+    options: [
+      "Il récitait les versets à haute voix pour ses Compagnons",
+      "Il répétait la sourate précédente pour s\’entraîner",
+      "Il chantait les louanges d\’Allah en secret",
+      "Il répétait la révélation avec hâte pour ne pas l\’oublier"
+    ],
+    explanation: "Ibn Abbas explique que le Prophète ﷺ supportait une grande difficulté lors de la descente du Coran et s\’empressait de répéter les mots avec ses lèvres pour les retenir.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "لماذا كان النبي صلى الله عليه وسلم يحرك شفتيه بسرعة أثناء نزول القرآن، مما أدى لنزول الآية (لا تحرك به لسانك لتعجل به)؟",
+    options: [
+      "لأنه كان يقرأ الآيات بصوت عالٍ للصحابة",
+      "لأنه كان يراجع السورة السابقة",
+      "لأنه كان يسبح الله في سرّه",
+      "لأنه كان يعالج شدة التنزيل ويحاول حفظه بسرعة"
+    ],
+    explanation: "كان رسول الله صلى الله عليه وسلم يعالج من التنزيل شدة، وكان يحرك شفتيه لسرعة حفظ القرآن الكريم.",
+    ref: "صحيح البخاري ٥"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Why did the Prophet ﷺ move his lips quickly during the revelation of the Quran, prompting the verse \’Move not your tongue concerning (the Quran) to make haste therewith\’?",
+    options: [
+      "He was reciting the verses out loud to his Companions",
+      "He was reviewing the previous chapter",
+      "He was praising Allah in secret",
+      "He was eager to memorize and repeat the revelation quickly"
+    ],
+    explanation: "Ibn Abbas explained that the Prophet ﷺ used to bear the revelation with great trouble and used to move his lips quickly to retain it.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "sr_BUKHARI_07_005",
+  difficulty: "difficile",
+  arabic: "أَرْسَلَ إِلَيْهِ فِي رَكْبٍ مِنْ قُرَيْشٍ ـ وَكَانُوا تُجَّارًا بِالشَّأْمِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "À quelle occasion Abu Sufyan a-t-il rencontré l\’empereur romain Héraclius pour parler du Prophète ﷺ ?",
+    options: [
+      "Lors d\’une ambassade officielle envoyée par l\’Islam",
+      "Pendant un voyage de commerce à Sham (Syrie-Palestine) pendant la trêve",
+      "Durant le pèlerinage à Jérusalem",
+      "Après la conquête de La Mecque"
+    ],
+    explanation: "Abu Sufyan était à Sham avec une caravane de commerce de Quraysh lorsque Héraclius les a convoqués, pendant la période de trêve entre le Prophète ﷺ et les mécréants.",
+    ref: "Sahih al-Bukhari 7"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "في أي ظرف التقى أبو سفيان بن حرب بملك الروم هرقل ليحدثه عن النبي صلى الله عليه وسلم؟",
+    options: [
+      "في سفارة رسمية أرسلها المسلمون",
+      "أثناء رحلة تجارية إلى الشام في فترة الهدنة",
+      "أثناء زيارة لمدينة القدس",
+      "بعد فتح مكة المكرمة مباشرة"
+    ],
+    explanation: "أرسل هرقل إلى أبي سفيان وكانوا تجاراً بالشام في المدة التي كان فيها رسول الله صلى الله عليه وسلم معاهداً لأبي سفيان وقريش.",
+    ref: "صحيح البخاري ٧"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "On what occasion did Abu Sufyan meet the Roman Emperor Heraclius to discuss the Prophet ﷺ?",
+    options: [
+      "During an official Islamic diplomatic mission",
+      "While on a trading caravan in Sham during the truce",
+      "During a pilgrimage to Jerusalem",
+      "After the conquest of Mecca"
+    ],
+    explanation: "Heraclius sent for Abu Sufyan while he was accompanying a trading caravan of Quraish in Sham during the time of truce.",
+    ref: "Sahih al-Bukhari 7"
+  }
+},
+{
+  id: "sr_BUKHARI_01_006",
+  difficulty: "facile",
+  arabic: "إِنَّمَا الأَعْمَالُ بِالنَّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel grand principe enseigné par le Prophète ﷺ se trouve au tout début du Sahih al-Bukhari et concerne l\’intention dans nos actes ?",
+    options: [
+      "Les actes ne valent que par leurs intentions",
+      "La prière est la clé du Paradis",
+      "Le meilleur d\’entre vous est celui qui apprend le Coran",
+      "Le musulman est le frère du musulman"
+    ],
+    explanation: "Le premier hadith de Bukhari est la parole prophétique fondamentale : « Les actions ne valent que par les intentions, et chacun n\’aura que ce qu\’il a intentionné ».",
+    ref: "Sahih al-Bukhari 1"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هو القاعدة العظيمة التي بدأ بها الإمام البخاري كتابه الصحيح عن النبي صلى الله عليه وسلم؟",
+    options: [
+      "إنما الأعمال بالنيات وإنما لكل امرئ ما نوى",
+      "الصلاة عماد الدين",
+      "خيركم من تعلم القرآن وعلّمه",
+      "المسلم أخو المسلم"
+    ],
+    explanation: "افتتح الإمام البخاري صحيحه بحديث الأعمال بالنيات، وهو أساس عظيم في قبول الأعمال عند الله.",
+    ref: "صحيح البخاري ١"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What fundamental principle taught by the Prophet ﷺ is placed at the very beginning of Sahih al-Bukhari regarding intentions in our actions?",
+    options: [
+      "Actions are judged by intentions",
+      "Prayer is the key to Paradise",
+      "The best of you are those who learn the Quran",
+      "A Muslim is the brother of a Muslim"
+    ],
+    explanation: "The first hadith in Sahih al-Bukhari establishes that the reward of deeds depends upon intentions.",
+    ref: "Sahih al-Bukhari 1"
+  }
+},
+{
+  id: "sr_BUKHARI_13_007",
+  difficulty: "moyen",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon un hadith authentique du Prophète ﷺ, que doit souhaiter un vrai croyant pour son frère en islam ?",
+    options: [
+      "Qu\’il devienne plus riche que lui",
+      "Qu\’il réussisse tous ses examens",
+      "Ce qu\’il aime pour lui-même",
+      "Qu\’il voyage dans de beaux pays"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la plénitude de la foi passe par l\’altruisme : aimer pour son frère ce que l\’on aime pour soi-même.",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "حسب توجيه النبي صلى الله عليه وسلم في الحديث الصحيح، ماذا يجب أن يحب المسلم لأخيه؟",
+    options: [
+      "أن يصبح أغنى منه",
+      "أن ينجح في كل اختباراته",
+      "ما يحب لنفسه من الخير",
+      "أن يسافر إلى بلاد بعيدة"
+    ],
+    explanation: "قال النبي صلى الله عليه وسلم: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه» طاعةً ومحبةً للأخوة الإيمانية.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to an authentic hadith of the Prophet ﷺ, what must a true believer wish for his brother in Islam?",
+    options: [
+      "That he becomes wealthier than himself",
+      "That he passes all his school tests",
+      "What he loves for himself",
+      "That he travels to beautiful countries"
+    ],
+    explanation: "The Prophet ﷺ stated that none of you will have complete faith till he wishes for his Muslim brother what he likes for himself.",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "sr_QURAN_02_008",
+  difficulty: "facile",
+  arabic: "لاَ نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quelle est la position du musulman, enseignée à travers le Coran et la sunna du Prophète ﷺ, concernant l\’ensemble des prophètes d\’Allah (comme Abraham, Moïse et Jésus) ?",
+    options: [
+      "Il ne faut croire qu\’au dernier prophète",
+      "Nous croyons en eux tous sans faire de distinction entre eux",
+      "Seuls les prophètes mentionnés dans la Torah doivent être suivis",
+      "Chaque peuple a eu un prophète sans lien entre eux"
+    ],
+    explanation: "Le Coran enseigne aux croyants de dire : « Nous ne faisons de distinction entre aucun d\’entre eux, et c\’est à Lui que nous sommes soumis ».",
+    ref: "Coran 2:136"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هو موقف المسلم تجاه جميع أنبياء الله ورسله (كإبراهيم وموسى وعيسى عليهم السلام) كما علّمنا القرآن؟",
+    options: [
+      "الإيمان بالنبي الأخير فقط",
+      "نؤمن بهم جميعاً ولا نفرق بين أحد منهم",
+      "اتباع الأنبياء المذكورين في التوراة فقط",
+      "لكل قوم نبيهم ولا علاقة بينهم"
+    ],
+    explanation: "أمرنا الله أن نقول: (لا نفرق بين أحد منهم ونحن له مسلمون)، فنحن نؤمن بكل الأنبياء الذين أرسلهم الله.",
+    ref: "سورة البقرة: ١٣٦"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What is the believer\’s stance, taught through the Quran and the Prophet\’s ﷺ way, regarding all of Allah\’s prophets (such as Abraham, Moses, and Jesus)?",
+    options: [
+      "To believe only in the final prophet",
+      "We believe in all of them and make no distinction between any of them",
+      "Only prophets mentioned in the Torah should be followed",
+      "Every nation had a prophet with no connection between them"
+    ],
+    explanation: "The Quran instructs believers to say: \’We make no distinction between any of them, and to Him we have submitted.\’",
+    ref: "Quran 2:136"
+  }
+},

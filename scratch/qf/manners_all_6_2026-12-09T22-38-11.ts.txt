@@ -1,0 +1,261 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-38-11)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "mn_ETHIK_SMILE_101",
+  difficulty: "facile",
+  arabic: "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que nous enseigne le Prophète ﷺ concernant le fait de sourire à son frère ou sa sœur ?",
+    options: [
+      "C\’est une perte de temps",
+      "C\’est une aumône (sadaqah)",
+      "C\’est interdit en public",
+      "C\’est réservé aux adultes"
+    ],
+    explanation: "Le Prophète ﷺ nous enseigne à travers les traditions rapportées par Tirmidhi que le simple sourire adressé à son prochain est compté comme une aumône.",
+    ref: "Jami\’ at-Tirmidhi 1956"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَاذَا يُعَلُّمُنَا النَّبِيُّ ﷺ بِشَأْنِ الِابْتِسَامَةِ فِي وَجْهِ الْأَخِ أَوِ الْأُخْتِ؟",
+    options: [
+      "إِنَّهَا ضَيَاعٌ لِلْوَقْتِ",
+      "إِنَّهَا صَدَقَةٌ",
+      "إِنَّهَا مَحْظُورَةٌ فِي الْعَلَنِ",
+      "إِنَّهَا خَاصَّةٌ بِالْكِبَارِ فَقَطْ"
+    ],
+    explanation: "عَلَّمَنَا النَّبِيُّ ﷺ أَنَّ تَبَسُّمَ الْمَرْءِ فِي وَجْهِ أَخِيهِ يُعْتَبَرُ صَدَقَةً يُؤْجَرُ عَلَيْهَا.",
+    ref: "سنن الترمذي 1956"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What does the Prophet ﷺ teach us about smiling in the face of our brother or sister?",
+    options: [
+      "It is a waste of time",
+      "It is considered a charity (sadaqah)",
+      "It is forbidden in public",
+      "It is only for adults"
+    ],
+    explanation: "The Prophet ﷺ taught us that smiling at your fellow human being is counted as a charity, earning you a reward.",
+    ref: "Jami\’ at-Tirmidhi 1956"
+  }
+},
+{
+  id: "mn_ETHIK_GREET_102",
+  difficulty: "moyen",
+  arabic: "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Selon un hadith authentique rapporté par Mouslim, qu\’est-ce qui aide à répandre l\’amour entre les gens ?",
+    options: [
+      "Garder le silence dans la rue",
+      "Ne parler qu\’à ses voisins",
+      "Répandre le Salâm (la salutation) entre vous",
+      "Ne saluer que les personnes riches"
+    ],
+    explanation: "Le Prophète ﷺ a ordonné de répandre le Salâm, expliquant que cela renforce les liens d\’amour et de fraternité au sein de la communauté.",
+    ref: "Sahih Muslim 54"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "عَنْ حَدِيثٍ صَحِيحٍ رَوَاهُ مُسْلِمٌ، مَا الَّذِي يُسَاعِدُ عَلَى نَشْرِ الْمَحَبَّةِ بَيْنَ النَّاسِ؟",
+    options: [
+      "التَّعَامُلُ بِالصَّمْتِ فِي الشَّوَارِعِ",
+      "التَّكَلُّمُ مَعَ الْجِيرَانِ فَقَطْ",
+      "إِفْشَاءُ السَّلَامِ بَيْنَكُمْ",
+      "التَّسْلِيمُ عَلَى الْأَغْنِيَاءِ فَقَطْ"
+    ],
+    explanation: "أَمَرَنَا النَّبِيُّ ﷺ بِإِفْشَاءِ السَّلَامِ لِأَنَّهُ يُقَوِّي رَوَابِطَ الْمَحَبَّةِ وَالْأُخُوَّةِ بَيْنَ الْمُؤْمِنِينَ.",
+    ref: "صحيح مسلم 54"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "According to an authentic hadith reported by Muslim, what helps spread love among people?",
+    options: [
+      "Keeping silent in the streets",
+      "Speaking only to neighbors",
+      "Spreading the greeting of peace (Salam) among yourselves",
+      "Greeting only wealthy people"
+    ],
+    explanation: "The Prophet ﷺ commanded us to spread the greeting of Salam, explaining that it strengthens bonds of love and brotherhood.",
+    ref: "Sahih Muslim 54"
+  }
+},
+{
+  id: "mn_ETHIK_SLEEP_103",
+  difficulty: "facile",
+  arabic: "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation le Prophète ﷺ faisait-il généralement au moment de s\’allonger pour dormir ?",
+    options: [
+      "Bismiaka Allahumma amutu wa ahya",
+      "Al-Hamdulillahil-ladhi at\’amana",
+      "Bismillah tawakkaltu \’alal-Lah",
+      "Rabbi zidni \’ilma"
+    ],
+    explanation: "D\’après Al-Bukhari, le Prophète ﷺ disait \’Ô Allah, c\’est en Ton nom que je meurs et que je vis\’ avant de dormir.",
+    ref: "Sahih al-Bukhari 6314"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَا الدُّعَاءُ الَّذِي كَانَ النَّبِيُّ ﷺ يَقُولُهُ عِنْدَمَا يَأْوِي إِلَى فِرَاشِهِ لِلنَّوْمِ؟",
+    options: [
+      "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا",
+      "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "رَبِّ زِدْنِي عِلْمًا"
+    ],
+    explanation: "وَرَدَ فِي صَحِيحِ الْبُخَارِيِّ أَنَّ النَّبِيُّ ﷺ كَانَ يَقُولُ: «بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا» إِذَا أَرَادَ النَّوْمَ.",
+    ref: "صحيح البخاري 6314"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What supplication did the Prophet ﷺ usually make when lying down to sleep?",
+    options: [
+      "Bismiaka Allahumma amutu wa ahya",
+      "Al-Hamdulillahil-ladhi at\’amana",
+      "Bismillah tawakkaltu \’alal-Lah",
+      "Rabbi zidni \’ilma"
+    ],
+    explanation: "According to Al-Bukhari, the Prophet ﷺ would say \’O Allah, in Your name I die and I live\’ before going to sleep.",
+    ref: "Sahih al-Bukhari 6314"
+  }
+},
+{
+  id: "mn_ETHIK_SICK_104",
+  difficulty: "moyen",
+  arabic: "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que disait généralement le Prophète ﷺ lorsqu\’il visitait une personne malade ?",
+    options: [
+      "Tu vas bientôt guérir sans effort",
+      "C\’est un grand châtiment",
+      "Il n\’y a rien de grave, oublie ta maladie",
+      "La ba\’sa tahurun in sha\’ Allah (Pas de mal, c\’est une purification si Allah le veut)"
+    ],
+    explanation: "Le Prophète ﷺ rendait visite aux malades et les réconfortait en prononçant cette belle invocation porteuse d\’espoir et de purification.",
+    ref: "Sahih al-Bukhari 5656"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَاذَا كَانَ يَقُولُ النَّبِيُّ ﷺ عَادَةً عِنْدَ زِيَارَةِ الْمَرِيضِ؟",
+    options: [
+      "سَتَشْفَى قَرِيبًا بِلَا جُهْدٍ",
+      "هَذَا عَذَابٌ عَظِيمٌ",
+      "لَا شَيْءَ مُهِمٌّ، انْسَ مَرَضَكَ",
+      "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ"
+    ],
+    explanation: "كَانَ النَّبِيُّ ﷺ يَقُولُ لِلْمَرِيضِ عِنْدَ عِيَادَتِهِ هَذَا الدُّعَاءَ التَّبَارُكِيَّ لِلتَّخْفِيفِ عَنْهُ وَالتَّبْشِيرِ بِالطُّهْرِ.",
+    ref: "صحيح البخاري 5656"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What would the Prophet ﷺ usually say when visiting a sick person?",
+    options: [
+      "You will get well soon easily",
+      "This is a severe punishment",
+      "It is nothing serious, forget your illness",
+      "La ba\’sa tahurun in sha\’ Allah (No harm, it is a purification, if Allah wills)"
+    ],
+    explanation: "The Prophet ﷺ would visit the sick and comfort them by saying this beautiful supplication filled with hope and purification.",
+    ref: "Sahih al-Bukhari 5656"
+  }
+},
+{
+  id: "mn_ETHIK_FOOD_105",
+  difficulty: "facile",
+  arabic: "كُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelles bonnes manières le Prophète ﷺ a-t-il enseignées au jeune \’Umar ibn Abi Salamah lorsqu\’il mangeait avec lui ?",
+    options: [
+      "Manger très rapidement",
+      "Dire Bismillah, manger avec la main droite et manger ce qui est près de soi",
+      "Manger en position allongée",
+      "Commencer par le dessert"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné les règles de bienséance à table en disant : \’Mentionne le nom d\’Allah, mange avec ta main droite et mange de ce qui est devant toi.\’",
+    ref: "Sahih al-Bukhari 5376"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَا الآدَابُ الَّتِي عَلَّمَهَا النَّبِيُّ ﷺ لِلْغُلَامِ عُمَرَ بْنِ أَبِي سَلَمَةَ عِنْدَ الطَّعَامِ؟",
+    options: [
+      "الْأَكْلُ بِسُرْعَةٍ فَائِقَةٍ",
+      "تَسْمِيَةُ اللَّهِ، وَالْأَكْلُ بِالْيَمِينِ، وَالْأَكْلُ مِمَّا يَلِيكَ",
+      "الْأَكْلُ مُسْتَلْقِيًا عَلَى الظَّهْرِ",
+      "بَدْءُ الطَّعَامِ بِالْحَلْوَى"
+    ],
+    explanation: "عَلَّمَ النَّبِيُّ ﷺ آدَابَ الطَّعَامِ بِقَوْلِهِ: «يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ»َ.",
+    ref: "صحيح البخاري 5376"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What good manners did the Prophet ﷺ teach young \’Umar ibn Abi Salamah while eating?",
+    options: [
+      "Eating very quickly",
+      "Saying Bismillah, eating with the right hand, and eating what is closest to you",
+      "Eating while lying down",
+      "Starting with dessert"
+    ],
+    explanation: "The Prophet ﷺ taught table manners by saying: \’Mention Allah\’s name, eat with your right hand, and eat from what is directly in front of you.\’",
+    ref: "Sahih al-Bukhari 5376"
+  }
+},
+{
+  id: "mn_ETHIK_HOME_106",
+  difficulty: "moyen",
+  arabic: "بِسْمِ وَلَجْنَا وَبِسْمِ خَرَجْنَا",
+  correctIndex: 2,
+  needsVerification: true,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que recommande-t-on de dire lorsqu\’on entre chez soi selon les invocations prophétiques ?",
+    options: [
+      "Il ne faut rien dire du tout",
+      "Dire seulement bonjour à sa famille",
+      "Invoquer Allah et saluer les membres de la maison",
+      "Allumer immédiatement la lumière"
+    ],
+    explanation: "Il est sunnah d\’invoquer Allah en entrant chez soi, de saluer sa famille, et de mentionner le nom d\’Allah, ce qui repousse le diable selon les hadiths de référence.",
+    ref: "Sunan Abi Dawud 5096"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "مَاذَا يُسْتَحَبُّ قَوْلُهُ عِنْدَ دُخُولِ الْبَيْتِ وَفْقًا لِلْأَذْكَارِ النَّبَوِيَّةِ؟",
+    options: [
+      "أَلَّا يَقُولَ الشَّخْصُ شَيْئًا",
+      "قَوْلُ السَّلَامِ فَقَطْ دُونَ دُعَاءٍ",
+      "ذِكْرُ اللَّهِ تَعَالَى وَالسَّلَامُ عَلَى أَهْلِ الْبَيْتِ",
+      "إِضَاءَةُ الْأَنْوَارِ فَوْرًا"
+    ],
+    explanation: "مِنَ السُّنَّةِ ذِكْرُ اسْمِ اللَّهِ عِنْدَ الدُّخُولِ وَالسَّلَامُ عَلَى الْأَهْلِ، لِمَا فِي ذَلِكَ مِنْ بَرَكَةٍ وَطَرْدٍ لِلشَّيْطَانِ.",
+    ref: "سنن أبي داود 5096"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is recommended to say when entering one\’s home according to prophetic supplications?",
+    options: [
+      "Not saying anything at all",
+      "Just saying hello to family",
+      "Remembering Allah and greeting the family members",
+      "Turning on the lights immediately"
+    ],
+    explanation: "It is the Sunnah to invoke Allah\’s name upon entering the house and greet the family, which keeps the Shaytan away according to authentic guidelines.",
+    ref: "Sunan Abi Dawud 5096"
+  }
+},

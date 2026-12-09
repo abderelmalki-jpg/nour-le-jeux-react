@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T21:56:42.870Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_101928",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "De quelle sourate est tiré le verset décrivant le violent tremblement de la terre : « Quand la terre tremblera d’un violent tremblement » ?",
+        "options": [
+          "Az-Zalzalah (La Secousse)",
+          "Al-Qariah (Le Fracas)",
+          "Al-Infitar (La Rupture)",
+          "At-Takwir (L'Obscurcissement)"
+        ],
+        "explanation": "Ce verset d'ouverture (Coran 99:1) donne son nom à la sourate Az-Zalzalah, qui décrit les grands bouleversements du Jour de la Résurrection.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من أي سورة أُخذت الآية الكريمة: «إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا»؟",
+        "options": [
+          "سورة الزلزلة",
+          "سورة القارعة",
+          "سورة الانفطار",
+          "سورة التكوير"
+        ],
+        "explanation": "هذه الآية الأولى من سورة الزلزلة (القرآن 99:1)، وهي تصف أهوال يوم القيامة وما يقع في الأرض من زلزال عظيم.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "From which Surah is the verse describing the violent shaking of the earth: «When the earth is shaken with its [final] earthquake»?",
+        "options": [
+          "Az-Zalzalah (The Earthquake)",
+          "Al-Qariah (The Striking Hour)",
+          "Al-Infitar (The Cleaving)",
+          "At-Takwir (The Overthrowing)"
+        ],
+        "explanation": "This opening verse (Quran 99:1) names Surah Az-Zalzalah, which describes the great events of the Day of Judgment.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_SUN_THRONE_849201",
+      "difficulty": "moyen",
+      "arabic": "مُسْتَقَرُّهَا تَحْتَ الْعَرْشِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le Sahih Muslim, lorsqu'on interroge le Prophète ﷺ sur l'endroit où va le soleil lorsqu'il se couche (en lien avec le verset 36:38), il indique qu'il se rend :",
+        "options": [
+          "Dans l'océan de boue bouillante",
+          "Sous le Trône d'Allah (Al-‘Arsh) pour se prosterner",
+          "Dans un autre système solaire caché",
+          "Derrière les montagnes de Qaf"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué qu'en fin de course, le soleil arrive sous le Trône, s'y prosterna et demande la permission de repartir, tel que rapporté dans Sahih Muslim n°7584.",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بحسب صحيح مسلم، عندما سُئل النبي ﷺ عن مستقر الشمس عند غروبها (في تفسير قوله تعالى: ﴿وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا﴾)، أين تكون؟",
+        "options": [
+          "في عين حمئة",
+          "تحت العرش تسجد",
+          "في المجرّة الأخرى",
+          "وراء جبال قاف"
+        ],
+        "explanation": "أوضح النبي ﷺ أن مستقرها تحت العرش، حيث تسجد وتستأذن في الرجوع كما جاء في صحيح مسلم برقم 7584.",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to Sahih Muslim, when the Prophet ﷺ was asked about where the sun goes when it sets (referring to verse 36:38), he stated that its resting place is:",
+        "options": [
+          "In a spring of murky water",
+          "Under the Throne of Allah to prostrate",
+          "In a hidden universe",
+          "Behind the mountains of Qaf"
+        ],
+        "explanation": "The Prophet ﷺ explained that the sun reaches its resting place under the Throne where it prostrates and asks permission to rise again, as recorded in Sahih Muslim no. 7584.",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_REVELATION_SIGNS_492019",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَىَّ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "D'après un hadith de Sahih Muslim, qu'est-ce que le Prophète ﷺ a principalement reçu comme miracle suprême par rapport aux autres prophètes ?",
+        "options": [
+          "Le bâton qui se transforme en serpent",
+          "La faculté de fendre les mers",
+          "La Révélation divine (le Coran) qu'Allah lui a inspirée",
+          "La capacité de parler aux animaux"
+        ],
+        "explanation": "Le Prophète ﷺ a souligné que chaque prophète a reçu des miracles adaptés à son peuple, tandis que lui a reçu la Révélation (le Coran) qu'Allah lui a révélée, espérant ainsi avoir le plus de suiveurs.",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بحسب حديث في صحيح مسلم، ما هو المعجزة الكبرى التي اختص بها النبي ﷺ مقارنة بالأنبياء السابقين؟",
+        "options": [
+          "عصا موسى التي تحول ثعباناً",
+          "القدرة على إبراء الأكمه والأبرص",
+          "الوحي الذي أوحاه الله إليه (القرآن العظيم)",
+          "تسخير الريح والجن له"
+        ],
+        "explanation": "بيّن النبي ﷺ أن كل نبي أُعطي من الآيات ما آمن عليه البشر، وأما هو فأُوتي وحياً أوحاه الله إليه (وهو القرآن الكريم)، وهو يرجو أن يكون أكثرهم تابعاً.",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to a narration in Sahih Muslim, what did the Prophet ﷺ state was his primary bestowed miracle compared to previous prophets?",
+        "options": [
+          "A staff that turns into a snake",
+          "The ability to part the seas",
+          "The Divine Revelation (the Quran) revealed to him by Allah",
+          "Control over the wind and jinn"
+        ],
+        "explanation": "The Prophet ﷺ explained that every prophet was given signs that people believed in, whereas what he was specifically given was the Revelation (the Quran) revealed by Allah, hoping to have the most followers.",
+        "ref": "Sahih Muslim 7568"
+      }
+    },
+    {
+      "id": "qr_TAFSIR_SADI_102849",
+      "difficulty": "difficile",
+      "arabic": "تَيْسِيرُ الْكَرِيمِ الرَّحْمَنِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel est le nom complet de l'ouvrage de référence en Tafsir (exégèse) écrit par l'Imam Abd ar-Rahman as-Sa'di ?",
+        "options": [
+          "Tafsir al-Jalalayn",
+          "Taysir al-Karim ar-Rahman fi Tafsir Kalam al-Manan",
+          "Fath al-Bari fi Sharh Sahih al-Bukhari",
+          "Riyad as-Salihin"
+        ],
+        "explanation": "Le célèbre commentaire coranique de l'Imam as-Sa'di est intitulé « Taysir al-Karim ar-Rahman fi Tafsir Kalam al-Manan », très apprécié pour sa clarté et sa concision.",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di)"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو الاسم الكامل لكتاب التفسير الشهير الذي ألفه الشيخ عبد الرحمن السعدي رحمه الله؟",
+        "options": [
+          "تفسير الجلالين",
+          "تيسير الكريم الرحمن في تفسير كلام المنان",
+          "فتح الباري شرح صحيح البخاري",
+          "جامع البيان في تأويل القرآن"
+        ],
+        "explanation": "تفسير الشيخ عبد الرحمن السعدي يُعرف رسمياً بكتاب «تيسير الكريم الرحمن في تفسير كلام المنان»، وهو مرجع مبارك يتميز بوضوح العبارة وسهولة الفهم.",
+        "ref": "تيسير الكريم الرحمن (تفسير السعدي)"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the full title of the renowned Tafsir (exegesis) reference book authored by Imam Abd ar-Rahman as-Sa'di?",
+        "options": [
+          "Tafsir al-Jalalayn",
+          "Taysir al-Karim ar-Rahman fi Tafsir Kalam al-Manan",
+          "Fath al-Bari",
+          "Jami al-Bayan"
+        ],
+        "explanation": "Imam as-Sa'di's famous and accessible Quranic commentary is titled «Taysir al-Karim ar-Rahman fi Tafsir Kalam al-Manan», widely praised for its clarity.",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di)"
+      }
+    },
+    {
+      "id": "qr_QURAN_SEVEN_HAWRA_392011",
+      "difficulty": "facile",
+      "arabic": "الْقُرْآنُ الْعَظِيمُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Combien de parties (Juz') égales compose généralement le Moushaf (le Coran imprimé standard) pour faciliter sa lecture quotidienne ?",
+        "options": [
+          "10 parties",
+          "20 parties",
+          "30 parties",
+          "60 parties"
+        ],
+        "explanation": "Le Coran est divisé traditionnellement en 30 parties égales appelées Juz' (ou Ajza'), ce qui permet par exemple d'en lire une par jour durant le mois béni de Ramadan.",
+        "ref": "Organisation classique du Coran"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "إلى كم جزءاً يُقسم المصحف الشريف عادة لتسهيل قراءته وختمه؟",
+        "options": [
+          "10 أجزاء",
+          "20 جزءاً",
+          "30 جزءاً",
+          "60 جزءاً"
+        ],
+        "explanation": "يُقسم القرآن الكريم إلى ثلاثين جزءاً متساوية تقريباً، مما يسهل على المسلم تنظيم ورد يومي لقراءته، وخصوصاً في شهر رمضان المبارك.",
+        "ref": "التقسيم المعتاد للمصحف الشريف"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "Into how many equal parts (Juz') is the standard Mushaf (Quran) conventionally divided to make daily recitation easier?",
+        "options": [
+          "10 parts",
+          "20 parts",
+          "30 parts",
+          "60 parts"
+        ],
+        "explanation": "The Quran is traditionally divided into 30 equal parts called Juz', which helps readers complete a portion each day, particularly during the blessed month of Ramadan.",
+        "ref": "Traditional Mushaf division"
+      }
+    },
+    {
+      "id": "qr_FIRST_SURAH_920391",
+      "difficulty": "facile",
+      "arabic": "فَاتِحَةُ الْكِتَابِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel est le nom de la première sourate du Coran, récitée obligatoirement à chaque unité (Rak'ah) de la prière ?",
+        "options": [
+          "Al-Fatihah (L'Ouverture)",
+          "Al-Baqarah (La Vache)",
+          "An-Nas (Les Hommes)",
+          "Al-Ikhlas (Le Sincérité)"
+        ],
+        "explanation": "Al-Fatihah est la septuple répétée et l'ouverture du Livre, indispensable pour la validité de la prière quotidienne de chaque musulman.",
+        "ref": "Coran 1:1 et Sahih al-Bukhari 756"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو اسم السورة الأولى في القرآن الكريم التي تُقرأ في كل ركعة من الصلاة؟",
+        "options": [
+          "سورة الفاتحة",
+          "سورة البقرة",
+          "سورة الناس",
+          "سورة الإخلاص"
+        ],
+        "explanation": "سورة الفاتحة هي فاتحة الكتاب وأم القرآن، وهي ركن أساسي لا تصح الصلاة بدونها.",
+        "ref": "القرآن 1:1 وصحيح البخاري 756"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the name of the very first Surah of the Quran, which is recited in every single unit (Rak'ah) of the prayer?",
+        "options": [
+          "Al-Fatihah (The Opening)",
+          "Al-Baqarah (The Cow)",
+          "An-Nas (Mankind)",
+          "Al-Ikhlas (Sincerity)"
+        ],
+        "explanation": "Al-Fatihah is the opening of the Book and an essential pillar required in every daily prayer of a Muslim.",
+        "ref": "Quran 1:1 & Sahih al-Bukhari 756"
+      }
+    },
+    {
+      "id": "qr_LONGEST_SURAH_391029",
+      "difficulty": "moyen",
+      "arabic": "سَنَامُ الْقُرْآنِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quelle est la plus longue sourate du Saint Coran, qui contient notamment le plus long verset (verset de la dette) et Ayat al-Kursi ?",
+        "options": [
+          "Ali 'Imran",
+          "Al-Baqarah",
+          "An-Nisa",
+          "Al-A'raf"
+        ],
+        "explanation": "La sourate Al-Baqarah est la plus longue sourate du Coran. Le Prophète ﷺ a recommandé de l'apprendre et de réciter la maison où elle est lue pour faire fuir Satan.",
+        "ref": "Sahih Muslim 780"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هي أطول سورة في القرآن الكريم والتي تحتوي على آية الكرسي وأطول آية في الدين؟",
+        "options": [
+          "سورة آل عمران",
+          "سورة البقرة",
+          "سورة النساء",
+          "سورة الأعراف"
+        ],
+        "explanation": "سورة البقرة هي أطول سور القرآن الكريم، وقد حثّ النبي ﷺ على قراءتها وبيّن أن البيت الذي تُقرأ فيه لا يدخله الشيطـان.",
+        "ref": "صحيح مسلم 780"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the longest Surah in the Holy Quran, which includes Ayat al-Kursi and the longest verse in the Quran (regarding debt)?",
+        "options": [
+          "Ali 'Imran",
+          "Al-Baqarah",
+          "An-Nisa",
+          "Al-A'raf"
+        ],
+        "explanation": "Surah Al-Baqarah is the longest Surah. The Prophet ﷺ encouraged reciting it in homes to keep Shaytan away.",
+        "ref": "Sahih Muslim 780"
+      }
+    },
+    {
+      "id": "qr_SURAH_HEART_839201",
+      "difficulty": "moyen",
+      "arabic": "قَلْبُ الْقُرْآنِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Laquelle de ces sourates est souvent qualifiée par les savants, dans certains athars et hadiths thématiques, de « cœur du Coran » ?",
+        "options": [
+          "Al-Mulk",
+          "Ar-Rahman",
+          "Ya-Sin",
+          "Al-Waqi'ah"
+        ],
+        "explanation": "La sourate Ya-Sin est connue traditionnellement sous le nom du « cœur du Coran », en raison de ses thèmes puissants liés à la résurrection et à l'unicité divine (rapporté dans Tirmidhi avec des divergences sur son degré d'authenticité, souvent classé Hasan ou Gharib).",
+        "ref": "Sunan Tirmidhi 2887 (needsVerification=true)"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "أي من هذه السور تُلقب في بعض الآثار والمرويات بـ «قلب القرآن»؟",
+        "options": [
+          "سورة الملك",
+          "سورة الرحمن",
+          "سورة يس",
+          "سورة الواقعة"
+        ],
+        "explanation": "سورة يس تُعرف في بعض الأحاديث والآثار بأنها قلب القرآن لما تحتويه من تقرير لعقيدة البعث والتوحيد (رواه الترمذي وفي سند بعض طرقه مقال).",
+        "ref": "سنن الترمذي 2887 (needsVerification=true)"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "Which of these Surahs is often referred to in traditional narrations as the «heart of the Quran»?",
+        "options": [
+          "Al-Mulk",
+          "Ar-Rahman",
+          "Ya-Sin",
+          "Al-Waqi'ah"
+        ],
+        "explanation": "Surah Ya-Sin is traditionally known as the 'heart of the Quran' due to its powerful emphasis on resurrection and monotheism (recorded by Tirmidhi with scholarly discussions on its exact grading).",
+        "ref": "Sunan Tirmidhi 2887 (needsVerification=true)"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,323 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T22:00:12.828Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 7,
+    "rejected": 1
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_1_589821",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "De quelle sourate est tiré le verset décrivant la terre tremblant d'un violent tremblement ?",
+        "options": [
+          "Sourate Az-Zalzalah (99)",
+          "Sourate Al-Zumar (39)",
+          "Sourate Al-Waqi'ah (56)",
+          "Sourate An-Nazi'at (79)"
+        ],
+        "explanation": "Ce verset d'ouverture (Coran 99:1) donne son nom à la sourate Az-Zalzalah, qui évoque les grands événements de la fin des temps.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من أي سورة أُخذت الآية الكريمة التي تصف زلزال الأرض؟",
+        "options": [
+          "سورة الزلزلة",
+          "سورة الزمر",
+          "سورة الواقعة",
+          "سورة النازعات"
+        ],
+        "explanation": "هذه الآية الأولى من سورة الزلزلة (القرآن 99:1) تصف أهوال يوم القيامة وما يحدث للأرض.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "From which Surah is the verse describing the earth shaking with its final earthquake taken?",
+        "options": [
+          "Surah Az-Zalzalah (99)",
+          "Surah Al-Zumar (39)",
+          "Surah Al-Waqi'ah (56)",
+          "Surah An-Nazi'at (79)"
+        ],
+        "explanation": "This opening verse (Quran 99:1) names Surah Az-Zalzalah, which describes the profound events of the Day of Judgment.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_KURSI_2_589821",
+      "difficulty": "facile",
+      "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans quelle sourate se trouve le célèbre verset Ayat al-Kursi ?",
+        "options": [
+          "Sourate Al-Imran",
+          "Sourate Al-Baqarah",
+          "Sourate An-Nisa",
+          "Sourate Al-Ma'idah"
+        ],
+        "explanation": "Ayat al-Kursi se trouve dans la sourate Al-Baqarah (verset 255) et est l'un des versets les plus importants du Coran.",
+        "ref": "Coran 2:255"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في أي سورة توجد آية الكسري العظيمة؟",
+        "options": [
+          "سورة آل عمران",
+          "سورة البقرة",
+          "سورة النساء",
+          "سورة المائدة"
+        ],
+        "explanation": "آية الكرسي توجد في سورة البقرة (الآية 255) وهي أعظم آية في كتاب الله.",
+        "ref": "القرآن 2:255"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In which Surah can the famous Ayat al-Kursi be found?",
+        "options": [
+          "Surah Al-Imran",
+          "Surah Al-Baqarah",
+          "Surah An-Nisa",
+          "Surah Al-Ma'idah"
+        ],
+        "explanation": "Ayat al-Kursi is located in Surah Al-Baqarah (verse 255) and is among the most revered verses in the Quran.",
+        "ref": "Quran 2:255"
+      }
+    },
+    {
+      "id": "qr_FATIHA_3_589821",
+      "difficulty": "facile",
+      "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel est le nom de la toute première sourate du Coran, récitée dans chaque unité de prière (Rak'ah) ?",
+        "options": [
+          "Sourate An-Nas",
+          "Sourate Al-Ikhlas",
+          "Sourate Al-Fatihah",
+          "Sourate Al-Falaq"
+        ],
+        "explanation": "Sourate Al-Fatihah (L'ouverture) est la première sourate du Coran et un pilier fondamental de la prière quotidienne.",
+        "ref": "Coran 1:2"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو اسم السورة الأولى في القرآن الكريم التي تُقرأ في كل ركعة؟",
+        "options": [
+          "سورة الناس",
+          "سورة الإخلاص",
+          "سورة الفاتحة",
+          "سورة الفلق"
+        ],
+        "explanation": "سورة الفاتحة هي السورة الأولى في المصحف الشريف وأم الكتاب التي تكرر في الصلوات.",
+        "ref": "القرآن 1:2"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the name of the very first Surah of the Quran, recited in every unit of prayer?",
+        "options": [
+          "Surah An-Nas",
+          "Surah Al-Ikhlas",
+          "Surah Al-Fatihah",
+          "Surah Al-Falaq"
+        ],
+        "explanation": "Surah Al-Fatihah (The Opening) is the first Surah of the Quran and an essential part of every prayer.",
+        "ref": "Quran 1:2"
+      }
+    },
+    {
+      "id": "qr_EASE_5_589821",
+      "difficulty": "moyen",
+      "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْراً",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans quelle sourate trouve-t-on la promesse divine que « certes, avec la difficulté vient la facilité » ?",
+        "options": [
+          "Sourate Ash-Sharh (94)",
+          "Sourate Ad-Duha (93)",
+          "Sourate Al-Inshirah",
+          "Sourate At-Tawbah (9"
+        ],
+        "explanation": "Ce verset (94:5) est répété au verset suivant dans la sourate Ash-Sharh (ou Al-Inshirah) pour rassurer le Prophète ﷺ et les croyants.",
+        "ref": "Coran 94:5"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في أي سورة وردت الآية الكريمة: «فإن مع العسر يسراً»؟",
+        "options": [
+          "سورة الشرح",
+          "سورة الضحى",
+          "سورة الطارق",
+          "سورة العلق"
+        ],
+        "explanation": "هذه الآية الكريمة ومثيلتها في سورة الشرح تطمئن القلب بأن الفرج يأتي بعد الشدة.",
+        "ref": "القرآن 94:5"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In which Surah is the divine promise found: 'Indeed, with hardship [will be] ease'?",
+        "options": [
+          "Surah Ash-Sharh (94)",
+          "Surah Ad-Duha (93)",
+          "Surah At-Talaq (65)",
+          "Surah Al-Muzzammil (73)"
+        ],
+        "explanation": "This verse (94:5), repeated right after in verse 6, is found in Surah Ash-Sharh to bring comfort during difficult times.",
+        "ref": "Quran 94:5"
+      }
+    },
+    {
+      "id": "qr_GRATITUDE_6_589821",
+      "difficulty": "moyen",
+      "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel prophète est mentionné dans le nom de la sourate 14, qui contient le verset sur la reconnaissance : « Si vous êtes reconnaissants, je vous le rendrai an plus » ?",
+        "options": [
+          "Le Prophète Moussa (Moïse)",
+          "Le Prophète Ibrahim (Abraham)",
+          "Le Prophète Nuh (Noé)",
+          "Le Prophète Youssef (Joseph)"
+        ],
+        "explanation": "Il s'agit de Sourate Ibrahim (Coran 14:7), nommée ainsi en hommage au père des prophètes et à ses invocations consignées dans ce chapitre.",
+        "ref": "Coran 14:7"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو اسم النبي الذي سُميت باسمه السورة رقم 14 وفيها آية: «لئن شكرتم لأزيدنكم»؟",
+        "options": [
+          "موسى عليه السلام",
+          "إبراهيم عليه السلام",
+          "نوح عليه السلام",
+          "يوسف عليه السلام"
+        ],
+        "explanation": "إنها سورة إبراهيم (الآية 7)، والتي تضمنت دعاءه الشريف وقواعد شكر نعم الله تعالى.",
+        "ref": "القرآن 14:7"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "Which prophet's name is given to Surah 14, which contains the verse: 'If you are grateful, I will surely increase you [in favor]'?",
+        "options": [
+          "Prophet Moses (Musa)",
+          "Prophet Abraham (Ibrahim)",
+          "Prophet Noah (Nuh)",
+          "Prophet Joseph (Yusuf)"
+        ],
+        "explanation": "This is Surah Ibrahim (Quran 14:7), named after the Patriarch whose touching prayers and teachings are featured in the Surah.",
+        "ref": "Quran 14:7"
+      }
+    },
+    {
+      "id": "qr_QADR_7_589821",
+      "difficulty": "difficile",
+      "arabic": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon Tafsir as-Sa'di, combien de mois équivaut approximativement la valeur de la Nuit du Destin (Al-Qadr) en termes de récompense d'adoration ?",
+        "options": [
+          "100 mois",
+          "500 mois",
+          "1000 mois",
+          "10000 mois"
+        ],
+        "explanation": "Le Coran l'indique explicitement : « La Nuit d'Al-Qadr est meilleure que mille mois » (Coran 97:3), ce qui représente plus de 83 ans d'adoration.",
+        "ref": "Coran 97:3"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "كم شهراً تقريباً تعادل ليلة القدر في الأجر والثواب كما ورد في سورة القدر؟",
+        "options": [
+          "مئة شهر",
+          "خمسمئة شهر",
+          "ألف شهر",
+          "عشرة آلاف شهر"
+        ],
+        "explanation": "يوضح تفسير السعدي وغيره أن العمل في ليلة القدر خير من العمل في ألف شهر خالية منها، تفضلاً من الله.",
+        "ref": "القرآن 97:3"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to the Quran and Tafsir, the Night of Decree (Al-Qadr) is better than how many months of worship?",
+        "options": [
+          "100 months",
+          "500 months",
+          "1000 months",
+          "10000 months"
+        ],
+        "explanation": "Allah states: 'The Night of Decree is better than a thousand months' (Quran 97:3), surpassing a lifetime of standard worship.",
+        "ref": "Quran 97:3"
+      }
+    },
+    {
+      "id": "qr_DIVERSITY_8_589821",
+      "difficulty": "difficile",
+      "arabic": "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans quelle sourate se trouve le verset universel rappelant que les humains ont été créés en peuples et tribus pour se connaître mutuellement (Coran 49:13) ?",
+        "options": [
+          "Sourate An-Nur (24)",
+          "Sourate Al-Anbiya (21)",
+          "Sourate Al-Ahzab (33)",
+          "Sourate Al-Hujurat (49)"
+        ],
+        "explanation": "Ce magnifique enseignement sur l'égalité fondamentale devant Allah — où seule la piété distingue les êtres — se trouve dans Sourate Al-Hujurat.",
+        "ref": "Coran 49:13"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في أي سورة وُجد النداء العظيم: «يا أيها الناس إنا خلقناكم من ذكر وأنثى وجعلناكم شعوباً وقبائل لتعارفوا»؟",
+        "options": [
+          "سورة النور",
+          "سورة الأنبياء",
+          "سورة الأحزاب",
+          "سورة الحجرات"
+        ],
+        "explanation": "هذه الآية الجليلة في سورة الحجرات (الآية 13) تقرر مبدأ الأخوة الإنسانية وأن التقوى هي أساس التفاضل.",
+        "ref": "القرآن 49:13"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In which Surah is the verse located that states mankind was created into nations and tribes so that they may come to know one another (Quran 49:13)?",
+        "options": [
+          "Surah An-Nur (24)",
+          "Surah Al-Anbiya (21)",
+          "Surah Al-Ahzab (33)",
+          "Surah Al-Hujurat (49)"
+        ],
+        "explanation": "This profound reminder that righteousness (Taqwa) is the true measure of honor before Allah is found in Surah Al-Hujurat.",
+        "ref": "Quran 49:13"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "qr_ASR_4_589821",
+      "errors": [
+        "bloc en incomplet"
+      ]
+    }
+  ]
+}

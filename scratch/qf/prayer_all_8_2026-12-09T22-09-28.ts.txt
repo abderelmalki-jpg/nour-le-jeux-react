@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-09-28)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILIERS_ISLAM_154060",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le célèbre hadith sur les fondements de l\’islam rapporté par le Prophète ﷺ, à quelle place se trouve l\’accomplissement de la prière parmi les piliers ?",
+    options: [
+      "Premier pilier",
+      "Deuxième pilier",
+      "Troisième pilier",
+      "Quatrième pilier"
+    ],
+    explanation: "L\’islam est bâti sur cinq piliers : l\’attestation de la foi, l\’accomplissement de la prière (qui vient en deuxième position), l\’acquittement de la zakat, le pèlerinage et le jeûne de ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "وفقاً للحديث الشهير الذي رواه النبي ﷺ حول أركان الإسلام، في أي مرتبة يأتي إقامة الصلاة؟",
+    options: [
+      "الركن الأول",
+      "الركن الثاني",
+      "الركن الثالث",
+      "الركن الرابع"
+    ],
+    explanation: "بني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة (وهي في المرتبة الثانية)، وإتاء الزكاة، والحج، وصوم رمضان.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the famous hadith regarding the foundations of Islam reported by the Prophet ﷺ, in which position is the establishment of prayer among the pillars?",
+    options: [
+      "First pillar",
+      "Second pillar",
+      "Third pillar",
+      "Fourth pillar"
+    ],
+    explanation: "Islam is built upon five pillars: the testimony of faith, establishing the prayer (which is second), giving zakat, the pilgrimage, and fasting in Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_QIBLA_MADINA_154060",
+  difficulty: "moyen",
+  arabic: "كَانَ صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ شَهْرًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Combien de temps environ le Prophète ﷺ a-t-il prié en direction de Bayt al-Maqdis (Jérusalem) après son arrivée à Médine, avant que la direction ne soit changée vers la Kaaba ?",
+    options: [
+      "6 à 7 mois",
+      "10 à 11 mois",
+      "16 à 17 mois",
+      "2 ans"
+    ],
+    explanation: "D\’après Al-Bara ibn Azib, le Prophète ﷺ a prié vers Jérusalem pendant seize ou dix-sept mois avant que le verset ordonnant de se tourner vers la Kaaba ne soit révélé.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "كم من الوقت تقريباً صلى النبي ﷺ متوجهاً إلى بيت المقدس بعد هجرته إلى المدينة، قبل أن يتم تحويل القبلة إلى الكعبة؟",
+    options: [
+      "٦ إلى ٧ أشهر",
+      "١٠ إلى ١١ شهراً",
+      "١٦ إلى ١٧ شهراً",
+      "سنتان"
+    ],
+    explanation: "عن البراء رضي الله عنه أن النبي ﷺ صلى قبل بيت المقدس ستة عشر شهراً أو سبعة عشر شهراً قبل أن يُؤمر بالتوجه نحو الكعبة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "For how long approximately did the Prophet ﷺ pray facing Bayt al-Maqdis (Jerusalem) after arriving in Medina, before the direction was changed toward the Kaaba?",
+    options: [
+      "6 to 7 months",
+      "10 to 11 months",
+      "16 to 17 months",
+      "2 years"
+    ],
+    explanation: "According to Al-Bara ibn Azib, the Prophet ﷺ prayed facing Jerusalem for sixteen or seventeen months before the direction was changed toward the Kaaba in Mecca.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLATUL_QADR_154060",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle est la promesse faite à celui qui veille la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+    options: [
+      "Tous ses péchés passés sont pardonnés",
+      "Il obtient une immense richesse ici-bas",
+      "Il voit les anges en rêve la nuit même",
+      "Son invocation est exaucée le jour suivant"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que quiconque se lève pour prier la nuit du destin avec foi et en espérant l\’agrément d\’Allah verra ses péchés passés pardonnés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هو الجزاء المذكور لمن قام ليلة القدر إيماناً واحتساباً؟",
+    options: [
+      "غفر له ما تقدم من ذنبه",
+      "رزق مالاً وفيراً في الدنيا",
+      "رأى الملائكة في منامه تلك الليلة",
+      "استجيب دعاؤه في اليوم التالي"
+    ],
+    explanation: "قال النبي ﷺ: (من يقم ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه).",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the reward promised to the one who spends the night of Qadr in prayer with sincere faith and seeking Allah\’s reward?",
+    options: [
+      "All his past sins are forgiven",
+      "He is granted great worldly wealth",
+      "He sees the angels in a dream that night",
+      "His supplication is answered the next day"
+    ],
+    explanation: "The Prophet ﷺ stated that whoever establishes prayers on the Night of Qadr out of sincere faith and hoping for Allah\’s reward will have all his past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_RAMADAN_QIYAM_154060",
+  difficulty: "facile",
+  arabic: "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quel mérite particulier est mentionné pour la prière nocturne (Tarawih / Qiyam) accomplie durant le mois de Ramadan ?",
+    options: [
+      "Elle remplace le pèlerinage obligatoire",
+      "Elle efface les péchés passés",
+      "Elle garantit de ne plus jamais pécher",
+      "Elle donne la force de ne pas ressentir la faim"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que quiconque prie la nuit pendant le Ramadan avec foi et en cherchant la récompense divine se voit pardonner ses péchés passés.",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هو الفضل الوارد لمن قام شهر رمضان إيماناً واحتساباً؟",
+    options: [
+      "يُعدل ثواب حجة وعمرة",
+      "غفر له ما تقدم من ذنبه",
+      "يُحفظ من كل سوء طوال العام",
+      "تُفتح له أبواب الجنة وحدها"
+    ],
+    explanation: "قال رسول الله ﷺ: (من قام رمضان إيماناً واحتساباً غفر له ما تقدم من ذنبه).",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What special virtue is mentioned for the night prayers performed during the month of Ramadan with faith and seeking reward?",
+    options: [
+      "It replaces the mandatory pilgrimage",
+      "All past sins are forgiven",
+      "It guarantees never sinning again",
+      "It removes all worldly difficulties"
+    ],
+    explanation: "The Prophet ﷺ taught that whoever establishes prayers during the nights of Ramadan faithfully out of sincere faith and hoping for Allah\’s reward will have his past sins forgiven.",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_WUDU_BASMALA_154060",
+  difficulty: "difficile",
+  arabic: "لا وضوء لمن لم يذكر اسم الله عليه",
+  correctIndex: 2,
+  needsVerification: true,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quel est le statut de la prononciation du nom d\’Allah (Bismillah) au début des ablutions (wudu) selon l\’avis le plus courant s\’appuyant sur les hadiths explicites ?",
+    options: [
+      "Strictement interdit (haram)",
+      "Un pilier sans lequel le wudu est invalide",
+      "Fortement recommandé (sunnah), voire obligatoire en cas d\’oubli",
+      "Totalement facultatif sans aucune importance"
+    ],
+    explanation: "Plusieurs hadiths rapportent la mention de la Bismillah au début des ablutions. Les savants divergent sur son obligation en cas d\’oubli, mais s\’accordent sur sa forte recommandation.",
+    ref: "Umdat al-Ahkam / Sunan Abu Dawud"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما حكم التسمية (قول بسم الله) في بداية الوضوء وفقاً للتحقيق بين الأحاديث الواردة في ذلك؟",
+    options: [
+      "محرم تماماً",
+      "ركن لا يصح الوضوء دونه",
+      "سنة مؤكدة، واختلف العلماء في وجوبها عند الذكر",
+      "مكروهة"
+    ],
+    explanation: "وردت عدة روايات في التسمية عند الوضوء، وقد اختلف الفقهاء في كونها شرط صحة أو سنة مؤكدة لمن ذكرها.",
+    ref: "عمدة الأحكام / سنن أبي داود"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the ruling on mentioning the name of Allah (saying Bismillah) at the beginning of ablution (wudu) based on relevant narrations?",
+    options: [
+      "Strictly forbidden (haram)",
+      "A pillar without which wudu is invalid",
+      "Highly recommended (sunnah), with scholarly discussion on forgetfulness",
+      "Completely optional with no significance"
+    ],
+    explanation: "Various narrations mention pronouncing Allah\’s name at the start of wudu. Scholars differ on whether it is an absolute obligation or a strong sunnah.",
+    ref: "Umdat al-Ahkam / Sunan Abu Dawud"
+  }
+},
+{
+  id: "pr_SIWAK_WUDU_154060",
+  difficulty: "moyen",
+  arabic: "لَوْلا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "À quel moment précis le Prophète ﷺ a-t-il particulièrement lié l\’utilisation du siwak dans les hadiths authentiques pour ne pas surcharger sa communauté ?",
+    options: [
+      "Avant de dormir uniquement",
+      "Au moment de chaque ablution (wudu)",
+      "Uniquement le vendredi avant la prière",
+      "Après chaque repas copieux"
+    ],
+    explanation: "Le Prophète ﷺ a dit que s\’il ne craignait pas de rendre la chose trop difficile pour sa communauté, il leur aurait ordonné d\’utiliser le siwak avant chaque prière ou avant chaque ablution selon les versions.",
+    ref: "Sahih al-Bukhari & Sahih Muslim"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "في أي وقت ربط النبي ﷺ غالباً استخدام السواك في الأحاديث الصحيحة لولا خشية المشقة على أمته؟",
+    options: [
+      "عند النوم فقط",
+      "عند كل وضوء",
+      "يوم الجمعة فقط",
+      "بعد كل وجبة"
+    ],
+    explanation: "قال النبي ﷺ: (لولا أن أشق على أمتي لأمرتهم بالسواك مع كل وضوء) وفي رواية (عند كل صلاة).",
+    ref: "صحيح البخاري وصحيح مسلم"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "At what specific time did the Prophet ﷺ particularly connect the use of the siwak in authentic hadiths, withholding from making it mandatory out of mercy?",
+    options: [
+      "Before sleeping only",
+      "At the time of every ablution (wudu)",
+      "Only on Fridays before prayer",
+      "After every heavy meal"
+    ],
+    explanation: "The Prophet ﷺ stated that had he not feared placing a hardship upon his nation, he would have commanded them to use the siwak with every wudu (or before every prayer in some narrations).",
+    ref: "Sahih al-Bukhari & Sahih Muslim"
+  }
+},
+{
+  id: "pr_TAYAMMUM_POWDER_154060",
+  difficulty: "difficile",
+  arabic: "فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Sur quoi est-il permis d\’accomplir le tayammum (ablution sèche) selon la compréhension textuelle du Coran et de la Sunnah lorsque l\’eau fait défaut ?",
+    options: [
+      "Sur toute terre pure (poussière, sable, pierre)",
+      "Uniquement sur du sable fin du désert",
+      "Uniquement sur du bois ou des feuilles d\’arbres",
+      "Sur n\’importe quel tissu propre"
+    ],
+    explanation: "Le terme \’Sa\’id\’ dans le verset et la Sunnah désigne généralement la surface de la terre pure (poussière, sable, terre ou pierre selon les précisions des savants).",
+    ref: "Coran 4:43 & Sahih al-Bukhari"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "على أي شيء يجوز التيمم (الطهارة الترابية) عند فقد الماء وفقاً للنص القرآني والسنة؟",
+    options: [
+      "على كل صعيد ططيب (تراب، رمل، حجر طاهر)",
+      "على رمال الصحراء الخالصة فقط",
+      "على الخشب وأوراق الأشجار فقط",
+      "على أي قماش نظيف"
+    ],
+    explanation: "الصعيد الطيب هو وجه الأرض الطاهر من تراب أو رمل أو حجر ونحو ذلك مما يرتفع عن وجه الأرض.",
+    ref: "سورة النساء ٤:٤٣ وصحيح البخاري"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Upon what is it permissible to perform tayammum (dry ablution) according to the textual understanding of the Quran and Sunnah when water is unavailable?",
+    options: [
+      "Any pure surface of the earth (soil, sand, stone)",
+      "Only fine desert sand",
+      "Only wood or tree leaves",
+      "Any clean piece of fabric"
+    ],
+    explanation: "The term \’Sa\’id\’ refers to the clean surface of the earth, which includes dust, sand, soil, or stone according to scholarly consensus.",
+    ref: "Quran 4:43 & Sahih al-Bukhari"
+  }
+},
+{
+  id: "pr_SUTRA_PRAYER_154060",
+  difficulty: "difficile",
+  arabic: "إِذَا صَلَّى أَحَدُكُمْ فَلْيُصَلِّ إِلَى سُتْرَةٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Qu\’est-ce qu\’une \’sutra\’ dans le contexte de la prière en islam, telle que mentionnée dans les hadiths du Prophète ﷺ ?",
+    options: [
+      "Une couverture portée pendant la prière par temps froid",
+      "Un objet placé devant priant pour marquer sa limite et empêcher de passer",
+      "Le tapis de prière personnel",
+      "Une formule lue à voix basse avant le takbir"
+    ],
+    explanation: "La sutra est un objet (mur, pilier, bâton, etc.) que celui qui prie place devant lui afin d\’empêcher quiconque de passer directement dans son espace de prosternation.",
+    ref: "Sahih al-Bukhari & Sahih Muslim"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما المقصود بـ \’السترة\’ في سياق الصلاة كما وردت في أحاديث النبي ﷺ؟",
+    options: [
+      "رداء يُلبس فوق الثياب أثناء الصلاة",
+      "شيء يجعله المصلي أمامه ليمنع المرور من دونه",
+      "سجادة الصلاة الخاصة",
+      "دعاء الاستفتاح"
+    ],
+    explanation: "السترة هي ما يجعله المصلي أمامه من جدار أو عمود أو عصا وغيرها ليمنع من يمر بينه وبينها.",
+    ref: "صحيح البخاري وصحيح مسلم"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is a \’sutra\’ in the context of prayer as mentioned in the hadiths of the Prophet ﷺ?",
+    options: [
+      "A garment worn during cold weather prayer",
+      "An object placed in front of the one praying to mark a boundary and prevent passing",
+      "A personal prayer mat",
+      "A supplication recited before the opening takbir"
+    ],
+    explanation: "A sutra is an object (such as a wall, pillar, or staff) placed in front of someone praying to prevent people from walking directly through their prayer space.",
+    ref: "Sahih al-Bukhari & Sahih Muslim"
+  }
+},

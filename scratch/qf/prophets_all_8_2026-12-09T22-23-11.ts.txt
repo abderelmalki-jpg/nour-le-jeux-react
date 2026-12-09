@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-23-11)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOUSSA_NUITS_101",
+  difficulty: "facile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de nuits le Prophète Moussa (Moïse) a-t-il reçu comme rendez-vous de la part d\’Allah au Mont Sinaï ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Allah a accordé un rendez-vous de quarante nuits au Prophète Moussa, durant lesquelles la Torah lui a été révélée.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم ليلة واعد الله فيها نبيّه موسى عليه السلام في طور سيناء؟",
+    options: [
+      "ثلاثين ليلة",
+      "أربعين ليلة",
+      "خمسين ليلة",
+      "عشراً"
+    ],
+    explanation: "واعد الله موسى أربعين ليلة، وهي المدة التي أُنزل فيها التوراة ليتم بها الهداية لقومه.",
+    ref: "القرآن 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "For how many nights did Allah appoint a meeting with Prophet Musa (Moses)?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "Allah appointed forty nights for Musa, during which the Torah was given to guide the children of Israel.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOUSSA_LIVRE_102",
+  difficulty: "moyen",
+  arabic: "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quels sont les deux grands bienfaits qu\’Allah mentionne avoir donnés à Moussa dans le verset 53 de la sourate Al-Baqarah ?",
+    options: [
+      "Un bâton et un chameau",
+      "La sagesse et la prophétie",
+      "Le Livre et le Discernement",
+      "La source d\’eau et la manne"
+    ],
+    explanation: "Allah rappelle qu\’Il a donné à Moussa \’al-Kitab\’ (le Livre) et \’al-Furqan\’ (le Discernement) afin que son peuple soit guidé.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هما الأفران العظيمان اللذان آتاهما الله موسى عليه السلام بحسب الآية 53 من سورة البقرة؟",
+    options: [
+      "العصا واليد البيضاء",
+      "الحكمة والنبوة",
+      "الكتاب والفرقان",
+      "الماء والمن والسلوى"
+    ],
+    explanation: "امتنّ الله على بني إسرائيل بأن آتى موسى الكتاب والفرقان لعلهم يهتدون.",
+    ref: "القرآن 2:53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What are the two major blessings Allah mentions giving to Musa in Surah Al-Baqarah, verse 53?",
+    options: [
+      "A staff and a camel",
+      "Wisdom and prophethood",
+      "The Book and the Criterion",
+      "Water spring and manna"
+    ],
+    explanation: "Allah reminds them that He gave Musa the Scripture (Al-Kitab) and the Criterion (Al-Furqan) so they might be guided.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_MOUSSA_VEAU_103",
+  difficulty: "moyen",
+  arabic: "فَتُوبُوٓا۟ إِلَىٰ بَارِئِكُمْ فَٱقْتُلُوٓا۟ أَنفُسَكُمْ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle grande épreuve le peuple de Moussa a-t-il commise en son absence au sujet du veau ?",
+    options: [
+      "Ils ont adoré une idole en forme de veau",
+      "Ils ont offert le veau en sacrifice aux ennemis",
+      "Ils ont refusé de manger la viande du veau",
+      "Ils ont construit une maison en or en forme de veau"
+    ],
+    explanation: "En l\’absence de Moussa monté sur la montagne, une partie du peuple s\’est égarée en prenant le veau d\’or pour divinité.",
+    ref: "Coran 2:54"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هي الفتنة الكبرى التي وقع فيها قوم موسى عليه السلام أثناء غيابه للقاء ربه؟",
+    options: [
+      "عبدوا العجل المصنوع من الذهب",
+      "رفضوا تناول الطعام والشراب",
+      "هربوا نحو أرض مصر القديمة",
+      "تخلفوا عن صيام أيام معدودة"
+    ],
+    explanation: "اتخذ قوم موسى العجل جسداً لها روأ صواراً وعبدوه من دون الله ظلماً لأنفسهم.",
+    ref: "القرآن 2:54"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What major wrongdoing did the people of Musa commit regarding the calf during his absence?",
+    options: [
+      "They took a calf as an idol to worship",
+      "They sacrificed the sacred calf to their enemies",
+      "They refused to eat the meat of the calf",
+      "They built a golden house shaped like a calf"
+    ],
+    explanation: "While Musa was away, they went astray by taking a calf as an object of worship, doing a great injustice to themselves.",
+    ref: "Quran 2:54"
+  }
+},
+{
+  id: "pp_MOUSSA_FOUDRE_104",
+  difficulty: "difficile",
+  arabic: "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle demande excessive le peuple de Moussa a-t-il formulée, provoquant la saisie par la foudre sous leurs yeux ?",
+    options: [
+      "De leur faire descendre un palais du ciel",
+      "De transformer la mer en or",
+      "De voir Allah clairement (en face à face)",
+      "De ressusciter tous leurs ancêtres immédiatement"
+    ],
+    explanation: "Ils ont dit à Moussa : \’Nous ne te croirons qu\’après avoir vu Allah clairement !\’, ce qui leur valut d\’être saisis par la foudre.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما الطلب المتعنت الذي قاله قوم موسى لنبيّهم فتسبّب في أخذهم بالصاعقة؟",
+    options: [
+      "أن ينزل عليهم قصراً من السماء",
+      "أن يقلب البحر إلى ذهب خالص",
+      "أن يروا الله جهرة وعياناً",
+      "أن يحيي لهم جميع الأموات دفعة واحدة"
+    ],
+    explanation: "قالوا لموسى: لن نؤمن لك حتى نرى الله جهرة، فأخذتهم الصاعقة وهم ينظرون عقوبةً لتعنتهم.",
+    ref: "القرآن 2:55"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What defiant demand did the people of Musa make, which resulted in a thunderbolt striking them while they looked on?",
+    options: [
+      "To bring down a palace from the sky",
+      "To turn the sea into solid gold",
+      "To see Allah manifestly (face to face)",
+      "To resurrect all their ancestors immediately"
+    ],
+    explanation: "They told Musa: \’We will never believe you until we see Allah plainly!\’, whereupon the thunderbolt seized them.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_MESSENGERS_GENERAL_105",
+  difficulty: "facile",
+  arabic: "رُسُلًا مُّبَشِّرِينَ وَمُنذِرِينَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel est le rôle principal commun à tous les Prophètes et Messagers envoyés par Allah à l\’humanité ?",
+    options: [
+      "Être les rois les plus riches de la terre",
+      "Annoncer la bonne nouvelle et avertir les gens",
+      "Conquérir tous les pays voisins par les armes",
+      "Construire de grandes pyramides de pierre"
+    ],
+    explanation: "Les Messagers ont pour mission d\’annoncer la bonne nouvelle aux croyants et d\’avertir les mécréants, afin qu\’aucun argument ne reste contre Allah.",
+    ref: "Coran 4:165"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هي الوظيفة والغاية الأساسية المشتركة لجميع الأنبياء والرسل عليهم الصلاة والسلام؟",
+    options: [
+      "أن يكونوا أغنى ملوك الأرض وسلاطينها",
+      "البشارة والإنذار وتبليغ رسالة التوحيد",
+      "فتح جميع البلدان المجاورة بالقوة العسكرية",
+      "بناء المعابد الضخمة والأهرامات العالية"
+    ],
+    explanation: "أرسل الله الرسل مبشرين ومنذرين لئلا يكون للناس على الله حجة بعد الرسل.",
+    ref: "القرآن 4:165"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What is the primary shared role of all the Prophets and Messengers sent by Allah?",
+    options: [
+      "To be the richest kings on earth",
+      "To give glad tidings and warn people",
+      "To conquer all neighboring lands by force",
+      "To build massive stone pyramids"
+    ],
+    explanation: "The Messengers were sent as bringers of good tidings and warners, so that mankind would have no excuse against Allah.",
+    ref: "Quran 4:165"
+  }
+},
+{
+  id: "pp_IBRAHIM_AMI_106",
+  difficulty: "moyen",
+  arabic: "وَاتَّخَذَ اللَّهُ إِبْرَاهِيمَ خَلِيلًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel titre honorifique très particulier le Coran attribue-t-il au Prophète Ibrahim (Abraham) dans la sourate An-Nisa ?",
+    options: [
+      "Le Sceau des Prophètes (Khatam an-Nabiyyin)",
+      "Le Sauveur des mondes",
+      "L\’Ami intime d\’Allah (Khalilullah)",
+      "Le Compagnon de la Caverne"
+    ],
+    explanation: "Allah a pris Ibrahim pour \’Khalil\’ (ami intime), ce qui représente le degré le plus élevé de l\’amour et de la soumission.",
+    ref: "Coran 4:125"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو اللقب العظيم الذي خصّ الله به إبراهيم عليه السلام في سورة النساء؟",
+    options: [
+      "خاتم الأنبياء والمرسلين",
+      "منقذ العالمين ونجيهم",
+      "خليل الله سبحانه وتعالى",
+      "صاحب الحوت والتقوى"
+    ],
+    explanation: "اتخذ الله إبراهيم خليلاً، والخلّة هي أعلى درجات المحبة والتعلق القلبي بالله وحده.",
+    ref: "القرآن 4:125"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What special honorable title does the Quran give to Prophet Ibrahim (Abraham) in Surah An-Nisa?",
+    options: [
+      "The Seal of the Prophets",
+      "The Savior of the Worlds",
+      "The Close Friend of Allah (Khalilullah)",
+      "The Companion of the Cave"
+    ],
+    explanation: "Allah took Ibrahim as a \’Khalil\’ (close, intimate friend), which is the highest status of love and devotion to Him.",
+    ref: "Quran 4:125"
+  }
+},
+{
+  id: "pp_NOUH_PATIENCE_107",
+  difficulty: "moyen",
+  arabic: "لَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de temps le Prophète Nouh (Noé) est-il resté à prêcher son peuple avant le déluge, selon la sourate Al-Ankabut ?",
+    options: [
+      "Neuf cent cinquante ans",
+      "Mille ans exactement",
+      "Cinq cents ans",
+      "Cent vingt ans"
+    ],
+    explanation: "Nouh a appelé son peuple à l\’unicité d\’Allah durant 950 ans avec une immense patience, nuit et jour, en secret et en public.",
+    ref: "Coran 29:14"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم سنة لبث نبي الله نوح عليه السلام يدعو قومه قبل حدوث الطوفان بحسب سورة العنكبوت؟",
+    options: [
+      "ألف سنة إلا خمسين عاماً (950 سنة)",
+      "ألف سنة كاملة بلا نقص",
+      "خمسمائة سنة فقط",
+      "مائة وعشرون سنة"
+    ],
+    explanation: "لبث نوح في قومه داعياً إلى توحيد الله ألف سنة إلا خمسين عاماً صابراً محتسباً.",
+    ref: "القرآن 29:14"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "How long did Prophet Nuh (Noah) stay preaching to his people before the flood, according to Surah Al-Ankabut?",
+    options: [
+      "Nine hundred and fifty years",
+      "Exactly one thousand years",
+      "Five hundred years",
+      "One hundred and twenty years"
+    ],
+    explanation: "Nuh called his people to worship Allah alone for 950 years with immense patience and perseverance.",
+    ref: "Quran 29:14"
+  }
+},
+{
+  id: "pp_YOUSSUF_REVE_108",
+  difficulty: "facile",
+  arabic: "إِنِّي رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا وَالشَّمْسَ وَالْقَمَرَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quels éléments le jeune Youssouf (Joseph) a-t-il vus en rêve se prosterner devant lui ?",
+    options: [
+      "Douze arbres fruitiers et des rivières",
+      "Des montagnes d\’or et d\’argent",
+      "Des anges du ciel aux ailes lumineuses",
+      "Onze planètes, le soleil et la lune"
+    ],
+    explanation: "Youssouf vit en rêve onze planètes ainsi que le soleil et la lune se prosterner devant lui, ce qui annonçait sa haute destinée.",
+    ref: "Coran 12:4"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هي الأشياء التي رأى نبي الله يوسف عليه السلام أنها تسجد له في منامه وهو صبي؟",
+    options: [
+      "أثنا عشر شجرة مباركة وأنهاراً جارية",
+      "جبالاً عظيمة من الذهب والفضة",
+      "ملائكة السماء بأجنحة من نور",
+      "أحد عشر كوكباً والشمس والقمر"
+    ],
+    explanation: "قصّ يوسف على أبيه يعقوب رؤياه التي رأى فيها أحد عشر كوكباً والشمس والقمر ساجدين له.",
+    ref: "القرآن 12:4"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What elements did young Youssouf (Joseph) see in his dream prostrating to him?",
+    options: [
+      "Twelve fruit trees and flowing rivers",
+      "Mountains of gold and silver",
+      "Angels of the heavens with luminous wings",
+      "Eleven planets, the sun, and the moon"
+    ],
+    explanation: "Youssouf saw eleven planets, as well as the sun and the moon, prostrating to him in a prophetic vision.",
+    ref: "Quran 12:4"
+  }
+},

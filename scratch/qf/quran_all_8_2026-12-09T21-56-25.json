@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T21:56:25.299Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_101",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "De quelle sourate est tiré le verset « Quand la terre tremblera d’un violent tremblement » ?",
+        "options": [
+          "Sourate Az-Zalzalah",
+          "Sourate Al-Qariah",
+          "Sourate Al-Zukhruf",
+          "Sourate Al-Inshiqaq"
+        ],
+        "explanation": "Ce verset est le premier de la sourate Az-Zalzalah (La Secousse), qui décrit les événements terrifiants du Jour dernier.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من أي سورة أُخذ قوله تعالى: « إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا »؟",
+        "options": [
+          "سورة الزلزلة",
+          "سورة القارعة",
+          "سورة الزخرف",
+          "سورة الانشقاق"
+        ],
+        "explanation": "هذه الآية هي الأولى من سورة الزلزلة التي تصف أهوال يوم القيامة.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "From which Surah is the verse: « When the earth is shaken with its [final] earthquake »?",
+        "options": [
+          "Surah Az-Zalzalah",
+          "Surah Al-Qariah",
+          "Surah Al-Zukhruf",
+          "Surah Al-Inshiqaq"
+        ],
+        "explanation": "This verse is the very first of Surah Az-Zalzalah, which describes the terrifying events of the Last Day.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_SUN_THRONE_7584",
+      "difficulty": "difficile",
+      "arabic": "مُسْتَقَرُّهَا تَحْتَ الْعَرْشِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "D'après le Prophète ﷺ, quel est le lieu du « مستقر » (repos ou fin de course) du soleil mentionné dans le verset 36 de la sourate Ya-Sin ?",
+        "options": [
+          "Sous la septième terre",
+          "Sous le Trône (Al-Arsh)",
+          "Dans l'océan cosmique",
+          "Au centre de la galaxie"
+        ],
+        "explanation": "Le Prophète ﷺ a explicitement expliqué que le lieu où le soleil court vers sa demeure/fin de course est sous le Trône d'Allah.",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بحسب النبي ﷺ، ما هو مستقر الشمس المذكور في قوله تعالى: ﴿وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا﴾ من سورة يس؟",
+        "options": [
+          "تحت الأرض السابعة",
+          "تحت العرش",
+          "في المحيط الأعظم",
+          "في مركز المجرة"
+        ],
+        "explanation": "بين النبي ﷺ في الحديث الصحيح أن مستقر الشمس الذي تجري إليه هو تحت عرش الرحمن.",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to the Prophet ﷺ, what is the 'resting place' (mustaqarr) of the sun mentioned in Surah Ya-Sin (36:38)?",
+        "options": [
+          "Beneath the seventh earth",
+          "Under the Throne (Al-Arsh)",
+          "In the cosmic ocean",
+          "At the center of the universe"
+        ],
+        "explanation": "The Prophet ﷺ explicitly explained that the sun glides until it reaches its appointed resting place under the Throne.",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_QURAN_REVELATION_7568",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon un hadith authentique rapporté par Abou Hourayrah, quel type de miracle majeur le Prophète ﷺ a-t-il reçu par excellence par rapport aux autres prophètes ?",
+        "options": [
+          "La fente de la lune permanente",
+          "Le bâton qui se transforme en serpent",
+          "La Révélation (le Coran) que Dieu lui a révélée",
+          "La capacité de parler aux animaux"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que chaque prophète a reçu des miracles auxquels les gens ont cru, mais que ce qui lui a été accordé principalement est une Révélation (le Coran) qu'Allah lui a révélée.",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "حسب حديث صحيح رواه أبو هريرة، ما هو أعظم نوع من الوحي أو الآيات التي خص بها النبي ﷺ مقارنة بالأنبياء قبله؟",
+        "options": [
+          "انشقاق القمر الدائم",
+          "العصا التي تحول ثعباناً",
+          "الوحي (القرآن) الذي أوحاه الله إليه",
+          "القدرة على مخاطبة الحيوانات"
+        ],
+        "explanation": "بين النبي ﷺ أن ما أُوتي هو وحي أوحاه الله إليه (القرآن)، ويرجو أن يكون أكثرهم تابعاً يوم القيامة.",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to a Sahih hadith narrated by Abu Hurayrah, what is the primary divine miracle/sign the Prophet ﷺ was given compared to previous prophets?",
+        "options": [
+          "A permanent splitting of the moon",
+          "A staff that turns into a serpent",
+          "The Revelation (the Quran) revealed to him by Allah",
+          "The ability to control the wind"
+        ],
+        "explanation": "The Prophet ﷺ explained that while other prophets were given various physical signs, the grand miracle conferred upon him was the Divine Revelation (the Quran).",
+        "ref": "Sahih Muslim 7568"
+      }
+    },
+    {
+      "id": "qr_NEIGHBOR_7356",
+      "difficulty": "facile",
+      "arabic": "لَا يَدْخُلُ الْجَنَّةَ مَنْ لَا يَأْمَنُ جَارُهُ بَوَائِقَهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel comportement important envers le voisinage le Prophète ﷺ a-t-il souligné dans ce hadith ?",
+        "options": [
+          "Ne pas nuire à son voisin et le mettre en sécurité contre ses torts",
+          "Lui offrir un repas obligatoire chaque jour",
+          "Lui céder la moitié de sa maison",
+          "L'inviter systématiquement à tous les voyages"
+        ],
+        "explanation": "Le terme « بوائق » (bawaiq) désigne les méfaits, les torts et les injustices. Le voisin doit se sentir totalement en sécurité face aux agissements de son voisin.",
+        "ref": "Sahih Muslim 7356"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو الخلق العظيم تجاه الجار الذي أكد عليه النبي ﷺ في الحديث: «لا يدخل الجنة من لا يأمن جاره بوائقه»؟",
+        "options": [
+          "ألا يؤذي جاره وألا يخاف من شره وظلمه",
+          "إلزاميّة إهدائه طعاماً ساخناً كل صباح",
+          "التنازل له عن نصف البيت",
+          "اصطحابه في كل سفر ودون إذن"
+        ],
+        "explanation": "«البوائق» تعني الشرور والغوائل والمفاسد، والمراد أن يسلم الجار من أذى جاره.",
+        "ref": "صحيح مسلم 7356"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What crucial duty toward neighbors is emphasized by the Prophet ﷺ in the statement: 'He will not enter Paradise whose neighbour is not secure from his wrongful conduct'?",
+        "options": [
+          "Ensuring one's neighbor is completely safe from one's harm and injustice",
+          "Sharing half of one's income every month",
+          "Building a shared gate between the houses",
+          "Consulting them before any major family decision"
+        ],
+        "explanation": "The term 'bawaiq' refers to evil, harm, and wrongful acts. A true believer ensures their neighbors are safe from any mistreatment.",
+        "ref": "Sahih Muslim 7356"
+      }
+    },
+    {
+      "id": "qr_MOURNING_7468",
+      "difficulty": "moyen",
+      "arabic": "لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Que critique sévèrement le Prophète ﷺ dans le hadith interdisant de frapper les joues ou de déchirer ses vêtements lors d'un malheur ?",
+        "options": [
+          "Le fait de pleurer doucement par tristesse",
+          "Les lamentations excessives et les comportements de la période préislamique (Jahiliya)",
+          "Le fait de porter des habits sombres pour le deuil",
+          "Le refus de participer aux enterrements"
+        ],
+        "explanation": "L'Islam enseigne la patience (Sabr) face aux épreuves et interdit les cris de désespoir, le déchirement des vêtements et les gestes de révolte typiques de la Jahiliya.",
+        "ref": "Sahih Muslim 7468"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما الذي ينهى عنه النبي ﷺ بشدة في حديث: «ليس منا من ضرب الخدود أو شق الجيوب»؟",
+        "options": [
+          "البكاء الخفيف حزناً على الفقيد",
+          "النياحة المنهي عنها وأفعال أهل الجاهلية عند المصائب",
+          "ارتداء الملابس السوداء حزناً",
+          "الامتناع عن حضور الجنائز نهائياً"
+        ],
+        "explanation": "يحث الإسلام على الصبر والرضا بالقضاء، ويحذر من مظاهر الجزع الجاهلية كلطم الخدود وشق الثياب.",
+        "ref": "صحيح مسلم 7468"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What behavior is severely condemned by the Prophet ﷺ in the tradition mentioning striking cheeks or tearing garments during a tragedy?",
+        "options": [
+          "Shedding tears quietly out of natural grief",
+          "Wailing, frantic mourning, and customs of the Jahiliya (pre-Islamic ignorance)",
+          "Wearing dark colors for a few days",
+          "Declining to attend funeral prayers"
+        ],
+        "explanation": "Islam enjoins patience (sabr) during calamities and strictly forbids despairing outbursts like striking one's face or tearing clothes, which belonged to pre-Islamic practices.",
+        "ref": "Sahih Muslim 7468"
+      }
+    },
+    {
+      "id": "qr_FAITH_BASICS_7309",
+      "difficulty": "moyen",
+      "arabic": "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon ce hadith de Sahih Muslim, quelle attestation fondamentale protège la vie et les biens d'une personne (sauf pour un droit légitime de l'Islam) ?",
+        "options": [
+          "Affirmer qu'il n'y a de divinité que le Coran",
+          "Accomplir le pèlerinage chaque année",
+          "Témoigner qu'il n'y a de divinité qu'Allah (La ilaha illa Allah)",
+          "Reconnaître tous les prophètes par leurs noms"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué qu'il lui a été ordonné de combattre les gens jusqu'à ce qu'ils atteste qu'il n'y a de divinité qu'Allah, préservant ainsi leur vie et leurs biens.",
+        "ref": "Sahih Muslim 7309"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بناءً على هذا الحديث من صحيح مسلم، ما هي الشهادة الأساسية التي تحمي مال الإنسان ودمه إلا بحقها؟",
+        "options": [
+          "الإقرار بأن القرآن كتاب الله فقط",
+          "أداء الحج والعمرة سنوياً",
+          "الشهادة بأن لا إله إلا الله",
+          "معرفة أسماء الأنبياء جميعاً"
+        ],
+        "explanation": "أمر النبي ﷺ بقتال الناس حتى يشهدوا أن لا إله إلا الله، فإذا قالوها عصموا دماءهم وأموالهم إلا بحق الإسلام.",
+        "ref": "صحيح مسلم 7309"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to this Sahih Muslim tradition, what core declaration secures a person's life and property (except for a legitimate right in Islam)?",
+        "options": [
+          "Declaring that the Book of Allah is true",
+          "Fulfilling the pilgrimage every year",
+          "Testifying that there is no god but Allah (La ilaha illa Allah)",
+          "Acknowledging all previous prophets by name"
+        ],
+        "explanation": "The Prophet ﷺ declared he was commanded to fight people until they testify that there is no god but Allah, thereby securing their lives and wealth.",
+        "ref": "Sahih Muslim 7309"
+      }
+    },
+    {
+      "id": "qr_QURAN_STRUCTURE_GEN",
+      "difficulty": "facile",
+      "arabic": "الْقُرْآنُ الْكَرِيمُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Combien de sourates compose le Saint Coran ?",
+        "options": [
+          "104 sourates",
+          "114 sourates",
+          "120 sourates",
+          "60 sourates"
+        ],
+        "explanation": "Le Coran est composé de 114 sourates, allant de la sourate Al-Fatihah jusqu'à la sourate An-Nas.",
+        "ref": "Tafsir as-Sa'di (Introduction générale au Coran)"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "كم عدد سور القرآن الكريم؟",
+        "options": [
+          "104 سورة",
+          "114 سورة",
+          "120 سورة",
+          "60 سورة"
+        ],
+        "explanation": "يتكون القرآن الكريم من 114 سورة، تبدأ بسورة الفاتحة وتنتهي بسورة الناس.",
+        "ref": "تفسير السعدي (المقدمة)"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "How many Surahs (chapters) are there in the Noble Quran?",
+        "options": [
+          "104 Surahs",
+          "114 Surahs",
+          "120 Surahs",
+          "60 Surahs"
+        ],
+        "explanation": "The Noble Quran consists of 114 Surahs, beginning with Surah Al-Fatihah and ending with Surah An-Nas.",
+        "ref": "Tafsir as-Sa'di (Introduction)"
+      }
+    },
+    {
+      "id": "qr_LONGEST_SURAH_GEN",
+      "difficulty": "moyen",
+      "arabic": "سُورَةُ الْبَقَرَةِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quelle est la plus longue sourate du Saint Coran ?",
+        "options": [
+          "Sourate Al-Baqarah",
+          "Sourate Al-Imran",
+          "Sourate An-Nisa",
+          "Sourate Al-A'raf"
+        ],
+        "explanation": "Sourate Al-Baqarah est la plus longue sourate du Coran, contenant de nombreuses lois, histoires de prophètes et le célèbre verset du Trône (Ayat al-Kursi).",
+        "ref": "Tafsir as-Sa'di (Introduction à Al-Baqarah)"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هي أطول سورة في القرآن الكريم؟",
+        "options": [
+          "سورة البقرة",
+          "سورة آل عمران",
+          "سورة النساء",
+          "سورة الأعراف"
+        ],
+        "explanation": "سورة البقرة هي أطول سور القرآن، وتحتوي على أحكام عظيمة وقصص وقاعدة آية الكرسي.",
+        "ref": "تفسير السعدي (مقدمة سورة البقرة)"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the longest Surah in the Noble Quran?",
+        "options": [
+          "Surah Al-Baqarah",
+          "Surah Al-Imran",
+          "Surah An-Nisa",
+          "Surah Al-A'raf"
+        ],
+        "explanation": "Surah Al-Baqarah is the longest chapter in the Quran, containing numerous legislations, stories of prophets, and Ayat al-Kursi.",
+        "ref": "Tafsir as-Sa'di (Introduction to Al-Baqarah)"
+      }
+    }
+  ],
+  "rejected": []
+}

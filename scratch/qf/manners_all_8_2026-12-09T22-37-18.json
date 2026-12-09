@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:37:18.870Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_ADHKAR_MATIN_01",
+      "difficulty": "facile",
+      "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation est recommandée de dire le matin en signe de reconnaissance envers Allah ?",
+        "options": [
+          "Al-Hamdulillah pour le sommeil",
+          "Nous voici au matin et le règne appartient à Allah",
+          "Gloire à Allah avant le coucher",
+          "Seigneur, pardonne-moi le soir"
+        ],
+        "explanation": "C'est une invocation prophétique authentique rapportée dans Sahih Muslim pour exprimer la reconnaissance au début de la journée.",
+        "ref": "Sahih Muslim 2723"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما الذكر المستحب قوله في الصباح شكراً لله تعالى؟",
+        "options": [
+          "الحمد لله على النوم",
+          "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ",
+          "سبحان الله قبل النوم",
+          "رَبِّ اغْفِر لي في المساء"
+        ],
+        "explanation": "هذا ذكر نبوي صحيح ورد في صحيح مسلم للتعبير عن الشكر في بداية اليوم.",
+        "ref": "صحيح مسلم 2723"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication is recommended to be said in the morning as a sign of gratitude to Allah?",
+        "options": [
+          "Praise be to Allah for sleep",
+          "We have reached the morning and the dominion belongs to Allah",
+          "Glory be to Allah before sleeping",
+          "Lord, forgive me in the evening"
+        ],
+        "explanation": "This is an authentic prophetic supplication reported in Sahih Muslim to express gratitude at the start of the day.",
+        "ref": "Sahih Muslim 2723"
+      }
+    },
+    {
+      "id": "mn_SALAM_ET_02",
+      "difficulty": "moyen",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon un hadith de Sahih Muslim, qu'a conseillé le Prophète ﷺ de propager pour répandre l'amour entre les gens ?",
+        "options": [
+          "Les cadeaux de valeur",
+          "Les grands sourires uniquement",
+          "Le salam (la salutation)",
+          "Les conseils constants"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que propager le salam entre nous renforce les liens et l'amour fraternel.",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "وفقاً لحديث في صحيح مسلم، ماذا أمر النبي ﷺ بإفشائه لنشر المحبة بين الناس؟",
+        "options": [
+          "الهدايا الثمينة",
+          "الابتسامات العريضة فقط",
+          "السَّلَامَ",
+          "النصائح المستمرة"
+        ],
+        "explanation": "علمنا النبي ﷺ أن إفشاء السلام بيننا يقوي الروابط والمحبة الأخوية.",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to a hadith in Sahih Muslim, what did the Prophet ﷺ advise to spread in order to increase love among people?",
+        "options": [
+          "Valuable gifts",
+          "Wide smiles only",
+          "The greeting of Salam",
+          "Constant advice"
+        ],
+        "explanation": "The Prophet ﷺ taught that spreading the greeting of Salam among us strengthens bonds and fraternal love.",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "mn_REPAS_ET_03",
+      "difficulty": "facile",
+      "arabic": "بِسْمِ اللَّهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que doit dire un musulman avant de commencer à manger ?",
+        "options": [
+          "Bismillah (Au nom d'Allah)",
+          "Al-Hamdulillah",
+          "Subhanallah",
+          "Allahu Akbar"
+        ],
+        "explanation": "Il est sunna de mentionner le nom d'Allah (Bismillah) au début de chaque repas.",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا يجب على المسلم أن يقول قبل أن يبدأ في الأكل؟",
+        "options": [
+          "بِسْمِ اللَّهِ",
+          "الْحَمْدُ لِلَّهِ",
+          "سُبْحَانَ اللَّهِ",
+          "اللَّهُ أَكْبَرُ"
+        ],
+        "explanation": "من السنة ذكر اسم الله (بسم الله) في بداية كل طعام.",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What should a Muslim say before beginning to eat?",
+        "options": [
+          "Bismillah (In the name of Allah)",
+          "Al-hamdulillah",
+          "Subhanallah",
+          "Allahu Akbar"
+        ],
+        "explanation": "It is the Sunnah to mention the name of Allah (Bismillah) at the beginning of every meal.",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_SORTIE_MAISON_04",
+      "difficulty": "moyen",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation est recommandée lorsqu'on sort de chez soi ?",
+        "options": [
+          "Seigneur, protège mon sommeil",
+          "Au nom d'Allah, je m'en remets à Allah",
+          "Louange à Allah qui me réveille",
+          "Gloire à Toi, ô Allah"
+        ],
+        "explanation": "C'est l'invocation prophétique enseignée pour placer sa confiance en Allah au moment de quitter son domicile.",
+        "ref": "Sunan Abi Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر المستحب عند الخروج من البيت؟",
+        "options": [
+          "اللهم احفظ نومي",
+          "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+          "الحمْدُ لله الذي أحياني",
+          "سبحانك اللهم وبحمدك"
+        ],
+        "explanation": "هذا هو الدعاء النبوي المعلم لتوكل على الله عند مغادرة البيت.",
+        "ref": "سنن أبي داود 5095"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication is recommended when leaving one's home?",
+        "options": [
+          "O Lord, protect my sleep",
+          "In the name of Allah, I place my trust in Allah",
+          "Praise be to Allah who woke me up",
+          "Glory be to You, O Allah"
+        ],
+        "explanation": "This is the prophetic supplication taught to place one's trust in Allah when leaving home.",
+        "ref": "Sunan Abi Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_VISITE_MALADE_05",
+      "difficulty": "difficile",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle parole prophétique disait-on traditionnellement en visitant une personne malade ?",
+        "options": [
+          "Que la paix soit sur ta maison",
+          "Prends soin de ta santé",
+          "Ne crains rien, c'est une purification si Allah le veut",
+          "Allah te donnera la richesse"
+        ],
+        "explanation": "Le Prophète ﷺ rendait visite aux malades et leur disait cette belle parole d'apaisement et d'espoir rapportée par Al-Bukhari.",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي العبارة النبوية التي تُقال عادة عند عيادة المريض؟",
+        "options": [
+          "السلام على بيتك",
+          "احرص على صحتك",
+          "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+          "رزقك الله مالاً كثيراً"
+        ],
+        "explanation": "كان النبي ﷺ إذا عاد المريض قال له هذه الكلمات الطيبة المبشرة بالطهارة من الذنوب.",
+        "ref": "صحيح البخاري 5656"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What prophetic phrase was traditionally said when visiting a sick person?",
+        "options": [
+          "May peace be upon your home",
+          "Take good care of your health",
+          "Do not worry, it is a purification, if Allah wills",
+          "May Allah grant you wealth"
+        ],
+        "explanation": "The Prophet ﷺ would visit the sick and comfort them with these words of hope and purification, as reported by Al-Bukhari.",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_ADAB_PAROLE_06",
+      "difficulty": "moyen",
+      "arabic": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon le hadith célèbre sur la foi en Allah et au Jour dernier, que doit faire celui qui parle ?",
+        "options": [
+          "Dire du bien ou se taire",
+          "Parler le plus longtemps possible",
+          "Convaincre tout le monde",
+          "Élever la voix pour être écouté"
+        ],
+        "explanation": "C'est un enseignement fondamental de l'éthique de la parole en Islam, rapporté par Al-Bukhari et Muslim.",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "وفقاً للحديث الشهير عن الإيمان بالله واليوم الآخر، ماذا يوصى لمن أراد الكلام؟",
+        "options": [
+          "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+          "أن يتكلم طويلاً",
+          "أن يقنع الجميع برأيه",
+          "أن يرفع صوته ليُسمع"
+        ],
+        "explanation": "هذه قاعدة عظيمة في آداب الحديث والتواصل في الإسلام، رواها البخاري ومسلم.",
+        "ref": "صحيح البخاري 6018"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to the famous hadith about belief in Allah and the Last Day, what should a speaker do?",
+        "options": [
+          "Speak good or remain silent",
+          "Talk for as long as possible",
+          "Convince everyone",
+          "Raise their voice to be heard"
+        ],
+        "explanation": "This is a fundamental teaching regarding speech etiquette in Islam, reported by Al-Bukhari and Muslim.",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    },
+    {
+      "id": "mn_PLUIE_ET_07",
+      "difficulty": "moyen",
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait le Prophète ﷺ lorsqu'il voyait la pluie tomber ?",
+        "options": [
+          "Fermons toutes les fenêtres",
+          "Quel temps triste",
+          "Attention à l'orage",
+          "Ô Allah, fais qu'elle soit une pluie utile"
+        ],
+        "explanation": "C'est l'invocation prophétique authentique à prononcer en voyant la pluie pour qu'elle apporte bienfaits et fertilité.",
+        "ref": "Sahih al-Bukhari 1032"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان النبي ﷺ يقول إذا رأى المطر ينزل؟",
+        "options": [
+          "أغلقوا كل النوافذ",
+          "يا له من طقس محزن",
+          "احذروا العاصفة",
+          "اللَّهُمَّ صَيِّبًا نَافِعًا"
+        ],
+        "explanation": "هذا هو الدعاء النبوي الصحيح عند رؤية المطر ليكون خيراً وبركة للناس.",
+        "ref": "صحيح البخاري 1032"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What did the Prophet ﷺ say when he saw rain falling?",
+        "options": [
+          "Let us close all windows",
+          "What gloomy weather",
+          "Watch out for the storm",
+          "O Allah, make it a beneficial rain"
+        ],
+        "explanation": "This is the authentic prophetic supplication to say when seeing rain so that it brings benefit and blessings.",
+        "ref": "Sahih al-Bukhari 1032"
+      }
+    },
+    {
+      "id": "mn_SOMMEIL_ET_08",
+      "difficulty": "facile",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation disait le Prophète ﷺ au moment de s'allonger pour dormir ?",
+        "options": [
+          "Al-Hamdulillah pour la journée",
+          "C'est en Ton nom, ô Allah, que je meurs et que je vis",
+          "Seigneur, protège ma famille",
+          "Gloire à Allah pour le repos"
+        ],
+        "explanation": "C'est l'invocation du coucher enseignée par le Prophète ﷺ pour confier son sommeil à Allah.",
+        "ref": "Sahih al-Bukhari 6314"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الدعاء الذي كان النبي ﷺ يقوله عندما يأوي إلى فراشه للنوم؟",
+        "options": [
+          "الحمد لله على هذا اليوم",
+          "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "اللهم احفظ عائلتي",
+          "سبحان الله على الراحة"
+        ],
+        "explanation": "هذا دعاء النوم الذي علمه لنا النبي ﷺ لنستودع أرواحنا لله عند النوم.",
+        "ref": "صحيح البخاري 6314"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication did the Prophet ﷺ say when lying down to sleep?",
+        "options": [
+          "Praise be to Allah for the day",
+          "In Your name, O Allah, I die and I live",
+          "O Lord, protect my family",
+          "Glory be to Allah for rest"
+        ],
+        "explanation": "This is the bedtime supplication taught by the Prophet ﷺ to entrust one's sleep to Allah.",
+        "ref": "Sahih al-Bukhari 6314"
+      }
+    }
+  ],
+  "rejected": []
+}

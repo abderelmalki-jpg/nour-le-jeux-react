@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "pillars",
+  "generatedAt": "2026-12-09T22:10:14.579Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pl_ISLAM_CINQ_192847",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Sur combien de piliers fondamentaux l'Islam est-il bâti, selon le célèbre hadith rapporté par Ibn Umar ?",
+        "options": [
+          "Trois piliers",
+          "Quatre piliers",
+          "Cinq piliers",
+          "Six piliers"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que l'Islam repose sur cinq fondements : l'attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage (Hajj).",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "على كم ركنٍ بني الإسلام، كما جاء في الحديث الشريف عن ابن عمر رضي الله عنهما؟",
+        "options": [
+          "ثلاثة أركان",
+          "أربعة أركان",
+          "خمسة أركان",
+          "ستة أركان"
+        ],
+        "explanation": "أخبر النبي ﷺ أن الإسلام بني على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإيتاء الزكاة، والحج، وصوم رمضان.",
+        "ref": "صحيح البخاري 8"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "Upon how many fundamental pillars is Islam built, according to the famous hadith narrated by Ibn Umar?",
+        "options": [
+          "Three pillars",
+          "Four pillars",
+          "Five pillars",
+          "Six pillars"
+        ],
+        "explanation": "The Prophet ﷺ taught that Islam is based on five principles: the declaration of faith, establishing prayer, giving Zakat, fasting Ramadan, and the Hajj pilgrimage.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "pl_LAYLAT_QADR_382910",
+      "difficulty": "moyen",
+      "arabic": "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Quelle est la récompense promise à celui qui veille la nuit de Qadr (Laylat al-Qadr) avec foi et en espérant la récompense divine ?",
+        "options": [
+          "Il obtient la richesse ici-bas",
+          "Tous ses péchés antérieurs sont pardonnés",
+          "Il voit les Anges en rêve",
+          "Son invocation est exaucée le jour même"
+        ],
+        "explanation": "D'après Abu Hurayra, le Messager d'Allah ﷺ a dit que quiconque passe la nuit de Qadr en prière avec foi et espérance obtiendra le pardon de ses péchés passés.",
+        "ref": "Sahih al-Bukhari 35"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "ما هو الجزاء الموعود لمن قام ليلة القدر إيماناً واحتساباً كما ورد في الحديث الصحيح؟",
+        "options": [
+          "يُرزق مالاً وفيرة في الدنيا",
+          "غُفر له ما تقدم من ذنبه",
+          "يَرى الملائكة في منامه",
+          "يُستجاب دعاؤه في نفس اليوم"
+        ],
+        "explanation": "عن أبي هريرة رضي الله عنه، عن النبي ﷺ قال: «مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ».",
+        "ref": "صحيح البخاري 35"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "What is the reward promised to whoever spends the night of Qadr in prayer with sincere faith and hoping for Allah's reward?",
+        "options": [
+          "They receive worldly wealth",
+          "All their past sins are forgiven",
+          "They see the Angels in a dream",
+          "Their supplication is answered immediately"
+        ],
+        "explanation": "According to Abu Hurayra, Allah's Messenger ﷺ said that whoever establishes prayers on the night of Qadr out of sincere faith and seeking Allah's reward will have all past sins forgiven.",
+        "ref": "Sahih al-Bukhari 35"
+      }
+    },
+    {
+      "id": "pl_RAMADAN_CORAN_592031",
+      "difficulty": "facile",
+      "arabic": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Quel grand événement est associé au mois de Ramadan dans la sourate Al-Baqarah (verset 185) ?",
+        "options": [
+          "La descente (révélation) du Coran",
+          "La construction de la Kaaba",
+          "L'Hégire du Prophète ﷺ",
+          "La conquête de La Mecque"
+        ],
+        "explanation": "Allah mentionne dans le Coran que le mois de Ramadan est celui au cours duquel le Coran a été descendu comme guide pour les humanités.",
+        "ref": "Coran 2:185"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "ما هو الحدث العظيم المرتبط بشهر رمضان المذكور في سورة البقرة (الآية 185)؟",
+        "options": [
+          "إنزال القرآن الكريم",
+          "بناء الكعبة المشرفة",
+          "هجرة النبي ﷺ",
+          "فتح مكة المكرمة"
+        ],
+        "explanation": "بين الله سبحانه وتعالى في القرآن أن شهر رمضان هو الشهر الذي أنزل فيه القرآن هدى للناس وبينات من الهدى والفرقان.",
+        "ref": "القرآن الكريم، سورة البقرة 2:185"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "What major event is associated with the month of Ramadan in Surah Al-Baqarah (verse 185)?",
+        "options": [
+          "The revelation of the Quran",
+          "The building of the Kaaba",
+          "The Hijrah of the Prophet ﷺ",
+          "The Conquest of Makkah"
+        ],
+        "explanation": "Allah mentions in the Quran that the month of Ramadan is the one in which the Quran was revealed as a guidance for mankind.",
+        "ref": "Quran 2:185"
+      }
+    },
+    {
+      "id": "pl_RAMADAN_GENER_782019",
+      "difficulty": "moyen",
+      "arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Comment le Prophète ﷺ se comportait-il particulièrement en matière de générosité durant le mois de Ramadan ?",
+        "options": [
+          "Il jeûnait en silence toute la journée sans parler",
+          "Il restait en isolement total sans voir personne",
+          "Il devenait encore plus généreux, tel le vent envoyant la pluie",
+          "Il donnait tous ses biens et ne gardait rien pour sa famille"
+        ],
+        "explanation": "D'après Ibn Abbas, le Messager d'Allah ﷺ était le plus généreux des hommes, et sa générosité atteignait son maximum pendant le Ramadan lorsqu'Ibril (Gabriel) venait le voir chaque nuit.",
+        "ref": "Sahih al-Bukhari 6"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "كيف كان حال النبي ﷺ في الجود والكرم وخاصة في شهر رمضان المبارك؟",
+        "options": [
+          "كان يصوم صامتاً طوال اليوم دون كلام",
+          "كان يعتزل الناس تماماً فلا يلقى أحداً",
+          "كان أجود الناس، كالريح المرسلة بالخير",
+          "كان يتصدق بجميع ماله ولا يترك شيئاً لأهله"
+        ],
+        "explanation": "عن ابن عباس رضي الله عنهما قال: «كان رسول الله ﷺ أجود الناس، وكان أجود ما يكون في رمضان حين يلقاه جبريل...».",
+        "ref": "صحيح البخاري 6"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "How did the Prophet ﷺ behave regarding generosity specifically during the month of Ramadan?",
+        "options": [
+          "He would fast in complete silence all day",
+          "He remained in total isolation seeing no one",
+          "He was the most generous, like the wind sent forth with rain",
+          "He gave away all his belongings keeping nothing for his family"
+        ],
+        "explanation": "According to Ibn Abbas, Allah's Messenger ﷺ was the most generous of people, and reached his peak in generosity during Ramadan when Gabriel met him every night.",
+        "ref": "Sahih al-Bukhari 6"
+      }
+    },
+    {
+      "id": "pl_ZAKAT_BENEF_492018",
+      "difficulty": "difficile",
+      "arabic": "إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Combien de catégories de bénéficiaires de la Zakat sont mentionnées dans le verset 60 de la sourate At-Tawbah ?",
+        "options": [
+          "Cinq catégories",
+          "Six catégories",
+          "Sept catégories",
+          "Huit catégories"
+        ],
+        "explanation": "Le verset 60 de la sourate At-Tawbah (9:60) détaille précisément huit catégories de personnes éligibles pour recevoir la Zakat.",
+        "ref": "Coran 9:60"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "كم عدد أصناف مستحقي الزكاة المذكورين في سورة التوبة (الآية 60)؟",
+        "options": [
+          "خمسة أصناف",
+          "ستة أصناف",
+          "سبعة أصناف",
+          "ثمانية أصناف"
+        ],
+        "explanation": "قوله تعالى في سورة التوبة: ﴿إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ...﴾ الآية، وقد حصرت المصارف في ثمانية أصناف.",
+        "ref": "القرآن الكريم، سورة التوبة 9:60"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "How many categories of Zakat beneficiaries are mentioned in verse 60 of Surah At-Tawbah?",
+        "options": [
+          "Five categories",
+          "Six categories",
+          "Seven categories",
+          "Eight categories"
+        ],
+        "explanation": "Verse 60 of Surah At-Tawbah (9:60) precisely outlines eight categories of people eligible to receive Zakat.",
+        "ref": "Quran 9:60"
+      }
+    },
+    {
+      "id": "pl_HAJJ_ARAFAT_892012",
+      "difficulty": "moyen",
+      "arabic": "الْحَجُّ عَرَفَةُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Quel pilier essentiel du Hajj le Prophète ﷺ a-t-il résumé par la célèbre formule : « Le Hajj, c'est... » ?",
+        "options": [
+          "La station à Arafat",
+          "Le jet des cailloux (Jamarat)",
+          "Le tour de la Kaaba (Tawaf)",
+          "La course entre Safa et Marwa"
+        ],
+        "explanation": "Le Messager d'Allah ﷺ a dit : « Le Hajj, c'est Arafat », soulignant l'importance capitale de cette station pour la validité du pèlerinage.",
+        "ref": "Sunan an-Nasa'i 3044"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "ما هو الركن الأعظم في الحج الذي لخصه النبي ﷺ بقوله: «الحج...»؟",
+        "options": [
+          "الوقوف بعرفة",
+          "رمي الجمرات",
+          "الطواف حول الكعبة",
+          "السعي بين الصفا والمروة"
+        ],
+        "explanation": "قال رسول الله ﷺ: «الحج عرفة»، مبيناً بذلك أن الوقوف بعرفة هو الركن الأساسي الذي لا يصح الحج إلا به.",
+        "ref": "سنن النسائي 3044"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "Which essential pillar of Hajj did the Prophet ﷺ summarize with the famous saying: 'Hajj is... '?",
+        "options": [
+          "Standing at Arafat",
+          "Rami (stoning the pillars)",
+          "Tawaf around the Kaaba",
+          "Sa'i between Safa and Marwah"
+        ],
+        "explanation": "The Messenger of Allah ﷺ said: 'Hajj is Arafat', highlighting the supreme importance of this standing for the validity of the pilgrimage.",
+        "ref": "Sunan an-Nasa'i 3044"
+      }
+    },
+    {
+      "id": "pl_JEUNE_VOYAGE_912034",
+      "difficulty": "moyen",
+      "arabic": "فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Que prescrit le Coran (2:185) pour la personne qui est malade ou en voyage pendant le mois de Ramadan ?",
+        "options": [
+          "Elle doit jeûner quand même en augmentant ses invocations",
+          "Elle peut ne pas jeûner et rattraper ces jours plus tard",
+          "Elle doit nourrir un pauvre à la place sans rattraper",
+          "Elle est dispensée de tout rattrapage et de toute compensation"
+        ],
+        "explanation": "Le verset indique que quiconque est malade ou en voyage jeûnera un nombre égal d'autres jours, car Allah veut la facilité pour Ses serviteurs.",
+        "ref": "Coran 2:185"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "ماذا شرع الله في القرآن (2:185) للمريض أو المسافر في شهر رمضان؟",
+        "options": [
+          "يجب عليه الصيام مع الإكثار من الدعاء",
+          "له أن يفطر ويقعد في أيام أخر",
+          "عليه إطعام مسكين دون قضاء",
+          "يسقط عنه الصيام والقضاء معاً"
+        ],
+        "explanation": "بينت الآية الكريمة أن من كان مريضاً أو على سفر فعدة من أيام أخر، إرادةً لليسر وعدم العسر.",
+        "ref": "القرآن الكريم، سورة البقرة 2:185"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "What does the Quran (2:185) prescribe for a person who is ill or traveling during the month of Ramadan?",
+        "options": [
+          "They must fast regardless while increasing supplications",
+          "They may not fast and make up those days later",
+          "They must feed a poor person instead without making up days",
+          "They are completely excused from both fasting and making it up"
+        ],
+        "explanation": "The verse indicates that whoever is ill or on a journey can fast an equal number of other days, as Allah intends ease for His servants.",
+        "ref": "Quran 2:185"
+      }
+    },
+    {
+      "id": "pl_TALBIYA_HAJJ_623918",
+      "difficulty": "facile",
+      "arabic": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Jeûne, Zakât & Hajj",
+        "question": "Comment s'appelle l'invocation récitée à haute voix par les pèlerins lorsqu'ils entrent en état de sacralisation (Ihram) ?",
+        "options": [
+          "At-Tashahhud",
+          "Al-Istighfar",
+          "La Talbiya",
+          "Al-Adhan"
+        ],
+        "explanation": "La Talbiya est la formule sacrée proclamée par le pèlerin dès le début de son Hajj ou de sa Omra (« Labbayka Allahumma labbayk... »).",
+        "ref": "Sahih al-Bukhari 1549"
+      },
+      "ar": {
+        "category": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+        "question": "ما اسم الذكر والدعاء الذي يجهر به الحجاج والمعتمرون عند الإحرام؟",
+        "options": [
+          "التشهد",
+          "الاستغفار",
+          "التلبية",
+          "الأذان"
+        ],
+        "explanation": "التلبية هي الشعار العظيم للحج والعمرة، وأبرز ألفاظها: «لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ...».",
+        "ref": "صحيح البخاري 1549"
+      },
+      "en": {
+        "category": "Fasting, Zakāt & Hajj",
+        "question": "What is the name of the invocation recited aloud by pilgrims when entering the state of Ihram?",
+        "options": [
+          "At-Tashahhud",
+          "Al-Istighfar",
+          "The Talbiya",
+          "Al-Adhan"
+        ],
+        "explanation": "The Talbiya is the sacred proclamation chanted by the pilgrim upon entering Ihram for Hajj or Umrah ('Labbayka Allahumma labbayk...').",
+        "ref": "Sahih al-Bukhari 1549"
+      }
+    }
+  ],
+  "rejected": []
+}

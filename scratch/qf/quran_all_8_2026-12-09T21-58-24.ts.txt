@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-58-24)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_101",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "De quelle sourate est tiré le verset décrivant le violent tremblement de la terre : « Quand la terre tremblera d’un violent tremblement » ?",
+    options: [
+      "Sourate Az-Zalzalah (99)",
+      "Sourate Al-Zumar (39)",
+      "Sourate Al-Waqi\’ah (56)",
+      "Sourate Al-Qari\’ah (101)"
+    ],
+    explanation: "Ce verset d\’ouverture est le premier de la sourate Az-Zalzalah, qui décrit les grands bouleversements du Jour de la Résurrection.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "من أي سورة أُخذت الآية الكريمة: «إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا»؟",
+    options: [
+      "سورة الزلزلة (99)",
+      "سورة الزمر (39)",
+      "سورة الواقعة (56)",
+      "سورة القارعة (101)"
+    ],
+    explanation: "هذه الآية الكريمة هي بداية سورة الزلزلة، التي تصف أحداث يوم القيامة العظيمة والأهوال التي تحدث فيها.",
+    ref: "القرآن 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "From which Surah is the verse describing the violent shaking of the earth: «When the earth is shaken with its [final] earthquake»?",
+    options: [
+      "Surah Az-Zalzalah (99)",
+      "Surah Al-Zumar (39)",
+      "Surah Al-Waqi\’ah (56)",
+      "Surah Al-Qari\’ah (101)"
+    ],
+    explanation: "This opening verse is the first of Surah Az-Zalzalah, which describes the great upheaval of the Day of Judgment.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_KURSI_255",
+  difficulty: "facile",
+  arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel est le nom du verset le plus grand du Coran, situé dans la sourate Al-Baqarah et qui commence par « Allah ! Point de divinité à part Lui, le Vivant, Celui qui subsiste par Lui-même... » ?",
+    options: [
+      "Ayat al-Nur",
+      "Ayat al-Kursi",
+      "Ayat al-Tawbah",
+      "Ayat al-Mulk"
+    ],
+    explanation: "Il s\’agit d\’Ayat al-Kursi (verset 255 de la sourate Al-Baqarah), qui énonce la grandeur, la souveraineté absolue et les attributs parfaits d\’Allah.",
+    ref: "Coran 2:255"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو اسم أعظم آية في القرآن الكريم، الواقعة في سورة البقرة والتي تبدأ بـ: «اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ»؟",
+    options: [
+      "آية النور",
+      "آية الكرسي",
+      "آية التوبة",
+      "آية الملك"
+    ],
+    explanation: "هذه هي آية الكرسي (الآية 255 من سورة البقرة)، وهي تقرر عظمة الله سبحانه وتعالى وقيومته التامة على خلقه.",
+    ref: "القرآن 2:255"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is the name of the greatest verse in the Quran, located in Surah Al-Baqarah and beginning with «Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence...»?",
+    options: [
+      "Ayat al-Nur",
+      "Ayat al-Kursi",
+      "Ayat al-Tawbah",
+      "Ayat al-Mulk"
+    ],
+    explanation: "This is Ayat al-Kursi (Verse 255 of Surah Al-Baqarah), which highlights Allah\’s majesty, absolute sovereignty, and perfect attributes.",
+    ref: "Quran 2:255"
+  }
+},
+{
+  id: "qr_INSAN_49_13",
+  difficulty: "moyen",
+  arabic: "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans quelle sourate Allah rappelle-t-il l\’origine commune de l\’humanité et que le plus noble auprès d\’Allah est le plus pieux : « Ô hommes ! Nous vous avons créés d\’un mâle et d\’une femelle... » ?",
+    options: [
+      "Sourate Al-Baqarah (2)",
+      "Sourate An-Nisa (4)",
+      "Sourate Al-Hujurat (49)",
+      "Sourate Al-Ma\’idah (5)"
+    ],
+    explanation: "Ce verset universel se trouve dans la sourate Al-Hujurat (verset 13), enseignant que la vraie valeur réside dans la piété et non dans les origines tribales.",
+    ref: "Coran 49:13"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في أي سورة يذكرنا الله تعالى بأصل البشرية الواحد وبأن أكرم الناس عند الله أتقاهم: «يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ»؟",
+    options: [
+      "سورة البقرة (2)",
+      "سورة النساء (4)",
+      "سورة الحجرات (49)",
+      "سورة المائدة (5)"
+    ],
+    explanation: "هذه الآية الكريمة توجد في سورة الحجرات (الآية 13)، وتؤكد أن التفاضل عند الله يكون بالتقوى وحدها لا بالأنساب.",
+    ref: "القرآن 49:13"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In which Surah does Allah remind humanity of their common origin and that the most noble in the sight of Allah is the most righteous: «O mankind, indeed We have created you from male and female...»?",
+    options: [
+      "Surah Al-Baqarah (2)",
+      "Surah An-Nisa (4)",
+      "Surah Al-Hujurat (49)",
+      "Surah Al-Ma\’idah (5)"
+    ],
+    explanation: "This universal verse is found in Surah Al-Hujurat (verse 13), teaching that true honor comes from piety (taqwa) rather than lineage.",
+    ref: "Quran 49:13"
+  }
+},
+{
+  id: "qr_PARENTS_17_23",
+  difficulty: "moyen",
+  arabic: "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelle sourate associe immédiatement l\’obligation d\’adorer Allah seul au devoir de bienfaisance envers les père et mère : « Et ton Seigneur a décrété : N\’adorez que Lui ; et (marquez) de la bienfaisance envers les père et mère... » ?",
+    options: [
+      "Sourate Luqman (31)",
+      "Sourate Al-An\’am (6)",
+      "Sourate Al-Isra (17)",
+      "Sourate Maryam (19)"
+    ],
+    explanation: "Ce verset fondamental se trouve dans la sourate Al-Isra (verset 23), montrant l\’immense importance accordée à la piété filiale en islam.",
+    ref: "Coran 17:23"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي السورة التي قرنت مباشرة بين توحيد الله سبحانه وتعالى والإحسان إلى الوالدين في قوله تعالى: «وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا»؟",
+    options: [
+      "سورة لقمان (31)",
+      "سورة الأنعام (6)",
+      "سورة الإسراء (17)",
+      "سورة مريم (19)"
+    ],
+    explanation: "هذه الآية العظيمة وردت في سورة الإسراء (الآية 23)، وتُظهر المكانة العالية التي يحظى بها بر الوالدين بعد عبادة الله وحده.",
+    ref: "القرآن 17:23"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "Which Surah immediately links the command to worship Allah alone with the duty of kindness to parents: «And your Lord has decreed that you not worship except Him, and to parents, good treatment...»?",
+    options: [
+      "Surah Luqman (31)",
+      "Surah Al-An\’am (6)",
+      "Surah Al-Isra (17)",
+      "Surah Maryam (19)"
+    ],
+    explanation: "This fundamental verse is found in Surah Al-Isra (verse 23), demonstrating the immense priority given to honoring parents right after worshiping Allah.",
+    ref: "Quran 17:23"
+  }
+},
+{
+  id: "qr_EASE_94_5",
+  difficulty: "moyen",
+  arabic: "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans la sourate Al-Inshirah (94), que nous enseignent les versets 5 et 6 : « À côté de la difficulté est certes une facilité ! En vérité, avec la difficulté il y a une facilité ! » ?",
+    options: [
+      "Qu\’après chaque épreuve ou difficulté, Allah accorde toujours un soulagement et une facilité.",
+      "Que la difficulté dure plus longtemps que la facilité.",
+      "Que les croyants ne rencontrent jamais de moments difficiles dans leur vie.",
+      "Que l\’effort personnel n\’a aucune influence sur notre situation."
+    ],
+    explanation: "Le Tafsir as-Sa\’di explique que la difficulté (définie avec l\’article) est encadrée par deux facilités (indéfinies, donc multiples), ce qui signifie qu\’un seul moment difficile ne peut jamais surpasser deux facilités d\’Allah.",
+    ref: "Coran 94:5-6"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في سورة الشرح (94)، ماذا تعلّمنا الآيتان الكريمتان: «فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا»؟",
+    options: [
+      "أن الله تعالى يجعل الفرج واليسر دائماً مع العسر وضمنه.",
+      "أن الشدة تدوم أكثر من الفرج بكثير.",
+      "أن المؤمنين الحقيقيين لا يمرون بأي صعوبات أبداً.",
+      "أن سعي الإنسان وجهده لا قيمة لهما."
+    ],
+    explanation: "يوضح تفسير السعدي أن العسر المعرّف بأل متكرر بينما اليسر نكرة (مفيد للتعدد)، مما يعني أن عسراً واحداً لن يغلب يسرين.",
+    ref: "القرآن 94:5-6"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In Surah Al-Inshirah (94), what do verses 5 and 6 teach us: «For indeed, with hardship [will be] ease. Indeed, with hardship [will be] ease»?",
+    options: [
+      "That with every hardship or trial, Allah always provides relief and ease.",
+      "That hardships always last much longer than times of ease.",
+      "That true believers never experience any difficult moments in life.",
+      "That human effort and patience have no impact on the outcome."
+    ],
+    explanation: "Tafsir as-Sa\’di explains that the definite \’hardship\’ is accompanied by repeated indefinite \’ease\’, meaning a single hardship can never overcome two eases from Allah.",
+    ref: "Quran 94:5-6"
+  }
+},
+{
+  id: "qr_GRATITUDE_14_7",
+  difficulty: "moyen",
+  arabic: "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Complétez la promesse d\’Allah dans la sourate Ibrahim (14:7) : « Et lorsque votre Lord proclama : \"Si vous êtes reconnaissants, ... »",
+    options: [
+      "... Je vous pardonnerai tous vos péchés.\"",
+      "... très certainement J\’augmenterai [Mes bienfaits] pour vous.\"",
+      "... Je vous accorderai la victoire sur vos ennemis.\"",
+      "... Je vous ferai habiter des jardins éternels.\""
+    ],
+    explanation: "Allah promet dans ce verset que la gratitude (al-shukr) envers Ses bienfaits est la clé pour obtenir leur augmentation et leur pérennité.",
+    ref: "Coran 14:7"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "أكمل وعد الله سبحانه وتعالى في سورة إبراهيم (الآية 7): «وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ ...»",
+    options: [
+      "... لَغَفَرْتُ لَكُمْ جَمِيعَ ذُنُوبِكُمْ.",
+      "... لَأَزِيدَنَّكُمْ.",
+      "... لَأُعْطِيَنَّكُمْ نَصْرًا مُبِينًا.",
+      "... لَأُسْكِنَنَّكُمُ الْجَنَّةَ."
+    ],
+    explanation: "يبين الله تعالى في هذه الآية أن شكر نعمه هو السبب الأساسي لزيادتها واستمرارها.",
+    ref: "القرآن 14:7"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "Complete Allah\’s promise in Surah Ibrahim (14:7): «And [remember] when your Lord proclaimed, \’If you are grateful, ...»",
+    options: [
+      "... I will surely forgive all your sins.\"",
+      "... I will surely increase you [in favor].\"",
+      "... I will surely grant you victory over your enemies.\"",
+      "... I will surely admit you to gardens beneath which rivers flow.\""
+    ],
+    explanation: "Allah promises in this verse that showing gratitude for His blessings is the key to having them increased and preserved.",
+    ref: "Quran 14:7"
+  }
+},
+{
+  id: "qr_TAQWA_31_14",
+  difficulty: "difficile",
+  arabic: "وَوَصَّيْنَا الْإِنسَانَ بِوَالِدَيْهِ حَمَلَتْهُ أُمُّهُ وَهْنًا عَلَىٰ وَهْنٍ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans la sourate Luqman (31:14), comment est décrite la difficulté traversée par la mère pendant la grossesse et l\’allaitement ?",
+    options: [
+      "Elle a porté son enfant pendant neuf mois sans aucune fatigue.",
+      "Elle a confié l\’enfant à d\’autres dès sa naissance.",
+      "Elle l\’a porté de faiblesse en faiblesse (fatigue sur fatigue), et son sevrage a lieu en deux ans.",
+      "Elle a demandé de l\’aide aux anges pour l\’élever."
+    ],
+    explanation: "Le verset souligne les épreuves physiques et la dévotion de la mère qui porte la vie dans la faiblesse et la fatigue cumulées, rappelant aux enfants leur profonde redevabilité.",
+    ref: "Coran 31:14"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في سورة لقمان (الآية 14)، كيف وُصفت معاناة الأم ومشقتها في حمل وليدها وتربيته؟",
+    options: [
+      "بأنها حملته دون أي تعب أو مشقة تُذكر.",
+      "بأنها وكلت أمره إلى أقاربها فور وضعه.",
+      "بأنها حملته وهناً على وهن (ضعفاً فوق ضعف)، وفصاله في عامين.",
+      "بأن الله خفف عنها كل ألم بطريقة معجزة."
+    ],
+    explanation: "تبيّن الآية ما تحملته الأم من التعب والمشقة المتكررة خلال الحمل والرضاعة لتذكير الأبناء بحقها العظيم.",
+    ref: "القرآن 31:14"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In Surah Luqman (31:14), how is the mother\’s hardship during pregnancy and nursing described?",
+    options: [
+      "She carried her child for nine months without any fatigue.",
+      "She entrusted the child to others right after birth.",
+      "She carried him in weakness upon weakness (fatigue upon fatigue), and his weaning is in two years.",
+      "She was miraculously relieved of all pain by the angels."
+    ],
+    explanation: "The verse highlights the physical hardships and immense dedication of a mother carrying life through accumulated fatigue, reminding children of their deep debt of gratitude.",
+    ref: "Quran 31:14"
+  }
+},
+{
+  id: "qr_ISTEANA_2_153",
+  difficulty: "difficile",
+  arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le verset 153 de la sourate Al-Baqarah, sur quoi les croyants sont-ils invités à s\’appuyer dans les moments difficiles ?",
+    options: [
+      "La patience et la prière.",
+      "La richesse et le nombre.",
+      "La fuite et l\’isolement.",
+      "La force physique et les alliances."
+    ],
+    explanation: "Le Tafsir as-Sa\’di explique que l\’endurance (al-sabr) face aux décrets d\’Allah, combinée au lien spirituel profond qu\’offre la prière (al-salah), constitue le meilleur soutien du croyant.",
+    ref: "Coran 2:153"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بماذا أمر الله المؤمنين أن يستعينوا في الشدائد والأزمات بحسب الآية 153 من سورة البقرة؟",
+    options: [
+      "بالصبر والصلاة.",
+      "بالمال والكثرة.",
+      "بالهروب والعزلة.",
+      "بالقوة البدنية والحلفاء."
+    ],
+    explanation: "يوضح تفسير السعدي أن الصبر على أقدار الله المؤلمة مع الصلة الوثسبة بالله عبر الصلاة هما أعظم عون للمؤمن.",
+    ref: "القرآن 2:153"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to verse 153 of Surah Al-Baqarah, what are believers instructed to seek help through during difficult times?",
+    options: [
+      "Patience and prayer.",
+      "Wealth and numbers.",
+      "Flight and isolation.",
+      "Physical strength and alliances."
+    ],
+    explanation: "Tafsir as-Sa\’di explains that endurance (patience) in the face of trials, combined with the deep spiritual connection provided by prayer, is the believer\’s greatest support.",
+    ref: "Quran 2:153"
+  }
+},

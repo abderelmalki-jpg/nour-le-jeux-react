@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:36:25.142Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_DEBUT_101201",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quel acte le Prophète ﷺ nous a-t-il encouragé à propager largement pour répandre l'amour entre nous ?",
+        "options": [
+          "Offrir des cadeaux tous les jours",
+          "Saluer largement en disant As-salamu 'alaykum",
+          "Se réunir uniquement pour manger",
+          "Parler à voix haute dans la rue"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que propager le salut (As-salam) entre les musulmans renforce les liens d'affection et d'amour au sein de la communauté.",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الفعل الذي حثنا النبي ﷺ على نشره بين الناس ليزود الحب بينهم؟",
+        "options": [
+          "إعطاء الهدايا كل يوم",
+          "إفشاء السلام بين الناس",
+          "الاجتماع للطعام فقط",
+          "التحدث بصوت عالٍ في الشارع"
+        ],
+        "explanation": "أمرنا النبي ﷺ بإفشاء السلام لأنه يورث المحبة والألفة بين المسلمين.",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What action did the Prophet ﷺ encourage us to spread widely to increase love among one another?",
+        "options": [
+          "Giving gifts every single day",
+          "Spreading the greeting of peace (As-salam)",
+          "Gathering only to share meals",
+          "Speaking loudly in public streets"
+        ],
+        "explanation": "The Prophet ﷺ taught that spreading the greeting of peace fosters affection and unity within the community.",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "mn_MANIERE_REPAS_202304",
+      "difficulty": "facile",
+      "arabic": "كُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle belle règle de bienséance le Prophète ﷺ a-t-il enseignée au jeune Umar ibn Abi Salamah en mangeant ?",
+        "options": [
+          "Manger très rapidement",
+          "Manger d'abord le dessert",
+          "Manger avec la main droite et ce qui se trouve devant soi",
+          "Manger en position debout"
+        ],
+        "explanation": "Le Prophète ﷺ a dit au jeune garçon : 'Mentionne le Nom d'Allah (Bismillah), mange de ta main droite et mange de ce qui est près de toi.'",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي الأدب النبوي الجميل الذي علمه النبي ﷺ لعمر بن أبي سلمة رضي الله عنه أثناء الأكل؟",
+        "options": [
+          "الأكل بسرعة كبيرة",
+          "بدء الأكل بالحلوى أولاً",
+          "التسمية والأكل باليمين ومما يليك",
+          "الأكل أثناء الوقوف"
+        ],
+        "explanation": "قال النبي ﷺ لعمر بن أبي سلمة: «يا غلام سم الله وكل بيمينك وكل مما يليك».",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What wonderful table etiquette did the Prophet ﷺ teach young Umar ibn Abi Salamah while eating?",
+        "options": [
+          "To finish the meal very quickly",
+          "To eat the dessert before anything else",
+          "To mention Allah's name, eat with the right hand, and eat from what is directly in front of one",
+          "To stand up while eating"
+        ],
+        "explanation": "The Prophet ﷺ advised the young boy: 'Mention Allah's Name, eat with your right hand, and eat from what is near you.'",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_ADHKAR_SOMMEIL_304911",
+      "difficulty": "moyen",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait généralement le Prophète ﷺ au moment de s'allonger pour dormir le soir ?",
+        "options": [
+          "« Ô Allah, en Ton nom je meurs et je vis »",
+          "« Louange à Allah qui nous a nourris »",
+          "« Au nom d'Allah, je place ma confiance en Allah »",
+          "« Ô Seigneur, pardonne mes péchés passés »"
+        ],
+        "explanation": "Selon Houdayfa (qu'Allah l'agrée), lorsque le Prophète ﷺ voulait dormir, il posait sa main sous sa joue et disait cette invocation.",
+        "ref": "Sahih al-Bukhari 6314"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان النبي ﷺ يقول غالباً عندما يأوي إلى فراشه ليلاً؟",
+        "options": [
+          "«اللهم باسمك أموت وأحيا»",
+          "«الحمد لله الذي أطعمنا وسقانا»",
+          "«بسم الله توكلت على الله»",
+          "«رب اغفر لي وارحمني»"
+        ],
+        "explanation": "عن حذيفة رضي الله عنه أن النبي ﷺ كان إذا أخذ مضجعه وضع يده تحت خده ثم قال هذا الذكر.",
+        "ref": "صحيح البخاري 6314"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What did the Prophet ﷺ typically say when lying down to sleep at night?",
+        "options": [
+          "'O Allah, in Your name I die and I live'",
+          "'All praise is due to Allah who has fed us'",
+          "'In the name of Allah, I place my trust in Allah'",
+          "'O Lord, forgive all my previous sins'"
+        ],
+        "explanation": "According to Hudhayfah (may Allah be pleased with him), when the Prophet ﷺ wanted to sleep, he would place his hand under his cheek and recite this supplication.",
+        "ref": "Sahih al-Bukhari 6314"
+      }
+    },
+    {
+      "id": "mn_SORTIE_MAISON_415022",
+      "difficulty": "moyen",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation est recommandée de prononcer en sortant de chez soi pour placer sa journée sous la protection d'Allah ?",
+        "options": [
+          "« Alhamdulillah rab al-'alamin »",
+          "« Bismillahi, tawakkaltu 'ala Allah... »",
+          "« Subhanallahi wa bihamdihi »",
+          "« Astaghfirullahal-`Azim »"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que lorsqu'on sort de chez soi en disant cette formule, il nous est dit (par les Anges) : 'Tu es guidé, protégé et préservé'.",
+        "ref": "Sunan Abi Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر المستحب قوله عند الخروج من المنزل لتوحيد الله والتوكل عليه؟",
+        "options": [
+          "«الحمد لله رب العالمين»",
+          "«بسم الله توكلت على الله...»",
+          "«سبحان الله وبحمده»",
+          "«استغفر الله العظيم»"
+        ],
+        "explanation": "علمنا النبي ﷺ أن من قال عند خروجه من بيته هذا الذكر قيل له: هُدِيتَ وكُفِيتَ ووُقِيتَ.",
+        "ref": "سنن أبي داود 5095"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication is recommended to recite when leaving one's home to entrust one's day to Allah's care?",
+        "options": [
+          "'All praise is due to Allah, Lord of the worlds'",
+          "'In the name of Allah, I place my trust in Allah...'",
+          "'Glory be to Allah and His is the praise'",
+          "'I seek forgiveness from Allah, the Magnificent'"
+        ],
+        "explanation": "The Prophet ﷺ taught that when a person leaves their home and says this supplication, it is said to them: 'You have been guided, provided for, and protected.'",
+        "ref": "Sunan Abi Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_VISITE_MALADE_556103",
+      "difficulty": "moyen",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait traditionnellement le Prophète ﷺ lorsqu'il rendait visite à une personne malade pour lui apporter du réconfort ?",
+        "options": [
+          "« Ne t'inquiète pas, tu guériras demain »",
+          "« Prends tes médicaments à l'heure »",
+          "« Ne crains rien, c'est une purification si Allah le veut »",
+          "« Que la paix soit sur ta famille »"
+        ],
+        "explanation": "Le Prophète ﷺ visitait les malades et leur disait : « La ba'sa tahurun in sha' Allah » (Ne t'inquiète pas, c'est une purification si Allah le veut).",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان النبي ﷺ يقول عادةً إذا عاد مريضاً ليخفف عنه ويدعو له؟",
+        "options": [
+          "«لا تقلق، ستشفى غداً إن شاء الله»",
+          "«احرص على أخذ الدواء في موعده»",
+          "«لا بأس طهور إن شاء الله»",
+          "«سلام على أهلك وعائلتك»"
+        ],
+        "explanation": "كان النبي ﷺ إذا دخل على المريض يعوده يقول له: «لا بأس طهور إن شاء الله».",
+        "ref": "صحيح البخاري 5656"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What would the Prophet ﷺ traditionally say when visiting a sick person to bring them comfort?",
+        "options": [
+          "'Do not worry, you will be completely healed tomorrow'",
+          "'Make sure to take your medicine on time'",
+          "'Do not despair, it is a purification, if Allah wills'",
+          "'May peace be upon your household'"
+        ],
+        "explanation": "The Prophet ﷺ would visit the sick and say to them: 'La ba'sa tahurun in sha' Allah' (No harm, it will be a purification, if Allah wills).",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_SALUT_ENFANTS_678910",
+      "difficulty": "facile",
+      "arabic": "فَسَلَّمَ عَلَيْهِمْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle belle habitude d'humilité le Prophète ﷺ avait-il lorsqu'il croisait des enfants dans la rue ?",
+        "options": [
+          "Il les saluait le premier en leur disant Salam",
+          "Il leur donnait toujours des pièces d'argent",
+          "Il leur racontait de longues histoires",
+          "Il jouait au ballon avec eux"
+        ],
+        "explanation": "Anas ibn Malik (qu'Allah l'agrée) rapporte que le Prophète ﷺ passait près d'enfants et les saluait (leur donnait le Salam), montrant ainsi une immense modestie.",
+        "ref": "Sahih al-Bukhari 6247"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي عادة التواضع الجميلة التي كان يمارسها النبي ﷺ عندما يمر بالصبيان (الأطفال)؟",
+        "options": [
+          "كان يسلم عليهم ويحيبهم",
+          "كان يعطيهم نقوداً دائماً",
+          "كان يحكي لهم قصصاً طويلة",
+          "كان يلعب معهم الكرة"
+        ],
+        "explanation": "روى أنس بن مالك رضي الله عنه أن النبي ﷺ مرَّ على صبيان فسلم عليهم، توكيداً لحسن الخلق والتواضع.",
+        "ref": "صحيح البخاري 6247"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What wonderful habit of humility did the Prophet ﷺ practice when he passed by children in the street?",
+        "options": [
+          "He would initiate the greeting of peace (Salam) to them",
+          "He would always hand them silver coins",
+          "He would tell them long adventure stories",
+          "He would play ball games with them"
+        ],
+        "explanation": "Anas ibn Malik (may Allah be pleased with him) reported that the Prophet ﷺ passed by some children and greeted them with Salam, demonstrating profound humility.",
+        "ref": "Sahih al-Bukhari 6247"
+      }
+    },
+    {
+      "id": "mn_PLUIE_SOUHAIT_712345",
+      "difficulty": "moyen",
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il lorsqu'il voyait la pluie commencer à tomber ?",
+        "options": [
+          "« Ô Allah, arrête cette pluie »",
+          "« Ô Allah, donne-nous du beau temps »",
+          "« Ô Allah, protège nos maisons du vent »",
+          "« Ô Allah, fais qu'elle soit une pluie abondante et utile »"
+        ],
+        "explanation": "Aïcha (qu'Allah l'agrée) rapporte que lorsque le Prophète ﷺ voyait la pluie tomber, il disait : « Allahumma sayyiban nafi'an » (Ô Allah, une pluie bienfaisante et utile).",
+        "ref": "Sahih al-Bukhari 1032"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الدعاء الذي كان النبي ﷺ يقوله عندما يرى المطر يبدأ بالنزول؟",
+        "options": [
+          "«اللهم اصرف عنا هذا المطر»",
+          "«اللهم أرزقنا طقساً جميلاً»",
+          "«اللهم احفظ بيوتنا من الريح»",
+          "«اللهم صيباً نافعاً»"
+        ],
+        "explanation": "عن عائشة رضي الله عنها أن رسول الله ﷺ كان إذا رأى المطر قال: «اللهم صيباً نافعاً».",
+        "ref": "صحيح البخاري 1032"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication did the Prophet ﷺ recite when he saw rain beginning to fall?",
+        "options": [
+          "'O Allah, stop this rain from falling'",
+          "'O Allah, bless us with clear sunny weather'",
+          "'O Allah, protect our homes from strong winds'",
+          "'O Allah, make it a beneficial and pouring rain'"
+        ],
+        "explanation": "Aisha (may Allah be pleased with her) reported that whenever the Prophet ﷺ saw rain falling, he would say: 'Allahumma sayyiban nafi'an' (O Allah, make it a beneficial rain).",
+        "ref": "Sahih al-Bukhari 1032"
+      }
+    },
+    {
+      "id": "mn_VERITE_COMMERCE_890123",
+      "difficulty": "difficile",
+      "arabic": "البَيِّعَانِ بِالخِيَارِ مَا لَمْ يَتَفَرَّقَا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon le hadith sur l'éthique du commerce, qu'est-il enseigné concernant le vendeur et l'acheteur avant qu'ils ne se séparent ?",
+        "options": [
+          "L'achat est définitivement non remboursable dès le premier mot",
+          "Ils ont le libre choix d'annuler ou de conclure la vente tant qu'ils ne se sont pas séparés",
+          "Ils doivent obligatoirement prêter serment",
+          "Le vendeur a toujours le dernier mot"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le vendeur et l'acheteur gardent la liberté de confirmer ou d'annuler la transaction tant qu'ils ne se sont pas physiquement séparés (et s'ils sont loyaux, leur vente est bénie).",
+        "ref": "Sahih al-Bukhari 2079"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "وفقاً لأحاديث آداب التجارة والمعاملات، ما الذي يتمتع به البائع والمشتري قبل أن يتفرقا؟",
+        "options": [
+          "البيع لازم وغير قابل للرجوع منذ اللحظة الأولى",
+          "لهما حق الخيار في إتمام البيع أو إلغائه ما لم يتفرقا",
+          "يجب عليهما حلف اليمين حصراً",
+          "للبائع القرار النهائي دائماً دون المشتري"
+        ],
+        "explanation": "عن حكيم بن حزام رضي الله عنه أن النبي ﷺ قال: «البيعان بالخيار ما لم يتفرقا، فإن صدقا وبينا بورك لهما في بيعهما...».",
+        "ref": "صحيح البخاري 2079"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to the hadith on commercial ethics, what right do the buyer and seller hold before they physically part ways?",
+        "options": [
+          "The purchase is strictly final from the very first word spoken",
+          "They retain the right of option to finalize or cancel the transaction as long as they have not separated",
+          "They are required to make a formal oath",
+          "The seller always holds the final decision"
+        ],
+        "explanation": "The Prophet ﷺ taught that the buyer and seller have the option to uphold or cancel the transaction as long as they have not parted ways (and if they are truthful and transparent, their transaction is blessed).",
+        "ref": "Sahih al-Bukhari 2079"
+      }
+    }
+  ],
+  "rejected": []
+}

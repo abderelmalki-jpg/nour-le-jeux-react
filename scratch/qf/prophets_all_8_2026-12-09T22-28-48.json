@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prophets",
+  "generatedAt": "2026-12-09T22:28:48.354Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pp_MOUSSA_NUITS_452187",
+      "difficulty": "facile",
+      "arabic": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Combien de nuits le Prophète Moussa (Moïse) a-t-il reçu comme rendez-vous de la part d'Allah au mont Sinaï ?",
+        "options": [
+          "Trente nuits",
+          "Quarante nuits",
+          "Cinquante nuits",
+          "Dix nuits"
+        ],
+        "explanation": "Allah a accordé un rendez-vous de quarante nuits à Moussa (sur lui la paix), durant lequel le Livre lui a été préparé, comme mentionné dans le Coran.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم ليلة واعد الله فيها نبينا موسى عليه السلام في الطور؟",
+        "options": [
+          "ثلاثين ليلة",
+          "أربعين ليلة",
+          "خمسين ليلة",
+          "عشراً"
+        ],
+        "explanation": "واعد الله موسى عليه السلام أربعين ليلة ليُنزِل عليه التوراة والهداية لبني إسرائيل.",
+        "ref": "سورة البقرة 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "For how many nights did Allah appoint a meeting with Prophet Musa (Moses)?",
+        "options": [
+          "Thirty nights",
+          "Forty nights",
+          "Fifty nights",
+          "Ten nights"
+        ],
+        "explanation": "Allah appointed forty nights for Musa (peace be upon him) at Mount Sinai, as mentioned in the Quran.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_VEAU_896231",
+      "difficulty": "moyen",
+      "arabic": "وَٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel faux objet d'adoration le peuple de Moussa a-t-il adopté en son absence pendant sa montée au mont Sinaï ?",
+        "options": [
+          "Une statue de soleil en or",
+          "Un serpent sculpté dans la pierre",
+          "Un veau en or",
+          "Une idole représentant la lune"
+        ],
+        "explanation": "Pendant l'absence de Moussa (sur lui la paix) parti pour son rendez-vous avec Allah, une partie de son peuple s'est égarée en adorant un veau fait d'or.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا عبد قوم موسى عليه السلام في غيابه أثناء ذهابه لميقات ربه؟",
+        "options": [
+          "تمثالاً للشمس من ذهب",
+          "حياتً منقوشة في الصخر",
+          "عجلاً جسداً لها خوار",
+          "صنماً يمثل القمر"
+        ],
+        "explanation": "صنع لهم سامري عجلاً من حليهم فعبدوه من دون الله في غياب موسى عليه السلام، فعاتبهم نبيهم عند عودته.",
+        "ref": "سورة البقرة 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What false object of worship did the people of Musa adopt in his absence while he was at Mount Sinai?",
+        "options": [
+          "A golden statue of the sun",
+          "A carved stone serpent",
+          "A golden calf",
+          "An idol representing the moon"
+        ],
+        "explanation": "During the absence of Musa (peace be upon him) for his appointment with Allah, his people went astray and worshipped a golden calf.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_LIVRE_DISCERNEMENT_741852",
+      "difficulty": "facile",
+      "arabic": "ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Qu'est-ce qu'Allah a donné à Moussa (Moïse) afin que son peuple soit guidé ?",
+        "options": [
+          "Le Livre et le Discernement",
+          "Un sceptre en bois d'olivier",
+          "Des parcelles de terre fertile",
+          "Une couronne royale"
+        ],
+        "explanation": "Allah rappelle dans le Coran qu'Il a donné à Moussa le Livre (la Thora) et le Discernement (la faculté de distinguer le vrai du faux) pour guider les hommes.",
+        "ref": "Coran 2:53"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا آتى الله موسى عليه السلام لكي يهتدي قومه؟",
+        "options": [
+          "الكتاب والفرقان",
+          "عصا من شجر الزيتون",
+          "أراضي زراعية خصبة",
+          "تاجاً ملكياً"
+        ],
+        "explanation": "امتنَّ الله على بني إسرائيل بأن أعطى موسى التوراة كتاباً وفرقاناً يفصل بين الحق والباطل.",
+        "ref": "سورة البقرة 2:53"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did Allah give to Musa (Moses) so that his people might be guided?",
+        "options": [
+          "The Book and the Criterion",
+          "An olive wood scepter",
+          "Plots of fertile land",
+          "A royal crown"
+        ],
+        "explanation": "Allah mentions in the Quran that He gave Musa the Scripture and the Criterion (distinction between right and wrong) for guidance.",
+        "ref": "Quran 2:53"
+      }
+    },
+    {
+      "id": "pp_FOUDRE_VISION_369258",
+      "difficulty": "difficile",
+      "arabic": "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle exigence excessive les Israélites ont-ils formulée envers Moussa, provoquant la foudre divine sous leurs yeux ?",
+        "options": [
+          "Demander à voir les anges descendre",
+          "Exiger de l'eau douce immédiatement",
+          "Vouloir voir Allah clairement en personne",
+          "Demander la descente d'un festin du ciel sans effort"
+        ],
+        "explanation": "Le Coran rapporte que certains Israélites dirent à Moussa qu'ils ne croiraient qu'après avoir vu Allah clairement (en personne), ce qui leur valut d'être saisis par la foudre.",
+        "ref": "Coran 2:55"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الطلب المتعنت الذي قاله قوم موسى لنبيهم فحلّت عليهم الصاعقة بسببه؟",
+        "options": [
+          "طلبوا رؤية الملائكة تنزل صباحاً",
+          "أرادوا طعاماً واحداً لا يتغير",
+          "قالوا: لن نؤمن لك حتى نرى الله جهرة",
+          "طلبوا أن ينزل عليهم قصر من ذهب"
+        ],
+        "explanation": "قالوا لموسى: أرنا الله عياناً جهرةً لا نحتمل الشك فيه، فأخذتهم الصاعقة وماتوا ثم بعثهم الله.",
+        "ref": "سورة البقرة 2:55"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What arrogant demand did the Israelites make to Musa that brought down the thunderbolt upon them while they watched?",
+        "options": [
+          "They asked to see the angels descend",
+          "They demanded fresh water instantly",
+          "They demanded to see Allah clearly and openly",
+          "They asked for a feast to be sent down daily"
+        ],
+        "explanation": "The Quran recounts that they told Musa they would not believe until they saw Allah manifestly before their eyes, whereupon a thunderbolt struck them.",
+        "ref": "Quran 2:55"
+      }
+    },
+    {
+      "id": "pp_TAWBA_MOUSSA_147852",
+      "difficulty": "moyen",
+      "arabic": "فَتَابَ عَلَيْكُمْ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Que conseilla Moussa à son peuple après l'épisode grave du veau d'or pour retrouver la clémence divine ?",
+        "options": [
+          "De quitter immédiatement le pays en silence",
+          "De revenir à leur Créateur par un repentir sincère",
+          "De construire un grand temple en pierre",
+          "De jeûner durant sept années consécutives"
+        ],
+        "explanation": "Moussa leur rappela qu'en prenant le veau ils s'étaient fait du tort, et les invita à se tourner vers leur Créateur (Barie'ikum) dans le repentir.",
+        "ref": "Coran 2:54"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "بماذا نصح موسى قومه بعد خطيئة عبادة العجل لكي يتوب الله عليهم؟",
+        "options": [
+          "بالهجرة فوراً من تلك الأرض",
+          "بالتوبة إلى بارئهم والانطراح بين يديه",
+          "ببناء هيكل ضخم من الصخور الصلبة",
+          "بالصيام المتواصل لمدة سبع سنوات"
+        ],
+        "explanation": "أرشدهم موسى عليه السلام إلى أن العودة إلى الله والتوبة النصوحة هي السبيل الوحيد لقبول عذرهم.",
+        "ref": "سورة البقرة 2:54"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did Musa advise his people to do after the grave sin of the golden calf to seek divine forgiveness?",
+        "options": [
+          "To leave the land immediately in silence",
+          "To turn in sincere repentance to their Creator",
+          "To build a large stone temple",
+          "To fast for seven consecutive years"
+        ],
+        "explanation": "Musa reminded them that they wronged themselves by taking the calf, and directed them to return to their Creator in sincere repentance.",
+        "ref": "Quran 2:54"
+      }
+    },
+    {
+      "id": "pp_INSPIRATION_MODES_963258",
+      "difficulty": "difficile",
+      "arabic": "أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Selon le recueil de l'imam al-Bukhari, de quelle manière le Prophète ﷺ décrivait-il la forme de révélation la plus difficile pour lui ?",
+        "options": [
+          "Comme le tintement d'une cloche",
+          "Comme un éclair fulgurant dans la nuit",
+          "Comme un murmure direct dans l'oreille",
+          "Comme un roulement de tonnerre lointain"
+        ],
+        "explanation": "Dans un hadith rapporté par al-Bukhari (n°2) via 'Aïcha, le Prophète ﷺ explique que la révélation lui venait parfois comme le tintement d'une cloche, ce qui était la forme la plus lourde à supporter.",
+        "ref": "Sahih al-Bukhari 2"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كيف كان النبي ﷺ يصف أشد صور الوحي عليه كما ورد في صحيح البخاري؟",
+        "options": [
+          "مثل صلصلة الجرس وهو أشدّه عليه",
+          "مثل البرق الخاطف في ليلة مظلمة",
+          "همساً مباشراً في الأذن بلا مَلَك",
+          "كرعد البعيد الهادر بلا إزعاج"
+        ],
+        "explanation": "في الحديث الذي روته عائشة رضي الله عنها في صحيح البخاري، ذكر النبي ﷺ أن الوحي كان يأتيه أحياناً مثل صلصلة الجرس.",
+        "ref": "صحيح البخاري 2"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "According to Sahih al-Bukhari, how did the Prophet ﷺ describe the hardest form of divine revelation coming to him?",
+        "options": [
+          "Like the ringing of a bell",
+          "Like a sudden flash of lightning",
+          "Like a direct whisper in the ear",
+          "Like a distant rolling thunder"
+        ],
+        "explanation": "In a narration from 'Aisha in Sahih al-Bukhari (no. 2), the Prophet ﷺ explained that revelation sometimes came like the ringing of a bell, which was the hardest for him.",
+        "ref": "Sahih al-Bukhari 2"
+      }
+    },
+    {
+      "id": "pp_PREMIER_REVE_357951",
+      "difficulty": "moyen",
+      "arabic": "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Par quoi a débuté la révélation (Wahy) auprès du Prophète Muhammad ﷺ avant l'arrivée de l'ange dans la grotte de Hira ?",
+        "options": [
+          "Par une vision d'un grand jardin verdoyant",
+          "Par une voix céleste audible en plein jour",
+          "Par des rêves véridiques clairs comme l'aube",
+          "Par un signe lumineux dans le ciel étoilé"
+        ],
+        "explanation": "Selon le célèbre hadith d'al-Bukhari (n°3), le début de la révélation fut la bonne vision (les rêves véridiques) en sommeil, qui se réalisaient toujours exactement comme la clarté de l'aube.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "بماذا بدت وانطلقت شرارة الوحي الأولى لرسول الله ﷺ قبل نزول جبريل عليه السلام في غار حراء؟",
+        "options": [
+          "برؤية بستان أخضر واسع النطاق",
+          "بسماع صوت من السماء جهاراً",
+          "بالرؤيا الصادقة في النوم مثل فلق الصبح",
+          "بعلامة نورية في السماء ذات النجوم"
+        ],
+        "explanation": "روى الإمام البخاري في صحيحه أن أول ما بُدأ به رسول الله ﷺ من الوحي هو الرؤيا الصادقة في النوم فكانت تأتي مثل فلق الصبح.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "How did the commencement of revelation (Wahy) to Prophet Muhammad ﷺ begin before the angel came in the Cave of Hira?",
+        "options": [
+          "Through a vision of a lush green garden",
+          "Through a heavenly voice heard at noon",
+          "Through true, clear good dreams like daylight",
+          "Through a glowing sign in the starry sky"
+        ],
+        "explanation": "According to Sahih al-Bukhari (no. 3), the beginning of divine inspiration was in the form of good dreams that came true like bright daylight.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "pp_RAMADAN_GENEROSITE_654123",
+      "difficulty": "facile",
+      "arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "À quel moment le Prophète Muhammad ﷺ redoublait-il particulièrement sa générosité légendaire en rencontrant Jibril (Gabriel) ?",
+        "options": [
+          "Durant le mois de Dhul-Hijja",
+          "Durant le mois de Ramadan",
+          "Au moment des voyages de commerce",
+          "Lors des jours de éclipse solaire"
+        ],
+        "explanation": "Le hadith d'Ibn 'Abbas rapporté par al-Bukhari (n°6) indique que le Messager d'Allah ﷺ était le plus généreux des hommes, et sa générosité atteignait son apogée pendant le Ramadan, lorsque Jibril l'rencontrait chaque nuit pour réviser le Coran.",
+        "ref": "Sahih al-Bukhari 6"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "في أي شهر كان النبي ﷺ يكون أجود الناس وأكثرهم عطاءً بلقائه لجبريل عليه السلام؟",
+        "options": [
+          "في شهر ذي الحجة الحرام",
+          "في شهر رمضان المبارك",
+          "عند موسم الحصاد والتجارة",
+          "في أيام الاعتكاف بشهر رجب"
+        ],
+        "explanation": "أخبرنا ابن عباس رضي الله عنهما في صحيح البخاري أن رسول الله ﷺ كان أجود الناس، وكان أجود ما يكون في رمضان حين يلقاه جبريل فيدارسه القرآن.",
+        "ref": "صحيح البخاري 6"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "During which month did Prophet Muhammad ﷺ reach the peak of his unmatched generosity when meeting angel Jibril (Gabriel)?",
+        "options": [
+          "During the month of Dhul-Hijjah",
+          "During the month of Ramadan",
+          "During trading journeys",
+          "During the days of solar eclipse"
+        ],
+        "explanation": "As recorded in Sahih al-Bukhari (no. 6), the Prophet ﷺ was the most generous of people, and he reached his peak generosity in Ramadan when Jibril met him every night to review the Quran.",
+        "ref": "Sahih al-Bukhari 6"
+      }
+    }
+  ],
+  "rejected": []
+}

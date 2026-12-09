@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-29-18)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOUSSA_NUITS_482193",
+  difficulty: "facile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de nuits Allah a-t-Il donné rendez-vous à Moïse (Moussa) sur le mont Sinaï ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Allah a donné rendez-vous à Moïse pendant quarante nuits, comme le mentionne le Coran dans la sourate Al-Baqarah.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم ليلة واعد الله موسى عليه السلام؟",
+    options: [
+      "ثلاثين ليلة",
+      "أربعين ليلة",
+      "خمسين ليلة",
+      "عشراً"
+    ],
+    explanation: "واعد الله موسى عليه السلام أربعين ليلة كما ذكر الله تعالى في سورة البقرة.",
+    ref: "سورة البقرة 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "For how many nights did Allah appoint a meeting with Moses (Musa)?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "Allah appointed a meeting with Moses for forty nights, as mentioned in Surah Al-Baqarah.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOUSSA_LIVRE_739201",
+  difficulty: "moyen",
+  arabic: "وَءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Qu\’a donné Allah à Moïse (Moussa) afin que son peuple soit guidé ?",
+    options: [
+      "Uniquement des miracles visibles",
+      "Un jardin fertile",
+      "Le Livre et le Discernement (Al-Furqan)",
+      "Le commandement de construire une arche"
+    ],
+    explanation: "Allah a accordé à Moïse le Livre (la Torah) et le Discernement pour guider les hommes.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا آتى الله موسى عليه السلام ليكون قومه مهتدين؟",
+    options: [
+      "آيات حسية فقط",
+      "بستاناً عظيماً",
+      "الكتاب والفرقان",
+      "أمر بناء سفينة"
+    ],
+    explanation: "آتى الله موسى الكتاب والفرقان لعل قومه يهتدون كما ورد في القرآن الكريم.",
+    ref: "سورة البقرة 2:53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did Allah give to Moses (Musa) so that his people might be guided?",
+    options: [
+      "Only visible miracles",
+      "A fertile garden",
+      "The Book and the Criterion (Al-Furqan)",
+      "The command to build an ark"
+    ],
+    explanation: "Allah gave Moses the Book and the Criterion so that people would be guided.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_MOَح_VEAU_529184",
+  difficulty: "facile",
+  arabic: "وَٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel animal en or le peuple de Moïse a-t-il adoré à tort pendant son absence ?",
+    options: [
+      "Un veau",
+      "Un lion",
+      "Un aigle",
+      "Un agneau"
+    ],
+    explanation: "En l\’absence de Moïse parti sur le mont Sinaï, une partie de son peuple a pris un veau d\’or pour idole.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الحيوان المصنوع من الذهب الذي عبده قوم موسى في غيابه؟",
+    options: [
+      "عجل",
+      "أسد",
+      "نسر",
+      "خروف"
+    ],
+    explanation: "اتخذ قوم موسى العجل جسداً لها خوار بعد ذهاب موسى لميقات ربه.",
+    ref: "سورة البقرة 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What golden animal did the people of Moses wrongfully worship during his absence?",
+    options: [
+      "A calf",
+      "A lion",
+      "An eagle",
+      "A lamb"
+    ],
+    explanation: "During the absence of Moses, some of his people took a golden calf as an object of worship.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOUSSA_FOUDRE_910384",
+  difficulty: "difficile",
+  arabic: "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Qu\’ont demandé certains membres du peuple de Moïse qui leur a valu d\’être saisis par la foudre sous leurs yeux ?",
+    options: [
+      "De l\’eau fraîche",
+      "De la nourriture descendue du ciel",
+      "De voir Allah clairement (en public)",
+      "De quitter immédiatement l\’Égypte"
+    ],
+    explanation: "Ils ont dit : \’Nous ne te croirons qu\’après avoir vu Allah clairement !\’, ce qui leur a valu d\’être frappés par la foudre.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا طلب قوم موسى فاستحقوا أن تأخذهم الصاعقة وهم ينظرون؟",
+    options: [
+      "ماء بارداً",
+      "طعاماً ينزل من السماء",
+      "أن يروا الله جهرةً",
+      "الخروج الفوري من مصر"
+    ],
+    explanation: "قالوا لن نؤمن لك حتى نرى الله جهرة فأخذتهم الصاعقة بسبب تعنتهم.",
+    ref: "سورة البقرة 2:55"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did some people among the followers of Moses demand, which caused a thunderbolt to strike them while they were looking?",
+    options: [
+      "Fresh water",
+      "Food sent down from the sky",
+      "To see Allah manifestly",
+      "To leave Egypt immediately"
+    ],
+    explanation: "They said, \’We will not believe you until we see Allah plainly!\’, so the thunderbolt seized them.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_REVELATION_BUKHARI_639201",
+  difficulty: "moyen",
+  arabic: "أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Selon le hadith rapporté dans Sahih al-Bukhari, dans quelle forme le Prophète ﷺ disait-il parfois recevoir la Révélation (la plus dure pour lui) ?",
+    options: [
+      "Comme un murmure dans le vent",
+      "Comme le tintement d\’une cloche",
+      "Comme un éclair dans le ciel",
+      "Comme une ombre lumineuse"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que la Révélation lui venait parfois comme le tintement d\’une cloche, et c\’était la forme la plus dure.",
+    ref: "Sahih al-Bukhari 2"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "بحسب صحيح البخاري، كيف كان يأتي الوحي أحياناً للنبي ﷺ وكان أشدها عليه؟",
+    options: [
+      "كهمس في الريح",
+      "مثل صلصلة الجرس",
+      "كضوء برق في السماء",
+      "كظل منير"
+    ],
+    explanation: "أوضح النبي ﷺ أن الوحي كان يأتيه أحياناً مثل صلصلة الجرس وهو أشد الوحي عليه.",
+    ref: "صحيح البخاري 2"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "According to Sahih al-Bukhari, in what form did the Prophet ﷺ say the Divine Inspiration sometimes came to him, which was the hardest of all?",
+    options: [
+      "Like a whisper in the wind",
+      "Like the ringing of a bell",
+      "Like a flash of lightning",
+      "Like a glowing shadow"
+    ],
+    explanation: "The Prophet ﷺ explained that inspiration sometimes came to him like the ringing of a bell, which was the most difficult form.",
+    ref: "Sahih al-Bukhari 2"
+  }
+},
+{
+  id: "pp_HIRA_CAVE_839201",
+  difficulty: "facile",
+  arabic: "ثُمَّ حُبِّبَ إِلَيْهِ الْخَلاَءُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Dans quelle grotte le Prophète Muhammad ﷺ aimait-il se retirer pour adorer Allah avant le début de la Révélation ?",
+    options: [
+      "La grotte de Hira\’",
+      "La grotte de Thawr",
+      "La grotte d\’Uhud",
+      "La grotte de Badr"
+    ],
+    explanation: "Avant la Révélation, le Prophète ﷺ aimait la solitude et se retirait dans la grotte de Hira\’ pour y adorer Allah.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "في أي غار كان النبي محمد ﷺ يتحنث ويتعبد قبل نزول الوحي؟",
+    options: [
+      "غار حراء",
+      "غار ثور",
+      "غار أحد",
+      "غار بدر"
+    ],
+    explanation: "كان النبي ﷺ يحب الخلاء ويتعبد في غار حراء ليالي ذوات عدد قبل بعثته.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "In which cave did the Prophet Muhammad ﷺ use to go in seclusion to worship Allah before the start of Revelation?",
+    options: [
+      "The cave of Hira\’",
+      "The cave of Thawr",
+      "The cave of Uhud",
+      "The cave of Badr"
+    ],
+    explanation: "Before revelation, the Prophet ﷺ loved seclusion and used to worship in the cave of Hira\’.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "pp_RAMADAN_GENEROSITY_291048",
+  difficulty: "moyen",
+  arabic: "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel ange venait chaque nuit de Ramadan enseigner le Coran au Prophète Muhammad ﷺ ?",
+    options: [
+      "Israfil",
+      "Mikail",
+      "Jibril (Gabriel)",
+      "Malik"
+    ],
+    explanation: "Jibril venait chaque nuit du mois de Ramadan pour étudier et réciter le Coran avec le Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 6"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "من هو الملك الذي كان يلقى النبي ﷺ كل ليلة في رمضان لدارسة القرآن؟",
+    options: [
+      "إسرافيل",
+      "ميكائيل",
+      "جبريل عليه السلام",
+      "مالك"
+    ],
+    explanation: "كان جبريل يلقى النبي ﷺ في كل ليلة من رمضان فيدارسه القرآن الكريم.",
+    ref: "صحيح البخاري 6"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which angel used to meet the Prophet Muhammad ﷺ every night during Ramadan to review the Qur\’an with him?",
+    options: [
+      "Israfil",
+      "Mikail",
+      "Jibril (Gabriel)",
+      "Malik"
+    ],
+    explanation: "Jibril used to meet the Prophet ﷺ every night during Ramadan to study the Qur\’an together.",
+    ref: "Sahih al-Bukhari 6"
+  }
+},
+{
+  id: "pp_FIRST_REVELATION_DREAMS_491023",
+  difficulty: "facile",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Par quelle forme la Révélation a-t-elle débuté pour le Prophète Muhammad ﷺ ?",
+    options: [
+      "Par des visions éveillées en plein jour",
+      "Par des rêves pieux et véridiques",
+      "Par des messages écrits dans le ciel",
+      "Par des paroles entendues dans un songe"
+    ],
+    explanation: "Le début de la Révélation s\’est fait sous forme de bons rêves qui se réalisaient toujours clairement, comme l\’a rapporté Aïcha (qu\’Allah l\’agrée).",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كيف كانت بداية الوحي للرسول محمد ﷺ قبل نزول الملك في الغار؟",
+    options: [
+      "برؤى واضحة في اليقظة",
+      "الرؤيا الصالحة الصادقة في النوم",
+      "برسائل مكتوبة في السماء",
+      "بأصوات من الغيب"
+    ],
+    explanation: "كان أول ما بدئ به رسول الله ﷺ من الوحي الرؤيا الصالحة في النوم فكانت تأتي مثل فلق الصبح.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "In what form did the Divine Revelation first begin for the Prophet Muhammad ﷺ?",
+    options: [
+      "Through waking visions during the day",
+      "Through true and righteous dreams",
+      "Through written messages in the sky",
+      "Through whispers heard in sleep"
+    ],
+    explanation: "The commencement of revelation was in the form of good dreams that always came true like bright daylight.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},

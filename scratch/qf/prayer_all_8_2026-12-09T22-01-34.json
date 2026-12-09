@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prayer",
+  "generatedAt": "2026-12-09T22:01:34.112Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pr_PILIERS_ISLAM_682420",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Selon le célèbre hadith rapporté par le Prophète ﷺ, sur combien de piliers l'Islam est-il bâti ?",
+        "options": [
+          "Quatre piliers",
+          "Cinq piliers",
+          "Six piliers",
+          "Dix piliers"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que l'Islam repose sur cinq fondements principaux, dont l'attestation de foi et l'accomplissement de la prière.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "عحسب الحديث الشهير عن النبي ﷺ، على كم بني الإسلام؟",
+        "options": [
+          "أربعة أركان",
+          "خمسة أركان",
+          "ستة أركان",
+          "عشرة أركان"
+        ],
+        "explanation": "بين النبي ﷺ أن الإسلام بني على خمسة أساسات، أولها الشهادتان وأعظمها بعدهما الصلاة.",
+        "ref": "صحيح البخاري 8"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "According to the famous hadith of the Prophet ﷺ, upon how many principles is Islam built?",
+        "options": [
+          "Four principles",
+          "Five principles",
+          "Six principles",
+          "Ten principles"
+        ],
+        "explanation": "The Prophet ﷺ taught that Islam is built upon five foundational pillars, including the testimony of faith and the establishment of prayer.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "pr_QIBLA_MEDINE_682420",
+      "difficulty": "moyen",
+      "arabic": "صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Vers quelle direction le Prophète ﷺ a-t-il initialement prié pendant environ 16 ou 17 mois après son arrivée à Médine ?",
+        "options": [
+          "Vers la Ka'ba à La Mecque",
+          "Vers l'Est",
+          "Vers Bayt al-Maqdis à Jérusalem",
+          "Vers Médine"
+        ],
+        "explanation": "À son arrivée à Médine, le Prophète ﷺ a prié en direction de Bayt al-Maqdis avant que la direction ne soit changée vers la Ka'ba.",
+        "ref": "Sahih al-Bukhari 40"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "إلى أي جهة كان النبي ﷺ يصلي في بداية قدومه المدينة لمدة ستة عشر أو سبعة عشر شهراً؟",
+        "options": [
+          "إلى الكعبة بمكة",
+          "إلى الشرق",
+          "إلى بيت المقدس",
+          "إلى المدينة"
+        ],
+        "explanation": "لما قدم النبي ﷺ المدينة صلى مستقبلاً بيت المقدس قبل أن تُحول القبلة نحو الكعبة المشرفة.",
+        "ref": "صحيح البخاري 40"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "Towards which direction did the Prophet ﷺ initially pray for about 16 or 17 months after arriving in Medina?",
+        "options": [
+          "Towards the Ka'bah in Mecca",
+          "Towards the East",
+          "Towards Bayt al-Maqdis in Jerusalem",
+          "Towards Medina"
+        ],
+        "explanation": "Upon arriving in Medina, the Prophet ﷺ prayed facing Bayt al-Maqdis before the direction was changed towards the Ka'bah.",
+        "ref": "Sahih al-Bukhari 40"
+      }
+    },
+    {
+      "id": "pr_LAYLAT_AL_QADR_682420",
+      "difficulty": "moyen",
+      "arabic": "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Que promet le Prophète ﷺ à celui qui passe la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense ?",
+        "options": [
+          "Le pardon de ses péchés passés",
+          "Une immense richesse sur terre",
+          "La prophétie",
+          "La jeunesse éternelle"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que quiconque veille la nuit du destin dans la prière avec foi et recueillement se voit pardonner ses péchés passés.",
+        "ref": "Sahih al-Bukhari 35"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ماذا وعد النبي ﷺ من قام ليلة القدر إيماناً واحتساباً؟",
+        "options": [
+          "غفر له ما تقدم من ذنبه",
+          "رزق مالاً كثيراً في الدنيا",
+          "نال درجة النبوة",
+          "شباباً دائماً"
+        ],
+        "explanation": "أخبر النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً لله غفر الله له ما تقدم من ذنوبه.",
+        "ref": "صحيح البخاري 35"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What does the Prophet ﷺ promise to the person who spends the Night of Decree (Laylat al-Qadr) in prayer with sincere faith and seeking reward?",
+        "options": [
+          "Forgiveness of his past sins",
+          "Immense worldly wealth",
+          "Prophethood",
+          "Eternal youth"
+        ],
+        "explanation": "The Prophet ﷺ stated that whoever establishes prayers on the Night of Decree out of sincere faith and hope for reward will have his past sins forgiven.",
+        "ref": "Sahih al-Bukhari 35"
+      }
+    },
+    {
+      "id": "pr_RAMADAN_QIYAM_682420",
+      "difficulty": "facile",
+      "arabic": "مَنْ قَامَ رَمَضَانَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Quel est le mérite de la prière nocturne accomplie durant le mois de Ramadan avec foi et piété, selon le Sahih al-Bukhari ?",
+        "options": [
+          "L'exaucement immédiat de tous les vœux mondains",
+          "Le pardon des péchés antérieurs",
+          "L'obligation de jeûner deux mois de plus",
+          "L'immunité contre toute maladie"
+        ],
+        "explanation": "Le Prophète ﷺ a encouragé les veillées de prière du Ramadan en annonçant le pardon des péchés passés pour qui les accomplit avec foi et piété.",
+        "ref": "Sahih al-Bukhari 37"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما هو جزاء قيام رمضان إيماناً واحتساباً بحسب صحيح البخاري؟",
+        "options": [
+          "استجابة كل دعاء دنيوي فوراً",
+          "غفران ما تقدم من الذنوب",
+          "وجوب صيام شهرين إضافيين",
+          "الوقاية من كل الأمراض"
+        ],
+        "explanation": "بين النبي ﷺ أن قيام ليالي رمضان بالإيمان والإخلاص سبب لمغفرة الذنوب السابقة.",
+        "ref": "صحيح البخاري 37"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What is the reward for performing night prayers during Ramadan with faith and sincerity, according to Sahih al-Bukhari?",
+        "options": [
+          "Immediate fulfillment of all worldly wishes",
+          "Forgiveness of previous sins",
+          "The obligation to fast two extra months",
+          "Immunity from all illnesses"
+        ],
+        "explanation": "The Prophet ﷺ encouraged standing in prayer during the nights of Ramadan, promising the forgiveness of past sins for those who do so with faith and sincerity.",
+        "ref": "Sahih al-Bukhari 37"
+      }
+    },
+    {
+      "id": "pr_COMBAT_PRIERE_682420",
+      "difficulty": "difficile",
+      "arabic": "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Dans le hadith rapporté par Ibn Umar (Sahih al-Bukhari n°25), le Prophète ﷺ mentionne qu'il a reçu l'ordre de lutter contre les gens jusqu'à ce qu'ils attestent de l'unicité et accomplissent deux piliers majeurs. Lesquels ?",
+        "options": [
+          "Le pèlerinage et le jeûne",
+          "L'aumône et le pèlerinage",
+          "La prière et l'acquittement de la zakat",
+          "Le jeûne et la zakat"
+        ],
+        "explanation": "Le texte mentionne explicitement l'attestation de foi, l'accomplissement de la prière (iqam as-salah) et l'acquittement de la zakat.",
+        "ref": "Sahih al-Bukhari 25"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "في الحديث الذي رواه ابن عمر (صحيح البخاري رقم 25)، يذكر النبي ﷺ أنه أُمِر أن قاتل الناس حتى يشهدوا ويقيموا ركنين أساسيين ما هما؟",
+        "options": [
+          "الحج والصيام",
+          "الصدقة والحج",
+          "إقام الصلاة وإيتاء الزكاة",
+          "الصيام والزكاة"
+        ],
+        "explanation": "ذكر النبي ﷺ في الحديث الشهير الشهادتين وإقام الصلاة وإيتاء الزكاة.",
+        "ref": "صحيح البخاري 25"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "In the hadith narrated by Ibn Umar (Sahih al-Bukhari no. 25), the Prophet ﷺ mentions being ordered to fight people until they bear witness and establish two major pillars. Which ones?",
+        "options": [
+          "Pilgrimage and fasting",
+          "Charity and pilgrimage",
+          "Establishing prayer and giving zakat",
+          "Fasting and zakat"
+        ],
+        "explanation": "The text explicitly mentions testifying to the oneness of God, establishing the prayer, and paying the obligatory charity (zakat).",
+        "ref": "Sahih al-Bukhari 25"
+      }
+    },
+    {
+      "id": "pr_FONDEMENTS_ISLAM_682420",
+      "difficulty": "facile",
+      "arabic": "وَإِقَامِ الصَّلاَةِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Parmi les cinq piliers de l'Islam cités dans le célèbre hadith d'Ibn Umar, quelle place occupe la prière par rapport à l'attestation de foi ?",
+        "options": [
+          "C'est le tout premier pilier avant la foi",
+          "Elle vient après le pèlerinage",
+          "Elle vient avant le jeûne du Ramadan",
+          "Elle est immédiatement citée après l'attestation de foi"
+        ],
+        "explanation": "Dans la formulation prophétique de Bukhari n°8, l'établissement de la prière est mentionné directement après le témoignage de foi.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "من بين أركان الإسلام الخمسة في حديث ابن عمر، ما هي مرتبة الصلاة بالنسبة للشهادتين؟",
+        "options": [
+          "هي الركن الأول قبل الإيمان",
+          "تأتي بعد الحج",
+          "تأتي قبل صيام رمضان",
+          "تذكر مباشرة بعد الشهادتين"
+        ],
+        "explanation": "في رواية البخاري رقم 8، ذُكرت إقامة الصلاة مباشرة بعد شهادة أن لا إله إلا الله وأن محمداً رسول الله.",
+        "ref": "صحيح البخاري 8"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "Among the five pillars of Islam mentioned in Ibn Umar's hadith, what position does prayer hold relative to the testimony of faith?",
+        "options": [
+          "It is the very first pillar before faith",
+          "It comes after the pilgrimage",
+          "It comes before Ramadan fasting",
+          "It is mentioned immediately after the testimony of faith"
+        ],
+        "explanation": "In the prophetic narration of Bukhari no. 8, establishing the prayer is mentioned directly after testifying to the faith.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "pr_QIYAM_RAMADAN_B_682420",
+      "difficulty": "moyen",
+      "arabic": "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Quelle condition essentielle est mentionnée par le Prophète ﷺ pour que la prière de nuit durant le Ramadan efface les péchés passés ?",
+        "options": [
+          "De prier uniquement en groupe à la Mecque",
+          "D'agir avec une foi sincère et en espérant la récompense d'Allah",
+          "De réciter tout le Coran en une seule rak'a",
+          "De porter des vêtements neufs"
+        ],
+        "explanation": "Le texte précise « îmanan wa ihtisâban », c'est-à-dire par foi sincère et en quête de l'agrément exclusif d'Allah.",
+        "ref": "Sahih al-Bukhari 37"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما هي الشروط الأساسية التي ذكرها النبي ﷺ لكي يكون قيام رمضان سبباً لمغفرة الذنوب؟",
+        "options": [
+          "أن يصلي المسلم حصراً في مكة",
+          "أن يكون إيماناً واحتساباً",
+          "أن يختم القرآن في ركعة واحدة",
+          "أن يلبس ثياباً جديدة"
+        ],
+        "explanation": "جاء في النص النبوي الشريف قيد «إيماناً واحتساباً» أي تصديقاً وإخلاصاً لله تعالى.",
+        "ref": "صحيح البخاري 37"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What essential condition is mentioned by the Prophet ﷺ for night prayers in Ramadan to wipe away past sins?",
+        "options": [
+          "To pray only in congregation in Mecca",
+          "Out of sincere faith and hoping for Allah's reward",
+          "To recite the entire Quran in a single rak'ah",
+          "To wear brand new clothes"
+        ],
+        "explanation": "The text specifies 'imanwa-ihtisaban', meaning with sincere faith and seeking reward exclusively from Allah.",
+        "ref": "Sahih al-Bukhari 37"
+      }
+    },
+    {
+      "id": "pr_QIBLA_HIST_682420",
+      "difficulty": "difficile",
+      "arabic": "كَانَ يُعْجِبُهُ أَنْ تَكُونَ قِبْلَتُهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Selon le hadith d'al-Bara' ibn 'Azib (Sahih al-Bukhari n°40), quelle était la préférence intime du Prophète ﷺ concernant la direction de sa prière avant que le verset du changement de qibla ne soit révélé ?",
+        "options": [
+          "Il souhaitait orienter sa prière vers la Ka'ba à La Mecque",
+          "Il souhaitait orienter sa prière vers Médine",
+          "Il souhaitait s'orienter vers le Yémen",
+          "Il souhaitait s'orienter vers l'Est absolue"
+        ],
+        "explanation": "Le hadith rapporte que le Prophète ﷺ aimait et désirait que sa qibla soit orientée vers la Ka'ba (à La Mecque).",
+        "ref": "Sahih al-Bukhari 40"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "حسب حديث البراء بن عازب (صحيح البخاري رقم 40)، ماذا كان يحب النبي ﷺ ويتناهى إلى أمله بخصوص القبلة قبل تحويلها؟",
+        "options": [
+          "أن تكون قبلته نحو الكعبة بمكة",
+          "أن تكون قبلته نحو المدينة",
+          "أن يستقبل جهة اليمن",
+          "أن يستقبل الشرق تماماً"
+        ],
+        "explanation": "يبين الحديث أن النبي ﷺ كان يعجبه ويتمنى أن تكون قبلته نحو الكعبة.",
+        "ref": "صحيح البخاري 40"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "According to the hadith of al-Bara' ibn 'Azib (Sahih al-Bukhari no. 40), what was the inner preference of the Prophet ﷺ regarding the direction of his prayer before the verse changing the qibla was revealed?",
+        "options": [
+          "He wished his qibla to be towards the Ka'bah in Mecca",
+          "He wished his qibla to be towards Medina",
+          "He wished to face Yemen",
+          "He wished to face the absolute East"
+        ],
+        "explanation": "The hadith reports that the Prophet ﷺ liked and wished for his qibla to be facing the Ka'bah.",
+        "ref": "Sahih al-Bukhari 40"
+      }
+    }
+  ],
+  "rejected": []
+}

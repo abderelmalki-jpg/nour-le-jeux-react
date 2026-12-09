@@ -1,0 +1,316 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prophets",
+  "generatedAt": "2026-12-09T22:27:57.720Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 7,
+    "generated": 7,
+    "valid": 7,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pp_MOUSSA_RENDEZ_VOUS_40_NUITS",
+      "difficulty": "facile",
+      "arabic": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Combien de nuits dura le rendez-vous donné par Allah à Moïse (Moussa) sur le mont Sinaï avant qu'il ne reçoive les Tables ?",
+        "options": [
+          "Trente nuits",
+          "Quarante nuits",
+          "Cinquante nuits",
+          "Dix nuits"
+        ],
+        "explanation": "Allah a accordé à Moïse (Moussa) un rendez-vous de quarante nuits sur la montagne, mentionné explicitement dans le Coran.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم ليلة واعد الله فيها موسى عليه السلام قبل أن يتلقى الألواح؟",
+        "options": [
+          "ثلاثون ليلة",
+          "أربعون ليلة",
+          "خمسون ليلة",
+          "عشر ليالٍ"
+        ],
+        "explanation": "واعد الله موسى عليه السلام أربعين ليلة كما ورد في القرآن الكريم.",
+        "ref": "سورة البقرة 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "How many nights was the appointment that Allah gave to Moses (Musa) on the mountain?",
+        "options": [
+          "Thirty nights",
+          "Forty nights",
+          "Fifty nights",
+          "Ten nights"
+        ],
+        "explanation": "Allah appointed forty nights for Moses (Musa), as explicitly mentioned in the Quran.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_LE_VEAU_DOR",
+      "difficulty": "moyen",
+      "arabic": "ٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Qu'est-ce que le peuple de Moïse (Moussa) a pris à tort pour divinité pendant son absence sur la montagne ?",
+        "options": [
+          "Un agneau en pierre",
+          "Un soleil d'or",
+          "Un veau d'or",
+          "Une statue en argent"
+        ],
+        "explanation": "Durant l'absence de Moïse (Moussa) parti pour le rendez-vous de son Seigneur, une partie de son peuple s'est égarée en adorant une idole en forme de veau.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما/من الذي اتخذه قوم موسى معبوداً في غيابه على الجبل؟",
+        "options": [
+          "خروفاً من حجر",
+          "شمساً من ذهب",
+          "عجلاً من جسد له خوار",
+          "تمثالاً من فضة"
+        ],
+        "explanation": "اتخذ قوم موسى العجل جسداً مصوغاً من حليّهم معبوداً في غيابه، وقد نهاهم عن ذلك هارون عليه السلام.",
+        "ref": "سورة البقرة 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did the people of Moses (Musa) wrongfully take as an object of worship during his absence?",
+        "options": [
+          "A stone lamb",
+          "A golden sun",
+          "A golden calf",
+          "A silver statue"
+        ],
+        "explanation": "During the absence of Moses (Musa) on the mountain, some of his people went astray and worshipped a calf idol.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_LIVRE_ET_DISCERNEMENT",
+      "difficulty": "facile",
+      "arabic": "وَءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quels bienfaits majeurs Allah a-t-Il donnés à Moïse (Moussa) afin que son peuple soit guidé ?",
+        "options": [
+          "Le Livre et le Discernement",
+          "Un royaume immense et des richesses",
+          "La capacité de voler dans les cieux",
+          "Le don de parler à toutes les créatures"
+        ],
+        "explanation": "Allah rappelle dans le Coran qu'Il a accordé à Moïse (Moussa) le Livre (la Thora) et le Discernement (Al-Furqan) comme source de guidance.",
+        "ref": "Coran 2:53"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا آتى الله موسى عليه السلام ليكون سبباً لهداية قومه؟",
+        "options": [
+          "الكتاب والفرقان",
+          "ملكاً عظيماً وكنوزاً",
+          "قدرة على الطيران في السماوات",
+          "معجزة التكلم مع جميع الحيوانات"
+        ],
+        "explanation": "امتنّ الله على بني إسرائيل بإيتاء موسى الكتاب والفرقان ليهتدوا بهما.",
+        "ref": "سورة البقرة 2:53"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What major blessings did Allah give to Moses (Musa) so that his people might be guided?",
+        "options": [
+          "The Book and the Criterion",
+          "A vast kingdom and great wealth",
+          "The ability to fly in the heavens",
+          "The gift of speaking to all creatures"
+        ],
+        "explanation": "Allah reminds us in the Quran that He gave Moses (Musa) the Book (Torah) and the Criterion (Al-Furqan) for guidance.",
+        "ref": "Quran 2:53"
+      }
+    },
+    {
+      "id": "pp_DEMANDE_VOIR_ALLAH_MOUJIZAT",
+      "difficulty": "moyen",
+      "arabic": "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle exigence excessive le peuple de Moïse (Moussa) a-t-il formulée, provoquant la saisie par la foudre ?",
+        "options": [
+          "Voir les anges descendre du ciel",
+          "Voir Allah clairement de leurs yeux",
+          "Obtenir de la nourriture sans effort",
+          "Changer l'eau de la mer en miel"
+        ],
+        "explanation": "Certains Israélites ont dit à Moïse qu'ils ne croiraient pas tant qu'ils n'auraient pas vu Allah de manière visible et directe, ce qui leur valut d'être saisis par la foudre.",
+        "ref": "Coran 2:55"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الطلب المتعنت الذي قاله قوم موسى لنبيه فصعقتهم الصاعقة؟",
+        "options": [
+          "أن تنزل الملائكة عليهم أجمعين",
+          "أن يروا الله جهرةً وبصراحة",
+          "أن ينزل عليهم طعام من السماء جاهزاً",
+          "أن يتحول ماء البحر إلى عسل"
+        ],
+        "explanation": "قال قوم موسى لن نؤمن لك حتى نرى الله جهرة فأخذتهم الصاعقة وهم ينظرون.",
+        "ref": "سورة البقرة 2:55"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What extreme demand did some of the people of Moses (Musa) make, which led to them being struck by a thunderbolt?",
+        "options": [
+          "To see the angels descend from the sky",
+          "To see Allah clearly with their own eyes",
+          "To receive food without any effort",
+          "To turn the sea water into honey"
+        ],
+        "explanation": "Some Israelites told Moses they would not believe until they saw Allah manifestly, whereupon a thunderbolt struck them while they were looking.",
+        "ref": "Quran 2:55"
+      }
+    },
+    {
+      "id": "pp_DEBUT_REVELAH_PROPHETE_SONGES",
+      "difficulty": "moyen",
+      "arabic": "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Sous quelle forme a débuté la Révélation (Wahy) pour notre Prophète Muhammad ﷺ ?",
+        "options": [
+          "Des apparitions d'anges sous forme humaine en public",
+          "Des messages écrits descendus du ciel",
+          "De bonnes visions véridiques en rêve",
+          "Des sons de trompette retentissants"
+        ],
+        "explanation": "Selon le Sahih al-Bukhari, la première forme de Révélation fut la vision pieuse et véridique en rêve, qui se réalisait toujours clairement comme la clarté de l'aube.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "بأي شيء بدأ الوحي لنبينا محمد صلى الله عليه وسلم في بدايته؟",
+        "options": [
+          "برؤية الملائكة جهاراً في الشارع",
+          "برسائل مكتوبة تنزل من السماء",
+          "بالرؤيا الصادقة الصالحة في النوم",
+          "بأصوات رعدية قوية"
+        ],
+        "explanation": "عن عائشة رضي الله عنها في الصحيح: أول ما بُدئ به رسول الله صلى الله عليه وسلم من الوحي الرؤيا الصالحة في النوم فكان لا يرى رؤيا إلا جاءت مثل فلق الصبح.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "In what form did the Divine Revelation (Wahy) to our Prophet Muhammad ﷺ first begin?",
+        "options": [
+          "Angels appearing in human form in public",
+          "Written messages sent down from the sky",
+          "Good, truthful dreams during sleep",
+          "Loud trumpet sounds"
+        ],
+        "explanation": "According to Sahih al-Bukhari, the commencement of the Divine Inspiration was in the form of good dreams which came true like bright daylight.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "pp_DESCRIPTION_DESCENTE_ANGE_JIBRIL",
+      "difficulty": "difficile",
+      "arabic": "جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Où le Prophète Muhammad ﷺ a-t-il vu l'ange Jibril (Gabriel) assis sur un siège entre le ciel et la terre lors de la période de pause du wahy ?",
+        "options": [
+          "En marchant, après avoir levé les yeux vers le ciel",
+          "À l'intérieur de la Kaaba en pleine nuit",
+          "Sur le mont Arafat pendant le pèlerinage",
+          "Au sommet de la grotte de Hira lors de sa retraite"
+        ],
+        "explanation": "Jabir ibn Abdillah rapporte qu'en marchant, il entendit une voix du ciel, leva les yeux et vit l'ange qui était venu à Hira assis sur un siège entre le ciel et la terre.",
+        "ref": "Sahih al-Bukhari 4"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "أين رأى النبي صلى الله عليه وسلم الملك جبريل عليه السلام جالساً على كرسي بين السماء والأرض؟",
+        "options": [
+          "وهو يمشي، حين رفع بصره إلى السماء",
+          "داخل الكعبة ليلاً",
+          "على جبل عرفات",
+          "على قمة غار حراء أثناء التعبد"
+        ],
+        "explanation": "عن جابر بن عبد الله رضي الله عنهما قال في حديث فترة الوحي: «بينا أنا أمشي إذ سمعت صوتاً من السماء فرفعْتُ بصري فإذا الملك الذي جاءني بحراء جالسٌ على كرسي بين السماء والأرض».",
+        "ref": "صحيح البخاري 4"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Where did Prophet Muhammad ﷺ see the angel Gabriel (Jibril) sitting on a chair between the sky and the earth during the interval of revelation?",
+        "options": [
+          "While walking, after raising his gaze to the sky",
+          "Inside the Kaaba at night",
+          "On Mount Arafat during pilgrimage",
+          "At the top of the Cave of Hira"
+        ],
+        "explanation": "Jabir ibn Abdillah reported that while walking, he heard a voice from the sky, looked up, and saw the angel who had visited him at Hira sitting on a chair between the sky and the earth.",
+        "ref": "Sahih al-Bukhari 4"
+      }
+    },
+    {
+      "id": "pp_CORAN_RAMADAN_JIBRIL_REVISION",
+      "difficulty": "moyen",
+      "arabic": "كَانَ جِبْرِيلُ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "À quelle fréquence l'ange Jibril (Gabriel) rencontrait-il le Prophète Muhammad ﷺ pendant le mois de Ramadan pour réviser le Coran ?",
+        "options": [
+          "Une seule fois au début du mois",
+          "Tous les vendredis du mois béni",
+          "Durant les dix dernières nuits seulement",
+          "Chaque nuit du mois de Ramadan"
+        ],
+        "explanation": "Le Prophète ﷺ était le plus généreux des hommes, et sa générosité atteignait son paroxysme durant le Ramadan lorsque Jibril le rencontrait chaque nuit pour lui faire réviser le Coran.",
+        "ref": "Sahih al-Bukhari 6"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم مرة كان جبريل عليه السلام يلقى النبي صلى الله عليه وسلم في شهر رمضان لدارسة القرآن؟",
+        "options": [
+          "مرة واحدة في أول الشهر",
+          "في كل يوم جمعة",
+          "في العشر الأواخر فقط",
+          "في كل ليلة من رمضان"
+        ],
+        "explanation": "كان جبريل عليه السلام يلقى النبي صلى الله عليه وسلم في كل ليلة من رمضان فيدارسه القرآن، وكان النبي صلى الله عليه وسلم أجود بالخير من الريح المرسلة.",
+        "ref": "صحيح البخاري 6"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "How often did the angel Gabriel (Jibril) meet Prophet Muhammad ﷺ during the month of Ramadan to review the Quran?",
+        "options": [
+          "Once at the beginning of the month",
+          "Every Friday of the blessed month",
+          "During the last ten nights only",
+          "Every single night of Ramadan"
+        ],
+        "explanation": "Gabriel used to meet the Prophet ﷺ every night of Ramadan to teach and review the Quran with him, and the Prophet was extremely generous during this time.",
+        "ref": "Sahih al-Bukhari 6"
+      }
+    }
+  ],
+  "rejected": []
+}

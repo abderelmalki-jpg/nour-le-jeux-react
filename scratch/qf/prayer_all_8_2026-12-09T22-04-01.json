@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prayer",
+  "generatedAt": "2026-12-09T22:04:01.874Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pr_PILLIERS_ISLAM_826883",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Selon le célèbre hadith rapporté par le Prophète ﷺ, combien de piliers composent les fondements de l'islam ?",
+        "options": [
+          "Quatre piliers",
+          "Cinq piliers",
+          "Six piliers",
+          "Dix piliers"
+        ],
+        "explanation": "L'islam est bâti sur cinq piliers essentiels, dont le second est l'accomplissement de la prière, après la profession de foi.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "بحسب الحديث الشهير عن النبي ﷺ، على كم مبنى أو ركن بني الإسلام؟",
+        "options": [
+          "أربعة أركان",
+          "خمسة أركان",
+          "ستة أركان",
+          "عشرة أركان"
+        ],
+        "explanation": "بني الإسلام على خمسة أركان، أعظمها الشهادتان بعد الإيمان، وأولها إقام الصلاة.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "According to the famous hadith of the Prophet ﷺ, upon how many fundamental principles is Islam built?",
+        "options": [
+          "Four principles",
+          "Five principles",
+          "Six principles",
+          "Ten principles"
+        ],
+        "explanation": "Islam is built upon five foundational pillars, the second of which is establishing the ritual prayer.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "pr_QIBLA_MADINA_826883",
+      "difficulty": "moyen",
+      "arabic": "صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ شَهْرًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Avant que la direction de la prière ne soit tournée vers la Kaaba à La Mecque, vers quelle ville le Prophète ﷺ et les musulmans ont-ils prié pendant environ 16 ou 17 mois à Médine ?",
+        "options": [
+          "Le Caire",
+          "Damas",
+          "Jérusalem (Baitul-Maqdis)",
+          "Bagdad"
+        ],
+        "explanation": "À son arrivée à Médine, le Prophète ﷺ a d'abord prié en direction de Jérusalem (Baitul-Maqdis) avant qu'un verset ne vienne ordonner de se tourner vers la Kaaba.",
+        "ref": "Sahih al-Bukhari 40"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "قبل تحويل القبلة نحو الكعبة، إلى أي وجهة كان النبي ﷺ والمؤمنون يصلون لمدة ستة عشر أو سبعة عشر شهراً في المدينة؟",
+        "options": [
+          "القاهرة",
+          "دمشق",
+          "بيت المقدس",
+          "بغداد"
+        ],
+        "explanation": "عند قدومه إلى المدينة، صلى النبي ﷺ نحو بيت المقدس ستة عشر أو سبعة عشر شهراً، وكان يحب أن تكون قبلته نحو الكعبة.",
+        "ref": "صحيح البخاري ٤٠"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "Before the direction of prayer was changed toward the Kaaba in Mecca, towards which city did the Prophet ﷺ and Muslims pray for about 16 or 17 months in Medina?",
+        "options": [
+          "Cairo",
+          "Damascus",
+          "Jerusalem (Baitul-Maqdis)",
+          "Baghdad"
+        ],
+        "explanation": "Upon arriving in Medina, the Prophet ﷺ initially prayed facing Jerusalem (Baitul-Maqdis) before being commanded to turn towards the Kaaba.",
+        "ref": "Sahih al-Bukhari 40"
+      }
+    },
+    {
+      "id": "pr_LAYLATUL_QADR_826883",
+      "difficulty": "facile",
+      "arabic": "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Que promet le Prophète ﷺ à celui qui passe la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+        "options": [
+          "Le pardon de ses péchés passés",
+          "Un palais en or immédiat",
+          "La science infuse de tous les livres",
+          "L'immunité contre toute maladie"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que quiconque se lève pour prier la nuit du destin avec foi et en cherchant l'agrément d'Allah se voit pardonner ses péchés antérieurs.",
+        "ref": "Sahih al-Bukhari 35"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما جزاء من قام ليلة القدر إيماناً واحتساباً كما ورد في السنة الصحيحة؟",
+        "options": [
+          "غفر له ما تقدم من ذنبه",
+          "بني له قصر في الجنة فوراً",
+          "أعطي علم الأولين والآخرين",
+          "حفظ من كل مرض وابتلاء"
+        ],
+        "explanation": "أخبر النبي ﷺ أن قيام ليلة القدر إيماناً واحتساباً سبب لمغفرة الذنوب السابقة.",
+        "ref": "صحيح البخاري ٣٥"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What does the Prophet ﷺ promise to the person who spends the Night of Decree (Laylat al-Qadr) in prayer with sincere faith and seeking Allah's reward?",
+        "options": [
+          "Forgiveness of his past sins",
+          "An immediate golden palace",
+          "Complete mastery of all knowledge",
+          "Immunity from all illness"
+        ],
+        "explanation": "The Prophet ﷺ stated that whoever stands in prayer during Laylat al-Qadr out of sincere faith and hoping for reward will have their previous sins forgiven.",
+        "ref": "Sahih al-Bukhari 35"
+      }
+    },
+    {
+      "id": "pr_RAMADAN_QIYAM_826883",
+      "difficulty": "moyen",
+      "arabic": "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Quel est le mérite rapporté pour celui qui accomplit les prières de nuit durant le mois de Ramadan (Tarawih/Qiyam) avec foi et piété ?",
+        "options": [
+          "Ses invocations ne sont jamais exaucées",
+          "Il double son jeûne du lendemain",
+          "Ses péchés passés lui sont pardonnés",
+          "Il devient automatiquement savant"
+        ],
+        "explanation": "Le Prophète ﷺ a promis la rémission des péchés antérieurs pour quiconque établit les nuits de Ramadan avec foi et recherche exclusive de l'agrément divin.",
+        "ref": "Sahih al-Bukhari 37"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما هو الأجر الوارد لمن قام شهر رمضان إيماناً واحتساباً؟",
+        "options": [
+          "تضعيف صيام اليوم التالي",
+          "استجابة دعوة واحدة فقط",
+          "غفر له ما تقدم من ذنبه",
+          "صعود المنبر يوم القيامة"
+        ],
+        "explanation": "بين النبي ﷺ أن قيام رمضان إيماناً واحتساباً يمحو ما تقدم من الذنوب لمن التزم بذلك بصدق وإخلاص.",
+        "ref": "صحيح البخاري ٣٧"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What is the virtue mentioned for the one who establishes night prayers during Ramadan with faith and seeking reward?",
+        "options": [
+          "His fast for the next day is doubled",
+          "He is granted a special vision",
+          "His past sins are forgiven",
+          "He becomes a scholar instantly"
+        ],
+        "explanation": "The Prophet ﷺ promised forgiveness of past sins for whoever prays during the nights of Ramadan with sincere faith and expectation of reward.",
+        "ref": "Sahih al-Bukhari 37"
+      }
+    },
+    {
+      "id": "pr_WUDU_BAS_826883",
+      "difficulty": "facile",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Avant de se lever pour accomplir la prière, quelle obligation rituelle le Coran (Sourate Al-Ma'idah, verset 6) nous demande-t-il d'effectuer si nous n'avons pas nos ablutions ?",
+        "options": [
+          "Manger un fruit pur",
+          "Se laver le visage, les mains, passer les mains sur la tête et laver les pieds",
+          "Dormir une heure",
+          "Faire un don financier obligatoire"
+        ],
+        "explanation": "Le verset des ablutions dans la sourate Al-Ma'idah détaille précisément le lavage du visage, des bras jusqu'aux coudes, l'essuyage de la tête et le lavage des pieds jusqu'aux chevilles.",
+        "ref": "Coran 5:6"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "قبل الشروع في الصلاة، ماذا يفرض علينا القرآن الكريم في سورة المائدة (الآية 6) فعله لمن لم يكن على طهارة؟",
+        "options": [
+          "التصدق بمال",
+          "غسل الوجه والأيدي إلى المرافق ومسح الرأس وغسل الرجلين",
+          "النوم لمدة ساعة",
+          "قراءة سورة الفاتحة سبع مرات"
+        ],
+        "explanation": "يوضح آية الوضوء في سورة المائدة أركان الطهارة الأساسية للصلاة تشريراً من الله عز وجل.",
+        "ref": "سورة المائدة: ٦"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "Before standing up for prayer, what ritual obligation does the Quran (Surah Al-Ma'idah, verse 6) instruct us to perform if we are not in a state of purity?",
+        "options": [
+          "Eat a pure fruit",
+          "Wash the face, hands up to the elbows, wipe the head, and wash the feet",
+          "Sleep for an hour",
+          "Give a charity"
+        ],
+        "explanation": "The verse of ablution in Surah Al-Ma'idah details washing the face, arms to the elbows, wiping the head, and washing the feet to the ankles.",
+        "ref": "Quran 5:6"
+      }
+    },
+    {
+      "id": "pr_TAYAMMUM_826883",
+      "difficulty": "moyen",
+      "arabic": "فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Par quoi peut-on remplacer temporairement l'eau pour les ablutions (wudu ou ghusl) en cas de maladie ou d'absence d'eau (tayammum) ?",
+        "options": [
+          "Avec du jus de fruit",
+          "Avec du lait pur",
+          "Avec de l'huile d'olive",
+          "Avec de la terre pure (ou poussière propre)"
+        ],
+        "explanation": "Le tayammum consiste à utiliser une terre propre (sa'id tayyib) pour se purger symboliquement le visage et les mains lorsque l'eau fait défaut ou est nuisible.",
+        "ref": "Coran 4:43 et 5:6"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "بماذا يمكن تعويض الماء مؤقتاً للوضوء أو الغسل عند عدم وجوده أو المرض (التيمم)؟",
+        "options": [
+          "بعصير الفواكه",
+          "بالحليب الطاهر",
+          "بزيت الزيتون",
+          "بالصعيد الطيب (التراب الطاهر)"
+        ],
+        "explanation": "التيمم هو ضرب الصعيد الطاهر باليدين لمسح الوجه والكيدات كبديل طاهر عن الماء عند العذر.",
+        "ref": "سورة النساء: ٤٣ وسورة المائدة: ٦"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What can temporarily replace water for purification (wudu or ghusl) in case of illness or lack of water (tayammum)?",
+        "options": [
+          "Fruit juice",
+          "Pure milk",
+          "Olive oil",
+          "Clean earth or dust (sa'id tayyib)"
+        ],
+        "explanation": "Tayammum is the act of using clean earth to wipe the face and hands as a valid substitute for water under prescribed circumstances.",
+        "ref": "Quran 4:43 & 5:6"
+      }
+    },
+    {
+      "id": "pr_SUTRA_MOSQUE_826883",
+      "difficulty": "difficile",
+      "arabic": "إِذَا صَلَّى أَحَدُكُمْ فَلْيُصَلِّ إِلَى سُتْرَةٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Dans les recueils authentiques, que recommande le Prophète ﷺ à celui qui prie seul ou en imam pour éviter que quelqu'un ne passe directement devant lui ?",
+        "options": [
+          "Placer un objet devant lui comme séparation (sutra)",
+          "Crier très fort pour prévenir",
+          "Fermer les yeux hermétiquement",
+          "S'isoler dans une pièce fermée à clef"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné de placer une sutra (un obstacle ou un repère comme une lance, un pilier ou le dossier d'une monture) devant soi lorsqu'on prie.",
+        "ref": "Sahih al-Bukhari 508"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ماذا يسن للمصلي أن يتخذه أمامه بحسب السنة الصحيحة لكي يمنع المرور بين يديه؟",
+        "options": [
+          "سترة (حاجز كعصا أو جدار أو عمود)",
+          "دائرة مرسومة على الأرض بالخط العريض",
+          "قطعة قماش سوداء تفرش أمامه",
+          "رفع اليدين طوال وقت الصلاة"
+        ],
+        "explanation": "أمر النبي ﷺ باتخاذ السترة في الصلاة ليمنع من يريد المرور بين يدي المصلي.",
+        "ref": "صحيح البخاري ٥٠٨"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "In the authentic collections, what does the Prophet ﷺ recommend for someone praying alone or as an imam to prevent people from passing directly in front of him?",
+        "options": [
+          "Place an object in front of him as a barrier (sutra)",
+          "Shout out loud to warn people",
+          "Close his eyes very tightly",
+          "Lock himself in a separate room"
+        ],
+        "explanation": "The Prophet ﷺ instructed that when one prays, they should place a sutra (a barrier like a pillar, staff, or wall) in front of them.",
+        "ref": "Sahih al-Bukhari 508"
+      }
+    },
+    {
+      "id": "pr_ADAB_MOSQUE_826883",
+      "difficulty": "moyen",
+      "arabic": "فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Que recommande le Prophète ﷺ à toute personne qui entre dans la mosquée avant de s'asseoir (prière de salutation de la mosquée / tahiyyat al-masjid) ?",
+        "options": [
+          "Boire un verre d'eau bénite",
+          "Prier deux raka'as (unités de prière)",
+          "Saluer chaque personne présente à voix haute",
+          "Lire obligatoirement un chapitre du Coran"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Si l'un de vous entre à la mosquée, qu'il ne s'assois pas avant d'avoir prié deux raka'as. »",
+        "ref": "Sahih al-Bukhari 444"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ماذا أمر النبي ﷺ من دخل المسجد أن يفعله قبل أن يجلس (تحية المسجد)؟",
+        "options": [
+          "أن يشرب من ماء زمزم",
+          "أن يصلي ركعتين",
+          "أن يسلم بصوت عال على الجميع",
+          "أن يقرأ جزءاً كاملاً من القرآن"
+        ],
+        "explanation": "قال النبي ﷺ: «إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين»، وهو من سنن المؤكدة عند دخول المساجد.",
+        "ref": "صحيح البخاري ٤٤٤"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What does the Prophet ﷺ recommend for anyone entering the mosque before they sit down (greeting of the mosque / tahiyyat al-masjid)?",
+        "options": [
+          "Drink a cup of blessed water",
+          "Pray two raka'ahs (units of prayer)",
+          "Greet every person present out loud",
+          "Recite a chapter of the Quran"
+        ],
+        "explanation": "The Prophet ﷺ said: «If any of you enters the mosque, let him not sit down until he has prayed two raka'ahs.»",
+        "ref": "Sahih al-Bukhari 444"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "companions",
+  "generatedAt": "2026-12-09T22:34:09.782Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "cp_ABUBAKR_FATHER_783101",
+      "difficulty": "facile",
+      "arabic": "أَبُو بَكْرٍ الصِّدِّيقُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel est le prénom du premier calife de l'islam, connu sous le nom de As-Siddiq ?",
+        "options": [
+          "Umar ibn al-Khattab",
+          "Abdullah ibn Abi Quhafa",
+          "Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "Le premier calife bien guidé est Abu Bakr, dont le nom complet est Abdullah ibn Abi Quhafa, surnommé As-Siddiq (le véridique).",
+        "ref": "Sahih al-Bukhari 3665"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو الاسم الكامل لأبي بكر الصِّدِّيق رضي الله عنه، أول الخلفاء الراشدين؟",
+        "options": [
+          "عمر بن الخطاب",
+          "عبد الله بن أبي قحافة",
+          "عثمان بن عفان",
+          "علي بن أبي طالب"
+        ],
+        "explanation": "أبو بكر الصديق هو أول الخلفاء الراشدين، واسمه عبد الله بن أبي قحافة رضي الله عنه.",
+        "ref": "صحيح البخاري 3665"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What is the full name of Abu Bakr as-Siddiq, the first caliph of Islam?",
+        "options": [
+          "Umar ibn al-Khattab",
+          "Abdullah ibn Abi Quhafa",
+          "Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "The first rightly guided caliph is Abu Bakr, whose full name is Abdullah ibn Abi Quhafa, famously known as As-Siddiq.",
+        "ref": "Sahih al-Bukhari 3665"
+      }
+    },
+    {
+      "id": "cp_PARADISE_TEN_783102",
+      "difficulty": "moyen",
+      "arabic": "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Parmi les Compagnons suivants, qui fait partie des dix promis au Paradis (Al-'Ashara al-Mubashshirun bil-Jannah) ?",
+        "options": [
+          "Bilal ibn Rabah",
+          "Hamza ibn Abd al-Muttalib",
+          "Sa'd ibn Abi Waqqas",
+          "Abdullah ibn Mas'ud"
+        ],
+        "explanation": "Sa'd ibn Abi Waqqas fait partie des dix compagnons auxquels le Prophète ﷺ a annoncé explicitement qu'ils iraient au Paradis.",
+        "ref": "Sunan an-Nasa'i 8153"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هو الصحابي الجليل من العشرة المبشرون بالجنة المذكور في الخيارات التالية؟",
+        "options": [
+          "بلال بن رباح",
+          "حمزة بن عبد المطلب",
+          "سعد بن أبي وقاص",
+          "عبد الله بن مسعود"
+        ],
+        "explanation": "سعد بن أبي وقاص رضي الله عنه هو أحد العشرة المبشرين بالجنة في الحديث الشريف.",
+        "ref": "سنن النسائي 8153"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Which of the following companions is among the ten promised Paradise (Al-'Ashara al-Mubashshirun bil-Jannah)?",
+        "options": [
+          "Bilal ibn Rabah",
+          "Hamza ibn Abd al-Muttalib",
+          "Sa'd ibn Abi Waqqas",
+          "Abdullah ibn Mas'ud"
+        ],
+        "explanation": "Sa'd ibn Abi Waqqas is among the ten companions who were explicitly given the glad tidings of Paradise by the Prophet ﷺ.",
+        "ref": "Sunan an-Nasa'i 8153"
+      }
+    },
+    {
+      "id": "cp_UMAR_FAROUQ_783103",
+      "difficulty": "facile",
+      "arabic": "عُمَرُ بْنُ الْخَطَّابِ الْفَارُوقُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel surnom (laqab) le Prophète ﷺ a-t-il attribué à Umar ibn al-Khattab, signifiant 'celui qui distingue le vrai du faux' ?",
+        "options": [
+          "Al-Farouq",
+          "As-Siddiq",
+          "Dhu an-Nurayn",
+          "Saifullah"
+        ],
+        "explanation": "Umar ibn al-Khattab a reçu le surnom d'Al-Farouq car Allah a manifesté par lui la vérité et séparé la foi de la mécréance.",
+        "ref": "Sahih al-Bukhari 3683"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو اللقب الذي أُطلق على عمر بن الخطاب رضي الله عنه لفرقه بين الحق والباطل؟",
+        "options": [
+          "الفاروق",
+          "الصديق",
+          "ذو النورين",
+          "سيف الله"
+        ],
+        "explanation": "أُطلق على أمير المؤمنين عمر بن الخطاب رضي الله عنه لقب الفاروق.",
+        "ref": "صحيح البخاري 3683"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What title was given to Umar ibn al-Khattab, meaning 'the one who distinguishes between truth and falsehood'?",
+        "options": [
+          "Al-Farouq",
+          "As-Siddiq",
+          "Dhu an-Nurayn",
+          "Saifullah"
+        ],
+        "explanation": "Umar ibn al-Khattab was given the title Al-Farouq because through him Allah distinguished between truth and falsehood.",
+        "ref": "Sahih al-Bukhari 3683"
+      }
+    },
+    {
+      "id": "cp_UTHMAN_NURAYN_783104",
+      "difficulty": "moyen",
+      "arabic": "عُثْمَانُ بْنُ عَفَّانَ ذُو النُّرَيْنِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Pourquoi Uthman ibn Affan est-il surnommé 'Dhu an-Nurayn' (celui aux deux lumières) ?",
+        "options": [
+          "Il a mémorisé deux versions du Coran.",
+          "Il a dirigé deux prières le même jour.",
+          "Il a libéré deux esclaves célèbres.",
+          "Il a épousé successivement deux filles du Prophète ﷺ."
+        ],
+        "explanation": "Uthman ibn Affan a épousé Ruqayya, puis, après son décès, Umm Kulthum, toutes deux filles du Prophète ﷺ, ce qui lui valut ce titre unique.",
+        "ref": "Sahih al-Bukhari 3698"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "لماذا سُمي عثمان بن عفان رضي الله عنه بـ 'ذي النورين'؟",
+        "options": [
+          "لأنه حفظ القرآن بروايتين",
+          "لأنه أمّ المسلمين في صلاتين",
+          "لأنه أعتق عبدين مشهورين",
+          "تزوج ابنتَي النبي صلى الله عليه وسلم واحدة بعد الأخرى"
+        ],
+        "explanation": "سُمي عثمان رضي الله عنه ذا النورين لأنه تزوج رقية ثم أم كلثوم رضي الله عنهما بنتي النبي صلى الله عليه وسلم.",
+        "ref": "صحيح البخاري 3698"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Why was Uthman ibn Affan given the title 'Dhu an-Nurayn' (The Possessor of Two Lights)?",
+        "options": [
+          "He memorized two versions of the Quran.",
+          "He led two prayers on the same day.",
+          "He freed two famous slaves.",
+          "He married two daughters of the Prophet ﷺ sequentially."
+        ],
+        "explanation": "Uthman ibn Affan married Ruqayya and, after her passing, Umm Kulthum, both daughters of the Prophet ﷺ, earning him this unique title.",
+        "ref": "Sahih al-Bukhari 3698"
+      }
+    },
+    {
+      "id": "cp_ALI_KHYBAR_783105",
+      "difficulty": "moyen",
+      "arabic": "عَلِيُّ بْنُ أَبِي طَالِبٍ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Lors de quelle célèbre bataille le Prophète ﷺ a-t-il confié l'étendard à Ali ibn Abi Talib en disant qu'Allah donnerait la victoire par ses mains ?",
+        "options": [
+          "La bataille de Badr",
+          "La bataille de Khaybar",
+          "La bataille de Uhud",
+          "La bataille de Tabuk"
+        ],
+        "explanation": "Le jour de Khaybar, le Prophète ﷺ a déclaré qu'il donnerait l'étendard à un homme qui aime Allah et Son Messager, et par qui Allah donnera la victoire : c'était Ali ibn Abi Talib.",
+        "ref": "Sahih al-Bukhari 3702"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "في أي غزوة أعطى النبي صلى الله عليه وسلم الراية لعلي بن أبي طالب رضي الله عنه فقال: «يفتح الله على يديه»؟",
+        "options": [
+          "غزوة بدر",
+          "غزوة خيبر",
+          "غزوة أحد",
+          "غزوة تبوك"
+        ],
+        "explanation": "في غزوة خيبر، دفع النبي صلى الله عليه وسلم الراية لعلي بن أبي طالب رضي الله عنه ففتح الله على يديه.",
+        "ref": "صحيح البخاري 3702"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "During which battle did the Prophet ﷺ give the banner to Ali ibn Abi Talib, stating that Allah would grant victory through his hands?",
+        "options": [
+          "The Battle of Badr",
+          "The Battle of Khaybar",
+          "The Battle of Uhud",
+          "The Battle of Tabuk"
+        ],
+        "explanation": "On the day of Khaybar, the Prophet ﷺ declared he would give the flag to a man who loves Allah and His Messenger, and through whom victory would come: Ali ibn Abi Talib.",
+        "ref": "Sahih al-Bukhari 3702"
+      }
+    },
+    {
+      "id": "cp_BILAL_MUADHIN_783106",
+      "difficulty": "facile",
+      "arabic": "بِلَالُ بْنُ رَبَاحٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel célèbre compagnon, ancien esclave affranchi par Abu Bakr, était le premier muezzin de l'islam ?",
+        "options": [
+          "Bilal ibn Rabah",
+          "Zayd ibn Haritha",
+          "Ammar ibn Yasir",
+          "Suhaib ar-Rumi"
+        ],
+        "explanation": "Bilal ibn Rabah a été choisi par le Prophète ﷺ pour appeler les musulmans à la prière en raison de la beauté de sa voix et de sa piété.",
+        "ref": "Sahih al-Bukhari 603"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هو الصحابي الجليل الذي كان مؤذن رسول الله صلى الله عليه وسلم؟",
+        "options": [
+          "بلال بن رباح",
+          "زيد بن حارثة",
+          "عمار بن ياسر",
+          "صيب الرومي"
+        ],
+        "explanation": "بلال بن رباح رضي الله عنه هو أول مؤذن في الإسلام وقد اختاره النبي صلى الله عليه وسلم لجمال صوته وثباته على الإيمان.",
+        "ref": "صحيح البخاري 603"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Which famous companion, a former slave freed by Abu Bakr, served as the first muezzin of Islam?",
+        "options": [
+          "Bilal ibn Rabah",
+          "Zayd ibn Haritha",
+          "Ammar ibn Yasir",
+          "Suhaib ar-Rumi"
+        ],
+        "explanation": "Bilal ibn Rabah was chosen by the Prophet ﷺ to call the Muslims to prayer because of his beautiful voice and steadfast faith.",
+        "ref": "Sahih al-Bukhari 603"
+      }
+    },
+    {
+      "id": "cp_KHADIJA_SALAM_783107",
+      "difficulty": "moyen",
+      "arabic": "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Selon un hadith authentique, quel ange est venu trouver le Prophète ﷺ pour lui transmettre le salut de la part d'Allah destiné à Khadija bint Khuwaylid ?",
+        "options": [
+          "Mikail",
+          "Israfil",
+          "Jibril",
+          "Malik"
+        ],
+        "explanation": "L'ange Jibril (Gabriel) est venu dire au Prophète ﷺ : 'Fais-lui part du salut de la part de son Seigneur et de la mienne, et annonce-lui une maison de perles au Paradis.'",
+        "ref": "Sahih al-Bukhari 3820"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هو الملك الذي أتى النبي صلى الله عليه وسلم يبلغ خديجة بنت خويلد رضي الله عنها السلام من ربها ومنه؟",
+        "options": [
+          "ميكائيل",
+          "إسرافيل",
+          "جبريل",
+          "مالك"
+        ],
+        "explanation": "جاء جبريل عليه السلام إلى النبي صلى الله عليه وسلم فقال: اقرأ على خديجة السلام من ربها ومني.",
+        "ref": "صحيح البخاري 3820"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "According to an authentic hadith, which angel came to the Prophet ﷺ to convey greetings from Allah to Khadija bint Khuwaylid?",
+        "options": [
+          "Mikail",
+          "Israfil",
+          "Jibril",
+          "Malik"
+        ],
+        "explanation": "The angel Jibril came and said to the Prophet ﷺ: 'Convey to her greetings from her Lord and from me, and give her the glad tidings of a palace of pearls in Paradise.'",
+        "ref": "Sahih al-Bukhari 3820"
+      }
+    },
+    {
+      "id": "cp_AIKS_KNOWLEDGE_783108",
+      "difficulty": "difficile",
+      "arabic": "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "De quel domaine de science religieuse 'Aïcha bint Abi Bakr, Mère des croyants, était-elle particulièrement réputée pour sa vaste science transmise à la Umma ?",
+        "options": [
+          "L'astronomie nautique",
+          "Le fiqh, les hadiths et la jurisprudence",
+          "La médecine chirurgicale",
+          "La poésie préislamique guerrière"
+        ],
+        "explanation": "'Aïcha bint Abi Bakr était une savante éminente de l'islam, consultée par les grands compagnons pour les questions de jurisprudence, de hadiths et de législation.",
+        "ref": "Sahih al-Bukhari 3568"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "بماذا كانت تُمتاز أم المؤمنين عائشة بنت أبي بكر رضي الله عنها في علوم الشريعة؟",
+        "options": [
+          "بعلم الملاحة والفلك",
+          "بكثرة روايتها للحديث وعلمها بالفقه والأحكام",
+          "بالطب والجراحة المتقدمة",
+          "بالشعر الجاهلي وحروب القبائل"
+        ],
+        "explanation": "كانت عائشة رضي الله عنها مرجعاً كبيراً للصحابة في الفقه والفتوى وعلم الحديث الشريف.",
+        "ref": "صحيح البخاري 3568"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "In which field of religious knowledge was 'Aisha bint Abi Bakr, Mother of the Believers, particularly renowned for her vast transmissions to the Ummah?",
+        "options": [
+          "Nautical astronomy",
+          "Fiqh, hadiths, and jurisprudence",
+          "Surgical medicine",
+          "Pre-Islamic war poetry"
+        ],
+        "explanation": "'Aisha bint Abi Bakr was an eminent scholar of Islam, frequently consulted by senior companions regarding jurisprudence, hadiths, and rulings.",
+        "ref": "Sahih al-Bukhari 3568"
+      }
+    }
+  ],
+  "rejected": []
+}

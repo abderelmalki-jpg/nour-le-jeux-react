@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T21:55:16.080Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_1",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "De quelle sourate est tiré le verset : « Quand la terre tremblera d’un violent tremblement » ?",
+        "options": [
+          "Az-Zalzalah",
+          "Al-Zukhruf",
+          "Al-Waqi'ah",
+          "Al-Qariah"
+        ],
+        "explanation": "Ce verset constitue le premier verset de la sourate Az-Zalzalah (Sourate 99), qui décrit les grands événements du Jour de la Résurrection.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من أي سورة أُخذ قوله تعالى: « إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا »؟",
+        "options": [
+          "الزلزلة",
+          "الزخرف",
+          "واقعة",
+          "القارعة"
+        ],
+        "explanation": "هذه الآية هي الآية الأولى من سورة الزلزلة، والتي تصف أحداث يوم القيامة العظيمة.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "From which Surah is the verse: « When the earth is shaken with its [final] earthquake »?",
+        "options": [
+          "Az-Zalzalah",
+          "Az-Zukhruf",
+          "Al-Waqi'ah",
+          "Al-Qariah"
+        ],
+        "explanation": "This is the first verse of Surah Az-Zalzalah (Surah 99), which describes the tremendous events of the Day of Judgment.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_SUN_THRONE_2",
+      "difficulty": "moyen",
+      "arabic": "مُسْتَقَرُّهَا تَحْتَ الْعَرْشِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le Sahih Muslim, qu'a répondu le Prophète ﷺ à Abu Dharr concernant l'endroit où le soleil se rend pour s'incliner sous le Trône ?",
+        "options": [
+          "Il retourne vers l'Est",
+          "Il s'arrête au zénith",
+          "Son lieu de repos (ou de cours) est sous le Trône",
+          "Il s'arrête au septième ciel"
+        ],
+        "explanation": "Dans un hadith authentique rapporté par Muslim, le Prophète ﷺ explique que le soleil poursuit sa course jusqu'à son lieu de repos situé sous le Trône d'Allah.",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "حسب صحيح مسلم، ماذا أجب النبي ﷺ أبا ذر عن مستقر الشمس؟",
+        "options": [
+          "تعود إلى المشرق",
+          "تتوقف عند كبد السماء",
+          "مستقرها تحت العرش",
+          "تتوقف في السماء السابعة"
+        ],
+        "explanation": "في حديث صحيح رواه مسلم، بَيَّنَ النبي ﷺ أن الشمس تجري حتى تنتهي إلى مستقرها تحت العرش وتسجد.",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to Sahih Muslim, what did the Prophet ﷺ reply to Abu Dharr regarding where the sun goes to prostrate under the Throne?",
+        "options": [
+          "It returns to the East",
+          "It stops at the zenith",
+          "Its resting place is under the Throne",
+          "It stops at the seventh heaven"
+        ],
+        "explanation": "In an authentic hadith narrated by Muslim, the Prophet ﷺ explained that the sun glides until it reaches its resting place under the Throne of Allah.",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_NEIGHBOR_3",
+      "difficulty": "facile",
+      "arabic": "لَا يَدْخُلُ الْجَنَّةَ مَنْ لَا يَأْمَنُ جَارُهُ بَوَائِقَهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel comportement le Prophète ﷺ a-t-il lié à l'accès au Paradis dans ce hadith de Sahih Muslim : « Ne entrera pas au Paradis celui dont le voisin... » ?",
+        "options": [
+          "...ne partage pas sa nourriture.",
+          "...n'est pas à l'abri de ses méfaits (ou nuisances).",
+          "...ne le salue pas chaque matin.",
+          "...ignore ses conseils."
+        ],
+        "explanation": "Le Prophète ﷺ met en garde contre le fait de nuire à ses voisins, soulignant l'importance capitale du bon comportement (Adab) en Islam.",
+        "ref": "Sahih Muslim 7356"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو الأمر الذي حذر منه النبي ﷺ في حديث صحيح مسلم: « لَا يَدْخُلُ الْجَنَّةَ مَنْ لَا يَأْمَنُ جَارُهُ... »؟",
+        "options": [
+          "...لا يشاركه طعامه.",
+          "...بوائقَه (أي شروره وظلمه).",
+          "...لا يسلم عليه كل صباح.",
+          "...يتجاهل نصائحه."
+        ],
+        "explanation": "يحذر النبي ﷺ من إيذاء الجار، مما يبرز أهمية حسن الخلق وحفظ حقوق الجوار في الإسلام.",
+        "ref": "صحيح مسلم 7356"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What behavior did the Prophet ﷺ link to entering Paradise in this Sahih Muslim hadith: « He will not enter Paradise whose neighbour is not secure from... »?",
+        "options": [
+          "...sharing his food.",
+          "...his wrongful conduct or harm.",
+          "...greeting him every morning.",
+          "...ignoring his advice."
+        ],
+        "explanation": "The Prophet ﷺ warns against harming one's neighbor, emphasizing the supreme importance of good character and manners in Islam.",
+        "ref": "Sahih Muslim 7356"
+      }
+    },
+    {
+      "id": "qr_PROPHETS_SIGNS_4",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَّيَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon un hadith de Sahih Muslim, quelle est la plus grande distinction accordée au Prophète ﷺ par rapport aux autres prophètes ?",
+        "options": [
+          "La Révélation (le Coran) qu'Allah lui a révélée",
+          "La capacité de fendre la lune uniquement",
+          "Le voyage nocturne (Al-Isra)",
+          "La victoire dans toutes les batailles"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que chaque prophète a reçu des miracles, mais que ce qui lui a été accordé en plus est la Révélation divine (le Coran), espérant ainsi avoir le plus de suiveurs.",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "حسب حديث في صحيح مسلم، ما هي المعجزة الكبرى التي خص الله بها نبيه محمداً ﷺ مقارنة بالأنبياء قبله؟",
+        "options": [
+          "الوَحي (القرآن الكريم) الذي أوحاه الله إليه",
+          "قدرته على انشقاق القمر فقط",
+          "رحلة الإسراء والمعراج",
+          "النصر في جميع المعارك"
+        ],
+        "explanation": "بَيَّنَ النبي ﷺ أن كل نبي أُعطي من الآيات ما آمن به البشر، وأن الذي أُوتي هو الوحي (القرآن)، ويرجو أن يكون أكثرهم تابعاً يوم القيامة.",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to a hadith in Sahih Muslim, what was the primary divine blessing/sign specifically highlighted by the Prophet ﷺ compared to previous prophets?",
+        "options": [
+          "The Revelation (the Quran) revealed to him by Allah",
+          "The ability to split the moon alone",
+          "The Night Journey (Al-Isra)",
+          "Victory in all battles"
+        ],
+        "explanation": "The Prophet ﷺ explained that every prophet was given signs that people believed in, but what he was specifically conferred with was the Divine Revelation (the Quran), hoping to have the most followers.",
+        "ref": "Sahih Muslim 7568"
+      }
+    },
+    {
+      "id": "qr_JAHILIYYAH_PRACTICE_5",
+      "difficulty": "difficile",
+      "arabic": "لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans ce hadith de Sahih Muslim, que réprouve le Prophète ﷺ chez une personne frappant ses joues ou déchirant ses vêtements lors d'un malheur ?",
+        "options": [
+          "Une mauvaise gestion financière",
+          "Le manque de patience face à la pauvreté",
+          "Les comportements et cris hérités de la Jahiliyyah (période préislamique)",
+          "Le refus de prier en groupe"
+        ],
+        "explanation": "Le Prophète ﷺ se distancie de ceux qui manifestent leur chagrin par des lamentations exagérées contraires à la patience (Sabr) recommandée en Islam.",
+        "ref": "Sahih Muslim 7468"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في هذا الحديث من صحيح مسلم، ما الذي يرفضه النبي ﷺ ممن يضرب خدوده أو يشق ثوبه عند المصيبة؟",
+        "options": [
+          "سوء التخطيط المالي",
+          "قلة الصبر على الفقر",
+          "أفعال وشعارات الجاهلية",
+          "رفض صلاة الجماعة"
+        ],
+        "explanation": "يتبرأ النبي ﷺ ممّن يفعل أفعال أهل الجاهلية من النياحة ولطم الخدود، مؤكداً على وجوب الصبر والرضا بقضاء الله.",
+        "ref": "صحيح مسلم 7468"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In this Sahih Muslim hadith, what does the Prophet ﷺ disavow regarding someone who strikes their cheeks or tears their clothes in grief?",
+        "options": [
+          "Poor financial management",
+          "Lack of patience regarding poverty",
+          "The practices and slogans of the Jahiliyyah (pre-Islamic ignorance)",
+          "Refusing to pray in congregation"
+        ],
+        "explanation": "The Prophet ﷺ distances himself from those who express grief through exaggerated wailing and un-Islamic expressions contrary to patience.",
+        "ref": "Sahih Muslim 7468"
+      }
+    },
+    {
+      "id": "qr_QURAN_RECITATION_6",
+      "difficulty": "facile",
+      "arabic": "كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ مُبَارَكٌ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel est l'objectif principal de la révélation du Coran selon les enseignements coraniques et le Tafsir as-Sa'di ?",
+        "options": [
+          "Méditer ses versets et appliquer ses enseignements",
+          "Le garder uniquement comme un objet de décoration",
+          "Le réciter sans jamais chercher à le comprendre",
+          "L'utiliser uniquement pour l'histoire ancienne"
+        ],
+        "explanation": "Le Coran est un Livre béni descendu afin que les hommes méditent ses versets et tirent des leçons de ses rappels, comme l'explique l'imam as-Sa'di.",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di)"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو الهدف الأساسي من إنزال القرآن الكريم بحسب التوجيهات القرآنية وتفسير السعدي؟",
+        "options": [
+          "تدبر آياته والعمل به",
+          "الاحتفاظ به للزينة فقط",
+          "قراءته دون محاولة فهم معانيه",
+          "استخدامه لكتب التاريخ القديم فقط"
+        ],
+        "explanation": "القرآن كتاب مبارك أنزل ليتدبر الناس آياته وليتعظوا بما فيه من هداية، كما يوضح الإمام السعدي رحمه الله.",
+        "ref": "تيسير الكريم الرحمن في تفسير كلام المنان (تفسير السعدي)"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the primary purpose of revealing the Quran according to Quranic guidance and Tafsir as-Sa'di?",
+        "options": [
+          "To ponder over its verses and apply its guidance",
+          "To keep it strictly as a decorative object",
+          "To recite it without ever seeking to understand it",
+          "To use it solely for ancient history"
+        ],
+        "explanation": "The Quran is a blessed Book revealed so that people may reflect upon its verses and derive lessons from its reminders, as explained by Imam as-Sa'di.",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di)"
+      }
+    },
+    {
+      "id": "qr_SURAH_NUMBERS_7",
+      "difficulty": "moyen",
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Par quelle sourate commence le Noble Coran, et quel est son nom usuel signifiant 'l'Ouverture' ?",
+        "options": [
+          "Al-Baqarah",
+          "Al-Fatihah",
+          "An-Nas",
+          "Al-Ikhlas"
+        ],
+        "explanation": "Al-Fatihah est la toute première sourate du Coran, récitée dans chaque unité (rak'ah) de prière.",
+        "ref": "Coran 1:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هي السورة التي يفتتح بها القرآن الكريم وتسمى 'فاتحة الكتاب'؟",
+        "options": [
+          "البقرة",
+          "الفاتحة",
+          "الناس",
+          "الإخلاص"
+        ],
+        "explanation": "سورة الفاتحة هي أول سورة في المصحف الشريف وتُقرأ في كل ركعة من الصلاة.",
+        "ref": "القرآن 1:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "Which Surah begins the Noble Quran, and what is its common name meaning 'The Opening'?",
+        "options": [
+          "Al-Baqarah",
+          "Al-Fatihah",
+          "An-Nas",
+          "Al-Ikhlas"
+        ],
+        "explanation": "Al-Fatihah is the very first chapter of the Quran, recited in every unit of the prayer.",
+        "ref": "Quran 1:1"
+      }
+    },
+    {
+      "id": "qr_FASTING_PATIENCE_8",
+      "difficulty": "facile",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon ce verset de la sourate Al-Baqarah (2:153), par quoi les croyants sont-ils invités à chercher du réconfort et de l'aide face aux épreuves ?",
+        "options": [
+          "La richesse et le commerce",
+          "Le sommeil et le repos",
+          "La patience (as-Sabr) et la prière (as-Salah)",
+          "Les voyages et la distraction"
+        ],
+        "explanation": "Allah ordonne aux croyants de s'armer de patience et de prière, car elles constituent les meilleures aides dans les moments difficiles.",
+        "ref": "Coran 2:153"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بحسب هذه الآية من سورة البقرة (2:153)، بماذا يُدعى المؤمنون للاستعانة عند الشدائد؟",
+        "options": [
+          "المال والتجارة",
+          "النوم والراحة",
+          "الصبر والصلاة",
+          "السفر والترفيه"
+        ],
+        "explanation": "يأمر الله سبحانه وتعالى المؤمنين بالاستعانة بالصبر والصلاة فهما من أعظم وسائل العون في مواجهة مصاعب الحياة.",
+        "ref": "القرآن 2:153"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to this verse in Surah Al-Baqarah (2:153), what are the believers commanded to seek help and strength through during trials?",
+        "options": [
+          "Wealth and trade",
+          "Sleep and rest",
+          "Patience (sabr) and prayer (salah)",
+          "Travel and entertainment"
+        ],
+        "explanation": "Allah commands the believers to turn to patience and prayer, as they are the greatest sources of spiritual strength and divine support.",
+        "ref": "Quran 2:153"
+      }
+    }
+  ],
+  "rejected": []
+}

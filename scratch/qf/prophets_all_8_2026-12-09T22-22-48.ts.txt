@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-22-48)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOISE_RENDEZ_VOUS_492810",
+  difficulty: "facile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de nuits le Prophète Moussa (Moïse) a-t-il passé au rendez-vous de son Seigneur sur le mont Sinaï ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Allah a donné rendez-vous au Prophète Moussa pendant quarante nuits, comme le mentionne le Coran dans la sourate Al-Baqarah.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم ليلة واعد الله فيها موسى عليه السلام؟",
+    options: [
+      "ثلاثين ليلة",
+      "أربعين ليلة",
+      "خمسين ليلة",
+      "عشراً"
+    ],
+    explanation: "واعد الله موسى عليه السلام أربعين ليلة كما ورد في سورة البقرة.",
+    ref: "القرآن الكريم ٢:٥١"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "How many nights was Prophet Musa (Moses) appointed by his Lord at Mount Sinai?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "Allah appointed Musa for forty nights as mentioned in Surat Al-Baqarah.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOISE_LIVRE_593821",
+  difficulty: "moyen",
+  arabic: "وَءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Qu\’est-ce qu\’Allah a accordé à Moussa après le rendez-vous des quarante nuits afin que son peuple soit guidé ?",
+    options: [
+      "Uniquement des feuillets sans texte",
+      "L\’Évangile et la Sagesse",
+      "Le Livre et le Discernement",
+      "La science de l\’astronomie"
+    ],
+    explanation: "Allah a donné à Moussa le Livre et le Discernement (Al-Furqan) pour guider les croyants.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا آتى الله موسى عليه السلام ليكون سبباً في هداية قومه؟",
+    options: [
+      "صُحُفاً بلا كتابة",
+      "الإنجيل والحكمة",
+      "الكتاب والفرقان",
+      "علم الفلك"
+    ],
+    explanation: "آتى الله موسى الكتاب والفرقان لعلهم يهتدون.",
+    ref: "القرآن الكريم ٢:٥٣"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did Allah give to Musa so that his people might be guided?",
+    options: [
+      "Only blank tablets",
+      "The Gospel and wisdom",
+      "The Book and the Criterion",
+      "The science of the stars"
+    ],
+    explanation: "Allah gave Musa the Book and the Criterion (Al-Furqan) so that they may be guided.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_MUSA_FOUDRE_749201",
+  difficulty: "difficile",
+  arabic: "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle exigence excessive de la part d\’une partie du peuple de Moussa a provoqué leur saisie par la foudre alors qu\’ils regardaient ?",
+    options: [
+      "Demander à voir Allah clairement et explicitement de leurs yeux",
+      "Exiger de voir les Anges descendre en personne",
+      "Refuser de manger la manne et les cailles",
+      "Demander à transformer le rocher en or"
+    ],
+    explanation: "Le Coran rapporte leur propos : \’Nous ne te croirons qu\’après avoir vu Allah clairement !\’ ce qui a entraîné la foudre.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الطلب التعجيزي الذي طلبه قوم موسى فأخذتهم على إثره الصاعقة؟",
+    options: [
+      "أن يروا الله جهرة وعلانية",
+      "أن تنزل الملائكة تمشي في الأسواق",
+      "رفضهم أكل المن والسلوى",
+      "طلب تحويل الصخرة إلى ذهب"
+    ],
+    explanation: "قالوا لموسى لن نؤمن لك حتى نرى الله جهرة فأخذتهم الصاعقة وهم ينظرون.",
+    ref: "القرآن الكريم ٢:٥٥"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What extreme demand by some of Musa\’s people caused the thunderbolt to seize them while they were looking?",
+    options: [
+      "Asking to see Allah manifestly with their eyes",
+      "Demanding that the angels descend in person",
+      "Refusing to eat manna and quails",
+      "Asking to turn the rocks into gold"
+    ],
+    explanation: "They said, \’We will not believe you until we see Allah plainly!\’ so the thunderbolt seized them while they were looking.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_DEBUT_WAHY_918234",
+  difficulty: "facile",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Sous quelle forme la Révélation a-t-elle commencé pour le Prophète Muhammad ﷺ ?",
+    options: [
+      "Une visite directe de l\’Ange sous forme humaine au marché",
+      "Un message écrit tombé du ciel",
+      "Une voix tonitruante dans le ciel",
+      "Une bonne vision (un beau rêve) véridique semblable à la clarté de l\’aube"
+    ],
+    explanation: "Le hadith authentique de Aïcha (qu\’Allah l\’agrée) dans Sahih al-Bukhari indique que le début de la Révélation fut la vision pieuse et véridique en songe.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "على أي هيئة بدأ الوحي يأتبي النبي صلى الله عليه وسلم في البداية؟",
+    options: [
+      "بزيارة مباشرة من الملك في السوق",
+      "برسالة مكتوبة سقطت من السماء",
+      "بصوت مرعب من فوق السحاب",
+      "الرؤيا الصالحة في النوم التي تبدو كفلق الصبح"
+    ],
+    explanation: "عائشة رضي الله عنها أخبرت أن أول ما بدئ به رسول الله صلى الله عليه وسلم من الوحي الرؤيا الصالحة في النوم.",
+    ref: "صحيح البخاري ٣"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "In what form did the Divine Inspiration (Wahy) first begin for Prophet Muhammad ﷺ?",
+    options: [
+      "A direct visit from the angel in the marketplace",
+      "A written message falling from the sky",
+      "A thundering voice in the clouds",
+      "Good righteous dreams that came true like bright daylight"
+    ],
+    explanation: "Aisha (may Allah be pleased with her) reported in Sahih al-Bukhari that the commencement of the Divine Inspiration was in the form of good dreams.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "pp_COMMENT_WAHY_649201",
+  difficulty: "moyen",
+  arabic: "أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Selon le hadith d\’Al-Harith ibn Hisham rapporté dans Sahih al-Bukhari, quelle forme de révélation le Prophète ﷺ décrivait-il comme étant la plus dure pour lui ?",
+    options: [
+      "Lorsque l\’ange lui apparaissait sous forme d\’un homme",
+      "Lorsqu\’elle venait comme le tintement d\’une cloche",
+      "Lorsqu\’il entendait le Coran récité en songe",
+      "Lorsqu\’un nuage le couvrait entièrement"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué : \’Parfois, elle me vient comme le tintement d\’une cloche, et c\’est la forme la plus dure pour moi...\’",
+    ref: "Sahih al-Bukhari 2"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كيف وصف النبي صلى الله عليه وسلم أشد أنواع الوحي عليه حين سأله الحارث بن هشام؟",
+    options: [
+      "أن يأتيه الملك في صورة رجل دحية الكلبي",
+      "أحياناً يأتيني مثل صلصلة الجرس وهو أشدّه علىّ",
+      "أن يسمع القرآن من فوق سبع سماوات بلا واسطة",
+      "أن يحمله ملك الجبال على كتفيه"
+    ],
+    explanation: "قال النبي صلى الله عليه وسلم: (أحياناً يأتيني مثل صلصلة الجرس، وهو أشدّه عليّ...).",
+    ref: "صحيح البخاري ٢"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "According to the hadith in Sahih al-Bukhari, which form of revelation did the Prophet ﷺ describe as the hardest for him?",
+    options: [
+      "When the angel appeared in the form of a man",
+      "When it came like the ringing of a bell",
+      "When he heard the Quran recited in a dream",
+      "When a cloud covered him completely"
+    ],
+    explanation: "The Prophet ﷺ replied: \’Sometimes it is (revealed) like the ringing of a bell, this form of Inspiration is the hardest of all...\’",
+    ref: "Sahih al-Bukhari 2"
+  }
+},
+{
+  id: "pp_IBN_ABBAS_QURAN_839201",
+  difficulty: "difficile",
+  arabic: "لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Pourquoi le Prophète ﷺ bougeait-il rapidement ses lèvres lors de la descente de la Révélation, avant qu\’Allah ne lui dise de ne pas se presser ?",
+    options: [
+      "Parce qu\’il avait peur d\’oublier les mots de la sourate",
+      "Parce que l\’ange lui demandait de répéter immédiatement après lui",
+      "Pour essayer de mémoriser et retenir le Coran le plus vite possible par hâte",
+      "Parce que le froid de la Révélation le faisait frissonner"
+    ],
+    explanation: "D\’après Ibn Abbas (Sahih al-Bukhari), le Prophète ﷺ supportait une grande difficulté et remuait ses lèvres rapidement pour mémoriser rapidement le texte révélé.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "لماذا كان النبي صلى الله عليه وسلم يحرك شفتيه بسرعة أثناء نزول الوحي قبل نزول قول الله (لا تحرك به لسانك لتعجل به)؟",
+    options: [
+      "خوفاً من نسيان الآيات القرآنية فوراً",
+      "لأن الملك كان يأمره بالترديد السريع خلفه",
+      "حرصاً على حفظ القرآن ومحاولة تلقيه بسرعة",
+      "لأن برد الوحي كان يجعله يرتجف بشدة"
+    ],
+    explanation: "قال ابن عباس: كان رسول الله صلى الله عليه وسلم يعالج من التنزيل شدة، وكان مما يحرك شفتيه ليتعجل بحفظه.",
+    ref: "صحيح البخاري ٥"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Why did the Prophet ﷺ move his lips quickly when receiving the Revelation, before Allah told him not to make haste with it?",
+    options: [
+      "Because he was afraid of forgetting the words instantly",
+      "Because the angel asked him to repeat immediately",
+      "Because he was eager to memorize and retain the Quran as fast as possible",
+      "Because the chill of the Revelation made him shiver"
+    ],
+    explanation: "Ibn Abbas explained that the Prophet ﷺ used to bear the revelation with great trouble and move his lips quickly to hasten with its memorization.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "pp_RAMADAN_JIBRIL_392019",
+  difficulty: "moyen",
+  arabic: "فَكَانَ جِبْرِيلُ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Que faisait l\’ange Jibril (Gabriel) avec le Prophète ﷺ chaque nuit pendant le mois de Ramadan ?",
+    options: [
+      "Il venait lui faire réviser et lui enseigner le Coran",
+      "Il l\’accompagnait pour distribuer la charité aux pauvres",
+      "Il lui dictait les noms des anges du ciel",
+      "Il veillait avec lui en prière jusqu\’à l\’aube"
+    ],
+    explanation: "Le hadith de Ibn Abbas dans Sahih al-Bukhari indique que Jibril rencontrait le Prophète ﷺ chaque nuit de Ramadan pour lui enseigner le Coran.",
+    ref: "Sahih al-Bukhari 6"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا كان يفعل جبريل عليه السلام مع النبي صلى الله عليه وسلم كل ليلة في شهر رمضان؟",
+    options: [
+      "كان يدارسه القرآن الكريم ويعلمه إياه",
+      "كان يصحبه لتوزيع الصدقات على الفقراء",
+      "كان يملي عليه أسماء ملائكة السموات",
+      "كان يقوم معه الليل حتى طلوع الفجر"
+    ],
+    explanation: "كان جبريل يلقاه في كل ليلة من رمضان فيدارسه القرآن، وكان صلى الله عليه وسلم أجود بالخير من الريح المرسلة.",
+    ref: "صحيح البخاري ٦"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did the angel Jibril (Gabriel) do with the Prophet ﷺ every night during the month of Ramadan?",
+    options: [
+      "He used to meet him to teach and review the Quran with him",
+      "He accompanied him to distribute charity to the poor",
+      "He dictated the names of the angels of heaven",
+      "He stood with him in night prayer until dawn"
+    ],
+    explanation: "Gabriel used to meet him every night of Ramadan to teach him the Quran, as reported in Sahih al-Bukhari.",
+    ref: "Sahih al-Bukhari 6"
+  }
+},
+{
+  id: "pp_JABIR_CHAIR_582910",
+  difficulty: "difficile",
+  arabic: "جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Lors de la période d\’interruption de la Révélation, que vit le Prophète ﷺ en levant les yeux vers le ciel après avoir entendu une voix ?",
+    options: [
+      "Une lumière immense qui éclairait toute la Mecque",
+      "L\’ange qui était venu le voir à Hira, assis sur un siège entre le ciel et la terre",
+      "Plusieurs messagers célestes entourant la Kaaba",
+      "Un chemin de nuages dorés menant vers le trône"
+    ],
+    explanation: "Jabir ibn Abdillah rapporte dans Sahih al-Bukhari qu\’en entendant une voix, il leva les yeux et vit le même ange venu à Hira assis sur un siège entre le ciel et la terre.",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا رأى النبي صلى الله عليه وسلم حين رفع بصره إلى السماء بعد فترة الوحي كما روى جابر بن عبد الله؟",
+    options: [
+      "نوراً عظيماً يملأ أفق مكة المكرمة",
+      "الملك الذي جاءه بحراء جالساً على كرسي بين السماء والأرض",
+      "مجموعة من الملائكة يطوفون حول الكعبة",
+      "طريقاً من السحب الذهبية إلى العرش"
+    ],
+    explanation: "قال جابر بن عبد الله: (فرفعت بصري فإذا الملك الذي جاءني بحراء جالس على كرسي بين السماء والأرض...).",
+    ref: "صحيح البخاري ٤"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "During the period when revelation was paused, what did the Prophet ﷺ see when he looked up at the sky after hearing a voice?",
+    options: [
+      "An immense light illuminating all of Makkah",
+      "The same angel who had visited him at Hira, sitting on a chair between the sky and the earth",
+      "Multiple heavenly messengers surrounding the Kaaba",
+      "A path of golden clouds leading to the throne"
+    ],
+    explanation: "Jabir ibn Abdullah reported in Sahih al-Bukhari that he looked up and saw the same angel who had visited him at Hira sitting on a chair between the sky and the earth.",
+    ref: "Sahih al-Bukhari 4"
+  }
+},

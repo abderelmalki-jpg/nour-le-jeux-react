@@ -1,0 +1,323 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "companions",
+  "generatedAt": "2026-12-09T22:33:47.493Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 7,
+    "rejected": 1
+  },
+  "entries": [
+    {
+      "id": "cp_ABUBAKR_MIGRATION_616758",
+      "difficulty": "facile",
+      "arabic": "أَبُو بَكْرٍ الصِّدِّيقُ رَفِيقُ النَّبِيِّ فِي الْهِجْرَةِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel compagnon très proche a accompagné le Prophète ﷺ lors de son émigration (Hijrah) vers Médine et était avec lui dans la grotte ?",
+        "options": [
+          "'Umar ibn al-Khattab",
+          "Abu Bakr as-Siddiq",
+          "'Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "Abu Bakr as-Siddiq fut le fidèle compagnon du Prophète ﷺ durant l'émigration et dans la grotte de Thawr, mentionné dans le Coran.",
+        "ref": "Sahih al-Bukhari 3653"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "م هو الصاحب القريب الذي رافق النبي ﷺ في هجرته إلى المدينة وكان معه في الغار؟",
+        "options": [
+          "عمر بن الخطاب",
+          "أبو بكر الصديق",
+          "عثمان بن عفان",
+          "علي بن أبي طالب"
+        ],
+        "explanation": "أبو بكر الصديق رضي الله عنه كان رفيق النبي ﷺ في الهجرة وفي الغار.",
+        "ref": "صحيح البخاري 3653"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Which close companion accompanied the Prophet ﷺ during his migration (Hijrah) to Medina and stayed with him in the cave?",
+        "options": [
+          "'Umar ibn al-Khattab",
+          "Abu Bakr as-Siddiq",
+          "'Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "Abu Bakr as-Siddiq was the loyal companion of the Prophet ﷺ during the Hijrah and in the cave of Thawr.",
+        "ref": "Sahih al-Bukhari 3653"
+      }
+    },
+    {
+      "id": "cp_UMAR_JUSTICE_616758",
+      "difficulty": "moyen",
+      "arabic": "عُمَرُ بْنُ الْخَطَّابِ الْفَارُوقُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel surnom honorifique, signifiant 'celui qui distingue le vrai du faux', a été attribué au deuxième calife 'Umar ibn al-Khattab ?",
+        "options": [
+          "As-Siddiq",
+          "Dhun-Nurayn",
+          "Al-Faruq",
+          "Saiful-Llah"
+        ],
+        "explanation": "Umar ibn al-Khattab a reçu le surnom d'Al-Faruq car Allah a manifesté par lui la vérité et séparé la foi de la mécréance.",
+        "ref": "Sahih al-Bukhari 3683"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو اللقب العظيم الذي أُطلق على الخليفة الثاني عمر بن الخطاب رضي الله عنه؟",
+        "options": [
+          "الصديق",
+          "ذو النورين",
+          "الفاروق",
+          "سيف الله"
+        ],
+        "explanation": "لقب عمر بن الخطاب بالفاروق لأن الله فرق به بين الحق والباطل.",
+        "ref": "صحيح البخاري 3683"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What honorable title, meaning 'the one who distinguishes truth from falsehood', was given to the second caliph 'Umar ibn al-Khattab?",
+        "options": [
+          "As-Siddiq",
+          "Dhun-Nurayn",
+          "Al-Faruq",
+          "Saiful-Llah"
+        ],
+        "explanation": "'Umar ibn al-Khattab was nicknamed Al-Faruq because through him Allah separated truth from falsehood.",
+        "ref": "Sahih al-Bukhari 3683"
+      }
+    },
+    {
+      "id": "cp_ALI_KNOWLEDGE_616758",
+      "difficulty": "moyen",
+      "arabic": "عَلِيُّ بْنُ أَبِي طَالِبٍ بَابُ مَدِينَةِ الْعِلْمِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel lien familial unissait Ali ibn Abi Talib au Prophète ﷺ avant même qu'il ne devienne son gendre ?",
+        "options": [
+          "Il était son frère de lait",
+          "Il était son oncle maternel",
+          "Il était son grand-père adoptif",
+          "Il était son cousin germain et a grandi dans sa maison"
+        ],
+        "explanation": "Ali ibn Abi Talib était le fils d'Abu Talib, l'oncle du Prophète ﷺ, et il a été élevé sous la protection et dans le foyer du Prophète ﷺ.",
+        "ref": "Sahih al-Bukhari 3701"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هي القرابة العائلية التي كانت بين علي بن أبي طالب والنبي ﷺ قبل أن يتزوج ابنة النبي؟",
+        "options": [
+          "كان أخاه من الرضاعة",
+          "كان خالَه الشقيق",
+          "كان جده الذي رباه",
+          "كان ابن عمه وتربى في بيته"
+        ],
+        "explanation": "علي بن أبي طالب هو ابن عم النبي ﷺ وكفله وتربى في بيته منذ صغره.",
+        "ref": "صحيح البخاري 3701"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What family relation connected Ali ibn Abi Talib to the Prophet ﷺ even before he became his son-in-law?",
+        "options": [
+          "He was his foster brother",
+          "He was his maternal uncle",
+          "He was his adoptive grandfather",
+          "He was his first cousin and grew up in his household"
+        ],
+        "explanation": "Ali ibn Abi Talib was the son of Abu Talib, the Prophet's uncle, and was raised in the Prophet's household.",
+        "ref": "Sahih al-Bukhari 3701"
+      }
+    },
+    {
+      "id": "cp_BILAL_CALL_616758",
+      "difficulty": "facile",
+      "arabic": "بِلَالُ بْنُ رَبَاحٍ مُؤَذِّنُ الرَّسُولِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel illustre compagnon, ancien esclave connu pour sa persévérance et sa belle voix, fut le premier muezzin de l'Islam ?",
+        "options": [
+          "Zayd ibn Harithah",
+          "Bilal ibn Rabah",
+          "Ammar ibn Yasir",
+          "Suhaib ar-Rumi"
+        ],
+        "explanation": "Bilal ibn Rabah a enduré de grandes épreuves à la Mecque pour sa foi avant d'être affranchi par Abu Bakr, puis désigné par le Prophète ﷺ pour faire l'appel à la prière.",
+        "ref": "Sahih al-Bukhari 501"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هو الصحابي الجليل والعبد السابق المعروف بصبره وثباته، والذي اختاره النبي ﷺ ليكون أول مؤذن في الإسلام؟",
+        "options": [
+          "زيد بن حارثة",
+          "بلال بن رباح",
+          "عمار بن ياسر",
+          "صيب الرومي"
+        ],
+        "explanation": "بلال بن رباح رضي الله عنه عذب في مكة صابراً على إيمانه، فأعتقه أبو بكْر واختاره النبي ﷺ للأذان.",
+        "ref": "صحيح البخاري 501"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Which prominent companion, a former slave known for his steadfastness and beautiful voice, was the first muezzin in Islam?",
+        "options": [
+          "Zayd ibn Harithah",
+          "Bilal ibn Rabah",
+          "Ammar ibn Yasir",
+          "Suhaib ar-Rumi"
+        ],
+        "explanation": "Bilal ibn Rabah endured severe trials in Mecca for his faith before being freed by Abu Bakr and chosen by the Prophet ﷺ to call the adhan.",
+        "ref": "Sahih al-Bukhari 501"
+      }
+    },
+    {
+      "id": "cp_KHADIJA_SUPPORT_616758",
+      "difficulty": "facile",
+      "arabic": "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ أَوْلَى الزَّوْجَاتِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Qui fut la première épouse du Prophète ﷺ, celle qui l'a soutenu dès les premiers instants de la Révélation ?",
+        "options": [
+          "Khadija bint Khuwaylid",
+          "'Aïcha bint Abi Bakr",
+          "Umm Salama",
+          "Hafsa bint 'Umar"
+        ],
+        "explanation": "Khadija bint Khuwaylid fut la première épouse du Prophète ﷺ, la première à croire en lui et à le réconforter lors de la descente de la Révélation.",
+        "ref": "Sahih al-Bukhari 3815"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هي زوجة النبي ﷺ الأولى التي آمنت به وساندته منذ اللحظات الأولى لنزول الوحي؟",
+        "options": [
+          "خديجة بنت خويلد",
+          "عائشة بنت أبي بكر",
+          "أم سلمة",
+          "حفصة بنت عمر"
+        ],
+        "explanation": "خديجة بنت خويلد رضي الله عنها هي زوجة النبي الأولى وأول من آمن به وثبته عند نزول الوحي.",
+        "ref": "صحيح البخاري 3815"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Who was the first wife of the Prophet ﷺ, the one who supported him from the very first moments of Revelation?",
+        "options": [
+          "Khadija bint Khuwaylid",
+          "'Aïsha bint Abi Bakr",
+          "Umm Salama",
+          "Hafsa bint 'Umar"
+        ],
+        "explanation": "Khadija bint Khuwaylid was the first wife of the Prophet ﷺ and the first person to believe in him and comfort him during the Revelation.",
+        "ref": "Sahih al-Bukhari 3815"
+      }
+    },
+    {
+      "id": "cp_AICHA_KNOWLEDGE_616758",
+      "difficulty": "moyen",
+      "arabic": "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ عَالِمَةُ الصَّحَابَةِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "De quel grand compagnon et calife 'Aïcha bint Abi Bakr était-elle la fille ?",
+        "options": [
+          "Uthman ibn Affan",
+          "Ali ibn Abi Talib",
+          "Abu Bakr as-Siddiq",
+          "Umar ibn al-Khattab"
+        ],
+        "explanation": "Aïcha, Mère des Croyants, était la fille d'Abu Bakr as-Siddiq, et une immense savante transmettant un grand nombre de ahadith.",
+        "ref": "Sahih al-Bukhari 2"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هو الخليفة والصحابي الجليل الذي تعد عائشة رضي الله عنها ابنته؟",
+        "options": [
+          "عثمان بن عفان",
+          "علي بن أبي طالب",
+          "أبو بكر الصديق",
+          "عمر بن الخطاب"
+        ],
+        "explanation": "عائشة أم المؤمنين هي ابنة أبي بكر الصديق رضي الله عنهما، وكانت من أعلم النساء وروت كثيراً من السنن.",
+        "ref": "صحيح البخاري 2"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Whose daughter was 'Aïsha bint Abi Bakr, the Mother of the Believers?",
+        "options": [
+          "Uthman ibn Affan",
+          "Ali ibn Abi Talib",
+          "Abu Bakr as-Siddiq",
+          "Umar ibn al-Khattab"
+        ],
+        "explanation": "'Aïsha, Mother of the Believers, was the daughter of Abu Bakr as-Siddiq and a renowned scholar who narrated numerous ahadith.",
+        "ref": "Sahih al-Bukhari 2"
+      }
+    },
+    {
+      "id": "cp_TEN_PARADISE_616758",
+      "difficulty": "difficile",
+      "arabic": "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Parmi les compagnons suivants, lequel fait partie des 'Dix promis au Paradis' (Al-'Asharah al-Mubasharun bil-Jannah) mentionnés dans un célèbre hadith ?",
+        "options": [
+          "Hamza ibn 'Abd al-Muttalib",
+          "Sa'd ibn Abi Waqqas",
+          "Abdullah ibn Umar",
+          "Anas ibn Malik"
+        ],
+        "explanation": "Sa'd ibn Abi Waqqas fait partie des dix compagnons auxquels le Prophète ﷺ a annoncé de leur vivant qu'ils iraient au Paradis.",
+        "ref": "Sunan At-Tirmidhi 3748"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من من الصحابة الآتيين يُعد من 'العشرة المبشرين بالجنة' الثابت ذكرهم في الحديث الصحيح؟",
+        "options": [
+          "حمزة بن عبد المطلب",
+          "سعد بن أبي وقاص",
+          "عبد الله بن عمر",
+          "أنس بن مالك"
+        ],
+        "explanation": "سعد بن أبي وقاص رضي الله عنه هو أحد العشرة المبشرين بالجنة.",
+        "ref": "سنن الترمذي 3748"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Among the following companions, who is one of the 'Ten Promised Paradise' (Al-'Asharah al-Mubasharun bil-Jannah) mentioned in a famous authentic hadith?",
+        "options": [
+          "Hamza ibn 'Abd al-Muttalib",
+          "Sa'd ibn Abi Waqqas",
+          "Abdullah ibn Umar",
+          "Anas ibn Malik"
+        ],
+        "explanation": "Sa'd ibn Abi Waqqas is one of the ten companions whom the Prophet ﷺ explicitly promised Paradise during their lifetime.",
+        "ref": "Sunan At-Tirmidhi 3748"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "cp_UTHMAN_NURAYN_616758",
+      "errors": [
+        "doublon probable (89%) avec : Pourquoi le troisième calife ‘Uthmân ibn ‘Affân est-il surnommé « Dhû "
+      ]
+    }
+  ]
+}

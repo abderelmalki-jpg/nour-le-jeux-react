@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-31-02)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_MIGRATION_450949",
+  difficulty: "facile",
+  arabic: "إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel compagnon très proche a accompagné le Prophète ﷺ lors de son émigration (la Hégire) vers Médine et était avec lui dans la grotte ?",
+    options: [
+      "Abû Bakr as-Siddîq",
+      "Umar ibn al-Khattâb",
+      "Alِي ibn Abî Tâlib",
+      "Uthmân ibn Affân"
+    ],
+    explanation: "Abû Bakr as-Siddîq fut le noble compagnon qui accompagna le Prophète ﷺ durant l\’émigration et partagea sa cachette dans la grotte.",
+    ref: "Coran 9:40"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الجليل الذي رافق النبي صلى الله عليه وسلم في الهجرة إلى المدينة وكان معه في الغار؟",
+    options: [
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "علي بن أبي طالب",
+      "عثمان بن عفان"
+    ],
+    explanation: "أبو بكر الصديق هو الصاحب الذي رافق النبي صلى الله عليه وسلم في رحلة الهجرة النبوية المباركة.",
+    ref: "سورة التوبة 9:40"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which noble companion accompanied the Prophet ﷺ during the migration (Hijrah) to Madinah and was with him in the cave?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Uthman ibn Affan"
+    ],
+    explanation: "Abu Bakr as-Siddiq was the loyal companion who accompanied the Prophet ﷺ during the Hijrah and stayed with him in the cave.",
+    ref: "Quran 9:40"
+  }
+},
+{
+  id: "cp_UMAR_FARUQ_450950",
+  difficulty: "moyen",
+  arabic: "عُمَرُ بْنُ الْخَطَّابِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Lequel des califes bien guidés a reçu le surnom d\’Al-Fârûq (celui qui distingue le vrai du faux) ?",
+    options: [
+      "Abû Bakr as-Siddîq",
+      "Umar ibn al-Khattâb",
+      "Uthmân ibn Affân",
+      "Alِي ibn Abî Tâlib"
+    ],
+    explanation: "Umar ibn al-Khattâb رضي الله عنه a été surnommé Al-Fârûq car Allah a manifesté par lui l\’islam de manière éclatante.",
+    ref: "Sahih al-Bukhari 3683"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الخليفة الراشد الذي لُقب بالفاروق لأن الله فرق به بين الحق والباطل؟",
+    options: [
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "عثمان بن عفان",
+      "علي بن أبي طالب"
+    ],
+    explanation: "عمر بن الخطاب رضي الله عنه لُقب بالفاروق، وكان إسلامه نصراً للمسلمين.",
+    ref: "صحيح البخاري 3683"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which of the Rightly Guided Caliphs was given the title Al-Faruq (the one who distinguishes between truth and falsehood)?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Umar ibn al-Khattab رضي الله عنه was known as Al-Faruq, as Allah used him to clearly separate truth from falsehood.",
+    ref: "Sahih al-Bukhari 3683"
+  }
+},
+{
+  id: "cp_UTHMAN_DHU_NURAYN_450951",
+  difficulty: "moyen",
+  arabic: "ذُو النُّورَيْنِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel compagnon a reçu le titre de Dhû an-Nûrayn (l\’homme aux deux lumières) pour avoir épousé successivement deux des filles du Prophète ﷺ ?",
+    options: [
+      "Talha ibn Ubayd Allah",
+      "Az-Zubayr ibn al-Awwâm",
+      "Uthmân ibn Affân",
+      "Abd ar-Rahmân ibn Awf"
+    ],
+    explanation: "Uthmân ibn Affân رضي الله عنه a épousé Ruqayyah puis, après son décès, Umm Kulthûm, les filles du Prophète ﷺ, d\’où son surnom.",
+    ref: "Sahih al-Bukhari 3698"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الذي لُقب بذي النورين لأنه تزوج ابنتتي النبي صلى الله عليه وسلم واحدة بعد الأخرى؟",
+    options: [
+      "طلحة بن عبيد الله",
+      "الزبير بن العوام",
+      "عثمان بن عفان",
+      "عبد الرحمن بن عوف"
+    ],
+    explanation: "عثمان بن عفان رضي الله عنه تزوج رقبة ثم أم كلثوم رضي الله عنهما بنات النبي صلى الله عليه وسلم.",
+    ref: "صحيح البخاري 3698"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which companion was given the title Dhu an-Nurayn (Possessor of Two Lights) because he married two daughters of the Prophet ﷺ one after another?",
+    options: [
+      "Talha ibn Ubayd Allah",
+      "Az-Zubayr ibn al-Awwam",
+      "Uthman ibn Affan",
+      "Abd ar-Rahman ibn Awf"
+    ],
+    explanation: "Uthman ibn Affan رضي الله عنه married Ruqayyah and then, after her passing, Umm Kulthum, the daughters of the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari 3698"
+  }
+},
+{
+  id: "cp_ALI_BABI_ILM_450952",
+  difficulty: "difficile",
+  arabic: "أَنَا مَدِينَةُ الْعِلْمِ وَعَلِيٌّ بَابُهَا",
+  correctIndex: 3,
+  needsVerification: true,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Lequel des Califes bien guidés était le cousin germain du Prophète ﷺ et le mari de sa fille bien-aimée Fâtimah ?",
+    options: [
+      "Abû Bakr as-Siddîق",
+      "Umar ibn al-Khattâb",
+      "Uthmân ibn Affân",
+      "Alِي ibn Abî Tâlib"
+    ],
+    explanation: "Alِي ibn Abî Tâlib رضي الله عنه était le fils d\’Abû Tâlib, l\’oncle du Prophète ﷺ, et l\’époux de Fâtimah رضي الله عنها.",
+    ref: "Sahih al-Bukhari 3700"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الخليفة الراشد الذي كان ابن عم النبي صلى الله عليه وسلم وزوج ابنته فاطمة رضي الله عنها؟",
+    options: [
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "عثمان بن عفان",
+      "علي بن أبي طالب"
+    ],
+    explanation: "علي بن أبي طالب رضي الله عنه هو ابن عم رسول الله صلى الله عليه وسلم وزوج البتول فاطمة رضي الله عنها.",
+    ref: "صحيح البخاري 3700"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which of the Rightly Guided Caliphs was the first cousin of the Prophet ﷺ and the husband of his beloved daughter Fatimah?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Ali ibn Abi Talib رضي الله عنه was the son of Abu Talib (the Prophet\’s uncle) and the husband of Fatimah رضي الله عنها.",
+    ref: "Sahih al-Bukhari 3700"
+  }
+},
+{
+  id: "cp_BILAL_MUADHIN_450953",
+  difficulty: "facile",
+  arabic: "بِلَالُ بْنُ رَبَاحٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel célèbre compagnon, ancien esclave connu pour sa persévérance et sa belle voix, fut choisi par le Prophète ﷺ comme premier muadhin (mouadhine) de l\’islam ?",
+    options: [
+      "Bilâl ibn Rabâh",
+      "Zayd ibn Hârithah",
+      "Ammâr ibn Yâsir",
+      "Suhaib ar-Rûmî"
+    ],
+    explanation: "Bilâl ibn Rabâh رضي الله عنه a enduré de grandes épreuves à La Mecque avant d\’être affranchi par Abû Bakr, puis est devenu le muezzin attitré du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 603"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الجليل والمعروف بصوته الجميل، والذي اختاره النبي صلى الله عليه وسلم ليؤذن للصلاة؟",
+    options: [
+      "بلال بن رباح",
+      "زيد بن حارثة",
+      "عمار بن ياسر",
+      "صهيب الرومي"
+    ],
+    explanation: "بلال بن رباح رضي الله عنه هو مؤذن رسول الله صلى الله عليه وسلم، وقد ضرب مثلاً عظيماً في الصبر والثبات.",
+    ref: "صحيح البخاري 603"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which well-known companion, a former slave known for his steadfastness and beautiful voice, was chosen by the Prophet ﷺ as the first muezzin in Islam?",
+    options: [
+      "Bilal ibn Rabah",
+      "Zayd ibn Harithah",
+      "Ammar ibn Yasir",
+      "Suhaib ar-Rumi"
+    ],
+    explanation: "Bilal ibn Rabah رضي الله عنه endured severe hardships in Makkah, was freed by Abu Bakr, and became the trusted muezzin of the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari 603"
+  }
+},
+{
+  id: "cp_KHADIJA_FIRST_WIFE_450954",
+  difficulty: "facile",
+  arabic: "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quelle fut la toute première épouse du Prophète ﷺ, qui l\’a soutenu dès les débuts de la révélation avec son cœur et ses biens ?",
+    options: [
+      "Aïcha bint Abi Bakr",
+      "Khadîjah bint Khuwaylid",
+      "Umm Salamah",
+      "Hafsah bint Umar"
+    ],
+    explanation: "Khadîjah bint Khuwaylid رضي الله عنها fut la première épouse du Prophète ﷺ et la première à embrasser l\’islam.",
+    ref: "Sahih al-Bukhari 3811"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هي أول زوجة للنبي صلى الله عليه وسلم والتي آمنت به وستراته وساندته بكل مالها ونفسها؟",
+    options: [
+      "عائشة بنت أبي بكر",
+      "خديجة بنت خويلد",
+      "أم سلمة",
+      "حفصة بنت عمر"
+    ],
+    explanation: "خديجة بنت خويلد رضي الله عنها هي أم المؤمنين وأول من آمن برسول الله صلى الله عليه وسلم.",
+    ref: "صحيح البخاري 3811"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Who was the very first wife of the Prophet ﷺ, who supported him wholeheartedly and with her wealth from the very beginning of the revelation?",
+    options: [
+      "Aisha bint Abi Bakr",
+      "Khadijah bint Khuwaylid",
+      "Umm Salamah",
+      "Hafsah bint Umar"
+    ],
+    explanation: "Khadijah bint Khuwaylid رضي الله عنها was the first wife of the Prophet ﷺ and the very first person to accept Islam.",
+    ref: "Sahih al-Bukhari 3811"
+  }
+},
+{
+  id: "cp_AISHA_KNOWLEDGE_450955",
+  difficulty: "moyen",
+  arabic: "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quelle épouse du Prophète ﷺ est renommée pour avoir transmis un nombre immense de hadiths et enseigné la science religieuse aux grands compagnons ?",
+    options: [
+      "Zaynab bint Jahsh",
+      "Safiyyah bint Huyayy",
+      "Aïcha bint Abi Bakr",
+      "Maymûnah bint al-Hârith"
+    ],
+    explanation: "Aïcha رضي الله عنها était une savante éminente de l\’islam, consultée par de nombreux compagnons pour des questions de jurisprudence et de Sunna.",
+    ref: "Sahih al-Bukhari 2441"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هي أم المؤمنين التي روت عن النبي صلى الله عليه وسلم أحاديث كثيرة وكانت مرجعاً لكبار الصحابة في العلم والفقه؟",
+    options: [
+      "زينب بنت جحش",
+      "صفية بنت حيي",
+      "عائشة بنت أبي بكر",
+      "ميمونة بنت الحارث"
+    ],
+    explanation: "عائشة بنت أبي بكر رضي الله عنهما كانت من أعلم النساء وأكثرهن رواية للحديث النبوي الشريف.",
+    ref: "صحيح البخاري 2441"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which wife of the Prophet ﷺ is renowned for transmitting a vast number of hadiths and teaching religious knowledge to the senior companions?",
+    options: [
+      "Zaynab bint Jahsh",
+      "Safiyyah bint Huyayy",
+      "Aisha bint Abi Bakr",
+      "Maymunah bint al-Harith"
+    ],
+    explanation: "Aisha رضي الله عنها was a leading scholar of Islam, and many companions consulted her regarding Islamic rulings and the Sunnah.",
+    ref: "Sahih al-Bukhari 2441"
+  }
+},
+{
+  id: "cp_TEN_PARADISE_450956",
+  difficulty: "difficile",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Comment appelle-t-on le groupe de dix compagnons éminents auxquels le Prophète ﷺ a annoncé de leur vivant qu\’ils entreraient au Paradis ?",
+    options: [
+      "Les gens de la Bench (Ahl as-Suffah)",
+      "Les Compagnons de Badr",
+      "Les Ansâr de Médine",
+      "Les dix promis au Paradis (Al-Ashara al-Mubashsharûn bi-l-Jannah)"
+    ],
+    explanation: "Le Prophète ﷺ a nommé explicitement dix compagnons dans un même hadith célèbre, leur annonçant la bonne nouvelle du Paradis.",
+    ref: "Jami\’ at-Tirmidhi 3747"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو الاسم الذي يطلق على الصحابة العشرة الذين بشّرهم النبي صلى الله عليه وسلم بالجنة في حديث واحد؟",
+    options: [
+      "أهل الصفة",
+      "أهل بدر",
+      "أنصار المدينة",
+      "العشرة المبشرون بالجنة"
+    ],
+    explanation: "العشرة المبشرون بالجنة هم نخبة من الصحابة الكرام الذين شهد لهم رسول الله صلى الله عليه وسلم بالفوز بالجنة.",
+    ref: "سنن الترمذي 3747"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the collective term for the ten prominent companions whom the Prophet ﷺ explicitly gave the glad tidings of entering Paradise during their lifetime?",
+    options: [
+      "The People of the Bench (Ahl as-Suffah)",
+      "The Companions of Badr",
+      "The Ansar of Madinah",
+      "The Ten Promised Paradise (Al-Ashara al-Mubashsharun bi-l-Jannah)"
+    ],
+    explanation: "The Prophet ﷺ mentioned ten specific companions in a well-known narration, giving them the glad tidings of Paradise.",
+    ref: "Jami\’ at-Tirmidhi 3747"
+  }
+},

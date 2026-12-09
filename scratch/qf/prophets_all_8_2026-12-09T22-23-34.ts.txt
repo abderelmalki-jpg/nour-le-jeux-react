@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-23-34)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOUSSA_RENDEZ_VOUS_002156",
+  difficulty: "facile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Pendant combien de nuits Allah a-t-Il donné rendez-vous au prophète Moussa (Moïse) sur le mont Sinaï ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Allah a accordé un rendez-vous de quarante nuits à Moussa (que la paix soit sur lui) pour recevoir le Livre et les commandements, comme le mentionne le Coran.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كَم لَيْلَةً وَاعَدَ اللَّهُ مُوسَى عَلَيْهِ السَّلَامُ فِي الطُّورِ؟",
+    options: [
+      "ثَلَاثِينَ لَيْلَةً",
+      "أَرْبَعِينَ لَيْلَةً",
+      "خَمْسِينَ لَيْلَةً",
+      "عَشْرَ لَيَالٍ"
+    ],
+    explanation: "وَاعَدَ اللَُّ تَعَالَى مُوسَى عَلَيْهِ السَّلَامُ أَرْبَعِينَ لَيْلَةً لِإِنْزَالِ التَّوْرَاةِ كَمَا وَرَدَ فِي القُرْآنِ الكَرِيمِ.",
+    ref: "سورة البقرة 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "For how many nights did Allah appoint a meeting with Prophet Musa (Moses)?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "Allah appointed forty nights for Musa (peace be upon him) as mentioned in the Quran.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_VEAU_DOR_002157",
+  difficulty: "moyen",
+  arabic: "وَٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle idole le peuple de Moussa a-t-il fabriquée et adorée en son absence pendant qu\’il était au mont Sinaï ?",
+    options: [
+      "Une statue de bélier en or",
+      "Une idole en pierre représentant un soleil",
+      "Un veau en or",
+      "Une statue en bois"
+    ],
+    explanation: "En l\’absence de Moussa (que la paix soit sur lui), une partie de son peuple s\’est égarée en adorant un veau fabriqué à partir de bijoux en or.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "مَاذَا اتَّخَذَ قَوْمُ مُوسَى عِبَادَةً لَهُ فِي غَيْبَتِهِ؟",
+    options: [
+      "تِمْثَالَ كَبْشٍ مِنْ ذَهَبٍ",
+      "صَنَمًا مِنْ حَجَرٍ يُمَثِّلُ الشَّمْسَ",
+      "عِجْلًا مِنْ ذَهَبٍ",
+      "تِمْثَالًا مِنْ خَشَبٍ"
+    ],
+    explanation: "صَنَعَ بَعْضُ قَوْمِ مُوسَى عَلَيْهِ السَّلَامُ عِجْلًا مِنْ حُلِيِّهِمْ وَعَبَدُوهُ فِي غَيْبَتِهِ فَظَلَمُوا أَنْفُسَهُمْ.",
+    ref: "سورة البقرة 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What idol did the people of Musa make and worship in his absence while he was on Mount Sinai?",
+    options: [
+      "A golden ram statue",
+      "A stone idol representing the sun",
+      "A golden calf",
+      "A wooden statue"
+    ],
+    explanation: "In the absence of Musa, some of his people went astray and worshipped a calf made of golden ornaments.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_LIVRE_DISCERNEMENT_002158",
+  difficulty: "moyen",
+  arabic: "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Comment appelle-t-on le Livre et le Discernement qu\’Allah a donnés à Moussa pour guider son peuple ?",
+    options: [
+      "La Thora (Tawrat)",
+      "L\’Évangile (Injeil)",
+      "Les Psaumes (Zabur)",
+      "Les Feuillets (Suhuf)"
+    ],
+    explanation: "Allah a révélé la Thora (at-Tawrat) à Moussa comme Livre et critère de discernement (al-Furqan) entre le vrai et le faux.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "مَا هُوَ الكِتَابُ وَالفُرْقَانُ الَّذِي آتَاهُ اللَّهُ مُوسَى عَلَيْهِ السَّلَامُ؟",
+    options: [
+      "التَّوْرَاةُ",
+      "الإِنْجِيلُ",
+      "الزَّبُورُ",
+      "الصُّحُفُ"
+    ],
+    explanation: "آتَى اللَّهُ مُوسَى التَّوْرَاةَ كِتَابًا وَفُرْقَانًا لِيَهْتَدِيَ بِهَا بَنُو إِسْرَائِيلَ.",
+    ref: "سورة البقرة 2:53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What is the Book and Criterion that Allah gave to Musa to guide his people?",
+    options: [
+      "The Torah (Tawrat)",
+      "The Gospel (Injeil)",
+      "The Psalms (Zabur)",
+      "The Scrolls (Suhuf)"
+    ],
+    explanation: "Allah revealed the Torah to Musa as a Book and a Criterion (Furqan) to distinguish between truth and falsehood.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_VOIR_ALLAH_002159",
+  difficulty: "difficile",
+  arabic: "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle épreuve a frappé ceux qui ont exigé de voir Allah clairement de leurs propres yeux ?",
+    options: [
+      "Une inondation soudaine",
+      "Une foudroyante tempête / la foudre",
+      "Une éclipse totale d\’obscurité",
+      "Un tremblement de terre"
+    ],
+    explanation: "Lorsqu\’ils ont dit qu\’ils ne croiraient qu\’en voyant Allah de manière évidente, la foudre les a saisis sous leurs yeux.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "مَا العُقُوبَةُ الَّتِي أَخَذَتِ الَّذِينَ طَلَبُوا رُؤْيَةَ اللَّهِ جَهْرَةً؟",
+    options: [
+      "طُوفَانٌ فَجْئِيٌّ",
+      "الصَّاعِقَةُ",
+      "ظُلْمَةٌ دَامِسَةٌ",
+      "زِلْزَالٌ شَدِيدٌ"
+    ],
+    explanation: "أَخَذَتْهُمُ الصَّاعِقَةُ وَهُمْ يَنْظُرُونَ بَعْدَ أَنْ تَعَنَّتُوا فِي طَلَبِ رُؤْيَةِ اللَّهِ عِيَانًا.",
+    ref: "سورة البقرة 2:55"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What calamity struck those who demanded to see Allah clearly with their own eyes?",
+    options: [
+      "A sudden flood",
+      "A blinding thunderbolt / lightning",
+      "Total darkness",
+      "An earthquake"
+    ],
+    explanation: "When they refused to believe until they saw Allah plainly, a thunderbolt struck them while they were looking.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_REPENTANCE_VEAU_002160",
+  difficulty: "difficile",
+  arabic: "فَتُوبُوٓا۟ إِلَىٰ بَارِئِكُمْ فَٱقْتُلُوٓا۟ أَنفُسَكُمْ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Que demanda Moussa à son peuple de faire pour se repentir après l\’épisode du veau d\’or ?",
+    options: [
+      "De quitter la terre d\’Égypte à jamais",
+      "De jeûner durant trois années consécutives",
+      "De revenir vers leur Créateur et de se purifier selon ce qui leur fut ordonné",
+      "De construire un nouveau temple en or"
+    ],
+    explanation: "Moussa leur ordonna de se repentir auprès de leur Créateur et d\’appliquer la voie de purification exigée pour effacer leur faute grave.",
+    ref: "Coran 2:54"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "بِمَ أَمَرَ مُوسَى قَوْمَهُ لِلتَّوْبَةِ بَعْضَ عِبَادَةِ العِجْلِ؟",
+    options: [
+      "مُغَادَرَةَ أَرْضِ مِصْرَ نِهَائِيًّا",
+      "صِيَامَ ثَلَاثِ سَنَوَاتٍ مُتَتَالِيَةٍ",
+      "الرُّجُوعَ إِلَى البَارِئِ والتَّطَهُّرَ بِمَا أُمِرُوا بِهِ",
+      "بِنَاءَ هَيْكَلٍ جَدِيدٍ مِنْ ذَهَبٍ"
+    ],
+    explanation: "أَمَرَهُمْ مُوسَى عَلَيْهِ السَّلَامُ بِالتَّوْبَةِ الصَّادِقَةِ إِلَى خَالِقِهِمْ تَعَالَى وَامْتِثَالِ مَا كُتِبَ عَلَيْهِمْ لِيُتَابَ عَلَيْهِمْ.",
+    ref: "سورة البقرة 2:54"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did Musa instruct his people to do in order to repent after worshipping the golden calf?",
+    options: [
+      "To leave the land of Egypt forever",
+      "To fast for three consecutive years",
+      "To turn in repentance to their Creator and fulfill what was prescribed",
+      "To build a new golden temple"
+    ],
+    explanation: "Musa told them to return in repentance to their Creator and follow the prescribed purification to have their grave sin forgiven.",
+    ref: "Quran 2:54"
+  }
+},
+{
+  id: "pp_PREMIER_PROPHETE_002161",
+  difficulty: "facile",
+  arabic: "كَانَ النَّاسُ أُمَّةً وَاحِدَةً فَبَعَثَ اللَّهُ النَّبِيِّينَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel prophète est souvent qualifié de \’père des prophètes\’ et a bâti la Kaaba avec son fils Ismaïl ?",
+    options: [
+      "Ibrahim (Abraham)",
+      "Noh (Noé)",
+      "Adam",
+      "Youssouf (Joseph)"
+    ],
+    explanation: "Ibrahim (que la paix soit sur lui) est l\’ami intime d\’Allah (Khalilullah) et le patriarche dont descendent plusieurs prophètes.",
+    ref: "Tafsir as-Sa\’di / Coran 2:127"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "مَنْ هُوَ النَّبِيُّ المُلَقَّبُ بِأَبِي الأَنْبِيَاءِ وَالَّذِي بَنَى الكَعْبَةَ مَعَ ابْنِهِ إِسْمَاعِيلَ؟",
+    options: [
+      "إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ",
+      "نُوحٌ عَلَيْهِ السَّلَامُ",
+      "آدَمُ عَلَيْهِ السَّلَامُ",
+      "يُوسُفُ عَلَيْهِ السَّلَامُ"
+    ],
+    explanation: "إِبْرَاهِيمُ خَلِيلُ الرَّحْمَنِ بَنَى القَوَاعِدَ مِنَ البَيْتِ مَعَ ابْنِهِ إِسْمَاعِيلَ كَمَا أَخْبَرَ القُرْآنُ.",
+    ref: "تفسير السعدي / سورة البقرة 2:127"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which prophet is known as the father of the prophets and built the Kaaba with his son Ismail?",
+    options: [
+      "Ibrahim (Abraham)",
+      "Noh (Noah)",
+      "Adam",
+      "Yusuf (Joseph)"
+    ],
+    explanation: "Ibrahim (peace be upon him) is the close friend of Allah (Khalilullah) and the patriarch from whom many prophets descended.",
+    ref: "Tafsir as-Sa\’di / Quran 2:127"
+  }
+},
+{
+  id: "pp_BATEAU_NOH_002162",
+  difficulty: "facile",
+  arabic: "وَاصْنَعِ الْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel prophète a construit une arche immense pour sauver les croyants et les animaux du grand déluge ?",
+    options: [
+      "Moussa",
+      "Ibrahim",
+      "Soulayman",
+      "Noh (Noé)"
+    ],
+    explanation: "Noh (que la paix soit sur lui) a prêché son peuple pendant de longues années avant qu\’Allah n\’envoie le déluge et ne sauve ceux qui étaient dans l\’arche.",
+    ref: "Coran 11:37"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "مَنْ هُوَ النَّبِيُّ الَّذِي صَنَعَ السَّفِينَةَ العَظِيمَةَ لِنَجَاةِ المُؤْمِنِينَ مِنَ الطُّوفَانِ؟",
+    options: [
+      "مُوسَى عَلَيْهِ السَّلَامُ",
+      "إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ",
+      "سُلَيْمَانُ عَلَيْهِ السَّلَامُ",
+      "نُوحٌ عَلَيْهِ السَّلَامُ"
+    ],
+    explanation: "صَنَعَ نُوحٌ عَلَيْهِ السَّلَامُ الفُلْكَ بِأَمْرِ اللَّهِ تَعَالَى لِيُنْجِيَ مَنْ آمَنَ مَعَهُ مِنَ الطُّوفَانِ.",
+    ref: "سورة هود 11:37"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which prophet built a huge ark to save the believers and animals from the great flood?",
+    options: [
+      "Musa",
+      "Ibrahim",
+      "Sulayman",
+      "Noh (Noah)"
+    ],
+    explanation: "Noh (peace be upon him) preached to his people for many years before Allah sent the flood and saved those in the ark.",
+    ref: "Quran 11:37"
+  }
+},
+{
+  id: "pp_PATIENCE_AYYOUB_002163",
+  difficulty: "moyen",
+  arabic: "وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ الضُّرُّ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel prophète est cité en exemple suprême pour sa patience légendaire face à la maladie et aux épreuves ?",
+    options: [
+      "Younouss",
+      "Ayyoub (Job)",
+      "Dawoud",
+      "Idris"
+    ],
+    explanation: "Ayyoub (que la paix soit sur lui) a enduré une longue épreuve touchant sa santé et ses biens avec une patience exemplaire.",
+    ref: "Coran 21:83"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "مَنْ هُوَ النَّبِيُّ المَضْرُوبُ بِهِ المَثَلُ فِي الصَّبْرِ عَلَى البَلَاءِ وَالمَرَضِ؟",
+    options: [
+      "يُونُسُ عَلَيْهِ السَّلَامُ",
+      "أَيُّوبُ عَلَيْهِ السَّلَامُ",
+      "دَاوُودُ عَلَيْهِ السَّلَامُ",
+      "إِدْرِيسُ عَلَيْهِ السَّلَامُ"
+    ],
+    explanation: "صَبَرَ أَيُّوبُ عَلَيْهِ السَّلَامُ صَبْرًا جَمِيلًا عَلَى مَا أصَابَهُ فِي بَدَنِهِ وَمَالِهِ حَتَّى كَشَفَ اللَُّ ضُرَّهُ.",
+    ref: "سورة الأنبياء 21:83"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which prophet is famously known as the supreme example of patience through severe illness and trials?",
+    options: [
+      "Yunus",
+      "Ayyoub (Job)",
+      "Dawoud",
+      "Idris"
+    ],
+    explanation: "Ayyoub (peace be upon him) endured a long trial affecting his health and wealth with exemplary patience.",
+    ref: "Quran 21:83"
+  }
+},

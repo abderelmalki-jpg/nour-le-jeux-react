@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-08-47)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pl_ISLAM_CINQ_113867",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Parmi les cinq piliers de l\’Islam mentionnés dans le hadith, lequel associe-t-on directement au mois de Ramadan ?",
+    options: [
+      "L\’attestation de foi",
+      "L\’acquittement de la Zakat",
+      "Le jeûne de Ramadan",
+      "Le pèlerinage à la Mecque"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que l\’Islam est bâti sur cinq piliers, parmi lesquels figure le jeûne du mois de Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "من بين أركان الإسلام الخمسة المذكورة في الحديث، أي منها يرتبط مباشرة بشهر رمضان؟",
+    options: [
+      "الشهادتان",
+      "إيتاء الزكاة",
+      "صوم رمضان",
+      "حج البيت"
+    ],
+    explanation: "بيّن النبي ﷺ أن الإسلام بني على خمس، ومنها صوم شهر رمضان المبارك.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "Among the five pillars of Islam mentioned in the hadith, which one is directly associated with the month of Ramadan?",
+    options: [
+      "The testimony of faith",
+      "The giving of Zakat",
+      "Fasting in Ramadan",
+      "The pilgrimage to Mecca"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built upon five pillars, which includes fasting the month of Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pl_LAYLAT_AL_QADR_113868",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Quelle est la récompense promise dans le hadith pour celui qui veille la nuit du destin (Laylat al-Qadr) avec foi et espérance en la rétribution divine ?",
+    options: [
+      "La construction d\’une maison au Paradis",
+      "Le pardon de ses péchés antérieurs",
+      "L\’exaucement immédiat de tous ses vœux",
+      "L\’immunité contre toute épreuve terrestre"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a enseigné que quiconque passe la nuit du destin en prière avec foi et recueillement se voit pardonné ses péchés passés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ما هي الجزاء الموعود في الحديث لمن قام ليلة القدر إيماناً واحتساباً؟",
+    options: [
+      "بناء بيت له في الجنة",
+      "غفر له ما تقدم من ذنبه",
+      "استجابة جميع الدعوات فوراً",
+      "العصمة من كل ابتلاء في الدنيا"
+    ],
+    explanation: "أخبر النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What is the reward promised in the hadith for whoever spends the Night of Decree (Laylat al-Qadr) in prayer with sincere faith and seeking Allah\’s reward?",
+    options: [
+      "A house built in Paradise",
+      "All their past sins are forgiven",
+      "Immediate acceptance of all supplications",
+      "Immunity from all worldly trials"
+    ],
+    explanation: "The Messenger of Allah ﷺ taught that whoever establishes prayers on the Night of Qadr out of sincere faith and hoping for reward will have all their past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pl_RAMADAN_QURAN_113869",
+  difficulty: "moyen",
+  arabic: "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Selon le Coran (Sourate 2, verset 185), quelle est la principale caractéristique qui rend le mois de Ramadan si remarquable ?",
+    options: [
+      "C\’est le mois où le Coran a été descendu",
+      "C\’est le mois le plus chaud de l\’année",
+      "C\’est le mois où le commerce est le plus fructueux",
+      "C\’est le mois de la migration vers Médine"
+    ],
+    explanation: "Allah mentionne dans le Coran que le mois de Ramadan est celui au cours duquel le Coran a été révélé comme guide pour les gens.",
+    ref: "Coran 2:185"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "بحسب القرآن الكريم (سورة البقرة، الآية ١٨٥)، ما هي الميزة الكبرى التي تجعل شهر رمضان عظيماً؟",
+    options: [
+      "أنه الشَّهْرُ الذي أُنزِلَ فيه القرآن",
+      "أنه أشد شهور السنة حرارة",
+      "أنه موسم التجارة الرابحة",
+      "أنه شهر الهجرة النبوية"
+    ],
+    explanation: "يوضح الله سبحانه وتعالى أن شهر رمضان يتميز بأن القرآن الكريم أنزل فيه هدى للناس.",
+    ref: "القرآن ٢:١٨٥"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "According to the Quran (Surah Al-Baqarah, verse 185), what is the main characteristic that makes the month of Ramadan so significant?",
+    options: [
+      "It is the month in which the Quran was revealed",
+      "It is the hottest month of the year",
+      "It is the most profitable month for trade",
+      "It is the month of the migration to Medina"
+    ],
+    explanation: "Allah states in the Quran that the month of Ramadan is when the Quran was sent down as a guidance for mankind.",
+    ref: "Quran 2:185"
+  }
+},
+{
+  id: "pl_PROPHET_GENEROSITY_113870",
+  difficulty: "difficile",
+  arabic: "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Avec qui le Prophète ﷺ révisait-il et étudiait-il le Coran chaque nuit durant le mois de Ramadan ?",
+    options: [
+      "Abubakr As-Siddiq",
+      "Zayd ibn Thabit",
+      "L\’ange Jibril (Gabriel)",
+      "Umar ibn al-Khattab"
+    ],
+    explanation: "Le hadith rapporte que l\’ange Jibril rencontrait le Prophète ﷺ chaque nuit de Ramadan pour lui enseigner le Coran, période durant laquelle il se montrait extrêmement généreux.",
+    ref: "Sahih al-Bukhari 6"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "مع من كان النبي ﷺ يدارس القرآن الكريم كل ليلة في شهر رمضان المبارك؟",
+    options: [
+      "أبو بكر الصديق رضي الله عنه",
+      "زيد بن ثابت رضي الله عنه",
+      "الملك جبريل عليه السلام",
+      "عمر بن الخطاب رضي الله عنه"
+    ],
+    explanation: "ورد في الحديث أن جبريل عليه السلام كان يلقى النبي ﷺ كل ليلة من رمضان فيدارسه القرآن.",
+    ref: "صحيح البخاري ٦"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "With whom did the Prophet ﷺ review and study the Quran every night during the month of Ramadan?",
+    options: [
+      "Abu Bakr As-Siddiq",
+      "Zayd ibn Thabit",
+      "The angel Jibril (Gabriel)",
+      "Umar ibn al-Khattab"
+    ],
+    explanation: "The hadith reports that the angel Jibril used to meet the Prophet ﷺ every night of Ramadan to teach him the Quran.",
+    ref: "Sahih al-Bukhari 6"
+  }
+},
+{
+  id: "pl_BEST_DEED_113871",
+  difficulty: "moyen",
+  arabic: "أَىُّ الْعَمَلِ أَفْضَلُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Lorsqu\’il fut interrogé sur la meilleure des actions, que répondit en premier le Prophète ﷺ dans ce célèbre hadith ?",
+    options: [
+      "La foi en Allah et en Son Messager",
+      "Le jeûne assidu des mois sacrés",
+      "L\’accomplissement du pèlerinage",
+      "L\’aumône secrète aux plus pauvres"
+    ],
+    explanation: "Interrogé sur la meilleure œuvre, le Messager d\’Allah ﷺ a placé la foi en Allah et en Son Messager au tout premier rang.",
+    ref: "Sahih al-Bukhari 26"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "عندما سُئل النبي ﷺ عن أي العمل أفضل، ماذا كانت إجابته الأولى في هذا الحديث?",
+    options: [
+      "إيمان بالله ورسوله",
+      "صيام الأيام البيض",
+      "أداء فريضة الحج",
+      "الصدقة الخفية"
+    ],
+    explanation: "أوضح النبي ﷺ أن أفضل الأعمال على الإطلاق هو الإيمان بالله ورسوله.",
+    ref: "صحيح البخاري ٢٦"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "When asked about the best deed, what did the Prophet ﷺ reply first in this well-known hadith?",
+    options: [
+      "To believe in Allah and His Messenger",
+      "Fasting regularly throughout the sacred months",
+      "Performing the pilgrimage",
+      "Giving charity in secret"
+    ],
+    explanation: "When asked what deed is best, the Messenger of Allah ﷺ stated that it is belief in Allah and His Apostle.",
+    ref: "Sahih al-Bukhari 26"
+  }
+},
+{
+  id: "pl_FASTING_EASE_113872",
+  difficulty: "facile",
+  arabic: "يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Que nous enseigne le verset 185 de la sourate Al-Baqarah concernant les obligations d\’Allah pour Ses serviteurs, notamment en cas de maladie ou de voyage ?",
+    options: [
+      "Qu\’Allah veut la difficulté pour nous tester",
+      "Qu\’Allah veut pour nous la facilité et non la difficulté",
+      "Que le jeûne n\’est obligatoire pour personne",
+      "Que les voyages annulent définitivement le jeûne"
+    ],
+    explanation: "Le verset conclut les règles du jeûne en affirmant clairement : « Allah veut pour vous la facilité, Il ne veut pas la difficulté pour vous ».",
+    ref: "Coran 2:185"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ماذا يعلمنا قول الله تعالى في سورة البقرة (يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ) فيما يخص أحكام الصيام للمريض والمسافر؟",
+    options: [
+      "أن الله يريد المشقة لاختبار قوة الصبر",
+      "أن الله يريد بكم اليسر ولا يريد بكم العسر",
+      "أن الصيام غير واجب على أي إنسان",
+      "أن السفر يسقط الصيام نهائياً بلا قضاء"
+    ],
+    explanation: "بينت الآية الكريمة أن تشريعات الصيام مبنية على التيسير ورفع الحرج عن العباد.",
+    ref: "القرآن ٢:١٨٥"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What does verse 185 of Surah Al-Baqarah teach us about Allah\’s intent behind His laws, especially regarding travelers and the sick?",
+    options: [
+      "That Allah desires hardship to test our endurance",
+      "That Allah intends ease for you and does not intend hardship",
+      "That fasting is not obligatory for anyone under any condition",
+      "That traveling permanently removes the duty of making up fasts"
+    ],
+    explanation: "The verse concludes the rulings on fasting by explicitly stating: \’Allah intends for you ease and does not intend for you hardship\’.",
+    ref: "Quran 2:185"
+  }
+},
+{
+  id: "pl_ZAKAT_FIGHT_113873",
+  difficulty: "difficile",
+  arabic: "وَإِقَامِ الصَّلاَةِ وَإِيتَاءِ الزَّكَاةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Dans le hadith rapporté par Ibn Umar (Sahih al-Bukhari 25), quels actes indissociables sont mentionnés aux côtés de l\’attestation de foi pour préserver la vie et les biens des gens (sauf par le droit de l\’Islam) ?",
+    options: [
+      "Le jeûne de Ramadan et l\’aumône surérogatoire",
+      "Le pèlerinage et la umra",
+      "La lecture quotidienne du Coran et le dhikr",
+      "L\’accomplissement de la prière et l\’acquittement de la Zakat"
+    ],
+    explanation: "Le Prophète ﷺ a mentionné l\’ordre d\’accomplir la prière rituelle et de donner l\’aumône obligatoire (Zakat) parmi les obligations fondamentales.",
+    ref: "Sahih al-Bukhari 25"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "في الحديث الذي رواه ابن عمر (صحيح البخاري ٢٥)، ما هما الركنان المذكوران بجانب الشهادتين لحفظ الدماء والأموال إلا بحق الإسلام؟",
+    options: [
+      "صيام رمضان والصدقة المستحبة",
+      "حج البيت العمرة",
+      "قراءة القرآن والأذكار اليومية",
+      "إقام الصلاة وإيتاء الزكاة"
+    ],
+    explanation: "أمر النبي ﷺ بإقام الصلاة وإيتاء الزكاة كجزء أساسي من الأركان التي يُعصم بها المسلم.",
+    ref: "صحيح البخاري ٢٥"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "In the hadith narrated by Ibn Umar (Sahih al-Bukhari 25), which essential practices are mentioned alongside the testimony of faith regarding the protection of people\’s lives and wealth?",
+    options: [
+      "Fasting Ramadan and giving voluntary charity",
+      "Performing Hajj and Umrah",
+      "Daily recitation of the Quran and remembrance",
+      "Establishing regular prayer and giving the obligatory Zakat"
+    ],
+    explanation: "The Prophet ﷺ specified establishing the prayers and paying the obligatory charity (Zakat) among the core foundations of Islam.",
+    ref: "Sahih al-Bukhari 25"
+  }
+},
+{
+  id: "pl_ZAKAT_DISTRIBUTION_113874",
+  difficulty: "difficile",
+  arabic: "أَعْطَى رَهْطًا وَسَعْدٌ جَالِسٌ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Selon le récit de Sa\’d ibn Abi Waqqas (Sahih al-Bukhari 27), que faisait le Prophète ﷺ lorsqu\’il a omis de donner une part à un homme que Sa\’d considérait pourtant comme un fervent croyant ?",
+    options: [
+      "Il distribuait la Zakat à un groupe de personnes",
+      "Il répartissait les parts du butin de guerre",
+      "Il offrait des cadeaux aux délégations étrangères",
+      "Il distribuait de la nourriture aux voyageurs de la mosquée"
+    ],
+    explanation: "Le hadith rapporte l\’épisode où le Prophète ﷺ répartissait l\’aumône (Zakat) entre plusieurs personnes, en laissant parfois de côté certains profils par sagesse.",
+    ref: "Sahih al-Bukhari 27"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "بحسب قصة سعد بن أبي وقاص (صحيح البخاري ٢٧)، ماذا كان يفعل النبي ﷺ حين ترك رجلاً كان سعد يراه مؤمناً؟",
+    options: [
+      "كان يقسم ويوزع أموال الزكاة على رهط",
+      "كان يقسم غنائم غزوة بدر الكبرى",
+      "كان يوزع الهدايا على الوفود القادمة",
+      "كان يطعم فقراء المسلمين في المسجد"
+    ],
+    explanation: "يبين الحديث واقعة توزيع النبي ﷺ للزكاة وتعليمه لسعد رضي الله عنه الحكمة في العطاء.",
+    ref: "صحيح البخاري ٢٧"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "According to the narration of Sa\’d ibn Abi Waqqas (Sahih al-Bukhari 27), what was the Prophet ﷺ doing when he omitted giving a share to a man whom Sa\’d regarded as a faithful believer?",
+    options: [
+      "He was distributing Zakat among a group of people",
+      "He was dividing the spoils of war",
+      "He was giving gifts to foreign delegations",
+      "He was distributing food to travelers at the mosque"
+    ],
+    explanation: "The hadith describes the event where the Prophet ﷺ was distributing charity (Zakat) among people while Sa\’d was sitting nearby.",
+    ref: "Sahih al-Bukhari 27"
+  }
+},

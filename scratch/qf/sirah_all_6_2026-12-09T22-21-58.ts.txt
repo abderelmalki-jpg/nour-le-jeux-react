@@ -1,0 +1,261 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-21-58)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "sr_WAHY_START_101",
+  difficulty: "facile",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Sous quelle forme la Révélation a-t-elle commencé pour le Prophète ﷺ ?",
+    options: [
+      "Des visions et rêves véridiques",
+      "Une voix venant du ciel uniquement",
+      "Un message écrit dans le ciel",
+      "Un son de tambour"
+    ],
+    explanation: "La Révélation a débuté par des songes véridiques qui se réalisaient avec exactitude, pareils à la clarté de l\’aube.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "بِأَيِّ شَيْءٍ بَدَأَ الْوَحْيُ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ؟",
+    options: [
+      "الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ",
+      "صَوْتٌ مِنَ السَّمَاءِ فَقَطْ",
+      "رِسَالَةٌ مَكْتُوبَةٌ",
+      "صَوْتُ جَرَسٍ"
+    ],
+    explanation: "كَانَ أَوَّلُ الْوَحْيِ الرُّؤْيَا الصَّادِقَةَ الَّتِي تَأْتِي مِثْلَ فَلَقِ الصُّبْحِ.",
+    ref: "صحيح البخاري ٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In what form did the Divine Inspiration (Wahy) begin for the Prophet ﷺ?",
+    options: [
+      "True and clear dreams",
+      "A voice from the sky only",
+      "A written message in the clouds",
+      "The sound of a bell"
+    ],
+    explanation: "The commencement of the Divine Inspiration was in the form of good dreams which came true like bright daylight.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_HIRA_CAVE_102",
+  difficulty: "moyen",
+  arabic: "حُبِّبَ إِلَيْهِ الْخَلاَءُ، وَكَانَ يَخْلُو بِغَارِ حِرَاءٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans quelle grotte le Prophète ﷺ aimait-il s\’isoler pour adorer Allah avant la Révélation ?",
+    options: [
+      "La grotte de Thawr",
+      "La grotte de Hira",
+      "La grotte d\’Uhud",
+      "La grotte de Rahma"
+    ],
+    explanation: "Le Prophète ﷺ aimait la solitude et se retirait dans la grotte de Hira pour méditer et adorer Allah.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "فِي أَيِّ غَارٍ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَعَبَّدُ قَبْلَ الْوَحْيِ؟",
+    options: [
+      "غَارِ ثَوْرٍ",
+      "غَارِ حِرَاءٍ",
+      "غَارِ أُحُدٍ",
+      "غَارِ الرَّحْمَةِ"
+    ],
+    explanation: "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْلُو بِنَفْسِهِ فِي غَارِ حِرَاءٍ يَتَعَبَّدُ فِيهِ اللَّيَالِيَ ذَوَاتِ الْعَدَدِ.",
+    ref: "صحيح البخاري ٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In which cave did the Prophet ﷺ use to go in seclusion to worship Allah before the revelation?",
+    options: [
+      "Cave of Thawr",
+      "Cave of Hira",
+      "Cave of Uhud",
+      "Cave of Rahma"
+    ],
+    explanation: "The love of seclusion was bestowed upon the Prophet ﷺ, and he used to worship in the cave of Hira.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_INTENTIONS_103",
+  difficulty: "facile",
+  arabic: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon le célèbre hadith rapporté par Omar ibn al-Khattab, sur quoi reposent les actes ?",
+    options: [
+      "Sur la force physique",
+      "Sur l\’avis des gens",
+      "Sur les intentions",
+      "Sur la richesse"
+    ],
+    explanation: "Ce hadith fondamental enseigne que la valeur et la rétribution de chaque action dépendent de l\’intention sincère qui l\’anime.",
+    ref: "Sahih al-Bukhari 1"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "عَلَى مَاذَا تَعْتَمِدُ الأَعْمَالُ فِي الْإِسْلَامِ كَمَا جاءَ فِي الْحَدِيثِ الشَّهِيرِ؟",
+    options: [
+      "عَلَى الْقُوَّةِ الْبَدَنِيَّةِ",
+      "عَلَى رَأْيِ النَّاسِ",
+      "عَلَى النِّيَّاتِ",
+      "عَلَى الْمَالِ"
+    ],
+    explanation: "الْحَدِيثُ يُبَيِّنُ أَنَّ إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَأَنَّ الْمَرْءَ يُجْزَى بِمَا نَوَى.",
+    ref: "صحيح البخاري ١"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to the famous narration of Umar ibn al-Khattab, upon what do deeds depend?",
+    options: [
+      "Physical strength",
+      "People\’s opinions",
+      "Intentions",
+      "Wealth"
+    ],
+    explanation: "This foundational hadith teaches that the reward and status of actions depend entirely on the sincerity of intentions.",
+    ref: "Sahih al-Bukhari 1"
+  }
+},
+{
+  id: "sr_QURAN_HASTE_104",
+  difficulty: "difficile",
+  arabic: "لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Pourquoi le Prophète ﷺ remuait-il rapidement ses lèvres lors de la descente du Coran ?",
+    options: [
+      "Il récitait ses propres poèmes",
+      "Il parlait aux compagnons en secret",
+      "Il répétait la sourate pour s\’endormir",
+      "Il craignait d\’oublier la Révélation et essayait de la retenir rapidement"
+    ],
+    explanation: "Ibn Abbas a expliqué que le Prophète ﷺ peinait à recevoir la Révélation et bougeait ses lèvres par hâte de mémoriser le Coran, avant qu\’Allah ne lui dise de ne pas se presser.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "لِمَ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُحَرِّكُ شَفَتَيْهِ بِشِدَّةٍ عِنْدَ نُزُولِ الْقُرْآنِ؟",
+    options: [
+      "كَانَ يُرَدِّدُ أَشْعَارَهُ الْخَاصَّةَ",
+      "كَانَ يُكَلِّمُ الصَّحَابَةَ سِرًّا",
+      "كَانَ يُرِيدُ النَّوْمَ",
+      "حِرْصًا عَلَى حِفْظِ الْقُرْآنِ سَرِيعًا خَشْيَةَ نِسْيَانِهِ"
+    ],
+    explanation: "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُعَالِجُ مِنَ التَّنْزِيلِ شِدَّةً لِيَحْفَظَهُ بِسُرْعَةٍ قَبْلَ أَنْ يَتِمَّ وَحْيُهُ.",
+    ref: "صحيح البخاري ٥"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Why did the Prophet ﷺ move his lips quickly when receiving the Quranic revelation?",
+    options: [
+      "He was reciting his own poetry",
+      "He was speaking secretly to his companions",
+      "He was trying to fall asleep",
+      "He was trying to quickly memorize it out of fear of forgetting it"
+    ],
+    explanation: "Ibn Abbas explained that the Prophet ﷺ used to bear the revelation with great difficulty and moved his lips quickly to hasten to memorize the Quran.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "sr_BROTHERHOOD_105",
+  difficulty: "moyen",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel enseignement majeur le Prophète ﷺ nous donne-t-il concernant notre frère en islam ?",
+    options: [
+      "L\’aimer et lui souhaiter ce que l\’on aime pour soi-même",
+      "L\’ignorer en cas de difficulté",
+      "Le concurrencer dans le mal",
+      "Ne jamais lui parler"
+    ],
+    explanation: "Ce hadith enseigne la perfection de la foi à travers l\’altruisme, l\’amour fraternel et la bienveillance envers autrui.",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "مَا هُوَ التَّوْجِيهُ النَّبَوِيُّ الْعَظِيمُ حَوْلَ مَحَبَّةِ الْأَخِ الْمُسْلِمِ؟",
+    options: [
+      "أَنْ يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+      "أَنْ يَتَفَاقَدَهُ عِنْدَ الْمَصْلَحَةِ فَقَطْ",
+      "أَنْ يُنَافِسَهُ فِي الدُّنْيَا",
+      "أَنْ يَتَجَابَهَ مَعَهُ بِالْجَفَاءِ"
+    ],
+    explanation: "هَذَا الْحَدِيثُ الشَّرِيفُ يُؤَكِّدُ عَلَى أَنَّ كَمَالَ الْإِيمَانِ يَظْهَرُ فِي حُبِّ الْخَيْرِ لِلْآخَرِينَ.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What core moral teaching did the Prophet ﷺ give regarding our Muslim brother?",
+    options: [
+      "To wish for him what you wish for yourself",
+      "To ignore him during hardships",
+      "To compete with him in worldly things",
+      "To never speak to him"
+    ],
+    explanation: "This hadith establishes true faith through altruism and genuine care for the well-being of others.",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "sr_HERACLIUS_QURAYSH_106",
+  difficulty: "difficile",
+  arabic: "أَرْسَلَ إِلَيْهِ فِي رَكْبٍ مِنْ قُرَيْشٍ وَكَانُوا تُجَّارًا بِالشَّأْمِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "À qui l\’empereur Héraclus a-t-il envoyé un messager pour l\’interroger sur le Prophète ﷺ alors qu\’ils étaient au Sham ?",
+    options: [
+      "Abu Jahl",
+      "Abu Sufyan ibn Harb",
+      "Hamza ibn Abd al-Muttalib",
+      "Khaled ibn al-Walid"
+    ],
+    explanation: "Héraclius a interrogé Abu Sufyan et ses compagnons marchands de Quraych lors de leur voyage commercial au Sham.",
+    ref: "Sahih al-Bukhari 7"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "مَنْ هُوَّ الرَّجُلُ مِنْ قُرَيْشٍ الَّذِي أَرَْسَلَ إِلَيْهِ هِرَقْلُ لِيَسْأَلَهُ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ؟",
+    options: [
+      "أَبُو جَهْلٍ",
+      "أَبُو سُفْيَانَ بْنُ حَرْبٍ",
+      "حَمْزَةُ بْنُ عَبْدِ الْمُطَّلِبِ",
+      "خَالِدُ بْنُ الْوَلِيدِ"
+    ],
+    explanation: "أَرْسَلَ هِرَقْلُ عَظِيمُ الرُّومِ إِلَى أَبِي سُفْيَانَ وَرَكْبِ قُرَيْشٍ وَهُمْ تُجَّارٌ بِالشَّامِ لِيَسْأَلَهُمْ عَنْ رَسُولِ اللَّهِ.",
+    ref: "صحيح البخاري ٧"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "To whom did Emperor Heraclius send a messenger to ask about the Prophet ﷺ while they were trading in Sham?",
+    options: [
+      "Abu Jahl",
+      "Abu Sufyan bin Harb",
+      "Hamza ibn Abd al-Muttalib",
+      "Khalid ibn al-Walid"
+    ],
+    explanation: "Heraclius questioned Abu Sufyan and his fellow Quraishi merchants during their trading journey in Syria.",
+    ref: "Sahih al-Bukhari 7"
+  }
+},

@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:34:57.821Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_ETIQUETTE_683353",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Parmi les bonnes manières islamiques enseignées par le Prophète ﷺ, que doit faire le cavalier ou la personne qui marche lorsqu'elle croise quelqu'un ?",
+        "options": [
+          "Attendre que l'autre parle en premier",
+          "Saluer en premier (dire As-salamu 'alaykum)",
+          "Passer en silence pour ne pas déranger",
+          "Baisser le regard sans rien dire"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le petit salue le grand, celui qui marche salue celui qui est assis, et le petit groupe salue le grand groupe.",
+        "ref": "Sahih al-Bukhari 6231"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مِنْ آدَابِ الْإِسْلَامِ التَّي عَلَّمَنَا إِيَّاهَا النَّبِيُّ ﷺ، مَاذَا يَفْعَلُ الرَّاكِبُ أَوْ المَاشِي عِنْدَمَا يَلْقَى غَيْرَهُ؟",
+        "options": [
+          "يَنْتَظِرُ الْآخَرَ لِيَتَكَلَّمَ أَوَّلًا",
+          "يَبْدَأُ بِالسَّلَامِ (السَّلَامُ عَلَيْكُمْ)",
+          "يَمُرُّ فِي صَمْتٍ لِكَيْ لَا يُزْعِجَ أَحَدًا",
+          "يَغُضُّ بَصَرَهُ دُونَ أَنْ يَقُولَ شَيْئًا"
+        ],
+        "explanation": "عَلَّمَنَا النَّبِيُّ ﷺ أَنْ يُسَلِّمَ الرَّاكِبُ عَلَى الْمَاشِي، وَالْمَاشِي عَلَى الْقَاعِدِ، وَالْقَلِيلُ عَلَى الْكَثِيرِ.",
+        "ref": "صحيح البخاري 6231"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Among the Islamic manners taught by the Prophet ﷺ, what should the rider or walking person do when meeting others?",
+        "options": [
+          "Wait for the other person to speak first",
+          "Initiate the greeting (saying As-salamu 'alaykum)",
+          "Pass by in silence so as not to disturb",
+          "Lower the gaze without saying anything"
+        ],
+        "explanation": "The Prophet ﷺ taught that the rider should greet the pedestrian, the walker should greet the one sitting, and the small group should greet the large group.",
+        "ref": "Sahih al-Bukhari 6231"
+      }
+    },
+    {
+      "id": "mn_SNEEZING_ADHAB_683353",
+      "difficulty": "moyen",
+      "arabic": "إِذَا عَطَسَ أَحَدُكُمْ فَلْيَقُلْ الْحَمْدُ لِلَّهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que doit répondre la personne qui entend son frère musulman dire 'Al-hamdu lillah' après avoir éternué ?",
+        "options": [
+          "Yarhamukallah (Qu'Allah te fasse miséricorde)",
+          "Bismillah",
+          "Yansurukallah",
+          "Subhanallah"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que celui qui entend la louange (Al-hamdu lillah) doit répondre par 'Yarhamukallah', et l'éternueur répond alors 'Yahdikumullahu wa yuslih balakum'.",
+        "ref": "Sahih al-Bukhari 6224"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَاذَا يَنْبَغِي لِمَنْ سَمِعَ أَخَاهُ الْمُسْلِمَ يَقُولُ «الْحَمْدُ لِلَّهِ» بَعْدَ أَنْ عَطَسَ؟",
+        "options": [
+          "يَرْحَمُكَ اللَّهُ",
+          "بِسْمِ اللَّهِ",
+          "يَنْصُرُكَ اللَّهُ",
+          "سُبْحَانَ اللَّهِ"
+        ],
+        "explanation": "أَمَرَ النَّبِيُّ ﷺ مَنْ سَمِعَ الْعَاطِسَ يَحْمَدُ اللَّهَ أَنْ يَرُدَّ عَلَيْهِ بِقَوْلِ: «يَرْحَمُكَ اللَّهُ».",
+        "ref": "صحيح البخاري 6224"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What should a person say when they hear their Muslim brother say 'Al-hamdu lillah' after sneezing?",
+        "options": [
+          "Yarhamukallah (May Allah have mercy on you)",
+          "Bismillah",
+          "Yansurukallah",
+          "Subhanallah"
+        ],
+        "explanation": "The Prophet ﷺ instructed that whoever hears the person praising Allah after a sneeze should respond with 'Yarhamukallah'.",
+        "ref": "Sahih al-Bukhari 6224"
+      }
+    },
+    {
+      "id": "mn_DUA_AWAKEN_683353",
+      "difficulty": "moyen",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il traditionnellement en se réveillant le matin ?",
+        "options": [
+          "Al-hamdu lillahi alladhi ahyana ba'da ma amatana wa ilayhi an-nushur",
+          "Bismika Allahumma amutu wa ahya",
+          "Al-hamdu lillahi alladhi at'amana wa saqana",
+          "Subhanaka Allahumma wa bihamdika"
+        ],
+        "explanation": "D'après Hudhaifa ibn al-Yaman (qu'Allah l'agrée), lorsque le Prophète ﷺ s'veillait, il disait : 'Louange à Allah qui nous a redonné vie après nous avoir fait mourir, et c'est vers Lui que sera la résurrection.'",
+        "ref": "Sahih al-Bukhari 6312"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَا الدُّعَاءُ الَّذِي كَانَ النَّبِيُّ ﷺ يَقُولُهُ إِذَا اسْتَيْقَظَ مِنَ النَّوْمِ؟",
+        "options": [
+          "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+          "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا",
+          "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ"
+        ],
+        "explanation": "عَنْ حُذَيْفَةَ بْنِ الْيَمَانِ رَضِيَ اللَّهُ عَنْهُ، أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا اسْتَيْقَظَ قَالَ: «الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ».",
+        "ref": "صحيح البخاري 6312"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication did the Prophet ﷺ traditionally say upon waking up in the morning?",
+        "options": [
+          "Al-hamdu lillahi alladhi ahyana ba'da ma amatana wa ilayhi an-nushur",
+          "Bismika Allahumma amutu wa ahya",
+          "Al-hamdu lillahi alladhi at'amana wa saqana",
+          "Subhanaka Allahumma wa bihamdika"
+        ],
+        "explanation": "According to Hudhaifa ibn al-Yaman (may Allah be pleased with him), when the Prophet ﷺ woke up, he said: 'Praise be to Allah who gave us life after having taken it from us, and unto Him is the resurrection.'",
+        "ref": "Sahih al-Bukhari 6312"
+      }
+    },
+    {
+      "id": "mn_LEAVING_HOME_683353",
+      "difficulty": "facile",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que recommande-t-on de dire en sortant de chez soi pour placer sa confiance en Allah ?",
+        "options": [
+          "Al-hamdu lillah",
+          "Allahu Akbar",
+          "Subhanallah",
+          "Bismillahi, tawakkaltu 'ala Allah, la hawla wa la quwwata illa billah"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que celui qui sort de chez lui en disant cette invocation se voit dire : 'Tu es guidé, suffisé et protégé', et le Shaytan s'écarte de lui.",
+        "ref": "Sunan Abu Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَاذَا يُسْتَحَبُّ أَنْ يَقُولَ المسلم عِنْدَ خُرُوجِهِ مِنْ بَيْتِهِ تَوَكُّلًا عَلَى اللَّهِ؟",
+        "options": [
+          "الْحَمْدُ لِلَّهِ",
+          "اللَّهُ أَكْبَرُ",
+          "سُبْحَانَ اللَّهِ",
+          "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ"
+        ],
+        "explanation": "عَلَّمَنَا النَّبِيُّ ﷺ أَنَّ مَنْ خَرَجَ مِنْ بَيْتِهِ فَقَالَ ذَلِكَ، يُقَالُ لَهُ: هُدِيتَ وَكُفِيتَ وَوُقِيتَ، وَيَتَنَحَّى عَنْهُ الشَّيْطَانُ.",
+        "ref": "سنن أبي داود 5095"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What is recommended to say when leaving one's home to put one's trust in Allah?",
+        "options": [
+          "Al-hamdu lillah",
+          "Allahu Akbar",
+          "Subhanallah",
+          "Bismillahi, tawakkaltu 'ala Allah, la hawla wa la quwwata illa billah"
+        ],
+        "explanation": "The Prophet ﷺ taught that whoever leaves their house and says this supplication is told: 'You have been guided, provided for, and protected', and Satan distances himself from them.",
+        "ref": "Sunan Abu Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_EATING_ETIQUETTE_683353",
+      "difficulty": "facile",
+      "arabic": "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quels conseils le Prophète ﷺ a-t-il donnés au jeune Umar ibn Abi Salama lorsqu'il mangeait avec lui ?",
+        "options": [
+          "Manger vite et en silence",
+          "Dire Bismillah, manger de la main droite et manger de ce qui est près de soi",
+          "Utiliser la main gauche pour les aliments chauds",
+          "Manger d'abord le centre du plat"
+        ],
+        "explanation": "Le Prophète ﷺ lui a dit : 'Ô jeune garçon, mentionne le nom d'Allah (dis Bismillah), mange de ta main droite et mange de ce qui est devant toi.'",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَا النَّصَائِحُ التَّي وَجَّهَهَا النَّبِيُّ ﷺ لِلْغُلَامِ عُمَرَ بْنِ أَبِي سَلَمَةَ عِنْدَمَا كَانَ يَأْكُلُ مَعَهُ؟",
+        "options": [
+          "أَنْ يَأْكُلَ بِسُرْعَةٍ وَصَمْتٍ",
+          "تَسْمِيَةُ اللَّهِ، وَالْأَكْلُ بِالْيَمِينِ، وَالْأَكْلُ مِمَّا يَلِيهِ",
+          "اسْتِخْدَامُ الْيَدِ الْيُسْرَى لِلطَّعَامِ السَّاخِنِ",
+          "أَكْلُ وَسَطِ الصَّحْفَةِ أَوَّلًا"
+        ],
+        "explanation": "قَالَ لَهُ النَّبِيُّ ﷺ: «يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ».",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What advice did the Prophet ﷺ give to the young Umar ibn Abi Salama when he was eating with him?",
+        "options": [
+          "Eat quickly and in silence",
+          "Say Bismillah, eat with your right hand, and eat from what is near you",
+          "Use your left hand for hot foods",
+          "Eat from the center of the dish first"
+        ],
+        "explanation": "The Prophet ﷺ said to him: 'O young boy, mention the name of Allah (say Bismillah), eat with your right hand, and eat from what is directly in front of you.'",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_VISITING_SICK_683353",
+      "difficulty": "moyen",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il lorsqu'il visitait une personne malade ?",
+        "options": [
+          "La ba'sa tahurun in sha' Allah",
+          "Allahumma rabbi an-nas adhib al-ba's",
+          "As-alullaha al-'azima rabba al-'arshi al-'azim an yashifaka",
+          "Al-hamdu lillahi alladhi 'afani"
+        ],
+        "explanation": "Lorsqu'il rendait visite à un malade, le Prophète ﷺ lui disait : 'Ne t'inquiète pas, c'est une purification si Allah le veut.'",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَا الدُّعَاءُ الَّذِي كَانَ النَّبِيُّ ﷺ يَقُولُهُ عِنْدَ عِيَادَةِ الْمَرِيضِ؟",
+        "options": [
+          "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+          "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَأْسَ",
+          "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+          "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي"
+        ],
+        "explanation": "كَانَ النَّبِيُّ ﷺ إِذَا دَخَلَ عَلَى الْمَرِيضِ يَعُودُهُ قَالَ لَهُ: «لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ».",
+        "ref": "صحيح البخاري 5656"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication did the Prophet ﷺ say when visiting a sick person?",
+        "options": [
+          "La ba'sa tahurun in sha' Allah (Do not worry, it is a purification, if Allah wills)",
+          "Allahumma rabbi an-nas adhib al-ba's",
+          "As-alullaha al-'azima rabba al-'arshi al-'azim an yashifaka",
+          "Al-hamdu lillahi alladhi 'afani"
+        ],
+        "explanation": "When visiting the sick, the Prophet ﷺ would say to them: 'Do not worry, it is a purification, if Allah wills.'",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_SAYING_TRUTH_683353",
+      "difficulty": "difficile",
+      "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon le célèbre hadith sur la véracité, vers quoi mène la véracité (as-sidq), et vers quoi mène le mensonge (al-kadhib) ?",
+        "options": [
+          "La véracité mène au succès financier et le mensonge à la perte",
+          "La véracité mène à la force et le mensonge à la faiblesse",
+          "La véracité mène à la piété (al-birr) et la piété mène au Paradis ; le mensonge mène à la perversité et la perversité mène en Enfer",
+          "La véracité mène à la sagesse et le mensonge à l'ignorance"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué que la véracité conduit à la piété (al-birr), laquelle conduit au Paradis, tandis que le mensonge conduit à la perversité (al-fujur), laquelle conduit en Enfer.",
+        "ref": "Sahih al-Bukhari 6094"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "حَسَبَ الْحَدِيثِ الشَّرِيفِ، إِلَى مَاذَا يَهْدِي الصِّدْقُ، وَإِلَى مَاذَا يَهْدِي الْكَذِبُ؟",
+        "options": [
+          "الصِّدْقُ يَهْدِي إِلَى النَّجَاحِ المَالِيِّ وَالْكَذِبُ إِلَى الْخُسْرَانِ",
+          "الصِّدْقُ يَهْدِي إِلَى القُوَّةِ وَالْكَذِبُ إِلَى الضَّعْفِ",
+          "الصِّدْقُ يَهْدِي إِلَى الْبِرِّ وَالْبِرُّ يَهْدِي إِلَى الْجَنَّةِ؛ وَالْكَذِبُ يَهْدِي إِلَى الْفُجُورِ وَالْفُجُورُ يَهْدِي إِلَى النَّارِ",
+          "الصِّدْقُ يَهْدِي إِلَى الحِكْمَةِ وَالْكَذِبُ إِلَى الجَهْلِ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ (الطَّاعَةِ)، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَأَنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ.",
+        "ref": "صحيح البخاري 6094"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to the famous hadith on truthfulness, what does truthfulness (as-sidq) lead to, and what does lying (al-kadhib) lead to?",
+        "options": [
+          "Truthfulness leads to financial success and lying to loss",
+          "Truthfulness leads to strength and lying to weakness",
+          "Truthfulness leads to righteousness (al-birr) which leads to Paradise; lying leads to wickedness which leads to the Fire",
+          "Truthfulness leads to wisdom and lying to ignorance"
+        ],
+        "explanation": "The Prophet ﷺ explained that truthfulness leads to righteousness, and righteousness leads to Paradise, while lying leads to wickedness, and wickedness leads to the Fire.",
+        "ref": "Sahih al-Bukhari 6094"
+      }
+    },
+    {
+      "id": "mn_GREETING_PEOPLE_683353",
+      "difficulty": "moyen",
+      "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que nous enseigne le Prophète ﷺ concernant le sourire et les gestes de bienveillance envers nos frères et sœurs ?",
+        "options": [
+          "Le sourire est réservé aux membres de la famille uniquement",
+          "Sourire au visage de son frère est une aumône (sadaqah)",
+          "Le sourire doit être accompagné d'un cadeau matériel pour compter",
+          "Il n'est pas recommandé de sourire en public"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : 'Ton sourire sur le visage de ton frère est pour toi une aumône.'",
+        "ref": "Jami' at-Tirmidhi 1956"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَاذَا يُعَلِّمُنَا النَّبِيُّ ﷺ فِيمَا يَتَخَصَّصُ بِالِابْتِسَامَةِ وَأَعْمَالِ الْخَيْرِ مَعَ الْآخَرِينَ؟",
+        "options": [
+          "الِابْتِسَامَةُ مُخَصَّصَةٌ لِأَفْرَادِ الْعَائِلَةِ فَقَطْ",
+          "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+          "يَجِبُ أَنْ تُصَاحِبَ الِابْتِسَامَةَ هَدِيَّةٌ مَادِّيَّةٌ لِتُحْسَبَ",
+          "لَا يُسْتَحَبُّ الِابْتِسَامُ فِي الْأَمَاكِنِ الْعَامَّةِ"
+        ],
+        "explanation": "قَالَ النَّبِيُّ ﷺ: «تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ».",
+        "ref": "جامع الترمذي 1956"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What does the Prophet ﷺ teach us regarding smiling and acts of kindness towards others?",
+        "options": [
+          "Smiling is reserved for family members only",
+          "Your smile in the face of your brother is charity (sadaqah)",
+          "A smile must be accompanied by a physical gift to count",
+          "Smiling in public is discouraged"
+        ],
+        "explanation": "The Prophet ﷺ said: 'Your smile in the face of your brother is for you a charity.'",
+        "ref": "Jami' at-Tirmidhi 1956"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-17-35)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "sr_INTENTIONS_BUKHARI_1",
+  difficulty: "facile",
+  arabic: "إِنَّمَا الْأَعْمَالُ بِالنَّيَّاتِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Sur quel principe fondamental, rapporté par le calife Omar ibn al-Khattáb, le Prophète ﷺ a-t-il basé l\’évaluation des actions en islam ?",
+    options: [
+      "Les actions valent selon les intentions",
+      "La valeur des actions dépend uniquement de leur durée",
+      "Seules les actions publiques comptent",
+      "La richesse détermine la valeur des actes"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que les actes sont jugés selon les intentions de chacun, ce qui constitue l\’un des fondements majeurs de la religion.",
+    ref: "Sahih al-Bukhari 1"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "على أي أساس عضيم رواه عمر بن الخطاب رضي الله عنه بني النبي ﷺ تقييم الأعمال في الإسلام؟",
+    options: [
+      "إنما الأعمال بالنيات",
+      "قيمة الأعمال تعتمد على مدتها فقط",
+      "الأعمال الظاهرة وحدها هي المعتبرة",
+      "الثروة تحدد قيمة الأفعال"
+    ],
+    explanation: "علم النبي ﷺ أن الأعمال تُحسب بنيات الأشخاص، وهذا يعد من أعظم قواعد الدين.",
+    ref: "صحيح البخاري 1"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Upon what fundamental principle, narrated by Umar ibn al-Khattab, did the Prophet ﷺ base the evaluation of deeds in Islam?",
+    options: [
+      "Deeds are judged by intentions",
+      "The value of deeds depends solely on their duration",
+      "Only public actions matter",
+      "Wealth determines the value of acts"
+    ],
+    explanation: "The Prophet ﷺ taught that actions are judged by intentions, which is one of the major foundations of the religion.",
+    ref: "Sahih al-Bukhari 1"
+  }
+},
+{
+  id: "sr_BEGINNING_REVELATION_3",
+  difficulty: "moyen",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon le récit de Aïcha (qu\’Allah l\’agrée) dans Sahih al-Bukhari, sous quelle forme a débuté la révélation divine au Prophète ﷺ ?",
+    options: [
+      "Par une apparition directe en plein jour",
+      "Par des rêves véridiques et lumineux semblables à l\’aurore",
+      "Par un message écrit transmis par un ange",
+      "Par une voix mystérieuse venant de la Kaaba"
+    ],
+    explanation: "Les débuts de la révélation se sont manifestés par des visions nocturnes véridiques qui se réalisaient clairement le jour, avant l\’arrivée de l\’ange dans la grotte de Hira.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "حسب رواية عائشة رضي الله عنها في صحيح البخاري، بأي شكل بدأ الوحي الإلهي للنبي ﷺ؟",
+    options: [
+      "بظهور مباشر في وضح النهار",
+      "بالرؤيا الصادقة الواضحة مثل فلق الصبح",
+      "برسالة مكتوبة نقلها ملك",
+      "صوت غامض قادم من الكعبة"
+    ],
+    explanation: "بدأت النبوة بالرؤيا الصالحة التي كانت تحقق تماماً كالصبح، قبل بدء نزول القرآن في غار حراء.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to Aisyah (may Allah be pleased with her) in Sahih al-Bukhari, in what form did the divine revelation to the Prophet ﷺ begin?",
+    options: [
+      "By a direct daytime appearance",
+      "By truthful and luminous dreams resembling the dawn",
+      "By a written message delivered by an angel",
+      "By a mysterious voice coming from the Kaaba"
+    ],
+    explanation: "The beginning of revelation took the form of true dreams that came true like daylight, before the angel visited him in the cave of Hira.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_FRATERNITY_FAITH_13",
+  difficulty: "facile",
+  arabic: "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel noble comportement envers son prochain le Prophète ﷺ a-t-il érigé en condition de la foi parfaite ?",
+    options: [
+      "Prêter de l\’argent sans intérêt à tout le monde",
+      "Offrir des cadeaux chaque semaine à ses voisins",
+      "Aimer pour son frère ce que l\’on aime pour soi-même",
+      "Jeûner tous les jours de l\’année"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué qu\’aucun croyant n\’atteint la pleine foi tant qu\’il ne souhaite pas pour son frère musulman ce qu\’il désire pour sa propre personne.",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هو الخلق النبيل تجاه الآخرين الذي جعله النبي ﷺ شرطاً لكمال الإيمان؟",
+    options: [
+      "إقراض المال بدون فائدة للجميع",
+      "تقديم الهدايا أسبوعياً للجيران",
+      "أن يحب لأخيه ما يحب لنفسه",
+      "صيام كل أيام السنة"
+    ],
+    explanation: "بيّن النبي ﷺ أن كمال الإيمان يتحقق بأن يحب المسلم لأخيه الخير الذي يحبه لنفسه من خير الدنيا والآخرة.",
+    ref: "صحيح البخاري 13"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What noble character toward others did the Prophet ﷺ establish as a condition for complete faith?",
+    options: [
+      "Lending money without interest to everyone",
+      "Giving gifts every week to one\’s neighbors",
+      "To love for your brother what you love for yourself",
+      "Fasting every day of the year"
+    ],
+    explanation: "The Prophet ﷺ indicated that no believer reaches complete faith until he desires for his Muslim brother what he desires for himself.",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "sr_CAVE_HIRA_3",
+  difficulty: "moyen",
+  arabic: "ثُمَّ حُبِّبَ إِلَيْهِ الْخَلَاءُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans quel lieu retiré le Prophète ﷺ aimait-il se isoler pour méditer et adorer Allah avant la révélation ?",
+    options: [
+      "La mosquée Al-Aqsa",
+      "Le mont Uhud",
+      "La vallée de Mina",
+      "La grotte de Hira sur le mont An-Nour"
+    ],
+    explanation: "Avant la venue de l\’ange Jibril avec le premier message coranique, le Prophète ﷺ aimait la solitude et passait des nuits en adoration dans la grotte de Hira.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "في أي مكان منعزل كان النبي ﷺ يحب أن يخلو بنفسه للتعبد والتفكر قبل الوحي؟",
+    options: [
+      "المسجد الأقصى",
+      "جبل أحد",
+      "وادي منى",
+      "غار حراء في جبل النور"
+    ],
+    explanation: "قبل نزول الوحي، حبب الله إلى النبي ﷺ الخلوة فكان يذهب إلى غار حراء يتعبد فيه ليالي ذوات العدد.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In which secluded place did the Prophet ﷺ love to isolate himself to meditate and worship Allah before the revelation?",
+    options: [
+      "Al-Aqsa Mosque",
+      "Mount Uhud",
+      "The Valley of Mina",
+      "The Cave of Hira on Mount An-Nour"
+    ],
+    explanation: "Before the arrival of angel Jibril with the first Quranic message, the Prophet ﷺ loved solitude and spent nights in worship in the Cave of Hira.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_QURAN_RECITATION_5",
+  difficulty: "difficile",
+  arabic: "لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Comment le Prophète ﷺ réagissait-il au début de la descente de la révélation coranique, selon le commentaire d\’Ibn Abbas ?",
+    options: [
+      "Il remuait rapidement ses lèvres par empressement à mémoriser le texte",
+      "Il gardait un silence absolu sans bouger",
+      "Il récitait le texte à haute voix pour ses compagnons",
+      "Il écrivait immédiatement les versets sur du cuir"
+    ],
+    explanation: "Ibn Abbas a expliqué que le Prophète ﷺ supportait une grande difficulté lors de la Révélation et bougeait promptement ses lèvres pour ne rien oublier, d\’où le rappel divin de ne pas se presser.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "كيف كان النبي ﷺ يتعامل مع نزول الوحي القرآني في بدايته، بحسب تفسير ابن عباس رضي الله عنهما؟",
+    options: [
+      "كان يحرك شفتيه بسرعة حرصاً على حفظ القرآن وعدم تفويته",
+      "كان يلزم صوتاً صامتاً تماماً بلا حراك",
+      "كان يقرأ الآيات بصوت عال لأصحابه",
+      "كان يسارع بكتابة الآيات على الجلود فوراً"
+    ],
+    explanation: "بين ابن عباس أن النبي ﷺ كان يعالج من التنزيل شدة وكان يحرك شفتيه بالقرآن لتعجله بحفظه، فنهاه الله عن ذلك.",
+    ref: "صحيح البخاري 5"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "How did the Prophet ﷺ react at the beginning of the descent of the Quranic revelation, according to the commentary of Ibn Abbas?",
+    options: [
+      "He moved his lips quickly out of eagerness to memorize the text",
+      "He kept absolute silence without moving",
+      "He recited the text out loud to his companions",
+      "He immediately wrote the verses on leather"
+    ],
+    explanation: "Ibn Abbas explained that the Prophet ﷺ used to bear great difficulty with the revelation and moved his lips quickly to retain it, prompting the divine reminder not to rush.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "sr_HERACLIUS_QURAYSH_7",
+  difficulty: "difficile",
+  arabic: "هِرَقْلَ أَرْسَلَ إِلَيْهِ فِي رَكْبٍ مِنْ قُرَيْشٍ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "À qui l\’empereur romain Héraclios a-t-il posé des questions sur le Prophète ﷺ lors de son passage au Sham pour le commerce ?",
+    options: [
+      "Abou Bakr al-Siddiq",
+      "Ali ibn Abi Talib",
+      "Abou Sufyan ibn Harb",
+      "Hamza ibn Abd al-Muttalib"
+    ],
+    explanation: "Le célèbre entretien d\’Héraclios s\’est fait avec Abou Sufyan (qui n\’était pas encore musulman à cette époque) alors qu\’il était en voyage d\’affaires au Sham avec une caravane de Quraysh.",
+    ref: "Sahih al-Bukhari 7"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من هو الشخص الذي وجه إليه قيصر الروم هرقل أسئلة عن النبي ﷺ أثناء رحلة تجارية إلى الشام؟",
+    options: [
+      "أبو بكر الصديق",
+      "علي بن أبي طالب",
+      "أبو سفيان بن حرب",
+      "حمزة بن عبد المطلب"
+    ],
+    explanation: "أرسل هرقل إلى أبي سفيان بن حرب وهو في تجارة بالشام ليسأله عن صفات النبي ﷺ ودعوته في قصة حوارهم الشهيرة.",
+    ref: "صحيح البخاري 7"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Whom did the Roman emperor Heraclius question about the Prophet ﷺ during a trade journey to Sham?",
+    options: [
+      "Abu Bakr al-Siddiq",
+      "Ali ibn Abi Talib",
+      "Abu Sufyan bin Harb",
+      "Hamza ibn Abd al-Muttalib"
+    ],
+    explanation: "Heraclius questioned Abu Sufyan bin Harb (who was not yet Muslim at the time) while he was heading a caravan of Quraish merchants in Sham.",
+    ref: "Sahih al-Bukhari 7"
+  }
+},
+{
+  id: "sr_ANGEL_CHAIR_4",
+  difficulty: "moyen",
+  arabic: "الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel événement marquant le Prophète ﷺ a-t-il raconté à propos de l\’ange Jibril après la période d\’interruption de la révélation (Fatrah) ?",
+    options: [
+      "Il l\’a vu sous une forme humaine ordinaire dans une mosquée",
+      "Il a vu l\’ange assis sur un siège entre le ciel et la terre",
+      "Il l\’a rencontré lors de son voyage à Médine",
+      "Il a entendu sa voix sans jamais l\’apercevoir"
+    ],
+    explanation: "Dans le hadith de Jabir ibn Abdillah rapportant la période d\’interruption du Coran, le Prophète ﷺ décrit avoir vu l\’ange assis entre le ciel et la terre, ce qui l\’effraya d\’abord avant de rentrer chez lui demander qu\’on le couvre.",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما المشهد العظيم الذي رآه النبي ﷺ بعد فترة الوحي، كما أخبر به جابر بن عبد الله رضي الله عنهما؟",
+    options: [
+      "رأى الملك في صورة بشر عادي داخل المسجد",
+      "رأى الملك الذي جاءه بحراء جالساً على كرسي بين السماء والأرض",
+      "التقى به أثناء رحلته إلى المدينة المنورة",
+      "سمع صوته فقط دون أن يرى شيئاً"
+    ],
+    explanation: "في حديث فترة الوحي، ذكر النبي ﷺ أنه رأى الملك قاعداً على كرسي بين السماء والأرض فرعَب منه حتى أتى أهله فقال: زملوني زملوني.",
+    ref: "صحيح البخاري 4"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What striking event did the Prophet ﷺ recount about angel Jibril after the pause in revelation (Fatrah)?",
+    options: [
+      "He saw him in an ordinary human form inside a mosque",
+      "He saw the angel sitting on a chair between the sky and the earth",
+      "He met him during his journey to Medina",
+      "He heard his voice without ever seeing him"
+    ],
+    explanation: "In the narration of Jabir regarding the pause of revelation, the Prophet ﷺ described seeing the angel sitting on a chair between the sky and earth, which filled him with awe until he asked to be wrapped in blankets.",
+    ref: "Sahih al-Bukhari 4"
+  }
+},
+{
+  id: "sr_GOOD_DREAMS_3",
+  difficulty: "facile",
+  arabic: "فَكَانَ لاَ يَرَى رُؤْيَا إِلاَّ جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "De quelle manière les rêves prémonitoires du Prophète ﷺ se réalisaient-ils avant la révélation ? à quoi étaient-ils comparés ?",
+    options: [
+      "Ils prenaient des mois à se réaliser",
+      "Ils étaient toujours sombres et énigmatiques",
+      "Ils ne concernaient que ses proches",
+      "Ils se concrétisaient avec une clarté éclatante pareille à l\’aube"
+    ],
+    explanation: "Aïcha (qu\’Allah l\’agrée) rapporte que chaque bonne vision que voyait le Prophète ﷺ se réalisait de façon fulgurante et limpide, semblable à la lumière éclatante du matin.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "كيف كانت تتحقق رؤى النبي ﷺ الصادقة قبل نزول الوحي، وبأي شيء شبهت في وضوحها؟",
+    options: [
+      "كانت تستغرق شهوراً لتتحقق",
+      "كانت دائماً غامضة ومظلمة",
+      "كانت تخص أقاربه فقط",
+      "كانت تاتي واضحة جلية مثل فلق الصبح"
+    ],
+    explanation: "أوضحت أم المؤمنين عائشة رضي الله عنها أن النبي ﷺ لم يكن يرى رؤيا إلا جاءت واضحة كضوء الصباح الساطع.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "How did the Prophet\’s ﷺ prophetic dreams come true before the revelation, and what were they compared to?",
+    options: [
+      "They took months to come true",
+      "They were always dark and enigmatic",
+      "They only concerned his close family",
+      "They materialized with dazzling clarity like the dawn"
+    ],
+    explanation: "Aisyah (may Allah be pleased with her) reported that every good vision seen by the Prophet ﷺ came true clearly and brightly, just like the rising dawn.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},

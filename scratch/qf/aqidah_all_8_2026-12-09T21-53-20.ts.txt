@@ -1,0 +1,304 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-53-20)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "aq_BUNYAN_ISLAM_174879",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Sur combien de piliers majeurs le Prophète ﷺ a-t-il comparé l\’édifice de l\’Islam ?",
+    options: [
+      "Cinq piliers",
+      "Quatre piliers",
+      "Six piliers",
+      "Dix piliers"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’Islam repose sur cinq fondements essentiels : l\’attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "عَلَى كَمْ بِنَاءٍ أَوْ قَوَاعِدَ أَسَاسِيَّةٍ بُنِيَ الإِسْلاَمُ كَمَا أَخْبَرَ النَّبِيُّ ﷺ؟",
+    options: [
+      "خَمْسَةِ أَرْكَانٍ",
+      "أَرْبَعَةِ أَرْكَانٍ",
+      "سِتَّةِ أَرْكَانٍ",
+      "عَشَرَةِ أَرْكَانٍ"
+    ],
+    explanation: "أخبر النبي ﷺ أن الإسلام بني على خمس شهادة أن لا إله إلا الله وأن محمدا رسول الله، وإقام الصلاة، وإتاء الزكاة، والحج، وصوم رمضان.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "On how many foundational pillars is Islam built, according to the Prophet ﷺ?",
+    options: [
+      "Five pillars",
+      "Four pillars",
+      "Six pillars",
+      "Ten pillars"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built upon five essential principles, starting with the testimony of faith and including prayer, charity, fasting, and pilgrimage.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "aq_HAYA_IMAN_174879",
+  difficulty: "moyen",
+  arabic: "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Selon le hadith sur les branches de la foi, quelle qualité remarquable le Prophète ﷺ a-t-il explicitement rattachée à l\’orée de l\’iman ?",
+    options: [
+      "La générosité matérielle",
+      "L\’éloquence dans la parole",
+      "La pudeur (al-haya)",
+      "Le courage au combat"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte de nombreuses branches, et que la pudeur (al-haya) est l\’une de ces branches fondamentales.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "فِي حَدِيثِ شُعَبِ الإِيمَانِ، مَا هis الصِّفَةُ الَّتِي ذَكَرَ النَّبِيُّ ﷺ أَنَّهَا شُعْبَةٌ مِنَ الإِيمَانِ؟",
+    options: [
+      "الْكَرَمُ وَالضِّيَافَةُ",
+      "فَصَاحَةُ اللِّسَانِ",
+      "الْحَيَاءُ",
+      "الشَّجَاعَةُ فِي الْحَرْبِ"
+    ],
+    explanation: "قال النبي ﷺ إن الإيمان بضع وستين شعبة، وأن الحياء شعبة من الإيمان.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the hadith on the branches of faith, which noble trait did the Prophet ﷺ explicitly describe as a branch of faith?",
+    options: [
+      "Financial generosity",
+      "Eloquence in speech",
+      "Modesty and bashfulness (Haya)",
+      "Physical strength"
+    ],
+    explanation: "The Prophet ﷺ mentioned that faith has numerous branches, and modesty (haya) is specifically highlighted as being a branch of faith.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "aq_MUHIBBAH_FRATERNITE_174879",
+  difficulty: "moyen",
+  arabic: "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quelle condition liée à la perfection de la foi le Prophète ﷺ mentionne-t-il concernant notre relation envers notre prochain ?",
+    options: [
+      "Lui prêter tous nos biens matériels",
+      "Lui souhaiter ce que l\’on aime pour soi-même",
+      "Habiter dans le même voisinage",
+      "Partager exactement le même métier"
+    ],
+    explanation: "La foi complète d\’un croyant se manifeste lorsqu\’il éprouve pour son frère en islam le même désir de bien qu\’il formule pour sa propre personne.",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "مَا هِيَ الْعَلَامَةُ النَّبَوِيَّةُ لِكَمَالِ إِيمَانِ الْمَرْءِ تُجَاهَ أَخِيهِ؟",
+    options: [
+      "أَنْ يُعْطِيَهُ كُلَّ مَالِهِ",
+      "أَنْ يُحِبَّ لَهُ مَا يُحِبُّ لِنَفْسِهِ",
+      "أَنْ يَعْمَلَا فِي نَفْسِ الْمِهْنَةِ",
+      "أَنْ يَسْكُنَا فِي بَيْتٍ وَاحِدٍ"
+    ],
+    explanation: "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه، وهو دليل على سلامة الصدر والمحبة في الله.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What condition related to the perfection of faith does the Prophet ﷺ mention regarding our attitude toward our fellow Muslim?",
+    options: [
+      "To lend him all personal wealth",
+      "To wish for him what one wishes for oneself",
+      "To live in the exact same neighborhood",
+      "To share the same profession"
+    ],
+    explanation: "True faith is reflected when a believer desires the same goodness and blessings for their brother or sister in faith as they desire for themselves.",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "aq_MAHABA_PROPHETE_174879",
+  difficulty: "difficile",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Dans le serment du Prophète ﷺ par Celui qui détient son âme, quelle place doit occuper l\’amour du Messager d\’Allah dans le cœur du croyant ?",
+    options: [
+      "Égal à l\’amour des amis proches",
+      "Inférieur à l\’amour des biens terrestres",
+      "Supérieur uniquement à l\’amour des voisins",
+      "Supérieur à l\’amour des parents, des enfants et de tous les hommes"
+    ],
+    explanation: "La foi authentique implique que l\’attachement et l\’amour voués au Prophète ﷺ surpassent l\’amour porté à ses propres parents, ses enfants et à l\’humanité entière.",
+    ref: "Sahih al-Bukhari 14"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "حَسَبَ الْحَدِيثِ الشَّرِيفِ، مَا هِيَ الْمَكَانَةُ الْقَلْبِيَّةُ الْوَاجِبَةُ لِحُبِّ النَّبِيِّ ﷺ؟",
+    options: [
+      "مُسَاوٍ لِحُبِّ الأَصْدِقَاءِ",
+      "أَقَلُّ مِنْ حُبِّ الأَمْوَالِ",
+      "أَكْبَرُ مِنْ حُبِّ الْجِيرَانِ فَقَطْ",
+      "أَنْ يَكُونَ أَحَبَّ إِلَى الْمَرْءِ مِنْ وَالِدِهِ وَوَلَدِهِ وَالنَّاسِ أَجْمَعِينَ"
+    ],
+    explanation: "لا يؤمن أحدكم حتى يكون أحب إليه من والده وولده والناس أجمعين، تعظيماً ومحبة لرسول الله ﷺ.",
+    ref: "صحيح البخاري ١٤"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the oath sworn by the Prophet ﷺ, what priority must the love for the Messenger of Allah take in the believer\’s heart?",
+    options: [
+      "Equal to the love of close friends",
+      "Less than the love of material wealth",
+      "Greater only than the love of neighbors",
+      "Greater than the love of parents, children, and all mankind"
+    ],
+    explanation: "True and complete faith requires a Muslim to love the Prophet ﷺ more than their own parents, children, and everyone else.",
+    ref: "Sahih al-Bukhari 14"
+  }
+},
+{
+  id: "aq_USUL_THALATHA_174879",
+  difficulty: "moyen",
+  arabic: "مَعْرِفَةُ الْعَبْدِ رَبَّهُ وَدِينَهُ وَنَبِيَّهُ مُحَمَّدًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quels sont les trois fondements (al-usul ath-thalatha) sur lesquels chaque personne sera interrogée dans sa tombe ?",
+    options: [
+      "Le Seigneur, la religion, et le Prophète Muhammad ﷺ",
+      "La prière, le jeûne, et la zakat",
+      "La foi, l\’islam, et l\’ihsan",
+      "Le Coran, la sounna, et le consensus"
+    ],
+    explanation: "Dans l\’enseignement traditionnel résumé par les savants, les trois questions fondamentales posées dans la tombe concernent la connaissance de son Seigneur, de sa religion et de son Prophète.",
+    ref: "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "مَا هِيَ الأُصُولُ الثَّلَاثَةُ الَّتِي يَجِبُ عَلَى الْإِنْسَانِ مَعْرِفَتُهَا وَسَيُسْأَلُ عَنْهَا فِي الْقَبْرِ؟",
+    options: [
+      "مَعْرِفَةُ الرَّبِّ، وَالدِّينِ، وَالنَّبِيِّ مُحَمَّدٍ ﷺ",
+      "مَعْرِفَةُ الصَّلَاةِ، وَالصِّيَامِ، وَالزَّكَاةِ",
+      "مَعْرِفَةُ الْإِيمَانِ، وَالْإِسْلَامِ، وَالْإِحْسَانِ",
+      "مَعْرِفَةُ الْقُرْآنِ، وَالسُّنَّةِ، وَالْإِجْمَاعِ"
+    ],
+    explanation: "الأصول الثلاثة التي يُسأل عنها العبد في قبره هي: معرفة العبد ربه، ودينه، ونبيّه محمداً ﷺ.",
+    ref: "الأصول الثلاثة (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What are the three fundamental principles (al-usul ath-thalatha) that every person will be questioned about in their grave?",
+    options: [
+      "Knowing one\’s Lord, one\’s religion, and the Prophet Muhammad ﷺ",
+      "Knowing prayer, fasting, and charity",
+      "Knowing faith (iman), submission (islam), and excellence (ihsan)",
+      "Knowing the Quran, the Sunnah, and consensus"
+    ],
+    explanation: "The three fundamental questions asked in the grave pertain to a person\’s Lord, their religion, and their Prophet Muhammad ﷺ.",
+    ref: "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+  }
+},
+{
+  id: "aq_WASITIYYA_AHL_SUNNAH_174879",
+  difficulty: "difficile",
+  arabic: "مِنْ إِيمَانِ بِاللَّهِ إِيمَانُ بِمَا وَصَفَ بِهِ نَفْسَهُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quelle est la règle générale d\’Ahl as-Sunnah wa-l-Jamâ\’ah concernant les noms et attributs d\’Allah (Asma wa Sifat), telle qu\’exposée dans l\’Aqida Wasitiyya ?",
+    options: [
+      "Les interpréter de façon métaphorique (ta\’wil) pour nier leur sens apparent",
+      "Les assimiler aux attributs des créatures (tashbih)",
+      "Affirmer ce qu\’Allah et Son Messager ont affirmé sans altération ni ressemblance",
+      "Rejeter totalement leur existence littérale"
+    ],
+    explanation: "La voie d\’Ahl as-Sunnah consiste à affirmer les noms et attributs d\’Allah tels qu\’ils sont mentionnés dans le Coran et la Sounna, sans les dénaturer (tahrif), ni les vider de leur sens (ta\’til), ni chercher le \’comment\’ (takyif), ni les assimiler (tashbih).",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "مَا هِيَ قَاعِدَةُ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ فِي أَسْمَاءِ اللَّهِ وَصِفَاتِهِ كَمَا جَاءَ فِي الْعَقِيدَةِ الْوَاسِطِيَّةِ؟",
+    options: [
+      "تَأْوِيلُهَا صَرْفاً لِعُقُولِ الْبَشَرِ",
+      "تَمْثِيلُهَا بِصِفَاتِ الْمَخْلُوقِينَ",
+      "إِثْبَاتُ مَا أَثْبَتَهُ اللَّهُ لِنَفْسِهِ بِلَا تَحْرِيفٍ وَلَا تَعْطِيلٍ وَلَا تَكْيِيفٍ وَلَا تَمْثِيلٍ",
+      "نَفْيُهَا بِالْكُلِّيَّةِ"
+    ],
+    explanation: "منهج أهل السنة والجماعة إثبات ما أثباته الله ورسوله من الأسماء والصفات وإمرارها كما جاءت بلا تكييف ولا تمثيل وبلا تحريف ولا تعطيل.",
+    ref: "العقيدة الواسطية (ابن تيمية)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What is the general methodology of Ahl as-Sunnah wa-l-Jamâ\’ah regarding Allah\’s Names and Attributes (Asma wa Sifat), as outlined in Al-Aqida al-Wasitiyya?",
+    options: [
+      "Metaphorical reinterpretation to deny their apparent meaning",
+      "Comparing them to the attributes of created beings (tashbih)",
+      "Affirming what Allah and His Messenger affirmed without distortion or resemblance",
+      "Completely denying their literal existence"
+    ],
+    explanation: "Ahl as-Sunnah affirm Allah\’s beautiful names and sublime attributes exactly as revealed in the Quran and Sunnah, without distortion (tahrif), negation (ta\’til), asking how (takyif), or likening to creation (tashbih).",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  }
+},
+{
+  id: "aq_TAWHID_CATEGORIES_174879",
+  difficulty: "moyen",
+  arabic: "اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَهٍ غَيْرُهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Comment les savants subdivisent-ils traditionnellement l\’étude du Tawhid pour en faciliter la compréhension ?",
+    options: [
+      "Tawhid des langues, des écrits et des traditions",
+      "Tawhid des mosquées, des écoles et des maisons",
+      "Tawhid du matin, du soir et de la nuit",
+      "Tawhid de la Seigneurie (Rububiyya), de l\’Adoration (Uluhiyya) et des Noms et Attributs (Asma wa Sifat)"
+    ],
+    explanation: "Pour enseigner et structurer la croyance islamique, les savants ont classé le Tawhid en trois catégories fondamentales tirées des textes : la seigneurie, l\’unicité dans l\’adoration, et l\’unicité des noms et attributs.",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "كَيْفَ قَسَّمَ الْعُلَمَاءُ التَّوْحِيدَ تَهْيِئَةً لِفَهْمِهِ وَتَدْرِيسِهِ لِلنَّاسِ؟",
+    options: [
+      "تَوْحِيدُ اللُّغَاتِ، وَالْكِتَابَةِ، وَالأَعْرَافِ",
+      "تَوْحِيدُ الْمَسَاجِدِ، وَالْمَدَارِسِ، وَالْبُيُوتِ",
+      "تَوْحِيدُ الصَّبَاحِ، وَالْمَسَاءِ، وَاللَّيْلِ",
+      "تَوْحِيدُ الرُّبُوبِيَّةِ، وَتَوْحِيدُ الأُلُوهِيَّةِ، وَتَوْحِيدُ الأَسْمَاءِ وَالصِّفَاتِ"
+    ],
+    explanation: "قسم أهل العلم التوحيد إلى ثلاثة أقسام استقرائية من النصوص الشرعية وهي: توحيد الربوبية، وتوحيد الألوحية، وتوحيد الأسماء والصفات.",
+    ref: "كتاب التوحيد (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "How do scholars traditionally categorize Tawhid to facilitate its study and understanding?",
+    options: [
+      "Tawhid of languages, scripts, and traditions",
+      "Tawhid of mosques, schools, and homes",
+      "Tawhid of morning, evening, and night",
+      "Tawhid of Lordship (Rububiyya), Worship (Uluhiyya), and Names and Attributes (Asma wa Sifat)"
+    ],
+    explanation: "To make Islamic belief clear and structured, scholars categorized Tawhid into three main types derived from scriptural analysis: Lordship, Worship, and Names & Attributes.",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  }
+},

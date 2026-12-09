@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-21-25)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "sr_INTENTIONS_01",
+  difficulty: "facile",
+  arabic: "إِنَّمَا الأَعْمَالُ بِالنَّيَّاتِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Sur quel principe fondamental enseigné par le Prophète ﷺ repose l\’acceptation de nos actions et de nos actes d\’adoration ?",
+    options: [
+      "Les intentions (an-niyyat)",
+      "La fatigue ressentie",
+      "Le lieu de la prière",
+      "La vitesse de lecture"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la valeur et la récompense de nos actions dépendent entièrement de l\’intention sincère qui les motive pour Allah.",
+    ref: "Sahih al-Bukhari 1"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "على أي أساس عظيم علمه النبي ﷺ تتوقف قبول أعمالنا ونياتنا؟",
+    options: [
+      "النيات",
+      "المجهود البدني",
+      "مكان العبادة",
+      "سرعة القراءة"
+    ],
+    explanation: "علم النبي ﷺ أن الأعمال بالنيات وأن لكل امرئ ما نوى.",
+    ref: "صحيح البخاري ١"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Upon what fundamental principle taught by the Prophet ﷺ does the acceptance of our deeds depend?",
+    options: [
+      "Intentions",
+      "Physical tiredness",
+      "The place of prayer",
+      "The speed of recitation"
+    ],
+    explanation: "The Prophet ﷺ taught that deeds are judged by intentions and every person will get what they intended.",
+    ref: "Sahih al-Bukhari 1"
+  }
+},
+{
+  id: "sr_CAVE_HIRA_02",
+  difficulty: "facile",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans quelle grotte le Prophète ﷺ aimait-il se retirer pour méditer avant le début de la révélation ?",
+    options: [
+      "Grotte de Thawr",
+      "Grotte de Hira",
+      "Grotte d\’Uhud",
+      "Grotte de Badr"
+    ],
+    explanation: "Avant que la révélation ne commence par de véridiques visions, le Prophète ﷺ aimait s\’isoler pour adorer Allah dans la grotte de Hira, sur le mont an-Nur.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "في أي غار كان النبي ﷺ يتعبد ويثختث قبل نزول الوحي؟",
+    options: [
+      "غار ثور",
+      "غار حراء",
+      "غار أحد",
+      "غار بدر"
+    ],
+    explanation: "كان النبي ﷺ يحب الخلاء ويتعبد في غار حراء حيث جاءه الوحي لأول مرة.",
+    ref: "صحيح البخاري ٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In which cave did the Prophet ﷺ love to seclude himself for worship before the revelation began?",
+    options: [
+      "Cave of Thawr",
+      "Cave of Hira",
+      "Cave of Uhud",
+      "Cave of Badr"
+    ],
+    explanation: "Before revelation started with true dreams, the Prophet ﷺ loved seclusion in the cave of Hira to worship Allah.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_FRATERNITY_03",
+  difficulty: "moyen",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon un enseignement majeur du Prophète ﷺ rapporté par Anas ibn Malik, que doit-on souhaiter à son frère pour parfaire sa foi ?",
+    options: [
+      "De la richesse matérielle",
+      "Un statut social élevé",
+      "Ce que l\’on aime pour soi-même",
+      "De réussir tous ses examens"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « N\’est pas [pleinement] croyant l\’un de vous jusqu\’à ce qu\’il aime pour son frère ce qu\’il aime pour lui-même. »",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ماذا يجب على المسلم أن يحب لأخيه المسلم كما جاء في حديث النبي ﷺ؟",
+    options: [
+      "المال الوفير",
+      "المنصب العالي",
+      "ما يحب لنفسه",
+      "النجاح في التجارة"
+    ],
+    explanation: "قال النبي ﷺ: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه» رواه البخاري.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to a major teaching of the Prophet ﷺ, what should a Muslim wish for their brother to complete their faith?",
+    options: [
+      "Material wealth",
+      "High social status",
+      "What one loves for oneself",
+      "Success in worldly trade"
+    ],
+    explanation: "The Prophet ﷺ said: \’None of you will have faith till he wishes for his Muslim brother what he likes for himself.\’",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "sr_REVELATION_WEIGHT_04",
+  difficulty: "moyen",
+  arabic: "لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Comment le Prophète ﷺ recevait-il parfois le Coran au début de sa descente, en raison de son intensité ?",
+    options: [
+      "Dans un sommeil profond sans bruit",
+      "Il l\’oubliait immédiatement sans le répéter",
+      "Il l\’écrivait seul sur du papier directement",
+      "Il bougeait ses lèvres rapidement pour retenir les mots par peur de les perdre"
+    ],
+    explanation: "D\’après Ibn Abbas, le Prophète ﷺ peinait au début de la révélation et remuait ses lèvres avec hâte pour répéter le Coran, d\’où le verset lui demandant de ne point hâter sa langue.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "كيف كان النبي ﷺ يتعامل مع نزول الوحي في بدايته حرصاً على حفظه؟",
+    options: [
+      "كان ينام عميقاً أثناءه",
+      "كان ينساه ولا يتذكره أبداً",
+      "كان يكتبه بنفسه على الحجارة فوراً",
+      "كان يعالج شدة ويحرك شفتيه لسرعة حفظه"
+    ],
+    explanation: "كان النبي ﷺ يعالج من التنزيل شدة وكان يحرك شفتيه بالقرآن لئلا يفوته شيء.",
+    ref: "صحيح البخاري ٥"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "How did the Prophet ﷺ experience the descent of the Quran at the beginning due to its intensity?",
+    options: [
+      "In a deep silent sleep",
+      "He would forget it instantly",
+      "He wrote it down on paper alone",
+      "He would bear great trouble and move his lips quickly to remember it"
+    ],
+    explanation: "Ibn Abbas explained that the Prophet ﷺ used to bear great trouble from the revelation and move his lips quickly to grasp it.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "sr_HERACLIUS_05",
+  difficulty: "difficile",
+  arabic: "أَرْسَلَ إِلَيْهِ هِرَقْلُ فِي رَكْبٍ مِنْ قُرَيْشٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel grand souverain de l\’époque a interrogé Abu Sufyan sur le Prophète ﷺ lors d\’un voyage de commerce au Sham ?",
+    options: [
+      "Héraclius, l\’empereur Byzantin",
+      "Le Négus d\’Abyssinie",
+      "Chosroès, le roi de Perse",
+      "César d\’Alexandrie"
+    ],
+    explanation: "Héraclius a fait venir Abu Sufyan et ses compagnons marchands pour les questionner sur les caractéristiques et l\’enseignement du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 7"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من هو الملك العظيم الذي استدعى أبا سفيان وقريشاً ليسألهم عن النبي ﷺ أثناء تجارتهم بالشام؟",
+    options: [
+      "هرقل قيصر الروم",
+      "النجاشي ملك الحبشة",
+      "كسرى ملك الفرس",
+      "المقوقس عظيم القبط"
+    ],
+    explanation: "أرسل هرقل إلى أبي سفيان في ركب من قريش ليتبين أمر النبي ﷺ.",
+    ref: "صحيح البخاري ٧"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Which major ruler questioned Abu Sufyan about the Prophet ﷺ during a trade journey to Sham?",
+    options: [
+      "Heraclius, the Byzantine Emperor",
+      "The Negus of Abyssinia",
+      "Chosroes, King of Persia",
+      "The ruler of Alexandria"
+    ],
+    explanation: "Heraclius sent for Abu Sufyan and his merchant companions while they were in Sham to ask them about the Prophet\’s attributes.",
+    ref: "Sahih al-Bukhari 7"
+  }
+},
+{
+  id: "sr_ANGEL_VISION_06",
+  difficulty: "moyen",
+  arabic: "رَأَيْتُ الْمَلَكَ الَّذِي جَاءَنِي بِحِرَاءٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Où le Prophète ﷺ a-t-il vu l\’ange Gabriel (Jibril) assis sur un siège entre le ciel et la terre, après la période d\’interruption du wahy ?",
+    options: [
+      "Au sommet de la Kaaba",
+      "En marchant, après avoir entendu une voix du ciel",
+      "Dans la grotte de Thawr",
+      "Lors de son voyage à Médine"
+    ],
+    explanation: "Jabir ibn Abdallah rapporte que le Prophète ﷺ a raconté avoir vu l\’ange de Hira assis entre le ciel et la terre, ce qui l\’a effrayé avant de demander qu\’on le couvre.",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "أين رأى النبي ﷺ الملك الذي جاءه بحراء جَالساً على كرسي بين السماء والأرض؟",
+    options: [
+      "فوق الكعبة المشرفة",
+      "أثناء مشيه بعد أن سمع صوتاً من السماء",
+      "داخل غار ثور",
+      "عند دخوله المدينة المنورة"
+    ],
+    explanation: "روى جابر بن عبد الله رضي الله عنه قصة فترة الوحي ورؤية النبي ﷺ للملك بين السماء والأرض.",
+    ref: "صحيح البخاري ٤"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Where did the Prophet ﷺ see the angel Gabriel sitting on a chair between the sky and the earth after the break in revelation?",
+    options: [
+      "On top of the Kaaba",
+      "While walking, after hearing a voice from the sky",
+      "Inside the Cave of Thawr",
+      "During his journey to Medina"
+    ],
+    explanation: "Jabir ibn Abdullah narrated that the Prophet ﷺ saw the same angel who visited him at Hira sitting on a chair between the sky and earth.",
+    ref: "Sahih al-Bukhari 4"
+  }
+},
+{
+  id: "sr_WILL_TESTAMENT_07",
+  difficulty: "difficile",
+  arabic: "كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ الْمَوْتُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel type de disposition importante le Coran recommande-t-il de préparer correctement lorsque la fin de vie approche, en faveur des proches et des parents ?",
+    options: [
+      "Un partage immédiat de tous les biens",
+      "Un pèlerinage par procuration",
+      "Un testament équitable (wasiyya)",
+      "Une libération générale de dettes"
+    ],
+    explanation: "Le Coran (2:180) mentionne l\’importance de rédiger un testament convenable pour ses parents et proches si l\’on laisse des biens.",
+    ref: "Coran 2:180"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هي الوصية التي حض عليها القرآن الكريم لمن ترك خيراً واقترب اجله؟",
+    options: [
+      "توزيع كل الأموال فوراً",
+      "الصيام نيابة عن الأقارب",
+      "الوصية للوالدين والأقربين بالمعروف",
+      "إعتاق جميع الخدم"
+    ],
+    explanation: "قال تعالى: ﴿كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ الْمَوْتُ إِن تَرَكَ خَيْراً الْوَصِيَّةُ لِلْوَالِدَيْنِ وَالْأَقْرَبِينَ بِالْمَعْرُوفِ﴾ البقرة 180.",
+    ref: "البقرة 2:180"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "What important legal and ethical preparation does the Quran recommend making in a fair manner when death approaches?",
+    options: [
+      "An immediate division of all belongings",
+      "A proxy pilgrimage",
+      "A proper will (wasiyya) for parents and close relatives",
+      "A public declaration of debts"
+    ],
+    explanation: "The Quran (2:180) prescribes making a proper will for parents and close relatives if one leaves wealth.",
+    ref: "Quran 2:180"
+  }
+},
+{
+  id: "sr_FAITH_COMPARISON_08",
+  difficulty: "facile",
+  arabic: "وَلَتَجِدَنَّهُمْ أَحْرَصَ النَّاسِ عَلَى حَيَاةٍ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans le Coran, à propos de la vie d\’ici-bas, quel groupe est mentionné comme étant particulièrement attaché à la vie terrestre au point de vouloir vivre mille ans ?",
+    options: [
+      "Les compagnons les plus pieux",
+      "Les voyageurs du désert",
+      "Les marchands de Quraysh",
+      "Certaines personnes critiquées pour leur refus de la vérité"
+    ],
+    explanation: "Le verset 96 de la sourate al-Baqarah décrit l\’attachement excessif de certains opposants à la vie d\’ici-bas, bien qu\’une longue vie ne les sauve pas du châtiment.",
+    ref: "Coran 2:96"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من هم الذين وصفهم القرآن الكريم بأنهم أحرص الناس على حياة ويتمنى أحدهم لو يعمر ألف سنة؟",
+    options: [
+      "المؤمنون السابقون",
+      "أهل صفة المسجد",
+      "التجار المسافرون بالشام",
+      "بعض المعاندين للحق واليهود المحرفين للكلم"
+    ],
+    explanation: "قال تعالى: ﴿وَلَتَجِدَنَّهُمْ أَحْرَصَ النَّاسِ عَلَى حَيَاةٍ وَمِنَ الَّذِينَ أَشْرَكُواْ﴾ البقرة 96.",
+    ref: "البقرة 2:96"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In the Quran, which group is described as being most attached to worldly life, wishing they could live for a thousand years?",
+    options: [
+      "The most pious companions",
+      "The travelers of the desert",
+      "The merchants of Quraysh",
+      "Certain individuals criticized for rejecting faith"
+    ],
+    explanation: "Surah al-Baqarah (2:96) notes their extreme attachment to life, though longevity will never save them from the punishment.",
+    ref: "Quran 2:96"
+  }
+},

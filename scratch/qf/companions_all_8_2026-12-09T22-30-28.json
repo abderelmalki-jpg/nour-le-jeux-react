@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "companions",
+  "generatedAt": "2026-12-09T22:30:28.582Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "cp_ABUBAKR_MIGRATION_789123",
+      "difficulty": "facile",
+      "arabic": "أَبُو بَكْرٍ الصِّدِّيقُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel compagnon très proche a accompagné le Prophète ﷺ lors de sa migration (Hijra) vers Médine et était dans la grotte avec lui ?",
+        "options": [
+          "Abu Bakr as-Siddiq",
+          "'Umar ibn al-Khattab",
+          "'Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "Abu Bakr as-Siddiq رضي الله عنه a accompagné le Prophète ﷺ durant la Hijra et fut son fidèle compagnon dans la grotte, comme le mentionne le Coran (Sourate At-Tawbah, verset 40).",
+        "ref": "Sahih al-Bukhari 3653"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هو الصحابي الجليل الذي رافق النبي ﷺ في هجرته إلى المدينة وكان معه في الغار؟",
+        "options": [
+          "أبو بكر الصديق",
+          "عمر بن الخطاب",
+          "عثمان بن عفان",
+          "علي بن أبي طالب"
+        ],
+        "explanation": "صاحب النبي ﷺ في الهجرة وكان معه في الغار هو أبو بكر الصديق رضي الله عنه، كما ورد في القرآن الكريم في سورة التوبة الآية 40.",
+        "ref": "صحيح البخاري 3653"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Which close companion accompanied the Prophet ﷺ during his migration (Hijra) to Madinah and was with him in the cave?",
+        "options": [
+          "Abu Bakr as-Siddiq",
+          "'Umar ibn al-Khattab",
+          "'Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "Abu Bakr as-Siddiq (may Allah be pleased with him) accompanied the Prophet ﷺ during the Hijra and was his companion in the cave, as mentioned in Surah At-Tawbah, verse 40.",
+        "ref": "Sahih al-Bukhari 3653"
+      }
+    },
+    {
+      "id": "cp_UMAR_FAROUQ_892341",
+      "difficulty": "facile",
+      "arabic": "عُمَرُ بْنُ الْخَطَّابِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel est le surnom (Laqab) donné à 'Umar ibn al-Khattab رضي الله عنه en raison de sa justice ?",
+        "options": [
+          "As-Siddiq",
+          "Al-Farouq",
+          "Dhun-Nurayn",
+          "Sayfullah"
+        ],
+        "explanation": "Le Prophète ﷺ et les musulmans ont appelé 'Umar رضي الله عنه 'Al-Farouq' (celui qui distingue le vrai du faux) en raison de sa droiture et de sa justice.",
+        "ref": "Sahih al-Bukhari 3683"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو اللقب الذي أُطلق على عمر بن الخطاب رضي الله عنه لعدله وفرقه بين الحق والباطل؟",
+        "options": [
+          "الصديق",
+          "الفاروق",
+          "ذو النورين",
+          "سيف الله"
+        ],
+        "explanation": "أُطلق على عمر بن الخطاب رضي الله عنه لقب 'الفاروق' لأنه فرق الله به بين الحق والباطل.",
+        "ref": "صحيح البخاري 3683"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What is the famous title (Laqab) given to 'Umar ibn al-Khattab (may Allah be pleased with him) for his justice?",
+        "options": [
+          "As-Siddiq",
+          "Al-Farouq",
+          "Dhun-Nurayn",
+          "Sayfullah"
+        ],
+        "explanation": "'Umar (may Allah be pleased with him) was given the title 'Al-Farouq' (the one who distinguishes between truth and falsehood) due to his strong sense of justice.",
+        "ref": "Sahih al-Bukhari 3683"
+      }
+    },
+    {
+      "id": "cp_UTHMAN_DHUNNURAYN_456782",
+      "difficulty": "moyen",
+      "arabic": "عُثْمَانُ ذُو النُّورَيْنِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Pourquoi 'Uthman ibn Affan رضي الله عنه est-il surnommé 'Dhun-Nurayn' (celui aux deux lumières) ?",
+        "options": [
+          "Parce qu'il priait toute la nuit en portant deux lampes",
+          "Parce qu'il a écrit deux versions du Coran",
+          "Parce qu'il a épousé successivement deux des filles du Prophète ﷺ",
+          "Parce qu'il a offert deux grands puits à Médine"
+        ],
+        "explanation": "'Uthman رضي الله عنه a épousé Ruqayyah, puis, après le décès de celle-ci, Umm Kulthum, toutes deux filles du Prophète ﷺ, ce qui lui valut ce titre unique.",
+        "ref": "Sahih al-Bukhari 3698"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "لماذا يُقب عثمان بن عفان رضي الله عنه بـ 'ذي النورين'؟",
+        "options": [
+          "لأنه كان يصلي الليل بسراجين",
+          "لأنه كتب نسختين من المصحف",
+          "لأنه تزوج ابنتَي النبي ﷺ رقية ثم أم كلثوم تباعاً",
+          "لأنه حفر بئرين للمسلمين"
+        ],
+        "explanation": "سُمي عثمان رضي الله عنه 'ذا النورين' لأنه تزوج ابنتَي النبي ﷺ رقية ثم أم كلثوم بعد وفاتها، ولم يُعرف أحد تزوج بنتَي نبي غيره.",
+        "ref": "صحيح البخاري 3698"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Why is 'Uthman ibn Affan (may Allah be pleased with him) known as 'Dhun-Nurayn' (The Possessor of Two Lights)?",
+        "options": [
+          "Because he prayed all night with two lanterns",
+          "Because he wrote two copies of the Quran",
+          "Because he married two of the Prophet's ﷺ daughters successively",
+          "Because he donated two water wells in Madinah"
+        ],
+        "explanation": "'Uthman (may Allah be pleased with him) married Ruqayyah and, after her passing, Umm Kulthum, both daughters of the Prophet ﷺ, earning him this unique title.",
+        "ref": "Sahih al-Bukhari 3698"
+      }
+    },
+    {
+      "id": "cp_ALI_BAB_ILM_123456",
+      "difficulty": "moyen",
+      "arabic": "عَلِيُّ بْنُ أَبِي طَالِبٍ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel lien familial unissait Ali ibn Abi Talib رضي الله عنه au Prophète ﷺ en plus d'être son compagnon et son gendre ?",
+        "options": [
+          "C'était son grand-père maternel",
+          "C'était son frère aîné",
+          "C'était son oncle maternel",
+          "C'était son cousin germain"
+        ],
+        "explanation": "Ali ibn Abi Talib رضي الله عنه était le fils d'Abû Talib, l'oncle du Prophète ﷺ, ce qui fait d'eux des cousins germains. Il a aussi épousé Fatimah رضي الله عنها, la fille du Prophète ﷺ.",
+        "ref": "Sahih al-Bukhari 3701"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هي صلة القرابة التي كانت تربط علي بن أبي طالب رضي الله عنه بالنبي ﷺ إضافة إلى صحبته وزواجه بفاطمة؟",
+        "options": [
+          "كان جده لأمه",
+          "كان أخاه الأكبر",
+          "كان خاله",
+          "كان ابن عمه"
+        ],
+        "explanation": "علي بن أبي طالب رضي الله عنه هو ابن عم النبي ﷺ (فأبوه أبو طالب عم النبي)، إضافة إلى أنه تزوج فاطمة رضي الله عنها بنت النبي ﷺ.",
+        "ref": "صحيح البخاري 3701"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What family relation did Ali ibn Abi Talib (may Allah be pleased with him) have with the Prophet ﷺ, in addition to being his companion and son-in-law?",
+        "options": [
+          "He was his maternal grandfather",
+          "He was his older brother",
+          "He was his maternal uncle",
+          "He was his paternal first cousin"
+        ],
+        "explanation": "Ali ibn Abi Talib (may Allah be pleased with him) was the son of Abu Talib, the Prophet's ﷺ uncle, making them first cousins. He also married Fatimah (may Allah be pleased with her), the Prophet's daughter.",
+        "ref": "Sahih al-Bukhari 3701"
+      }
+    },
+    {
+      "id": "cp_BILAL_HABASHI_654321",
+      "difficulty": "facile",
+      "arabic": "بِلَالُ بْنُ رَبَاحٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel noble compagnon, ancien esclave connu pour sa belle voix, a été choisi par le Prophète ﷺ pour être le premier muadhin (muezzin) de l'Islam ?",
+        "options": [
+          "Bilal ibn Rabah",
+          "Zayd ibn Harithah",
+          "Ammar ibn Yasir",
+          "Suhaib ar-Rumi"
+        ],
+        "explanation": "Bilal ibn Rabah رضي الله عنه a enduré de grandes persécutions à la Mecque pour son monothéisme avant d'être affranchi par Abu Bakr. Le Prophète ﷺ lui confia l'appel à la prière (Adhan).",
+        "ref": "Sahih al-Bukhari 603"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "من هو الصحابي الجليل الذي اختاره النبي ﷺ ليكون أول مؤذن في الإسلام؟",
+        "options": [
+          "بلال بن رباح",
+          "زيد بن حارثة",
+          "عمار بن ياسر",
+          "صهيب الرومي"
+        ],
+        "explanation": "بلال بن رباح رضي الله عنه صبر على العذاب في مكة واشتراه أبو بكر فأعتقه، وقد اختاره النبي ﷺ لرفع الأذان لجمال صوت وثبات إيمانه.",
+        "ref": "صحيح البخاري 603"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Which noble companion, a former slave known for his beautiful voice, was chosen by the Prophet ﷺ to be the first muezzin in Islam?",
+        "options": [
+          "Bilal ibn Rabah",
+          "Zayd ibn Harithah",
+          "Ammar ibn Yasir",
+          "Suhaib ar-Rumi"
+        ],
+        "explanation": "Bilal ibn Rabah (may Allah be pleased with him) endured severe persecution in Makkah before being freed by Abu Bakr. The Prophet ﷺ entrusted him with making the call to prayer (Adhan).",
+        "ref": "Sahih al-Bukhari 603"
+      }
+    },
+    {
+      "id": "cp_KHADIJA_FIRST_WIFE_332211",
+      "difficulty": "moyen",
+      "arabic": "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel rôle crucial Khadija bint Khuwaylid رضي الله عنها a-t-elle joué lors de la toute première révélation reçue par le Prophète ﷺ dans la grotte de Hira ?",
+        "options": [
+          "Elle lui a demandé de quitter la Mecque immédiatement",
+          "Elle l'a réconforté, a cru en lui et l'a soutenu auprès de Waraqa ibn Nawfal",
+          "Elle a rédigé les premiers versets du Coran",
+          "Elle a caché le Prophète ﷺ des Quraychites pendant un an"
+        ],
+        "explanation": "Quand le Prophète ﷺ revint terrifié de la grotte en disant 'enveloppez-moi', Khadija رضي الله عنها le réconforta en disant qu'Allah ne l'abaisserait jamais, puis l'emmena voir son cousin Waraqa ibn Nawfal.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما الدور العظيم الذي قامت به خديجة بنت خويلد رضي الله عنها عند نزول الوحي لأول مرة على النبي ﷺ؟",
+        "options": [
+          "طلبت منه مغادرة مكة فوراً",
+          "ثبّتته، وآمنت به، وأخذته إلى ورق بن نوفل",
+          "كتبت أول آيات القرآن الكريم",
+          "أخفت النبي ﷺ عن قريش لمدة عام"
+        ],
+        "explanation": "عندما عاد النبي ﷺ من حراء يرجف فؤاده، قالت له خديجة رضي الله عنها: كلا، أبشر، فوالله لا يخزيك الله أبداً، ثم ذهبت به إلى ورق بن نوفل.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What crucial role did Khadija bint Khuwaylid (may Allah be pleased with her) play when the Prophet ﷺ received the very first revelation in the cave of Hira?",
+        "options": [
+          "She asked him to leave Makkah immediately",
+          "She comforted him, believed in him, and took him to Waraqa ibn Nawfal",
+          "She wrote down the first verses of the Quran",
+          "She hid the Prophet ﷺ from the Quraysh for a year"
+        ],
+        "explanation": "When the Prophet ﷺ returned terrified from the cave saying 'Wrap me!', Khadija (may Allah be pleased with her) comforted him, assuring him that Allah would never disgrace him, and took him to her cousin Waraqa ibn Nawfal.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "cp_TEN_PARADISE_998877",
+      "difficulty": "difficile",
+      "arabic": "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Comment appelle-t-on le groupe de dix compagnons éminents auxquels le Prophète ﷺ a annoncé de leur vivant qu'ils iraient au Paradis ?",
+        "options": [
+          "Les gens de la Bench (Ahl as-Suffah)",
+          "Les Compagnons de Badr (Ahl Badr)",
+          "Les Dix promus au Paradis (Al-Ashara al-Mubashshirun bil-Jannah)",
+          "Les Émigrés de الحبشة (Abyssinie)"
+        ],
+        "explanation": "Ce groupe célèbre comprend les quatre califes bien guidés ainsi que six autres compagnons honorés (comme Talha, Zubayr, Sa'd, Sa'id, Abdur-Rahman et Abu Ubaidah), mentionnés ensemble dans un hadith authentique.",
+        "ref": "Sunan At-Tirmidhi 3747"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو الاسم الذي يُطلق على الصحابة العشرة الذين بشّرهم النبي ﷺ بالجنة في مجلس واحد؟",
+        "options": [
+          "أهل الصفة",
+          "أهل بدر",
+          "العشرة المبشرون بالجنة",
+          "مهاجرو الحبشة"
+        ],
+        "explanation": "هم عشرة من كبار الصحابة جمعهم حديث صحيح رواه الترمذي وغيره، منهم الخلفاء الراشدون الأربعة وستة آخرون رضي الله عنهم أجمعين.",
+        "ref": "سنن الترمذي 3747"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What is the collective term for the ten prominent companions whom the Prophet ﷺ explicitly gave the glad tidings of Paradise during their lifetime?",
+        "options": [
+          "The People of Suffah",
+          "The Veterans of Badr",
+          "The Ten Promised Paradise (Al-Ashara al-Mubashshirun bil-Jannah)",
+          "The Emigrants to Abyssinia"
+        ],
+        "explanation": "This group includes the four rightly guided caliphs and six other honored companions mentioned together in an authentic narration.",
+        "ref": "Sunan At-Tirmidhi 3747"
+      }
+    },
+    {
+      "id": "cp_AISHA_MOTHER_BELIEVERS_554433",
+      "difficulty": "moyen",
+      "arabic": "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Outre sa position d'épouse du Prophète ﷺ et Mère des croyants, pour quel autre domaine 'Aïcha رضي الله عنها est-elle immensément reconnue dans l'histoire de l'Islam ?",
+        "options": [
+          "Pour avoir dirigé les armées lors de la conquête de la Perse",
+          "Pour avoir été la seule femme scribe du Coran",
+          "Pour avoir inventé le calendrier hégirien",
+          "Pour sa science immense et les milliers de hadiths qu'elle a rapportés"
+        ],
+        "explanation": "‘Aïcha رضي الله عنها était une savante éminente parmi les Compagnons. Elle a transmis un nombre considérable de ahadith (plus de 2000) et les grands savants venaient lui poser des questions sur la Sunna et le Fiqh.",
+        "ref": "Sahih al-Bukhari 2"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "إضافة إلى كونها زوجة النبي ﷺ وأم المؤمنين، بماذا تُعرف أم المؤمنين عائشة رضي الله عنها في تاريخ الإسلام بشكل بارز جداً؟",
+        "options": [
+          "بقيادة الجيوش في فتح فارس",
+          "بأنها المرأة الوحيدة التي كتبت القرآن كاملًا",
+          "بوضع التقويم الهجري",
+          "بعلمها الواسع وروايتها لألاف الأحاديث النبوية الشريفة"
+        ],
+        "explanation": "كانت عائشة رضي الله عنها مرجعاً كبيراً في الفقه والحديث، وروت آلاف الأحكام والسنن النبوية، وكان الصحابة يرجعون إليها فيما أشكل عليهم.",
+        "ref": "صحيح البخاري 2"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Apart from being the wife of the Prophet ﷺ and Mother of the Believers, what else is 'Aisha (may Allah be pleased with her) immensely renowned for in Islamic history?",
+        "options": [
+          "For leading armies during the conquest of Persia",
+          "For being the sole female scribe of the Quran",
+          "For inventing the Hijri calendar",
+          "For her vast knowledge and thousands of narrated hadiths"
+        ],
+        "explanation": "'Aisha (may Allah be pleased with her) was a supreme scholar among the companions. She narrated over 2,000 hadiths, and senior companions frequently consulted her regarding Islamic rulings and the Sunnah.",
+        "ref": "Sahih al-Bukhari 2"
+      }
+    }
+  ],
+  "rejected": []
+}

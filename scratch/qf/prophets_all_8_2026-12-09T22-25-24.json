@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prophets",
+  "generatedAt": "2026-12-09T22:25:24.015Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pp_MOUSSA_RENDEZ_VOUS_113088",
+      "difficulty": "facile",
+      "arabic": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Combien de nuits Allah a-t-Il donné rendez-vous à Moïse (Moussa) sur le mont Sinaï ?",
+        "options": [
+          "Trente nuits",
+          "Quarante nuits",
+          "Cinquante nuits",
+          "Dix nuits"
+        ],
+        "explanation": "Allah a accordé un rendez-vous de quarante nuits à Moïse (Moussa) afin de lui révéler les tables et le Livre pour guider son peuple.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم ليلة واعد الله سبحانه وتعالى موسى عليه السلام؟",
+        "options": [
+          "ثلاثين ليلة",
+          "أربعين ليلة",
+          "خمسين ليلة",
+          "عشر ليال"
+        ],
+        "explanation": "واعد الله موسى عليه السلام أربعين ليلة لإنزال التوراة والهدى لبني إسرائيل.",
+        "ref": "القرآن الكريم 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "For how many nights did Allah appoint a meeting with Moses (Musa)?",
+        "options": [
+          "Thirty nights",
+          "Forty nights",
+          "Fifty nights",
+          "Ten nights"
+        ],
+        "explanation": "Allah appointed forty nights for Moses (Musa) to receive the guidance and the Scripture.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_LIVRE_113088",
+      "difficulty": "moyen",
+      "arabic": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Qu'est-ce qu'Allah a donné à Moïse (Moussa) en plus du Livre pour guider son peuple ?",
+        "options": [
+          "Un bâton qui se transforme en oiseau",
+          "Un nuage protecteur",
+          "Le Discernement (Al-Furqan)",
+          "La science des rêves"
+        ],
+        "explanation": "Allah mentionne dans le Coran qu'Il a donné à Moïse le Livre et le Discernement (Al-Furqan) afin que les gens soient guidés.",
+        "ref": "Coran 2:53"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا آتى الله موسى عليه السلام مع الكتاب ليكون سبباً للهداية؟",
+        "options": [
+          "عصا تحلق في الهواء",
+          "غمامة مظللة",
+          "الفرقان",
+          "علم تأويل الرؤى"
+        ],
+        "explanation": "منّ الله على موسى عليه السلام بأن آتاه الكتاب والفرقان هدايةً لبني إسرائيل.",
+        "ref": "القرآن الكريم 2:53"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did Allah give to Moses (Musa) alongside the Scripture to help people attain guidance?",
+        "options": [
+          "A staff that turns into a bird",
+          "A protective cloud",
+          "The Criterion (Al-Furqan)",
+          "The science of dream interpretation"
+        ],
+        "explanation": "Allah gave Moses both the Scripture and the Criterion (Al-Furqan) so that people might be guided.",
+        "ref": "Quran 2:53"
+      }
+    },
+    {
+      "id": "pp_VEAU_D_OR_113088",
+      "difficulty": "facile",
+      "arabic": "ثُمَّ ٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle idole le peuple de Moïse a-t-il adoré à tort pendant son absence ?",
+        "options": [
+          "Un veau en or",
+          "Une statue en pierre",
+          "Le soleil",
+          "Un grand arbre"
+        ],
+        "explanation": "Pendant l'absence de Moïse monté sur le mont Sinaï, une partie de son peuple a commis l'injustice d'adorer un veau façonné.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو المخلوق المصنوع الذي عبده بنو إسرائيل في غياب موسى عليه السلام؟",
+        "options": [
+          "عجل من ذهب",
+          "تمثال من حجر",
+          "الشمس",
+          "شجرة عظيمة"
+        ],
+        "explanation": "عبد بنو إسرائيل العجل من بعد ذهاب موسى عليه السلام إلى ميقات ربه ظماً منهم لانحرافهم.",
+        "ref": "القرآن الكريم 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What false object did the people of Moses worship in his absence?",
+        "options": [
+          "A calf made of gold",
+          "A stone statue",
+          "The sun",
+          "A large tree"
+        ],
+        "explanation": "While Moses was away at the appointed meeting, his people wrongfully took a calf as an object of worship.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_DEMANDE_VOIR_ALLAH_113088",
+      "difficulty": "difficile",
+      "arabic": "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةً",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle épreuve divine a frappé ceux qui ont exigé de voir Allah clairement de leurs propres yeux ?",
+        "options": [
+          "Une inondation soudaine",
+          "Une éclipse totale",
+          "Une longue période de sécheresse",
+          "La foudre (As-Sa'iqah)"
+        ],
+        "explanation": "Le Coran rappelle que lorsque certains dirent qu'ils ne croiraient qu'en voyant Allah ouvertement, la foudre les a saisis sous leurs yeux.",
+        "ref": "Coran 2:55"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هي الصاعقة التي أخذت بني إسرائيل عندما قالوا لموسى رَبِّ أرنا الله جهرة؟",
+        "options": [
+          "طوفان مفاجئ",
+          "كسوف تام",
+          "جفاف طويل",
+          "الصاعقة وهم ينظرون"
+        ],
+        "explanation": "أخذتهم الصاعقة عقوبةً لهم على تعنتهم وطلبهم المستحيل برؤية الله جهرة وهم ينظرون.",
+        "ref": "القرآن الكريم 2:55"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What divine punishment struck those who demanded to see Allah openly with their own eyes?",
+        "options": [
+          "A sudden flood",
+          "A total eclipse",
+          "A long drought",
+          "A thunderbolt (As-Sa'iqah)"
+        ],
+        "explanation": "When they demanded to see Allah clearly, a thunderbolt seized them while they were looking on.",
+        "ref": "Quran 2:55"
+      }
+    },
+    {
+      "id": "pp_REPENTANCE_VEAU_113088",
+      "difficulty": "moyen",
+      "arabic": "فَتُوبُوٓا۟ إِلَىٰ بَارِئِكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Que demanda Moïse (Moussa) à son peuple après l'épisode grave du Veau d'or ?",
+        "options": [
+          "De quitter immédiatement la région",
+          "De revenir à leur Créateur par un repentir sincère",
+          "De jeûner pendant une année entière",
+          "De construire un nouveau temple"
+        ],
+        "explanation": "Moïse rappela à son peuple qu'ils s'étaient torturés eux-mêmes et les invita à se tourner vers leur Créateur par le repentir.",
+        "ref": "Coran 2:54"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا طلب موسى عليه السلام من قومه بعد عبادة العجل؟",
+        "options": [
+          "مغادرة المنطقة فوراً",
+          "التوبة إلى بارئهم",
+          "صيام سنة كاملة",
+          "بناء معبد جديد"
+        ],
+        "explanation": "أرشد موسى قومه إلى التوبة النصوحة والرجوع إلى الخالق عز وجل بعد خطيئة اتخاذ العجل.",
+        "ref": "القرآن الكريم 2:54"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did Moses (Musa) urge his people to do after the grave sin of the golden calf?",
+        "options": [
+          "To leave the region immediately",
+          "To turn back in sincere repentance to their Creator",
+          "To fast for an entire year",
+          "To build a new temple"
+        ],
+        "explanation": "Moses told his people that they had wronged themselves and urged them to repent to their Creator.",
+        "ref": "Quran 2:54"
+      }
+    },
+    {
+      "id": "pp_QASAS_ANBIYA_IBN_KATHIR_113088",
+      "difficulty": "difficile",
+      "arabic": "قَصَصُ الْأَنْبِيَاءِ",
+      "correctIndex": 2,
+      "needsVerification": true,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel célèbre savant et exégète est l'auteur de l'ouvrage de référence « Qasas al-Anbiya » (Les Récits des Prophètes) ?",
+        "options": [
+          "L'Imam al-Bukhari",
+          "L'Imam Muslim",
+          "L'Imam Ibn Kathir",
+          "L'Imam Malik"
+        ],
+        "explanation": "L'Imam Ibn Kathir est mondialement reconnu pour son Tafsir du Coran et son livre « Qasas al-Anbiya », qui rassemble les récits prophétiques basés sur les versets et les hadiths.",
+        "ref": "Qasas al-Anbiya (Ibn Kathir)"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "من هو العالم والمفسر الشهير مؤلف كتاب «قصص الأنبياء» المرجعي؟",
+        "options": [
+          "الإمام البخاري",
+          "الإمام مسلم",
+          "الإمام ابن كثير",
+          "الإمام مالك"
+        ],
+        "explanation": "يُعد الحافظ ابن كثير رحمه الله من أبرز العلماء الذين جمعوا قصص الأنبياء مستندين إلى الآيات والأحاديث الصحيحة.",
+        "ref": "قصص الأنبياء لابن كثير"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Which renowned scholar and exegete is the author of the reference book « Qasas al-Anbiya » (Stories of the Prophets)?",
+        "options": [
+          "Imam al-Bukhari",
+          "Imam Muslim",
+          "Imam Ibn Kathir",
+          "Imam Malik"
+        ],
+        "explanation": "Imam Ibn Kathir is widely celebrated for his Quranic commentary and his comprehensive work recounting the stories of the prophets.",
+        "ref": "Qasas al-Anbiya (Ibn Kathir)"
+      }
+    },
+    {
+      "id": "pp_TAFSIR_SAADI_113088",
+      "difficulty": "moyen",
+      "arabic": "تَيْسِيرُ الْكَرِيمِ الرَّحْمَانِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Comment appelle-t-on communément le célèbre ouvrage de Tafsir rédigé par le cheikh Abd ar-Rahman as-Sa'di ?",
+        "options": [
+          "Taysir al-Karim ar-Rahman",
+          "Fath al-Bاري",
+          "Al-Muwatta",
+          "Sahih Muslim"
+        ],
+        "explanation": "Le livre de référence d'exégèse du cheikh as-Sa'di s'intitule « Taysir al-Karim ar-Rahman fi Tafsir Kalam al-Mannan ».",
+        "ref": "Taysir al-Karim ar-Rahman (Abd ar-Rahman as-Sa'di)"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الاسم المعروف لتفسير القرآن الكريم الذي ألفه الشيخ عبد الرحمن السعدي رحمه الله؟",
+        "options": [
+          "تيسير الكريم الرحمن",
+          "فتح الباري",
+          "الموطأ",
+          "صحيح مسلم"
+        ],
+        "explanation": "يُعرف تفسير الشيخ السعدي بكتاب «تيسير الكريم الرحمن في تفسير كلام المنان»، وهو مرجع عظيم وميسر.",
+        "ref": "تيسير الكريم الرحمن (عبد الرحمن السعدي)"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What is the common title of the renowned Quranic commentary (Tafsir) authored by Sheikh Abd ar-Rahman as-Sa'di?",
+        "options": [
+          "Taysir al-Karim ar-Rahman",
+          "Fath al-Bari",
+          "Al-Muwatta",
+          "Sahih Muslim"
+        ],
+        "explanation": "Sheikh as-Sa'di's accessible and blessed work of Tafsir is entitled « Taysir al-Karim ar-Rahman ».",
+        "ref": "Taysir al-Karim ar-Rahman (Abd ar-Rahman as-Sa'di)"
+      }
+    },
+    {
+      "id": "pp_PROPHETES_MESSAGE_GENERAL_113088",
+      "difficulty": "facile",
+      "arabic": "وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلَّا نُوحِي إِلَيْهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel message fondamental tous les prophètes et messagers ont-ils transmis à leurs peuples respectifs ?",
+        "options": [
+          "D'apprendre l'astronomie",
+          "De construire de grands palais",
+          "D'inventer de nouvelles lois",
+          "D'adorer Allah Unique sans Lui associer d'associé"
+        ],
+        "explanation": "Tous les prophètes, de Nouh à Mohammad (paix sur eux), ont invité les humains à l'unicité d'Allah (le Tawhid) et à l'adorer Lui seul.",
+        "ref": "Tafsir as-Sa'di / Coran 21:25"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هي الدعوة الأساسية التي اتفق عليها جميع الأنبياء والمرسلين عليهم السلام؟",
+        "options": [
+          "تعلم علم الفلك",
+          "بناء القصور العالية",
+          "ابتكار قوانين جديدة",
+          "عبادة الله وحده لا شريك له"
+        ],
+        "explanation": "اتفق الأنبياء جميعاً على دعوة أقوامهم إلى توحيد الله وإخلاص العبادة له وحده.",
+        "ref": "تفسير السعدي / القرآن الكريم 21:25"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What fundamental message did all the prophets and messengers convey to their respective peoples?",
+        "options": [
+          "To study astronomy",
+          "To build great palaces",
+          "To invent new laws",
+          "To worship Allah alone without any partners"
+        ],
+        "explanation": "Every single prophet, from Noah to Muhammad (peace be upon them all), called people to the pure Oneness of Allah (Tawhid).",
+        "ref": "Tafsir as-Sa'di / Quran 21:25"
+      }
+    }
+  ],
+  "rejected": []
+}

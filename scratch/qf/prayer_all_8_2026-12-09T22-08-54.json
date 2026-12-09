@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prayer",
+  "generatedAt": "2026-12-09T22:08:54.032Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pr_P1_117820",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Selon le hadith sur les piliers de l'islam, à quelle place se trouve l'accomplissement de la prière parmi les cinq fondements ?",
+        "options": [
+          "Premier pilier",
+          "Deuxième pilier",
+          "Troisième pilier",
+          "Cinquième pilier"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que l'islam repose sur cinq piliers, parmi lesquels l'attestation de foi en premier, et l'accomplissement de la prière en deuxième position.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "بحسب حديث بني الإسلام على خمس، في أي مرتبة ذكر إقام الصلاة؟",
+        "options": [
+          "الركن الأول",
+          "الركن الثاني",
+          "الركن الثالث",
+          "الركن الخامس"
+        ],
+        "explanation": "أخبر النبي ﷺ أن الإسلام بني على خمس، وجعل إقام الصلاة بعد الشهادتين مباشرة في المرتبة الثانية.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "According to the hadith on the foundations of Islam, in which position is the establishment of prayer mentioned among the five pillars?",
+        "options": [
+          "First pillar",
+          "Second pillar",
+          "Third pillar",
+          "Fifth pillar"
+        ],
+        "explanation": "The Prophet ﷺ taught that Islam is built upon five pillars, placing the testimony of faith first and the establishment of the prayer second.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "pr_QUD_117821",
+      "difficulty": "moyen",
+      "arabic": "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Quelle est la récompense promise à celui qui passe la Nuit du Destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+        "options": [
+          "Il obtient une richesse immédiate sur terre",
+          "Tous ses péchés futurs sont pardonnés",
+          "Tous ses péchés passés sont pardonnés",
+          "Il est assuré d'entrer dans le plus haut degré du Paradis sans aucun compte"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que quiconque se tient en prière durant la Nuit du Destin avec foi et en espérant la récompense d'Allah, ses péchés passés lui sont pardonnés.",
+        "ref": "Sahih al-Bukhari 35"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما الجزاء الموعود لمن قام ليلة القدر إيماناً واحتساباً؟",
+        "options": [
+          "ينال رزقاً واسعاً في الدنيا",
+          "يُغفر له ما تأخر من ذنبه",
+          "يُغفر له ما تقدم من ذنبه",
+          "يدخل الفردوس الأعلى بلا حساب"
+        ],
+        "explanation": "بيّن النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً غُفر له ما تقدم من ذنبه.",
+        "ref": "صحيح البخاري ٣٥"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What is the reward promised to the one who spends the Night of Decree (Laylat al-Qadr) in prayer with sincere faith and seeking Allah's reward?",
+        "options": [
+          "He receives immediate worldly wealth",
+          "All his future sins are forgiven",
+          "All his past sins are forgiven",
+          "He is guaranteed entry into the highest level of Paradise without reckoning"
+        ],
+        "explanation": "The Prophet ﷺ stated that whoever establishes prayers on the Night of Qadr out of sincere faith and hoping for Allah's reward will have all his past sins forgiven.",
+        "ref": "Sahih al-Bukhari 35"
+      }
+    },
+    {
+      "id": "pr_RAM_117822",
+      "difficulty": "facile",
+      "arabic": "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Que nous promet le Messager d'Allah ﷺ pour les prières de nuit accomplies durant tout le mois de Ramadan avec foi et piété ?",
+        "options": [
+          "Le pardon des péchés passés",
+          "L'exaucement de cent vœux",
+          "La protection contre toute maladie",
+          "Un palais en or au Paradis"
+        ],
+        "explanation": "D'après Abou Hourayra, le Prophète ﷺ a dit que quiconque prie la nuit pendant le Ramadan avec foi et en comptant sur la récompense divine verra ses péchés passés pardonnés.",
+        "ref": "Sahih al-Bukhari 37"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ماذا وعدنا رسول الله ﷺ لمن قام ليالي رمضان إيماناً واحتساباً؟",
+        "options": [
+          "غفران ما تقدم من الذنوب",
+          "استجابة مئة دعوة",
+          "الحفظ من كل مرض",
+          "قصر من ذهب في الجنة"
+        ],
+        "explanation": "عن أبي هريرة رضي الله عنه أن رسول الله ﷺ قال: من قام رمضان إيماناً واحتساباً غُفر له ما تقدم من ذنبه.",
+        "ref": "صحيح البخاري ٣٧"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What does the Messenger of Allah ﷺ promise for the night prayers performed throughout the month of Ramadan with faith and sincere intention?",
+        "options": [
+          "Forgiveness of past sins",
+          "The fulfillment of a hundred wishes",
+          "Protection from all illnesses",
+          "A palace of gold in Paradise"
+        ],
+        "explanation": "According to Abu Hurairah, the Prophet ﷺ said that whoever establishes prayers during the nights of Ramadan faithfully and seeking Allah's reward will have all his past sins forgiven.",
+        "ref": "Sahih al-Bukhari 37"
+      }
+    },
+    {
+      "id": "pr_QIB_117823",
+      "difficulty": "moyen",
+      "arabic": "وَكَانَ يُعْجِبُهُ أَنْ تَكُونَ قِبْلَتُهُ قِبَلَ الْكَعْبَةِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Vers quelle direction le Prophète ﷺ et les musulmans ont-ils d'abord prié pendant environ seize ou dix-sept mois après leur arrivée à Médine ?",
+        "options": [
+          "Vers la Mecque (la Kaaba)",
+          "Vers Jérusalem (Bayt al-Maqdis)",
+          "Vers Damas",
+          "Vers l'Est de Médine"
+        ],
+        "explanation": "Au début de son arrivée à Médine, le Prophète ﷺ priait en direction de Bayt al-Maqdis (Jérusalem) avant que la direction ne soit changée vers la Kaaba à La Mecque.",
+        "ref": "Sahih al-Bukhari 40"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما هي الوجهَة التي صلّى إليها النبي ﷺ والمسلمون مدة ستة عشر أو سبعة عشر شهراً بعد الهجرة إلى المدينة؟",
+        "options": [
+          "نحو مكة المكرمة (الكعبة)",
+          "نحو بيت المقدس",
+          "نحو دمشق",
+          "نحو شرق المدينة"
+        ],
+        "explanation": "كان النبي ﷺ أول ما قَدِم المدينة يصلي قِبل بيت المقدس ستة عشر أو سبعة عشر شهراً، وكان يحب أن تكون قبلته قِبل الكعبة.",
+        "ref": "صحيح البخاري ٤٠"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "In which direction did the Prophet ﷺ and the Muslims initially pray for about sixteen or seventeen months after arriving in Medina?",
+        "options": [
+          "Towards Mecca (the Kaaba)",
+          "Towards Jerusalem (Bayt al-Maqdis)",
+          "Towards Damascus",
+          "Towards the East of Medina"
+        ],
+        "explanation": "When the Prophet ﷺ arrived in Medina, he prayed facing Bait al-Maqdis (Jerusalem) for sixteen or seventeen months before the Qibla was changed toward the Kaaba in Mecca.",
+        "ref": "Sahih al-Bukhari 40"
+      }
+    },
+    {
+      "id": "pr_WUD_117824",
+      "difficulty": "facile",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلاةِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "D'après le Coran (Sourate Al-Ma'idah, verset 6), que devons-nous faire avant d'accomplir la prière si nous n'avons pas nos ablutions (wudu) ?",
+        "options": [
+          "Se laver le visage, les mains jusqu'aux coudes, passer les mains mouillées sur la tête et laver les pieds jusqu'aux chevilles",
+          "Simplement boire de l'eau pure et réciter une invocation",
+          "Se laver entièrement le corps avec du savon parfumé",
+          "Faire un don à une œuvre de charité"
+        ],
+        "explanation": "Le verset 6 de la sourate Al-Ma'idah détaille précisément les gestes obligatoires des ablutions pour la prière : le visage, les mains jusqu'aux coudes, la tête et les pieds jusqu'aux chevilles.",
+        "ref": "Coran 5:6"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "بحسب سورة المائدة (الآية ٦)، ماذا يجب على المسلم فعله قبل القيام للصلاة إذا لم يكن على طهارة؟",
+        "options": [
+          "غسل الوجه، واليدين إلى المرافق، ومسح الرأس، وغسل الرجلين إلى الكعبين",
+          "شرب الماء الطاهر فقط وقراءة دعاء معين",
+          "الاستحمام كاملاً بالماء والصابون",
+          "التصدق بمال للفقراء والمساكين"
+        ],
+        "explanation": "يوضح قول الله تعالى في سورة المائدة الآية ٦ فرائض الوضوء الأساسية: غسل الوجوه، والأيدي إلى المرافق، ومسح الرؤوس، وأرجلكم إلى الكعبين.",
+        "ref": "القرآن الكريم ٥:٦"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "According to the Quran (Surah Al-Ma'idah, verse 6), what must we wash or wipe before standing for prayer if we are in a state of minor impurity?",
+        "options": [
+          "Wash the face, hands up to the elbows, wipe the head, and wash the feet up to the ankles",
+          "Simply drink pure water and make a supplication",
+          "Take a full bath with scented soap",
+          "Give a donation to charity"
+        ],
+        "explanation": "Verse 6 of Surah Al-Ma'idah details the mandatory acts of Wudu for prayer: washing the face, hands to the elbows, wiping the head, and washing the feet to the ankles.",
+        "ref": "Quran 5:6"
+      }
+    },
+    {
+      "id": "pr_TAY_117825",
+      "difficulty": "moyen",
+      "arabic": "فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Qu'est-ce que le tayammum et quand le pratique-t-on ?",
+        "options": [
+          "C'est une prière surérogatoire que l'on fait en voyage",
+          "C'est le grand bain rituel obligatoire après le lever du soleil",
+          "C'est l'ablution substitutive avec de la terre pure ou du sable propre lorsqu'on ne trouve pas d'eau ou qu'on ne peut pas l'utiliser",
+          "C'est le jeûne des jours de forte chaleur"
+        ],
+        "explanation": "Le tayammum est la purification sèche prescrite par le Coran et la Sunna en l'absence d'eau ou en cas d'incapacité médicale à l'utiliser, en utilisant de la terre propre (sa'id tayyib).",
+        "ref": "Coran 4:43 et 5:6"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما هو التيمم ومتى يتم اللجوء إليه؟",
+        "options": [
+          "صلاة نافلة تؤدى في السفر فقط",
+          "الغسل الواجب بعد طلوع الشمس",
+          "الطهارة البديلة بالصعيد الطيِّب عند عدم وجود الماء أو العجز عن استعماله",
+          "صيام أيام الحر الشديد"
+        ],
+        "explanation": "التيمم هو طهارة ترابية شرعها الله بديلة عن الوضوء أو الغسل عند فقد الماء أو المرض الذي يمنع استعماله.",
+        "ref": "القرآن الكريم ٤:٤٣ و ٥:٦"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What is Tayammum and when is it performed?",
+        "options": [
+          "It is a voluntary prayer performed during travel",
+          "It is the mandatory full bath after sunrise",
+          "It is ritual purification using clean earth or sand when water is unavailable or cannot be used",
+          "It is fasting during exceptionally hot days"
+        ],
+        "explanation": "Tayammum is dry ablution prescribed when water is lacking or medical reasons prevent its use, using clean soil or earth (sa'id tayyib).",
+        "ref": "Quran 4:43 and 5:6"
+      }
+    },
+    {
+      "id": "pr_JUM_117826",
+      "difficulty": "facile",
+      "arabic": "صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Quel est le principal mérite de la prière en groupe (jama'a) par rapport à la prière accomplie seul, selon les hadiths authentiques ?",
+        "options": [
+          "Elle dure deux fois moins longtemps",
+          "Elle est supérieure de vingt-sept degrés",
+          "Elle dispense de faire les prières surérogatoires",
+          "Elle efface tous les péchés de l'année"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la prière en congrégation dépasse en mérite la prière isolée de vingt-sept degrés (ou rangs).",
+        "ref": "Sahih al-Bukhari 645"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما الفضل العظيم لصلاة الجماعة مقارنة بصلاة الفرد (المنفرد)، كما ورد في الأحاديث الصحيحة؟",
+        "options": [
+          "تكون أقصر وقتاً بالنصف",
+          "تفضل صلاة الفذ بسبع وعشرين درجة",
+          "تعفي المسلم من صلاة النوافل",
+          "تمحو جميع ذنوب السنة"
+        ],
+        "explanation": "أخبر النبي ﷺ أن صلاة الجماعة تفضل صلاة الرجل وحدَهُ بسبع وعشرين درجة.",
+        "ref": "صحيح البخاري ٦٤٥"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What is the primary virtue of congregational prayer (jama'a) compared to praying alone, according to authentic hadiths?",
+        "options": [
+          "It takes half the time to complete",
+          "It is superior by twenty-seven degrees",
+          "It exempts one from voluntary prayers",
+          "It wipes away all the sins of the year"
+        ],
+        "explanation": "The Prophet ﷺ taught that praying in congregation is superior to praying alone by twenty-seven degrees.",
+        "ref": "Sahih al-Bukhari 645"
+      }
+    },
+    {
+      "id": "pr_SUJ_117827",
+      "difficulty": "moyen",
+      "arabic": "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Dans quelle position de la prière le serviteur est-il le plus proche de son Seigneur, selon un enseignement prophétique rapporté par Muslim ?",
+        "options": [
+          "Durant la prosternation (sujud)",
+          "Pendant la station debout (qiyam)",
+          "Au moment de réciter le tashahhud",
+          "Juste après la salutation finale"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Le moment où le serviteur est le plus proche de son Seigneur est lorsqu'il est prosterné. Multipliez donc les invocations alors. »",
+        "ref": "Sahih Muslim 482"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "في أي هيئة من هيئات الصلاة يكون العبد أقرب ما يكون إلى ربه، بحسب التوجيه النبوي؟",
+        "options": [
+          "أثناء السجوَد",
+          "أثناء القيام",
+          "عند جلوس التشهد",
+          "بعد التسليم مباشرة"
+        ],
+        "explanation": "قال النبي ﷺ: «أقرب ما يكون العبد من ربه وهو ساجد، فأكثروا الدعاء».",
+        "ref": "صحيح مسلم ٤٨٢"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "In which position of the prayer is a servant closest to his Lord, according to a prophetic teaching reported by Muslim?",
+        "options": [
+          "During prostration (sujud)",
+          "During the standing posture (qiyam)",
+          "At the moment of reciting the tashahhud",
+          "Right after the final salam"
+        ],
+        "explanation": "The Prophet ﷺ said: « The closest a servant is to his Lord is when he is in prostration, so increase your supplications then. »",
+        "ref": "Sahih Muslim 482"
+      }
+    }
+  ],
+  "rejected": []
+}

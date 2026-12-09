@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-36-12)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "mn_SALAM_ETIQUETTE_762184",
+  difficulty: "facile",
+  arabic: "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Selon le Prophète ﷺ, quelle est l\’une des manières de propager l\’amour et la paix entre les musulmans ?",
+    options: [
+      "Manger en silence",
+      "Répandre le Salam (salutation)",
+      "Courir dans la mosquée",
+      "Ne parler à personne"
+    ],
+    explanation: "Le Prophète ﷺ nous a encouragés à propager le Salam en disant \’Répandez le Salam entre vous\’. C\’est une clé importante pour l\’affection mutuelle.",
+    ref: "Sahih Muslim 54"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "عن النبي ﷺ، ما هي إحدى الطرق لنشر المحبة والسلام بين المسلمين؟",
+    options: [
+      "الأكل في صمت",
+      "إفشاء السلام",
+      "الجري في المسجد",
+      "عدم التحدث إلى أحد"
+    ],
+    explanation: "شجعنا النبي ﷺ على إفشاء السلام بيننا، وهو مفتاح عظيم للمحبة والأخوة.",
+    ref: "صحيح مسلم 54"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "According to the Prophet ﷺ, what is one of the ways to spread love and peace among Muslims?",
+    options: [
+      "Eating in silence",
+      "Spreading As-Salam (greetings)",
+      "Running in the mosque",
+      "Not speaking to anyone"
+    ],
+    explanation: "The Prophet ﷺ encouraged us to spread As-Salam among ourselves, which is a key to mutual affection.",
+    ref: "Sahih Muslim 54"
+  }
+},
+{
+  id: "mn_AWRAQ_MATIN_762185",
+  difficulty: "moyen",
+  arabic: "أَسْبَحْنَا وَأَسْبَحَ الْمُلْكُ لِلَّهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Parmi les invocations du matin rapportées dans le Sahih Muslim, que dit-on en se réveillant ou le matin ?",
+    options: [
+      "Nous voici au matin et le règne appartient à Allah",
+      "Louange à Allah qui nous a nourris sans effort",
+      "Ô Allah, pardonne-moi mes péchés cachés",
+      "Bismillah, je place ma confiance en Allah"
+    ],
+    explanation: "Parmi les formules authentiques du matin figure \’Asbahna wa asbah al-mulku lillah\’ (Nous voici au matin et le règne appartient à Allah).",
+    ref: "Sahih Muslim 2723"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "من أذكار الصباح الواردة في صحيح مسلم، ماذا يقول المسلم في صبحه؟",
+    options: [
+      "أصبحنا وأصبح الملك لله",
+      "الحمد لله الذي أطعمنا من غير حول منا",
+      "اللهم اغفر لي ذنوبي التي خفيت",
+      "بسم الله توكلت على الله"
+    ],
+    explanation: "من الأذكار الثابتة في الصباح \’أصبحنا وأصبح الملك لله\’.",
+    ref: "صحيح مسلم 2723"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "Among the morning supplications reported in Sahih Muslim, what is said in the morning?",
+    options: [
+      "We have reached the morning and at this very time unto Allah belongs all sovereignty",
+      "Praise be to Allah who fed us without any effort from us",
+      "O Allah, forgive me my hidden sins",
+      "Bismillah, I place my trust in Allah"
+    ],
+    explanation: "Among the authentic morning formulas is \’Asbahna wa asbah al-mulku lillah\’.",
+    ref: "Sahih Muslim 2723"
+  }
+},
+{
+  id: "mn_SORTE_MAISON_762186",
+  difficulty: "facile",
+  arabic: "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que dit-on traditionnellement en sortant de chez soi pour placer sa journée sous la protection d\’Allah ?",
+    options: [
+      "Al-Hamdulillah pour chaque bienfait",
+      "SubhanAllah wa bihamdihi",
+      "Bismillah, tawakkaltu \’ala Allah",
+      "La hawla wa la quwwata illa billah"
+    ],
+    explanation: "En sortant de chez soi, il est sunna de dire : \’Bismillah, tawakkaltu \’ala Allah, wa la hawla wa la quwwata illa billah\’.",
+    ref: "Sunan Abi Dawud 5095"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا يقول المسلم عند الخروج من منزله ليكون في حفظ الله ورعايته؟",
+    options: [
+      "الحمد لله على كل نعمة",
+      "سبحان الله وبحمده",
+      "بسم الله توكلت على الله",
+      "لا حول ولا قوة إلا بالله"
+    ],
+    explanation: "من السنة عند الخروج من البيت قول: \’بسم الله توكلت على الله، ولا حول ولا قوة إلا بالله\’.",
+    ref: "سنن أبي داود 5095"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is traditionally said when leaving one\’s home to place oneself under Allah\’s protection?",
+    options: [
+      "Al-Hamdulillah for every blessing",
+      "SubhanAllah wa bihamdihi",
+      "Bismillah, tawakkaltu \’ala Allah",
+      "La hawla wa la quwwata illa billah"
+    ],
+    explanation: "When leaving the house, it is the Sunnah to say: \’Bismillah, tawakkaltu \’ala Allah\’.",
+    ref: "Sunan Abi Dawud 5095"
+  }
+},
+{
+  id: "mn_VISITE_MALADE_762187",
+  difficulty: "moyen",
+  arabic: "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation le Prophète ﷺ prononçait-il lorsqu\’il visitait une personne malade ?",
+    options: [
+      "Qu\’Allah te guérisse immédiatement",
+      "La ba\’sa tahurun in sha Allah",
+      "Puisse ta maladie disparaître ce soir",
+      "Inna lillahi wa inna ilayhi raji\’un"
+    ],
+    explanation: "Le Prophète ﷺ disait au malade : \’La ba\’sa tahurun in sha Allah\’ (Pas de mal, c\’est une purification si Allah le veut).",
+    ref: "Sahih al-Bukhari 5656"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الدعاء الذي كان النبي ﷺ يقوله إذا عاد مريضاً؟",
+    options: [
+      "شفاك الله فوراً",
+      "لا بأس طهور إن شاء الله",
+      "ذهب مرضك الليلة",
+      "إنا لله وإنا إليه راجعون"
+    ],
+    explanation: "كان النبي ﷺ يقول للمريض: \’لا بأس طهور إن شاء الله\’.",
+    ref: "صحيح البخاري 5656"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What supplication did the Prophet ﷺ make when visiting a sick person?",
+    options: [
+      "May Allah heal you immediately",
+      "La ba\’sa tahurun in sha Allah",
+      "May your illness leave tonight",
+      "Inna lillahi wa inna ilayhi raji\’un"
+    ],
+    explanation: "The Prophet ﷺ would say to the sick: \’La ba\’sa tahurun in sha Allah\’ (No harm, it is a purification, if Allah wills).",
+    ref: "Sahih al-Bukhari 5656"
+  }
+},
+{
+  id: "mn_REPAS_ETIQUETTE_762188",
+  difficulty: "facile",
+  arabic: "كُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que recommanda le Prophète ﷺ au jeune Umar ibn Abi Salamah lorsqu\’ils mangeaient ensemble ?",
+    options: [
+      "Mange rapidement avant les autres",
+      "Mange avec ta main gauche",
+      "Mange ce qui est au milieu du plat",
+      "Mange avec ta main droite et mange de ce qui est près de toi"
+    ],
+    explanation: "Le Prophète ﷺ lui enseigna les bonnes manières en disant : \’Ô jeune homme, prononce le nom d\’Allah, mange avec ta main droite et mange de ce qui est devant toi.\’",
+    ref: "Sahih al-Bukhari 5376"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا قال النبي ﷺ لعمر بن أبي سلمة رضي الله عنه عندما كان يأكل معه؟",
+    options: [
+      "كل بسرعة قبل الآخرين",
+      "كل بيدك اليسرى",
+      "كل مما يلي وسط القصعة",
+      "سم الله وكل بيمينك وكل مما يليك"
+    ],
+    explanation: "علم النبي ﷺ آداب الطعام فقال: \’يا غلام، سم الله، وكل بيمينك، وكل مما يليك\’.",
+    ref: "صحيح البخاري 5376"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What did the Prophet ﷺ advise young Umar ibn Abi Salamah while they were eating together?",
+    options: [
+      "Eat quickly before the others",
+      "Eat with your left hand",
+      "Eat from the middle of the dish",
+      "Eat with your right hand and eat what is near you"
+    ],
+    explanation: "The Prophet ﷺ taught him table manners by saying: \’O young boy, mention Allah\’s Name, eat with your right hand, and eat from what is near you.\’",
+    ref: "Sahih al-Bukhari 5376"
+  }
+},
+{
+  id: "mn_PLUIE_ETIQUETTE_762189",
+  difficulty: "moyen",
+  arabic: "اللَّهُمَّ صَيِّبًا نَافِعًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation prononçait le Prophète ﷺ lorsqu\’il voyait la pluie tomber ?",
+    options: [
+      "Ô Allah, une pluie abondante et utile",
+      "Ô Allah, protège-nous contre le tonnerre",
+      "Ô Allah, fais cesser cette pluie",
+      "Louange à Allah pour ce froid"
+    ],
+    explanation: "Lorsque la pluie tombait, le Prophète ﷺ disait : \’Allahumma sayyiban nafi\’an\’ (Ô Allah, répands une pluie bienfaisante et utile).",
+    ref: "Sahih al-Bukhari 1032"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الدعاء الذي كان يقوله النبي ﷺ إذا رأى المطر ينزل؟",
+    options: [
+      "اللهم صيباً نافعاً",
+      "اللهم احفظنا من الرعد",
+      "اللهم اصرف عنا هذا المطر",
+      "الحمد لله على هذا البرد"
+    ],
+    explanation: "كان النبي ﷺ يقول إذا رأى المطر: \’اللهم صيباً نافعاً\’.",
+    ref: "صحيح البخاري 1032"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What supplication did the Prophet ﷺ make when he saw rain falling?",
+    options: [
+      "O Allah, (bring) beneficial rain clouds",
+      "O Allah, protect us from the thunder",
+      "O Allah, stop this rain",
+      "Praise be to Allah for this cold weather"
+    ],
+    explanation: "When the rain fell, the Prophet ﷺ would say: \’Allahumma sayyiban nafi\’an\’ (O Allah, make it a beneficial rain).",
+    ref: "Sahih al-Bukhari 1032"
+  }
+},
+{
+  id: "mn_SALUT_ISLAM_762190",
+  difficulty: "facile",
+  arabic: "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle est la salutation complète enseignée et encouragée par l\’Islam entre croyants ?",
+    options: [
+      "Bonjour et bienvenue",
+      "As-salamu \’alaykum wa rahmatullah",
+      "Que ta journée soit bénie",
+      "La paix soit sur notre communauté"
+    ],
+    explanation: "La salutation prophétique complète est \’As-salamu \’alaykum wa rahmatullah\’ (et même \’wa barakatuh\’), qui apporte des récompenses immenses.",
+    ref: "Sunan Abi Dawud 5195"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هي التحية الكاملة التي علمنا إياها الإسلام بين المؤمنين؟",
+    options: [
+      "صباح الخير وأهلاً بك",
+      "السلام عليكم ورحمة الله",
+      "طاب يومك بالبركات",
+      "السلام على مجتمعنا"
+    ],
+    explanation: "التحية النبوية الكاملة هي \’السلام عليكم ورحمة الله\’ (وتزاد \’وبركاته\’)، ولها أجر عظيم.",
+    ref: "سنن أبي داود 5195"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is the complete greeting taught and encouraged by Islam between believers?",
+    options: [
+      "Good morning and welcome",
+      "As-salamu \’alaykum wa rahmatullah",
+      "May your day be blessed",
+      "Peace be upon our community"
+    ],
+    explanation: "The complete prophetic greeting is \’As-salamu \’alaykum wa rahmatullah\’, which carries immense rewards.",
+    ref: "Sunan Abi Dawud 5195"
+  }
+},
+{
+  id: "mn_FIN_REPAS_762191",
+  difficulty: "moyen",
+  arabic: "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle formule de louange prononçait le Prophète ﷺ après avoir terminé son repas ?",
+    options: [
+      "Bismillah wa Alhamdulillah",
+      "SubhanAllah al-\’Azim",
+      "Al-hamdu lillahil-ladhi at\’amana wa saqana",
+      "Rabbana wa lakal-hamd"
+    ],
+    explanation: "Après avoir mangé, le Prophète ﷺ disait souvent : \’Al-hamdu lillahil-ladhi at\’amana wa saqana wa ja\’alana muslimin\’.",
+    ref: "Sunan Abi Dawud 3850"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الدعاء أو الحمد الذي كان يقوله النبي ﷺ بعد الانتهاء من الطعام؟",
+    options: [
+      "بسم الله والحمد لله",
+      "سبحان الله العظيم",
+      "الحمد لله الذي أطعمنا وسقانا",
+      "ربنا ولك الحمد"
+    ],
+    explanation: "بعد الفراغ من الطعام، كان النبي ﷺ يقول: \’الحمد لله الذي أطعمنا وسقانا وجعلنا مسلمين\’.",
+    ref: "سنن أبي داود 3850"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What words of praise did the Prophet ﷺ say after finishing his meal?",
+    options: [
+      "Bismillah wa Alhamdulillah",
+      "SubhanAllah al-\’Azim",
+      "Praise be to Allah Who has fed us and given us drink",
+      "Rabbana wa lakal-hamd"
+    ],
+    explanation: "After eating, the Prophet ﷺ would often say: \’Praise be to Allah Who has fed us, given us drink, and made us Muslims.\’",
+    ref: "Sunan Abi Dawud 3850"
+  }
+},

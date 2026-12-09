@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-28-19)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_MIGRATION_101",
+  difficulty: "facile",
+  arabic: "ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel compagnon a accompagné le Prophète ﷺ lors de sa migration (Hadjra) vers Médine et s\’est caché avec lui dans la grotte ?",
+    options: [
+      "\’Umar ibn al-Khattab",
+      "Abu Bakr as-Siddiq",
+      "\’Ali ibn Abi Talib",
+      "Uthman ibn Affan"
+    ],
+    explanation: "Abu Bakr as-Siddiq fut le fidèle compagnon du Prophète ﷺ lors de la Hijra, mentionné indirectement dans le Coran comme le deuxième des deux dans la grotte.",
+    ref: "Sahih al-Bukhari 3653"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الذي رافق النبي ﷺ في هجرته إلى المدينة واختبأ معه في الغار؟",
+    options: [
+      "عمر بن الخطاب",
+      "أبو بكر الصديق",
+      "علي بن أبي طالب",
+      "عثمان بن عفان"
+    ],
+    explanation: "أبو بكر الصديق رضي الله عنه كان رفيق النبي ﷺ في الهجرة، وهو الذي ذكر في القرآن الكريم (ثاني اثنين إذ هما في الغار).",
+    ref: "صحيح البخاري 3653"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which Companion accompanied the Prophet ﷺ during his migration to Medina and hid with him in the cave?",
+    options: [
+      "\’Umar ibn al-Khattab",
+      "Abu Bakr as-Siddiq",
+      "\’Ali ibn Abi Talib",
+      "\’Uthman ibn Affan"
+    ],
+    explanation: "Abu Bakr as-Siddiq was the loyal companion of the Prophet ﷺ during the Hijra and was with him in the cave.",
+    ref: "Sahih al-Bukhari 3653"
+  }
+},
+{
+  id: "cp_UMAR_SHAYTAN_102",
+  difficulty: "moyen",
+  arabic: "مَا سَلَكَ عُمَرُ فَجًّا إِلَّا سَلَكَ شَيْطَانُ فَجًّا غَيْرَهُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Selon un hadith authentique rapporté par Sa\’d ibn Abi Waqqas, que disait le Prophète ﷺ à propos de la fermeté de \’Umar ibn al-Khattab face au Diable ?",
+    options: [
+      "Que \’Umar n\’avait jamais peur du danger.",
+      "Que \’Umar était le plus fort physiquement.",
+      "Que Shaytan empruntait un autre chemin que celui de \’Umar.",
+      "Que \’Umar chassait les djinns de Médine."
+    ],
+    explanation: "Le Prophète ﷺ a indiqué la grande piété et l\’aura de \’Umar au point que le Shaytan évitait le chemin qu\’empruntait \’Umar.",
+    ref: "Sahih al-Bukhari 3294"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "وفقاً لحديث صحيح رواه سعد بن أبي وقاص، ماذا كان النبي ﷺ يقول عن هيبة عمر بن الخطاب رضي الله عنه؟",
+    options: [
+      "أن عمر لا يخاف قط",
+      "أن عمر أقوى الناس جسداً",
+      "أن الشيطان يسلك فجاً غير فج عمر",
+      "أن عمر يطرد الجن من المدينة"
+    ],
+    explanation: "بيّن النبي ﷺ قوة إيمان عمر رضي الله عنه حتى إن الشيطان يفر من الطريق الذي يسلكه.",
+    ref: "صحيح البخاري 3294"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "According to an authentic hadith narrated by Sa\’d ibn Abi Waqqas, what did the Prophet ﷺ say regarding \’Umar ibn al-Khattab and Satan?",
+    options: [
+      "That \’Umar was never afraid of danger.",
+      "That \’Umar was the strongest physically.",
+      "That Satan would take a different path from the one \’Umar took.",
+      "That \’Umar banished jinn from Medina."
+    ],
+    explanation: "The Prophet ﷺ highlighted \’Umar\’s firm righteousness to the extent that Satan would avoid the path \’Umar walked upon.",
+    ref: "Sahih al-Bukhari 3294"
+  }
+},
+{
+  id: "cp_UTHMAN_NOORAYN_103",
+  difficulty: "moyen",
+  arabic: "ذُو النُّورَيْنِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel surnom particulier est attribué à \’Uthman ibn Affan en raison de son mariage successif avec deux des filles du Prophète ﷺ ?",
+    options: [
+      "Asadullah (Le lion d\’Allah)",
+      "Sayfullah (L\’épée d\’Allah)",
+      "Ameen al-Ummah (Le digne de confiance de la communauté)",
+      "Dhun-Nurayn (Celui aux deux lumières)"
+    ],
+    explanation: "\’Uthman ibn Affan fut surnommé Dhun-Nurayn car il épousa Ruqayyah puis, après son décès, Umm Kulthum, toutes deux filles du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari (Kitab al-Fada\’il al-Sahaba)"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب المميز الذي أُطلق على عثمان بن عفان رضي الله عنه لتزوجه ابنتي النبي ﷺ تباعاً؟",
+    options: [
+      "أسد الله",
+      "سيف الله",
+      "أمين الأمة",
+      "ذو النورين"
+    ],
+    explanation: "لقب عثمان رضي الله عنه بذي النورين لأنه تزوج رقية ثم أم كلثوم رضي الله عنهما ابنتي رسول الله ﷺ.",
+    ref: "صحيح البخاري (كتاب مناقب الصحابة)"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What special title was given to \’Uthman ibn Affan because he married two of the Prophet\’s ﷺ daughters successively?",
+    options: [
+      "Asadullah (The Lion of Allah)",
+      "Sayfullah (The Sword of Allah)",
+      "Ameen al-Ummah (The Trustworthy of the Ummah)",
+      "Dhun-Nurayn (Possessor of the Two Lights)"
+    ],
+    explanation: "\’Uthman ibn Affan was called Dhun-Nurayn because he married Ruqayyah and, after her passing, Umm Kulthum, daughters of the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari (Book of the Virtues of the Companions)"
+  }
+},
+{
+  id: "cp_ALI_KHYBAR_104",
+  difficulty: "moyen",
+  arabic: "لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Lors de la bataille de Khaybar, à qui le Prophète ﷺ a-t-il confié l\’étendard en disant qu\’il aimait Allah et Son Messager ?",
+    options: [
+      "\’Ali ibn Abi Talib",
+      "Hamza ibn Abd al-Muttalib",
+      "Zayd ibn Harithah",
+      "Abu Ubaidah ibn al-Jarrah"
+    ],
+    explanation: "Le jour de Khaybar, le Prophète ﷺ remit l\’étendard à \’Ali ibn Abi Talib après avoir annoncé qu\’Allah donnerait la victoire par son intermédiaire.",
+    ref: "Sahih al-Bukhari 3702"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "في غزوة خيبر، لمن أعطى النبي ﷺ الراية وقال إنه يحب الله ورسوله ويحبه الله ورسوله؟",
+    options: [
+      "علي بن أبي طالب",
+      "حمزة بن عبد المطلب",
+      "زيد بن حارثة",
+      "أبو عبيدة بن الجراح"
+    ],
+    explanation: "أعطى النبي ﷺ الراية لعلي بن أبي طالب رضي الله عنه يوم خيبر ففتح الله على يديه.",
+    ref: "صحيح البخاري 3702"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "During the Battle of Khaybar, to whom did the Prophet ﷺ give the banner, stating that he loved Allah and His Messenger?",
+    options: [
+      "\’Ali ibn Abi Talib",
+      "Hamza ibn Abd al-Muttalib",
+      "Zayd ibn Harithah",
+      "Abu Ubaidah ibn al-Jarrah"
+    ],
+    explanation: "On the day of Khaybar, the Prophet ﷺ gave the standard to \’Ali ibn Abi Talib, declaring his love for Allah and His Messenger.",
+    ref: "Sahih al-Bukhari 3702"
+  }
+},
+{
+  id: "cp_BILAL_FOOTSTEPS_105",
+  difficulty: "facile",
+  arabic: "سَمِعْتُ دَفَّ نَعْلَيْكَ فِي الْجَنَّةِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel illustre compagnon, ancien esclave et premier muezzin de l\’Islam, le Prophète ﷺ a-t-il entendu marcher devant lui au Paradis ?",
+    options: [
+      "Zayd ibn Harithah",
+      "Bilal ibn Rabah",
+      "Ammar ibn Yasir",
+      "Suhayb ar-Rumi"
+    ],
+    explanation: "Le Prophète ﷺ demanda à Bilal quelle était son œuvre la plus espérée, car il avait entendu le bruit de ses pas devant lui au Paradis.",
+    ref: "Sahih al-Bukhari 1149"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الجليل المؤذن الذي سمع النبي ﷺ صوت نعله بين يديه في الجنة؟",
+    options: [
+      "زيد بن حارثة",
+      "بلال بن رباح",
+      "عمار بن ياسر",
+      "صيب الرومي"
+    ],
+    explanation: "بلال بن رباح رضي الله عنه, مؤذن الرسول ﷺ، بشره النبي ﷺ بسماع صوت نعله في الجنة لرجاء عمل صالح يداوم عليه.",
+    ref: "صحيح البخاري 1149"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which noble companion, a former slave and the first mu\’adhdhin of Islam, did the Prophet ﷺ hear walking ahead of him in Paradise?",
+    options: [
+      "Zayd ibn Harithah",
+      "Bilal ibn Rabah",
+      "\’Ammar ibn Yasir",
+      "Suhayb ar-Rumi"
+    ],
+    explanation: "The Prophet ﷺ heard the footsteps of Bilal ibn Rabah in Paradise and asked him about his most hopeful deed.",
+    ref: "Sahih al-Bukhari 1149"
+  }
+},
+{
+  id: "cp_KHADIJA_SALAM_106",
+  difficulty: "moyen",
+  arabic: "اقْرَأْ عَلَيْهَا السَّلَامَ مِنْ رَبِّهَا وَمِنِّي",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel message l\’ange Jibril (Gabriel) a-t-il transmis au Prophète ﷺ pour Khadija bint Khuwaylid ?",
+    options: [
+      "Qu\’elle construirait une maison en or au Paradis.",
+      "Qu\’elle serait la reine des femmes du monde.",
+      "De lui transmettre le salut de la part d\’Allah et de Sa part.",
+      "Qu\’elle devait voyager pour propager l\’Islam."
+    ],
+    explanation: "Jibril informa le Prophète ﷺ que le Seigneur transmettait Ses salutations à Khadija, et le Prophète ﷺ fit de même.",
+    ref: "Sahih al-Bukhari 3820"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما الرسالة التي أبلغها جبريل عليه السلام للنبي ﷺ ليبلغها إلى أم المؤمنين خديجة بنت خويلد؟",
+    options: [
+      "أنها ستكون أماً لكل المؤمنين في الجنة",
+      "أن الله يبني لها بيتاً من قصب",
+      "أن تقرأ السلام على ربها ومن النبي ﷺ",
+      "أن يقرأ عليها السلام من ربها ومنه ﷺ"
+    ],
+    explanation: "أمر جبريل النبي ﷺ أن يقرأ على خديجة رضي الله عنها السلام من ربها ومنه ﷺ لبشراها ببيت في الجنة.",
+    ref: "صحيح البخاري 3820"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What message did the angel Jibril (Gabriel) convey to the Prophet ﷺ regarding Khadija bint Khuwaylid?",
+    options: [
+      "That she would build a golden house in Paradise.",
+      "That she was the queen of the women of the world.",
+      "To convey greetings of peace to her from her Lord and from him.",
+      "That she should travel to spread Islam."
+    ],
+    explanation: "Jibril told the Prophet ﷺ that Allah sends His greetings of peace to Khadija, and the Prophet ﷺ conveyed it to her along with his own.",
+    ref: "Sahih al-Bukhari 3820"
+  }
+},
+{
+  id: "cp_TEN_PARADISE_107",
+  difficulty: "difficile",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "D\’après le célèbre hadith rapporté par Sa\’id ibn Zayd, combien de compagnons éminents ont été nommément annoncés comme promis au Paradis lors de la même assise ?",
+    options: [
+      "4 compagnons",
+      "7 compagnons",
+      "12 compagnons",
+      "10 compagnons"
+    ],
+    explanation: "Ce groupe célèbre est connu sous le nom des « Dix promus au Paradis » (Al-\’Asharah al-Mubashsharun bil-Jannah), listés par le Prophète ﷺ.",
+    ref: "Sunan at-Tirmidhi 3748"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "بحسب الحديث الشهير الذي رواه سعيد بن زيد، كم عدد الصحابة الكرام الذين بشّرهم النبي ﷺ بالجنة في مجلس واحد؟",
+    options: [
+      "أربعة صحابة",
+      "سبعة صحابة",
+      "اثنا عشر صحابياً",
+      "عشرة صحابة"
+    ],
+    explanation: "هم العشرة المبشرون بالجنة المذكورون صراحة في روايات أهل السنن كحديث سعيد بن زيد رضي الله عنه.",
+    ref: "سنن الترمذي 3748"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "According to the famous hadith narrated by Sa\’id ibn Zayd, how many prominent companions were explicitly given glad tidings of Paradise in a single gathering?",
+    options: [
+      "4 companions",
+      "7 companions",
+      "12 companions",
+      "10 companions"
+    ],
+    explanation: "This well-known group is referred to as the Ten Promised Paradise (Al-\’Asharah al-Mubashsharun bil-Jannah).",
+    ref: "Sunan at-Tirmidhi 3748"
+  }
+},
+{
+  id: "cp_SAAD_SAHABA_108",
+  difficulty: "difficile",
+  arabic: "فِدَاكَ أَبِي وَأُمِّي",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Lors de la bataille de Uhud, le Prophète ﷺ s\’est adressé à Sa\’d ibn Abi Waqqas en lui lançant une formule d\’estime suprême qu\’il n\’a dite qu\’à lui :",
+    options: [
+      "« Tire, que mon père et ma mère te soient sacrifiés ! »",
+      "« Tu es le cavalier le plus courageux de cette armée ! »",
+      "« Ne crains rien, la victoire est acquise ! »",
+      "« Reste derrière moi pour me protéger ! »"
+    ],
+    explanation: "Ali ibn Abi Talib a rapporté qu\’il n\’a jamais entendu le Prophète ﷺ dire « Que mon père et ma mère te soient sacrifiés » à un autre que Sa\’d ibn Abi Waqqas.",
+    ref: "Sahih al-Bukhari 3723"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "في غزوة أحد، خاطب النبي ﷺ سعد بن أبي وقاص بعبارة تقدير عظيمة لم يقلها لغيره، فما هي؟",
+    options: [
+      "« ارمِ، فداك أبي وأمي! »",
+      "« أنت أشجع الفرسان اليوم! »",
+      "« لا تخف النصر حليفك! »",
+      "« قف خلفي لأحميك! »"
+    ],
+    explanation: "روى علي رضي الله عنه أنه لم يسمع النبي ﷺ يجمع أبويه لأحد غير سعد بن أبي وقاص يوم أحد وهو يرمي بالنبل.",
+    ref: "صحيح البخاري 3723"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "During the Battle of Uhud, the Prophet ﷺ addressed Sa\’d ibn Abi Waqqas with a unique phrase of extreme honour that he said to no one else:",
+    options: [
+      "\’Shoot, may my father and mother be sacrificed for you!\’",
+      "\’You are the bravest horseman in this army!\’",
+      "\’Fear nothing, victory is ours!\’",
+      "\’Stay behind me to protect me!\’"
+    ],
+    explanation: "\’Ali ibn Abi Talib reported that he never heard the Prophet ﷺ say \’May my father and mother be sacrificed for you\’ to anyone other than Sa\’d.",
+    ref: "Sahih al-Bukhari 3723"
+  }
+},

@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prophets",
+  "generatedAt": "2026-12-09T22:28:14.494Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pp_MOUSSA_NUITS_01",
+      "difficulty": "moyen",
+      "arabic": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Combien de nuits Allah a-t-Il donné rendez-vous à Moïse (Moussa) sur le monte Sinai ?",
+        "options": [
+          "Trente nuits",
+          "Quarante nuits",
+          "Cinquante nuits",
+          "Dix nuits"
+        ],
+        "explanation": "Allah a accordé un rendez-vous de quarante nuits à Moussa (que la paix soit sur lui) sur la montagne, comme mentionné dans le Coran.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم ليلة واعد الله موسى عليه السلام؟",
+        "options": [
+          "ثلاثين ليلة",
+          "أربعين ليلة",
+          "خمسين ليلة",
+          "عشراً"
+        ],
+        "explanation": "واعد الله موسى عليه السلام أربعين ليلة كما ورد في القرآن الكريم.",
+        "ref": "القرآن 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "For how many nights did Allah appoint a meeting with Moses (Musa)?",
+        "options": [
+          "Thirty nights",
+          "Forty nights",
+          "Fifty nights",
+          "Ten nights"
+        ],
+        "explanation": "Allah appointed a period of forty nights for Moses (peace be upon him) as mentioned in the Quran.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_LIVRE_02",
+      "difficulty": "facile",
+      "arabic": "وَءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel livre a été donné au prophète Moïse (Moussa) pour guider son peuple ?",
+        "options": [
+          "L'Évangile (Injeil)",
+          "Le Coran",
+          "La Thora (Tawrat)",
+          "Les Psaumes (Zabur)"
+        ],
+        "explanation": "Allah a révélé la Thora à Moussa afin que les Enfants d'Israël soient guidés.",
+        "ref": "Coran 2:53"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الكتاب الذي أنزل على النبي موسى عليه السلام؟",
+        "options": [
+          "الإنجيل",
+          "القرآن",
+          "التوراة",
+          "الزبور"
+        ],
+        "explanation": "أنزل الله التوراة على موسى عليه السلام ليكون هدى لبني إسرائيل.",
+        "ref": "القرآن 2:53"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Which book was given to the Prophet Moses (Musa) to guide his people?",
+        "options": [
+          "The Gospel (Injeel)",
+          "The Quran",
+          "The Torah (Tawrat)",
+          "The Psalms (Zabur)"
+        ],
+        "explanation": "Allah revealed the Torah to Moses so that people could be guided.",
+        "ref": "Quran 2:53"
+      }
+    },
+    {
+      "id": "pp_VEAU_OR_03",
+      "difficulty": "moyen",
+      "arabic": "ٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Qu'ont adopté par erreur les Enfants d'Israël comme idole en l'absence de Moussa ?",
+        "options": [
+          "Un veau en or",
+          "Une statue en pierre",
+          "Un taureau en argent",
+          "Un serpent de bronze"
+        ],
+        "explanation": "Pendant l'absence de Moussa monté sur la montagne, une partie du peuple a adoré un veau façonné avec des bijoux.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا اتخذ بنو إسرائيل معبوداً في غياب موسى عليه السلام؟",
+        "options": [
+          "عجلاً جسداً لها خوار",
+          "تمثالاً من حجر",
+          "ثوراً من فضة",
+          "ثعباناً من نحاس"
+        ],
+        "explanation": "عبد بنو إسرائيل العجل الذي اتخذوه من حليهم في غياب موسى عليه السلام.",
+        "ref": "القرآن 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did the Children of Israel mistakenly take as an object of worship in the absence of Moses?",
+        "options": [
+          "A golden calf",
+          "A stone statue",
+          "A silver bull",
+          "A bronze serpent"
+        ],
+        "explanation": "During the absence of Moses on the mountain, some people wrongfully worshipped a calf made from jewelry.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_VOIR_ALLAH_04",
+      "difficulty": "difficile",
+      "arabic": "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةً",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle fut la conséquence de la demande excessive de certains membres du peuple de Moussa voulant voir Allah clairement ?",
+        "options": [
+          "Ils furent transformés en singes",
+          "Un déluge les emporta",
+          "La foudre les saisit sous leurs yeux",
+          "Une obscurité totale les frappa"
+        ],
+        "explanation": "Le Coran rapporte que la foudre (ou un cri fulgurant) les a saisis alors qu'ils regardaient, à cause de leur défi.",
+        "ref": "Coran 2:55"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا أخذ الذين قالوا لن موسى لن نؤمن لك حتى نرى الله جهرة؟",
+        "options": [
+          "مسخو قردة وخنازير",
+          "أغرقهم الطوفان",
+          "أخذتهم الصاعقة وهم ينظرون",
+          "أصابتهم ظلمة شديدة"
+        ],
+        "explanation": "أخذت الصاعقة القوم الذين طلبوا رؤية الله جهرة وهم ينظرون بسبب تعنتهم.",
+        "ref": "القرآن 2:55"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What consequence befell those who demanded of Moses, 'We will not believe you until we see Allah outright'?",
+        "options": [
+          "They were turned into apes",
+          "A flood overtook them",
+          "A thunderbolt struck them while they looked on",
+          "Total darkness fell upon them"
+        ],
+        "explanation": "The Quran states that a thunderbolt (or blinding flash) seized them while they were looking, due to their rebellious demand.",
+        "ref": "Quran 2:55"
+      }
+    },
+    {
+      "id": "pp_NOUVEL_TFA_05",
+      "difficulty": "moyen",
+      "arabic": "فَتَابَ عَلَيْكُمْ ۚ إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle attitude Moussa a-t-il conseillé à son peuple après leur faute avec le veau ?",
+        "options": [
+          "De s'isoler dans le désert sans rien dire",
+          "De revenir repentants vers leur Créateur",
+          "De quitter immédiatement l'Égypte pour toujours",
+          "De construire un nouveau temple"
+        ],
+        "explanation": "Moussa leur a ordonné de revenir vers leur Créateur par un repentir sincère après avoir commis cette injustice.",
+        "ref": "Coran 2:54"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا طلب موسى من قومه بعد توبتهم من عبادة العجل؟",
+        "options": [
+          "الاعتزال في الصحراء",
+          "التوبة إلى بارئهم",
+          "مغادرة مصر فوراً",
+          "بناء معبد جديد"
+        ],
+        "explanation": "أرشدهم موسى عليه السلام إلى التوبة النصوحة والرجوع إلى الخالق سبحانه.",
+        "ref": "القرآن 2:54"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did Moses advise his people to do after their grave mistake regarding the calf?",
+        "options": [
+          "To isolate themselves in the desert in silence",
+          "To turn back in repentance to their Creator",
+          "To leave Egypt immediately forever",
+          "To build a new place of worship"
+        ],
+        "explanation": "Moses urged them to return in sincere repentance to their Creator after wronging themselves.",
+        "ref": "Quran 2:54"
+      }
+    },
+    {
+      "id": "pp_GENEROSITE_RAMADAN_06",
+      "difficulty": "moyen",
+      "arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Selon le hadith d'Ibn Abbas, à quel moment le Prophète ﷺ était-il encore plus généreux que d'habitude ?",
+        "options": [
+          "Pendant le pèlerinage (Hajj)",
+          "Le jour du vendredi",
+          "Pendant le mois de Ramadan",
+          "Lors des batailles"
+        ],
+        "explanation": "Le Prophète ﷺ était le plus généreux des hommes, et sa générosité atteignait son maximum pendant le mois de Ramadan lorsque Jibril le rencontrait chaque nuit pour réviser le Coran.",
+        "ref": "Sahih al-Bukhari 6"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "متى كان النبي صلى الله عليه وسلم يكون أجود ما يكون بحسب حديث ابن عباس؟",
+        "options": [
+          "أيام الحج والعمرة",
+          "يوم الجمعة المبارك",
+          "في شهر رمضان",
+          "أيام الغزوات"
+        ],
+        "explanation": "كان النبي صلى الله عليه وسلم أجود الناس، وكان أجود ما يكون في رمضان حين يلقاه جبريل فيدارسه القرآن.",
+        "ref": "صحيح البخاري 6"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "According to the hadith narrated by Ibn Abbas, when was the Prophet ﷺ most generous?",
+        "options": [
+          "During the pilgrimage (Hajj)",
+          "On Fridays",
+          "During the month of Ramadan",
+          "During military expeditions"
+        ],
+        "explanation": "The Prophet ﷺ was the most generous of people, and he was even more generous during Ramadan when Gabriel would meet him every night to study the Quran.",
+        "ref": "Sahih al-Bukhari 6"
+      }
+    },
+    {
+      "id": "pp_DEBUT_wahy_07",
+      "difficulty": "difficile",
+      "arabic": "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Sous quelle forme a débuté la Révélation (Wahy) pour le Prophète Muhammad ﷺ ?",
+        "options": [
+          "Des visions ou rêves véridiques clairs comme l'aube",
+          "Une voix directe sans intermédiaire",
+          "La vision de l'ange Jibril sous sa vraie forme céleste",
+          "Un message écrit tombé du ciel"
+        ],
+        "explanation": "Aïcha (qu'Allah l'agrée) rapporte que le début de la Révélation s'est fait par de bonnes visions pieuses (rêves véridiques) qui se realizaient toujours exactement comme l'aube.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "بأي شيء بدأ الوحي إلى رسول الله صلى الله عليه وسلم أول ما بدئ به؟",
+        "options": [
+          "الرؤيا الصالحة في النوم مثل فلق الصبح",
+          "سماع كلام الله بلا واسطة",
+          "رؤية جبريل عليه السلام بصورته الملكية",
+          "نزول صحيفة من السماء"
+        ],
+        "explanation": "بدئ رسول الله صلى الله عليه وسلم بالرؤيا الصالحة، فكان لا يرى رؤيا إلا جاءت مثل فلق الصبح.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "In what form did the Divine Inspiration (Wahy) first begin for the Prophet Muhammad ﷺ?",
+        "options": [
+          "True and clear dreams resembling the break of dawn",
+          "A direct voice without any intermediary",
+          "Seeing the angel Gabriel in his true celestial form",
+          "A written message dropped from the sky"
+        ],
+        "explanation": "Aisha (may Allah be pleased with her) narrated that the beginning of the revelation was through good, true dreams that came true like daylight.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "pp_INTENTION_08",
+      "difficulty": "facile",
+      "arabic": "إِنَّمَا الأَعْمَالُ بِالنَّيَّاتِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel célèbre enseignement du Prophète ﷺ nous rappelle que nos actions dépendent de notre intention ?",
+        "options": [
+          "Le pèlerinage est le sommet de l'Islam",
+          "Les actes ne valent que par leurs intentions",
+          "Le musulman est le frère du musulman",
+          "La propreté fait partie de la foi"
+        ],
+        "explanation": "C'est le tout premier hadith du Sahih al-Bukhari rapporté par Omar ibn al-Khattab, fondamental pour toute adoration.",
+        "ref": "Sahih al-Bukhari 1"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الحديث الشريف الذي يبين أن قيمة الأعمال مرتبطة بالقصد والنية؟",
+        "options": [
+          "الدين النصيحة",
+          "إنما الأعمال بالنيات",
+          "المسلم من سلم المسلمون من لسانه",
+          "الطهور شطر الإيمان"
+        ],
+        "explanation": "هو الحديث الأول في صحيح البخاري عن عمر بن الخطاب رضي الله عنه أن النبي صلى الله عليه وسلم قال: «إنما الأعمال بالنيات».",
+        "ref": "صحيح البخاري 1"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Which famous saying of the Prophet ﷺ teaches us that deeds are judged by intentions?",
+        "options": [
+          "Pilgrimage is the peak of Islam",
+          "Actions are judged by intentions",
+          "A Muslim is the brother of a Muslim",
+          "Cleanliness is half of faith"
+        ],
+        "explanation": "This is the very first hadith in Sahih al-Bukhari, narrated by Umar ibn al-Khattab, which forms a core foundation of Islamic practice.",
+        "ref": "Sahih al-Bukhari 1"
+      }
+    }
+  ],
+  "rejected": []
+}

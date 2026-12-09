@@ -1,0 +1,304 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-35-41)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_MEMBER_731396",
+  difficulty: "facile",
+  arabic: "أَبُو بَكْرٍ الصِّدِّيقُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel est le nom du premier calife de l\’Islam et compagnon très proche du Prophète ﷺ ?",
+    options: [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Abu Bakr As-Siddiq fut le premier calife bien guidé et le plus proche compagnon du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 3655"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اسم الخليفة الأول للإسلام والصحب القريب للنبي ﷺ؟",
+    options: [
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "عثمان بن عفان",
+      "علي بن أبي طالب"
+    ],
+    explanation: "أبو بكر الصديق رضي الله عنه هو أول الخلفاء الراشدين وأقرب الصحابة للنبي ﷺ.",
+    ref: "صحيح البخاري 3655"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the name of the first Caliph of Islam and a very close companion of the Prophet ﷺ?",
+    options: [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Abu Bakr As-Siddiq was the first rightly guided caliph and the closest companion of the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari 3655"
+  }
+},
+{
+  id: "cp_UMAR_FARUQ_731396",
+  difficulty: "moyen",
+  arabic: "عُمَرُ بْنُ الْخَطَّابِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel surnom (laqab) le Prophète ﷺ a-t-il attribué à Umar ibn al-Khattab en raison de sa distinction entre le vrai et le faux ?",
+    options: [
+      "As-Siddiq",
+      "Al-Faruq",
+      "Dhun-Nurayn",
+      "Asadullah"
+    ],
+    explanation: "Umar ibn al-Khattab a reçu le surnom d\’Al-Faruq (celui qui distingue le vrai du faux).",
+    ref: "Sahih al-Bukhari 3683"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الذي أهداه النبي ﷺ لعمر بن الخطاب لتمييزه بين الحق والباطل؟",
+    options: [
+      "الصديق",
+      "الفاروق",
+      "ذو النورين",
+      "أسد الله"
+    ],
+    explanation: "لقب عمر بن الخطاب رضي الله عنه بالفاروق لأنه فرّق الله به بين الحق والباطل.",
+    ref: "صحيح البخاري 3683"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What title (laqab) did the Prophet ﷺ give to Umar ibn al-Khattab because he distinguished between truth and falsehood?",
+    options: [
+      "As-Siddiq",
+      "Al-Faruq",
+      "Dhun-Nurayn",
+      "Asadullah"
+    ],
+    explanation: "Umar ibn al-Khattab was given the title Al-Faruq (the one who distinguishes between truth and falsehood).",
+    ref: "Sahih al-Bukhari 3683"
+  }
+},
+{
+  id: "cp_ALI_KHYBAR_731396",
+  difficulty: "moyen",
+  arabic: "عَلِيُّ بْنُ أَبِي طَالِبٍ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel compagnon et cousin du Prophète ﷺ reçut l\’étendard lors de la bataille de Khaybar menant à la victoire ?",
+    options: [
+      "Talha ibn Ubaydillah",
+      "Zubayr ibn al-Awwam",
+      "Sa\’d ibn Abi Waqqas",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Le Prophète ﷺ a confié l\’étendard à Ali ibn Abi Talib lors de la conquête de Khaybar.",
+    ref: "Sahih al-Bukhari 3701"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي وابن عم النبي ﷺ الذي أعطاه الراية يوم خيبر ففتحه الله على يديه؟",
+    options: [
+      "طلحة بن عبيد الله",
+      "الزبير بن العوام",
+      "سعد بن أبي وقاص",
+      "علي بن أبي طالب"
+    ],
+    explanation: "أعطى النبي ﷺ الراية لعلي بن أبي طالب رضي الله عنه يوم خيبر ففتحها الله عليه.",
+    ref: "صحيح البخاري 3701"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which companion and cousin of the Prophet ﷺ was given the banner during the Battle of Khaybar leading to victory?",
+    options: [
+      "Talha ibn Ubaydillah",
+      "Zubayr ibn al-Awwam",
+      "Sa\’d ibn Abi Waqqas",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "The Prophet ﷺ gave the banner to Ali ibn Abi Talib during the conquest of Khaybar.",
+    ref: "Sahih al-Bukhari 3701"
+  }
+},
+{
+  id: "cp_BILAL_PARADISE_731396",
+  difficulty: "facile",
+  arabic: "بِلَالُ بْنُ رَبَاحٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel célèbre premier muadhin (muezzin) de l\’Islam a entendu le bruit de ses pas au Paradis par le Prophète ﷺ de son vivant ?",
+    options: [
+      "Bilal ibn Rabah",
+      "Abdullah ibn Mas\’ud",
+      "Abu Hurayra",
+      "Anas ibn Malik"
+    ],
+    explanation: "Le Prophète ﷺ a entendu les pas de Bilal au Paradis et lui a demandé quelle était son œuvre la plus espérée.",
+    ref: "Sahih al-Bukhari 1149"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو مؤذن الإسلام الشهير الذي سمع النبي ﷺ صوت خطاه في الجنة في حياته؟",
+    options: [
+      "بلال بن رباح",
+      "عبد الله بن مسعود",
+      "أبو هريرة",
+      "أنس بن مالك"
+    ],
+    explanation: "سمع النبي ﷺ دف نعلي بلال بن رباح رضي الله عنه في الجنة وسأله عن أحب عمل عمله.",
+    ref: "صحيح البخاري 1149"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which famous first muadhin of Islam heard the sound of his footsteps in Paradise during his lifetime by the Prophet ﷺ?",
+    options: [
+      "Bilal ibn Rabah",
+      "Abdullah ibn Mas\’ud",
+      "Abu Hurayra",
+      "Anas ibn Malik"
+    ],
+    explanation: "The Prophet ﷺ heard Bilal\’s footsteps in Paradise and asked him about his most hopeful deed.",
+    ref: "Sahih al-Bukhari 1149"
+  }
+},
+{
+  id: "cp_KHADIJA_SALAM_731396",
+  difficulty: "moyen",
+  arabic: "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel ange est venu transmettre le salam d\’Allah à Khadija bint Khuwaylid par l\’intermédiaire du Prophète ﷺ ?",
+    options: [
+      "Israfil",
+      "Jibril",
+      "Mikail",
+      "Malik"
+    ],
+    explanation: "L\’ange Jibril est venu dire au Prophète ﷺ de transmettre le salam d\’Allah à Khadija.",
+    ref: "Sahih al-Bukhari 3821"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الملك الذي جاء ليبلغ سلام الله إلى خديجة بنت خويلد رضي الله عنها عن طريق النبي ﷺ؟",
+    options: [
+      "إسرافيل",
+      "جبريل",
+      "ميكائيل",
+      "مالك"
+    ],
+    explanation: "جاء جبريل عليه السلام ليقول للنبي ﷺ إن الله يقرأ خديجة السلام.",
+    ref: "صحيح البخاري 3821"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which angel came to convey Allah\’s salam to Khadija bint Khuwaylid through the Prophet ﷺ?",
+    options: [
+      "Israfil",
+      "Jibril",
+      "Mikail",
+      "Malik"
+    ],
+    explanation: "Angel Jibril came to tell the Prophet ﷺ that Allah sends His salam to Khadija.",
+    ref: "Sahih al-Bukhari 3821"
+  }
+},
+{
+  id: "cp_AIHA_SUDAYR_731396",
+  difficulty: "difficile",
+  arabic: "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Dans quelle maison la révélation descendait-elle le plus souvent, et où le Prophète ﷺ est-il décédé ?",
+    options: [
+      "Maison de Sawda bint Zam\’a",
+      "Maison de Hafsa bint Umar",
+      "Maison de \’Aïcha bint Abi Bakr",
+      "Maison de Umm Salama"
+    ],
+    explanation: "Le Prophète ﷺ est décédé dans la chambre d\’Aïcha et la révélation y descendait fréquemment.",
+    ref: "Sahih al-Bukhari 3774"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "في بيت أي من أمهات المؤمنين كان ينزل الوحي كثيراً وتوفي النبي ﷺ فيه؟",
+    options: [
+      "بيت سودة بنت زمعة",
+      "بيت حفصة بنت عمر",
+      "بيت عائشة بنت أبي بكر",
+      "بيت أم سلمة"
+    ],
+    explanation: "توفي النبي ﷺ في حجرة عائشة رضي الله عنها وكان الوحي يكثر نزوله فيها.",
+    ref: "صحيح البخاري 3774"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "In whose house did the revelation descend most frequently, and where did the Prophet ﷺ pass away?",
+    options: [
+      "House of Sawda bint Zam\’a",
+      "House of Hafsa bint Umar",
+      "House of \’Aïcha bint Abi Bakr",
+      "House of Umm Salama"
+    ],
+    explanation: "The Prophet ﷺ passed away in Aïcha\’s room and revelation frequently descended there.",
+    ref: "Sahih al-Bukhari 3774"
+  }
+},
+{
+  id: "cp_TEN_PARADISE_731396",
+  difficulty: "moyen",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Combien de compagnons sont particulièrement connus sous le nom des « Dix promus au Paradis » (Al-Ashara al-Mubasharun bil-Jannah) dans un célèbre hadith ?",
+    options: [
+      "4",
+      "7",
+      "12",
+      "10"
+    ],
+    explanation: "Ce groupe comprend dix compagnons éminents cités ensemble dans le même hadith rapporté par Tirmidhi et Abu Dawud.",
+    ref: "Sunan At-Tirmidhi 3747"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "كم عدد الصحابة المعروفين بلقب «العشرة المبشرون بالجنة» في الحديث الشريف؟",
+    options: [
+      "4",
+      "7",
+      "12",
+      "10"
+    ],
+    explanation: "هم عشرة من كبار الصحابة الذين بشرهم النبي ﷺ بالجنة في حديث واحد رواه الترمذي وأبو داود.",
+    ref: "سنن الترمذي 3747"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "How many companions are famously known as \"The Ten Promised Paradise\" (Al-Ashara al-Mubasharun bil-Jannah) in a well-known hadith?",
+    options: [
+      "4",
+      "7",
+      "12",
+      "10"
+    ],
+    explanation: "This group consists of ten prominent companions mentioned together in the same hadith narrated by Tirmidhi and Abu Dawud.",
+    ref: "Sunan At-Tirmidhi 3747"
+  }
+},

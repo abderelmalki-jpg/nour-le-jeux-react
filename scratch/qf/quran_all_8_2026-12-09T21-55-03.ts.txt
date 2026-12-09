@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-55-03)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_1",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "De quelle sourate est tiré le verset : « Quand la terre tremblera d’un violent tremblement » ?",
+    options: [
+      "La sourate Al-Qaria",
+      "La sourate Az-Zalzalah",
+      "La sourate Al-Infitar",
+      "La sourate Al-Inshiqaq"
+    ],
+    explanation: "Ce verset est le premier de la sourate Az-Zalzalah (Coran 99:1), qui décrit les grands événements du Jour de la Résurrection.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "من أي سورة قوله تعالى: «إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا»؟",
+    options: [
+      "سورة القارعة",
+      "سورة الزلزلة",
+      "سورة الانفطار",
+      "سورة الانشقاق"
+    ],
+    explanation: "هذه الآية هي الأولى من سورة الزلزلة (القرآن 99:1)، والتي تصف أحداث يوم القيامة العظيمة.",
+    ref: "القرآن 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "From which Surah is the verse: «When the earth is shaken with its [final] earthquake»?",
+    options: [
+      "Surah Al-Qaria",
+      "Surah Az-Zalzalah",
+      "Surah Al-Infitar",
+      "Surah Al-Inshiqaq"
+    ],
+    explanation: "This verse is the first of Surah Az-Zalzalah (Quran 99:1), which describes the momentous events of the Day of Resurrection.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_SUN_THRONE_2",
+  difficulty: "moyen",
+  arabic: "مُسْتَقَرُّهَا تَحْتَ الْعَرْشِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le Prophète ﷺ, que se passe-t-il pour le soleil lorsqu\’il arrive à son « lieu de séjour » (mustaqar) mentionné dans le Coran ?",
+    options: [
+      "Il s\’arrête définitivement",
+      "Il tourne autour de la Terre",
+      "Il se prosterne sous le Trône d\’Allah",
+      "Il disparaît dans l\’univers"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que le lieu de séjour du soleil est sous le Trône, où il se prosterne en attendant l\’ordre d\’Allah.",
+    ref: "Sahih Muslim 7584"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بحسب النبي ﷺ، ماذا تفعل الشمس عندما تصل إلى مستقرها المذكور في القرآن؟",
+    options: [
+      "تتوقف نهائياً",
+      "تدور حول الأرض",
+      "تسجد تحت عرش الله",
+      "تختفي في الكون"
+    ],
+    explanation: "أوضح النبي ﷺ أن مستقر الشمس هو تحت العرش، حيث تسجد منتظرة أمر الله بالرجوع.",
+    ref: "صحيح مسلم 7584"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to the Prophet ﷺ, what does the sun do when it reaches its resting place (mustaqar) mentioned in the Quran?",
+    options: [
+      "It stops permanently",
+      "It orbits the Earth",
+      "It prostrates under the Throne of Allah",
+      "It disappears into the universe"
+    ],
+    explanation: "The Prophet ﷺ explained that the resting place of the sun is under the Throne, where it prostrates while awaiting Allah\’s command.",
+    ref: "Sahih Muslim 7584"
+  }
+},
+{
+  id: "qr_KURSINUM_3",
+  difficulty: "facile",
+  arabic: "اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans quelle sourate se trouve le célèbre verset Ayat al-Kursi ?",
+    options: [
+      "Sourate Al-Baqarah",
+      "Sourate Al-Imran",
+      "Sourate An-Nisa",
+      "Sourate Al-A\’raf"
+    ],
+    explanation: "Ayat al-Kursi est le verset 255 de la sourate Al-Baqarah, considéré comme le plus grand verset du Livre d\’Allah.",
+    ref: "Coran 2:255"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في أي سورة توجد آية الكرسي العظيمة؟",
+    options: [
+      "سورة البقرة",
+      "سورة آل عمران",
+      "سورة النساء",
+      "سورة الأعراف"
+    ],
+    explanation: "آية الكرسي هي الآية رقم 255 من سورة البقرة، وهي أعظم آية في كتاب الله عز وجل.",
+    ref: "القرآن 2:255"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In which Surah is the famous Ayat al-Kursi located?",
+    options: [
+      "Surah Al-Baqarah",
+      "Surah Al-Imran",
+      "Surah An-Nisa",
+      "Surah Al-A\’raf"
+    ],
+    explanation: "Ayat al-Kursi is verse 255 of Surah Al-Baqarah, known as the greatest verse in the Book of Allah.",
+    ref: "Quran 2:255"
+  }
+},
+{
+  id: "qr_EASE_HARDSHIP_4",
+  difficulty: "moyen",
+  arabic: "فَإِنَّ مَعَ الْعُسْرِ يُسْراً",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel enseignement majeur retient-on de la sourate Ash-Sharh (94:5-6) concernant la difficulté et la facilité ?",
+    options: [
+      "La difficulté vient toujours seule",
+      "La facilité dure moins longtemps que la difficulté",
+      "Il n\’y a de facilité qu\’après la mort",
+      "Après chaque difficulté, il y a assurément deux facilités"
+    ],
+    explanation: "Le Coran affirme à deux reprises que la difficulté est encadrée et suivie par deux facilités (une difficulté ne surpasse jamais deux facilités).",
+    ref: "Coran 94:5-6"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو المعنى العظيم المستفاد من سورة الشرح (94:5-6) بشأن العسر واليسر؟",
+    options: [
+      "العسر يأتي دائماً وحده",
+      "اليسر يدوم أقل من العسر",
+      "لا يسر إلا بعد الموت",
+      "مع كل عسر يسريّن اثنين تغلب العسر الواحد"
+    ],
+    explanation: "يؤكد القرآن الكريم بلفظ المعرفة والتكرار أن العسر الواحد يكتنفه ويغلبه يُسران.",
+    ref: "القرآن 94:5-6"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What major lesson is derived from Surah Ash-Sharh (94:5-6) regarding hardship and ease?",
+    options: [
+      "Hardship always comes alone",
+      "Ease lasts shorter than hardship",
+      "There is ease only after death",
+      "With every hardship, there are assuredly two eases"
+    ],
+    explanation: "The Quran explicitly states that with every single hardship, there are two eases, meaning one hardship can never overcome two eases.",
+    ref: "Quran 94:5-6"
+  }
+},
+{
+  id: "qr_CREATION_PEOPLE_5",
+  difficulty: "moyen",
+  arabic: "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَى",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le verset 13 de la sourate Al-Hujurat, quel est le seul critère véritable de supériorité auprès d\’Allah parmi les êtres humains ?",
+    options: [
+      "La richesse",
+      "La piété (at-taqwa)",
+      "L\’origine ethnique",
+      "Le savoir mondain"
+    ],
+    explanation: "Le verset 49:13 enseigne que les hommes ont été créés en peuples et tribus pour se connaître, et que le plus noble auprès d\’Allah est le plus pieux.",
+    ref: "Coran 49:13"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بحسب الآية 13 من سورة الحجرات، ما هو المعيار الحقيقي للتفاضل بين البشر عند الله؟",
+    options: [
+      "المال والجاه",
+      "التقوى",
+      "النسب والقبيلة",
+      "العلم الدنيوي"
+    ],
+    explanation: "توضح الآية (49:13) أن الناس شعوب وقبائل ليتعارفوا، وأن أكرمهم عند الله أتقاهم.",
+    ref: "القرآن 49:13"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to verse 13 of Surah Al-Hujurat, what is the only true criterion of honor and superiority before Allah?",
+    options: [
+      "Wealth and status",
+      "Piety and righteousness (taqwa)",
+      "Lineage and tribe",
+      "Worldly knowledge"
+    ],
+    explanation: "Verse 49:13 teaches that mankind was created into nations and tribes to know one another, and the most honorable of them in the sight of Allah is the most righteous.",
+    ref: "Quran 49:13"
+  }
+},
+{
+  id: "qr_GRATITUDE_14_7_6",
+  difficulty: "difficile",
+  arabic: "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans quelle sourate se trouve la promesse divine : « Si vous êtes reconnaissants, très certainement Je vous augmenterai » ?",
+    options: [
+      "Sourate Ibrahim",
+      "Sourate Al-Baqarah",
+      "Sourate Yusuf",
+      "Sourate Al-Kahf"
+    ],
+    explanation: "Ce célèbre verset (14:7) de la sourate Ibrahim rappelle que la gratitude envers les bienfaits d\’Allah est la cause de leur augmentation.",
+    ref: "Coran 14:7"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في أي سورة ورد وعد الله الإلهي: «لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ»؟",
+    options: [
+      "سورة إبراهيم",
+      "سورة البقرة",
+      "سورة يوسف",
+      "سورة الكهف"
+    ],
+    explanation: "هذه الآية الكريمة (14:7) من سورة إبراهيم تبين أن شكر نعم الله هو سبب دوامها وزيادتها.",
+    ref: "القرآن 14:7"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In which Surah is the divine promise found: «If you are grateful, I will surely increase you [in favor]»?",
+    options: [
+      "Surah Ibrahim",
+      "Surah Al-Baqarah",
+      "Surah Yusuf",
+      "Surah Al-Kahf"
+    ],
+    explanation: "This well-known verse (14:7) in Surah Ibrahim highlights that gratitude for Allah\’s blessings leads to an increase in them.",
+    ref: "Quran 14:7"
+  }
+},
+{
+  id: "qr_PARENTS_17_23_7",
+  difficulty: "moyen",
+  arabic: "وَبِالْوَالِدَيْنِ إِحْسَانًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans le verset 23 de la sourate Al-Isra, à quel commandement majeur est associée l\’adoration exclusive d\’Allah ?",
+    options: [
+      "L\’aumône obligatoire (zakat)",
+      "Le jeûne du mois de Ramadan",
+      "La bienfaisance envers les père et mère",
+      "L\’accomplissement de la prière de nuit"
+    ],
+    explanation: "Le Coran associe très souvent l\’unicité d\’Allah (Tawhid) au bon comportement et à la bienfaisance envers les parents (Coran 17:23).",
+    ref: "Coran 17:23"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في الآية 23 من سورة الإسراء، بأي أمر عظيم قرن الله عبادته وحده؟",
+    options: [
+      "إيتاء الزكاة",
+      "صيام رمضان",
+      "الإحسان إلى الوالدين",
+      "قيام الليل"
+    ],
+    explanation: "يقرن الله عز وجل دائماً توحيده بالأمر بالبر والإحسان إلى الوالدين (القرآن 17:23).",
+    ref: "القرآن 17:23"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In verse 23 of Surah Al-Isra, what major command is directly linked to worshipping Allah alone?",
+    options: [
+      "Giving the mandatory charity (zakat)",
+      "Fasting the month of Ramadan",
+      "Good treatment and kindness to parents",
+      "Performing the night prayer"
+    ],
+    explanation: "The Quran frequently couples the worship of Allah alone (Tawhid) with righteousness and dutifulness toward parents (Quran 17:23).",
+    ref: "Quran 17:23"
+  }
+},
+{
+  id: "qr_PATIENCE_PRAYER_2_153_8",
+  difficulty: "facile",
+  arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Par quoi les croyants sont-ils invités à s\’aider dans les épreuves selon la sourate Al-Baqarah (2:153) ?",
+    options: [
+      "Par les richesses et le commerce",
+      "Par la patience et la prière",
+      "Par les voyages et les rencontres",
+      "Par le repos et le sommeil"
+    ],
+    explanation: "Allah enseigne aux croyants que la patience et la prière sont les meilleures alliées et sources de secours face aux difficultés de la vie.",
+    ref: "Coran 2:153"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بماذا أُمِر المؤمنون الاستعانة في الشدائد بحسب سورة البقرة (2:153)؟",
+    options: [
+      "بالأموال والتجارة",
+      "بالصبر والصلاة",
+      "بالسفر والرحلات",
+      "بالراحة والنوم"
+    ],
+    explanation: "يرشدنا الله تعالى في هذه الآية إلى أن الصبر والصلاة هما سِلاح المؤمن ومصدر عونه في كل محنة.",
+    ref: "القرآن 2:153"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What are the believers commanded to seek help through during hardships, according to Surah Al-Baqarah (2:153)?",
+    options: [
+      "Wealth and trade",
+      "Patience and prayer",
+      "Travel and leisure",
+      "Rest and sleep"
+    ],
+    explanation: "Allah teaches the believers that patience and prayer are their greatest sources of strength and divine support through life\’s trials.",
+    ref: "Quran 2:153"
+  }
+},

@@ -1,0 +1,304 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-29-48)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOUSSA_NUITS_482910",
+  difficulty: "moyen",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de nuits Allah a-t-Il donné rendez-vous à Moïse (Moussa) sur la montagne avant qu\’il ne reçoive les tables ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Allah a accordé un rendez-vous de quarante nuits à Moïse (que la paix soit sur lui) sur le mont Sinaï, mentionné dans la sourate Al-Baqarah.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم ليلة واعد الله موسى عليه السلام قبل نزول التوراة؟",
+    options: [
+      "ثلاثين ليلة",
+      "أربعين ليلة",
+      "خمسين ليلة",
+      "عشر ليالٍ"
+    ],
+    explanation: "واعد الله موسى عليه السلام أربعين ليلة كما جاء في سورة البقرة.",
+    ref: "القرآن 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "For how many nights did Allah appoint a meeting with Moses (Musa) before he received the tablets?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "Allah appointed a period of forty nights for Moses (peace be upon him) on Mount Sinai, as mentioned in Surah Al-Baqarah.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOUSSA_LIVRE_593821",
+  difficulty: "facile",
+  arabic: "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel Livre et quel discernement Allah a-t-Il donné au prophète Moïse (Moussa) pour guider son peuple ?",
+    options: [
+      "L\’Évangile (Injeil)",
+      "Le Coran",
+      "La Torah (Tawrat)",
+      "Les Psaumes (Zabour)"
+    ],
+    explanation: "Allah a révélé à Moïse le Livre et le Discernement (la Torah) afin que les Enfants d\’Israël soient guidés.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الكتاب والفرقان الذي أتاه الله لموسى عليه السلام ليقوم بهداية قومه؟",
+    options: [
+      "الإنجيل",
+      "القرآن",
+      "التوراة",
+      "الزبور"
+    ],
+    explanation: "آتى الله موسى الكتاب والفرقان (التوراة) لعلهم يهتدون.",
+    ref: "القرآن 2:53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which Book and criterion did Allah give to the Prophet Moses (Musa) to guide his people?",
+    options: [
+      "The Gospel (Injeel)",
+      "The Quran",
+      "The Torah (Tawrat)",
+      "The Psalms (Zabur)"
+    ],
+    explanation: "Allah gave Moses the Book and the Criterion (the Torah) so that the Children of Israel might be guided.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_MOUSSA_VEAU_604932",
+  difficulty: "moyen",
+  arabic: "ٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle idole le peuple de Moïse a-t-il injustement adorée en son absence pendant qu\’il était en prière sur la montagne ?",
+    options: [
+      "Un veau d\’or",
+      "Une statue de pierre",
+      "Le soleil",
+      "Une idole de bois"
+    ],
+    explanation: "En l\’absence de Moïse, une partie de son peuple a commis l\’injustice d\’adorer un veau façonné en or.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الصنم الذي عبده قوم موسى في غيابه أثناء مناجاته ربه على الجبل؟",
+    options: [
+      "عجل من ذهب",
+      "تمثال من حجر",
+      "الشمس",
+      "صنم من خشب"
+    ],
+    explanation: "اتخذ قوم موسى العجل جسداً لها خوار بعد ذهاب موسى لميقات ربه.",
+    ref: "القرآن 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What idol did the people of Moses unjustly worship in his absence while he was on the mountain?",
+    options: [
+      "A golden calf",
+      "A stone statue",
+      "The sun",
+      "A wooden idol"
+    ],
+    explanation: "In the absence of Moses, some of his people wrongfully chose to worship a calf made of gold.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOHAMMAD_WHISPER_715043",
+  difficulty: "difficile",
+  arabic: "لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Selon le commentaire d\’Ibn \’Abbas rapporté par Al-Bukhari, que faisait le Prophète ﷺ par empressement lorsque l\’archange Jibril lui récité le Coran ?",
+    options: [
+      "Il fermait les yeux très fort",
+      "Il répétait les versets à haute voix",
+      "Il bougeait ses lèvres rapidement pour retenir la Révélation",
+      "Il écrivait immédiatement sur le sable"
+    ],
+    explanation: "Le Prophète ﷺ éprouvait de la difficulté à recevoir la Révélation et bougeait ses lèvres rapidement (ses mâchoires ou sa langue) pour ne rien oublier, d\’où le rappel d\’Allah.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "حسب تفسير ابن عباس في صحيح البخاري، ماذا كان يفعل النبي ﷺ حرصاً على حفظ القرآن عند نزول الوحي؟",
+    options: [
+      "يغمض عينيه بشدة",
+      "يردد الآيات بصوت عالٍ",
+      "يحرك شفتيه ولسانه بسرعة ليتعلم الوحي",
+      "يكتب الآيات على الرمال فوراً"
+    ],
+    explanation: "كان النبي ﷺ يعالج من التنزيل شدة وكان يحرك شفتيه لسرعة حفظه، فنهاه الله عن التعجل بقوله: {لا تحرك به لسانك لتعجل به}.",
+    ref: "صحيح البخاري 5"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "According to Ibn \’Abbas in Sahih al-Bukhari, what did the Prophet ﷺ used to do out of eagerness when Angel Jibril recited the Quran to him?",
+    options: [
+      "He would close his eyes tightly",
+      "He would repeat the verses out loud",
+      "He would move his lips quickly to retain the Revelation",
+      "He would immediately write on the sand"
+    ],
+    explanation: "The Prophet ﷺ used to bear the revelation with difficulty and would move his lips quickly to memorize it quickly, which prompted the divine instruction.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "pp_MOHAMMAD_GENEROSITY_826154",
+  difficulty: "moyen",
+  arabic: "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Dans quel mois béni le Prophète ﷺ intensifiait-il particulièrement sa générosité, rencontrant l\’ange Jibril chaque nuit pour réviser le Coran ?",
+    options: [
+      "Le mois de Muharram",
+      "Le mois de Ramadan",
+      "Le mois de Dul-Hijjah",
+      "Le mois de Rajab"
+    ],
+    explanation: "Le Prophète ﷺ était le plus généreux des hommes, et sa générosité atteignait son paroxysme durant le mois de Ramadan lorsque Jibril venait l\’y rencontrer chaque nuit.",
+    ref: "Sahih al-Bukhari 6"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "في أي شهر مبارك كان النبي ﷺ يبلغ أقصى درجات الجود والكرم، وكان جبريل يلقاه كل ليلة ليدارسه القرآن؟",
+    options: [
+      "شهر محرم",
+      "شهر رمضان",
+      "شهر ذي الحجة",
+      "شهر رجب"
+    ],
+    explanation: "كان رسول الله ﷺ أجود الناس، وكان أجود ما يكون في رمضان حين يلقاه جبريل فيدارسه القرآن.",
+    ref: "صحيح البخاري 6"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "In which blessed month did the Prophet ﷺ reach the peak of his generosity, meeting Angel Jibril every night to review the Quran?",
+    options: [
+      "The month of Muharram",
+      "The month of Ramadan",
+      "The month of Dhul-Hijjah",
+      "The month of Rajab"
+    ],
+    explanation: "Allah\’s Messenger ﷺ was the most generous of people, and he was even more generous in the month of Ramadan when Gabriel met him every night to teach him the Quran.",
+    ref: "Sahih al-Bukhari 6"
+  }
+},
+{
+  id: "pp_MOHAMMAD_FIRST_REVELATION_937265",
+  difficulty: "facile",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Par quelle forme la Révélation a-t-elle débuté pour le Prophète ﷺ avant la venue de l\’ange Jibril dans la grotte de Hira ?",
+    options: [
+      "Par une voix descendue du ciel en plein jour",
+      "Par un son semblable à un tintement de cloche",
+      "Par un songe véridique qui se réalisait comme l\’aube",
+      "Par un message écrit transmis par un voyageur"
+    ],
+    explanation: "Le début de la Révélation (Wahy) pour le Messager d\’Allah ﷺ s\’est manifesté par de bons rêves (visions véridiques) qui se réalisaient toujours exactement comme la clarté de l\’aube.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "بأي شيء بدأ الوحي للرسول ﷺ قبل مجيء الملك في غار حراء؟",
+    options: [
+      "بصوت قوي من السماء نهاراً",
+      "بمثل صلصلة الجرس",
+      "بالرؤيا الصادقة في النوم مثل فلق الصبح",
+      "برسالة مكتوبة مع مسافر"
+    ],
+    explanation: "أول ما بُدئ به رسول الله ﷺ من الوحي الرؤيا الصالحة في النوم فكان لا يرى رؤيا إلا جاءت مثل فلق الصبح.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "In what form did the Revelation first begin for the Prophet ﷺ before Angel Jibril came to him in the cave of Hira?",
+    options: [
+      "Through a voice descending from the sky in broad daylight",
+      "Through a sound resembling the ringing of a bell",
+      "Through true dreams that came true like bright daylight",
+      "Through a written message carried by a traveler"
+    ],
+    explanation: "The commencement of the Divine Inspiration to Allah\’s Messenger ﷺ was in the form of good dreams which came true like bright daylight.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "pp_MOHAMMAD_JIBRIL_CHAIR_048376",
+  difficulty: "difficile",
+  arabic: "جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Selon le récit de Jabir ibn \’Abdillah sur la période d\’interruption du wahy, où vit le Prophète ﷺ l\’ange Jibril assis sur un siège entre le ciel et la terre ?",
+    options: [
+      "En marchant soudainement, après avoir entendu une voix venant du ciel",
+      "En entrant dans la Kaaba au coucher du soleil",
+      "Dans son lit pendant qu\’il dormait profondément",
+      "Au sommet de la montagne d\’Uhud après une bataille"
+    ],
+    explanation: "Jabir rapporte que le Prophète ﷺ marchait lorsqu\’il a entendu une voix du ciel, a levé les yeux et a vu l\’ange assis sur un siège entre le ciel et la terre.",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "حسب حديث جابر بن عبد الله رضي الله عنه في فترة الوحي، أين رأى النبي ﷺ الملك جالساً على كرسي بين السماء والأرض؟",
+    options: [
+      "بينما كان يمشي إذ سمع صوتًا من السماء فرفع بصره",
+      "عندما دخل الكعبة وقت غروب الشمس",
+      "في فراشه أثناء نومه العميق",
+      "على جبل أحد بعد انتهاء المعركة"
+    ],
+    explanation: "قال جابر: بينما أنا أمشي إذ سمعت صوتًا من السماء، فرفعْتُ بصري فإذا الملك الذي جاءني بحراء جالس على كرسي بين السماء والأرض.",
+    ref: "صحيح البخاري 4"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "According to Jabir ibn \’Abdillah\’s narration regarding the pause of the revelation, where did the Prophet ﷺ see the angel sitting on a chair between the sky and the earth?",
+    options: [
+      "While walking, after suddenly hearing a voice from the sky",
+      "Upon entering the Kaaba at sunset",
+      "In his bed while sleeping deeply",
+      "At the peak of Mount Uhud after a battle"
+    ],
+    explanation: "Jabir narrated that while the Prophet ﷺ was walking, he suddenly heard a voice from the sky, looked up, and saw the angel sitting on a chair between the sky and the earth.",
+    ref: "Sahih al-Bukhari 4"
+  }
+},

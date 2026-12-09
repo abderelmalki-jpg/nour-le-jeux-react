@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-03-46)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_arkane_islam_salat_01",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans le célèbre hadith sur les piliers de l\’islam, quel rang occupe l\’accomplissement de la prière obligatoire (iqam as-salat) ?",
+    options: [
+      "Le premier pilier",
+      "Le deuxième pilier",
+      "Le quatrième pilier",
+      "Le cinquième pilier"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « L\’islam est bâti sur cinq piliers : l\’attestation qu\’il n\’y a de divinité digne d\’adoration qu\’Allah et que Muhammad est Son messager, l\’accomplissement de la prière... ».",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "في الحديث النبوي الشريف عن أركان الإسلام، ما هي رتبة إقام الصلاة بين الأركان الخمسة؟",
+    options: [
+      "الركن الأول",
+      "الركن الثاني",
+      "الركن الرابع",
+      "الركن الخامس"
+    ],
+    explanation: "قال رسول الله ﷺ: «بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ...».",
+    ref: "صحيح البخاري 8"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In the famous hadith about the pillars of Islam, which rank does the establishment of prayer (iqam as-salat) hold?",
+    options: [
+      "The first pillar",
+      "The second pillar",
+      "The fourth pillar",
+      "The fifth pillar"
+    ],
+    explanation: "The Messenger of Allah ﷺ said: \’Islam is based on five: testifying that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing prayer...\’",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_changement_qibla_duree_02",
+  difficulty: "difficile",
+  arabic: "الْقِبْلَة",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le compagnon al-Bara ibn \’Azib, pendant combien de temps le Prophète ﷺ a-t-il prié en direction de Bayt al-Maqdis (Jérusalem) après son arrivée à Médine ?",
+    options: [
+      "Six ou sept jours",
+      "Six mois",
+      "Seize ou dix-sept mois",
+      "Trois ans"
+    ],
+    explanation: "Al-Bara a rapporté que le Prophète ﷺ pria vers Bayt al-Maqdis pendant seize ou dix-sept mois avant que la Qibla ne soit réorientée vers la Ka\’bah.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "عَنِ البَرَاءِ بْنِ عَازِبٍ رَضِيَ اللَّهُ عَنْهُ، كَمِ المُدَّةُ الَّتِي صَلَّاهَا النَّبِيُّ ﷺ نَحْوَ بَيْتِ المَقْدِسِ بَعْدَ قُدُومِهِ المَدِينَةَ؟",
+    options: [
+      "سِتَّةَ أَيَّامٍ أَوْ سَبْعَةَ أَيَّامٍ",
+      "سِتَّةَ أَشْهُرٍ",
+      "سِتَّةَ عَشَرَ شَهْرًا، أَوْ سَبْعَةَ عَشَرَ شَهْرًا",
+      "ثَلَاثَ سَنَوَاتٍ"
+    ],
+    explanation: "ثبت عن البراء رضي الله عنه أَنَّ النَّبِيَّ ﷺ صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ شَهْرًا، أَوْ سَبْعَةَ عَشَرَ شَهْرًا قبل أن يُؤمر بالتوجه إلى الكعبة.",
+    ref: "صحيح البخاري 40"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to al-Bara bin \’Azib, for how long did the Prophet ﷺ pray towards Bait al-Maqdis (Jerusalem) upon arriving in Medina?",
+    options: [
+      "Six or seven days",
+      "Six months",
+      "Sixteen or seventeen months",
+      "Three years"
+    ],
+    explanation: "Al-Bara reported that the Prophet ﷺ prayed towards Bait al-Maqdis for sixteen or seventeen months before turning towards the Ka\’bah.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_laylat_al_qadr_qiyam_03",
+  difficulty: "facile",
+  arabic: "لَيْلَةُ الْقَدْرِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle récompense le Prophète ﷺ a-t-il promise à celui qui veille en prière la Nuit du Destin (Laylat al-Qadr) avec foi et espérance ?",
+    options: [
+      "Le pardon de ses péchés antérieurs",
+      "Un voyage garanti à La Mecque",
+      "La richesse dans cette vie d\’ici-bas",
+      "L\’obligation de ne plus jamais jeûner"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a dit : « Quiconque veille en prière la Nuit du Destin avec foi et espérance verra ses péchés passés pardonnés ».",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "مَا هُوَ الجَزَاءُ الَّذِي وَعَدَ بِهِ النَّبِيُّ ﷺ مَنْ قَامَ لَيْلَةَ القَدْرِ إِيمَانًا وَاحْتِسَابًا؟",
+    options: [
+      "غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "ضَمَانُ زِيَارَةِ مَكَّةَ فِي عَامِهِ",
+      "الغِنَى فِي حَيَاتِهِ الدُّنْيَا",
+      "سُقُوطُ صِيَامِ الفَرْضِ عَنْهُ"
+    ],
+    explanation: "قَالَ رَسُولُ اللَّهِ ﷺ: «مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ».",
+    ref: "صحيح البخاري 35"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What reward did the Prophet ﷺ promise to whoever stands in prayer on the Night of Decree (Laylat al-Qadr) with faith and hoping for reward?",
+    options: [
+      "Forgiveness of their past sins",
+      "A guaranteed journey to Mecca",
+      "Material wealth in this worldly life",
+      "Exemption from fasting in the future"
+    ],
+    explanation: "Allah\’s Messenger ﷺ said: \’Whoever establishes the prayers on the night of Qadr out of sincere faith and hoping for reward, all his past sins will be forgiven.\’",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_conditions_wudu_hadath_04",
+  difficulty: "moyen",
+  arabic: "لاَ تُقْبَلُ صَلاَةُ مَنْ أَحْدَثَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "D\’après Abou Hourayra, quelle est la condition indispensable pour qu\’Allah accepte la prière de celui qui a rompu ses ablutions (ahdatha) ?",
+    options: [
+      "Donner une aumône",
+      "Répéter le Takbir trois fois",
+      "Faire ses ablutions",
+      "Attendre la prière suivante"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a dit : « La prière de quiconque a eu un bris d\’ablution n\’est pas acceptée tant qu\’il n\’a pas refait ses ablutions ».",
+    ref: "Sahih al-Bukhari 135"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ، مَا الشَّرْطُ لِقَبُولِ صَلَاةِ مَنْ أَحْدَثَ؟",
+    options: [
+      "أَنْ يَتَصَدَّقَ بِصَدَقَةٍ",
+      "أَنْ يُكَبِّرَ ثَلَاثَ مَرَّاتٍ",
+      "أَنْ يَتَوَضَّأَ",
+      "أَنْ يَنْتَظِرَ الصَّلَاةَ القَادِمَةَ"
+    ],
+    explanation: "قَالَ رَسُولُ اللَّهِ ﷺ: «لاَ تُقْبَلُ صَلاَةُ مَنْ أَحْدَثَ حَتَّى يَتَوَضَّأَ».",
+    ref: "صحيح البخاري 135"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to Abu Hurairah, what is the prerequisite for the prayer of a person to be accepted if they break their ablution?",
+    options: [
+      "Giving charity",
+      "Saying the Takbir three times",
+      "Performing ablution (wudu)",
+      "Waiting until the next prayer"
+    ],
+    explanation: "The Messenger of Allah ﷺ said: \’The prayer of a person who does Hadath (passes wind or stool) is not accepted until he performs ablution.\’",
+    ref: "Sahih al-Bukhari 135"
+  }
+},
+{
+  id: "pr_merite_salat_jamaa_05",
+  difficulty: "moyen",
+  arabic: "صَلاَةُ الْجَمَاعَةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le hadith d\’Ibn \’Umar, de combien de degrés la prière en groupe dépasse-t-elle la prière accomplie seul ?",
+    options: [
+      "De dix degrés",
+      "De quinze degrés",
+      "De vingt degrés",
+      "De vingt-sept degrés"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « La prière en groupe dépasse la prière individuelle de vingt-sept degrés ».",
+    ref: "Sahih al-Bukhari 645"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "عَنِ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، بِكَمْ دَرَجَةً تَفْضُلُ صَلَاةُ الجَمَاعَةِ عَلَى صَلَاةِ الفَذِّ (المُنْفَرِدِ)؟",
+    options: [
+      "بِعَشْرِ دَرَجَاتٍ",
+      "بِخَمْسَ عَشْرَةَ دَرَجَةً",
+      "بِعِشْرِينَ دَرَجَةً",
+      "بِسَبْعٍ وَعِشْرِينَ دَرَجَةً"
+    ],
+    explanation: "قَالَ رَسُولُ اللَّهِ ﷺ: «صَلاَةُ الْجَمَاعَةِ تَفْضُلُ صَلاَةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً».",
+    ref: "صحيح البخاري 645"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the hadith of Ibn \’Umar, by how many degrees does congregational prayer surpass solitary prayer?",
+    options: [
+      "By ten degrees",
+      "By fifteen degrees",
+      "By twenty degrees",
+      "By twenty-seven degrees"
+    ],
+    explanation: "Allah\’s Messenger ﷺ said: \’Congregational prayer is twenty-seven degrees more virtuous than solitary prayer.\’",
+    ref: "Sahih al-Bukhari 645"
+  }
+},
+{
+  id: "pr_verset_wudu_sourate_06",
+  difficulty: "facile",
+  arabic: "إِذَا قُمْتُمْ إِلَى الصَّلَاةِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans quelle sourate du Coran se trouve le verset détaillant les étapes fondamentales des ablutions (visage, mains jusqu\’aux coudes, tête et pieds) ?",
+    options: [
+      "Sourate Al-Baqarah",
+      "Sourate Al-Ma\’idah",
+      "Sourate An-Nur",
+      "Sourate Al-Ikhlas"
+    ],
+    explanation: "Le verset 6 de la sourate Al-Ma\’idah (La Table servie) énonce clairement les prescriptions relatives aux ablutions (wudu) et au tayammum.",
+    ref: "Coran 5:6"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "فِي أَيِّ سُورَةٍ مِنَ القُرْآنِ الكَرِيمِ تُوجَدُ آيَةُ الوُضُوءِ الَّتِي تُبَيِّنُ أَعْضَاءَ الطَّهَارَةِ؟",
+    options: [
+      "سُورَة البَقَرَة",
+      "سُورَة المَائِدَة",
+      "سُورَة النُّور",
+      "سُورَة الإِخْلَاص"
+    ],
+    explanation: "فَصَّلَ اللَّهُ تَعَالَى أَرْكَانَ الوُضُوءِ فِي سُورَةِ المَائِدَةِ: {يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ...} [المائدة: 6].",
+    ref: "القرآن الكريم 5:6"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In which Surah of the Quran is the verse detailing the essential steps of ablution (wudu) found?",
+    options: [
+      "Surah Al-Baqarah",
+      "Surah Al-Ma\’idah",
+      "Surah An-Nur",
+      "Surah Al-Ikhlas"
+    ],
+    explanation: "Verse 6 of Surah Al-Ma\’idah details the fundamental obligations of wudu (washing the face, hands to elbows, wiping head, and washing feet).",
+    ref: "Quran 5:6"
+  }
+},
+{
+  id: "pr_sujud_sept_os_07",
+  difficulty: "difficile",
+  arabic: "أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "D\’après le hadith d\’Ibn \’Abbas, sur combien d\’appuis ou d\’ossements le croyant a-t-il l\’ordre de se prosterner pendant la prière ?",
+    options: [
+      "Sept",
+      "Cinq",
+      "Trois",
+      "Neuf"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « Il m\’a été ordonné de me prosterner sur sept os : le front (et il a désigné son nez), les deux mains, les deux genoux et l\’extrémité des pieds ».",
+    ref: "Sahih al-Bukhari 812"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا، عَلَى كَمْ أَعْظُمٍ أُمِرَ المُصَلِّي أَنْ يَسْجُدَ؟",
+    options: [
+      "سَبْعَةِ أَعْظُمٍ",
+      "خَمْسَةِ أَعْظُمٍ",
+      "ثَلَاثَةِ أَعْظُمٍ",
+      "تِسْعَةِ أَعْظُمٍ"
+    ],
+    explanation: "قَالَ النَّبِيُّ ﷺ: «أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ: عَلَى الْجَبْهَةِ - وَأَشَارَ بِيَدِهِ عَلَى أَنْفِهِ - وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ، وَأَطْرَافِ الْقَدَمَيْنِ».",
+    ref: "صحيح البخاري 812"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the hadith of Ibn \’Abbas, on how many bones or parts is the worshipper commanded to prostrate during prayer?",
+    options: [
+      "Seven",
+      "Five",
+      "Three",
+      "Nine"
+    ],
+    explanation: "The Prophet ﷺ said: \’I have been ordered to prostrate on seven bones: the forehead (and he pointed to his nose), the two hands, the two knees, and the toes of the two feet.\’",
+    ref: "Sahih al-Bukhari 812"
+  }
+},
+{
+  id: "pr_vendredi_adab_ecoute_08",
+  difficulty: "moyen",
+  arabic: "أَنْصِتْ يَوْمَ الْجُمُعَةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que perd celui qui dit à son voisin « Tais-toi ! » le vendredi pendant que l\’imam prononce le sermon (khotba), selon le Prophète ﷺ ?",
+    options: [
+      "Il perd la validité de ses ablutions",
+      "Il commet une faute qui annule son jeûne",
+      "Il a tenu un propos futile (lagha) et amoindrit la récompense de son vendredi",
+      "Il est expulsé de la mosquée"
+    ],
+    explanation: "Le Messager d\’Allah ﷺ a dit : « Si tu dis à ton voisin : Écoute ! le jour du vendredi pendant que l\’imam prêche, tu as certes tenu un propos futile (fa-qad laghawta) ».",
+    ref: "Sahih al-Bukhari 934"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "مَا حُكْمُ مَنْ قَالَ لِصَاحِبِهِ «أَنْصِتْ» يَوْمَ الجُمُعَةِ وَالإِمَامُ يَخْطُبُ، كَمَا وَرَدَ فِي الحَدِيثِ؟",
+    options: [
+      "يَبْطُلُ وُضُوءُهُ فَوْرًا",
+      "يَبْطُلُ صَوْمُهُ",
+      "فَقَدْ لَغَا وَنَقَصَ مِنْ أَجْرِ جُمُعَتِهِ",
+      "يَجِبُ إِخْرَاجُهُ مِنَ المَسْجِدِ"
+    ],
+    explanation: "قَالَ رَسُولُ اللَّهِ ﷺ: «إِذَا قُلْتَ لِصَاحِبِكَ يَوْمَ الْجُمُعَةِ: أَنْصِتْ، وَالإِمَامُ يَخْطُبُ، فَقَدْ لَغَوْتَ».",
+    ref: "صحيح البخاري 934"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the Prophet ﷺ, what happens if someone tells their neighbor \’Be quiet!\’ on Friday while the Imam is delivering the sermon (Khutbah)?",
+    options: [
+      "Their ablution is immediately invalidated",
+      "Their fast is broken",
+      "They have engaged in idle speech (lagha) and diminished their Friday reward",
+      "They must be expelled from the mosque"
+    ],
+    explanation: "The Messenger of Allah ﷺ said: \’If you say to your companion: Listen attentively! on Friday while the Imam is delivering the Khutbah, then you have engaged in idle talk.\’",
+    ref: "Sahih al-Bukhari 934"
+  }
+},

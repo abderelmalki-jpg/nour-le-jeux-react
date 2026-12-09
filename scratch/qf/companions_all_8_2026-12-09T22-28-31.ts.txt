@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-28-31)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_MIGRATION_101",
+  difficulty: "facile",
+  arabic: "ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel compagnon très proche a accompagné le Prophète ﷺ lors de l\’Hégire et était avec lui dans la grotte ?",
+    options: [
+      "\’Umar ibn al-Khattab",
+      "Abu Bakr as-Siddiq",
+      "\’Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Abu Bakr as-Siddiq a accompagné le Prophète ﷺ lors de son voyage vers Médine et l\’a rejoint dans la grotte de Thawr, comme le mentionne le Coran (Sourate At-Tawbah, 9:40).",
+    ref: "Coran 9:40"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الجليل الذي رافق النبي ﷺ في الهجرة وكان معه في الغار؟",
+    options: [
+      "عمر بن الخطاب",
+      "أبو بكر الصديق",
+      "عثمان بن عفان",
+      "علي بن أبي طالب"
+    ],
+    explanation: "أبو بكر الصديق رافق النبي ﷺ في هجرته إلى المدينة وكان صاحبه في الغار كما ذكره القرآن الكريم في سورة التوبة.",
+    ref: "القرآن 9:40"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which close companion accompanied the Prophet ﷺ during the Migration and was with him in the cave?",
+    options: [
+      "\’Umar ibn al-Khattab",
+      "Abu Bakr as-Siddiq",
+      "\’Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Abu Bakr as-Siddiq accompanied the Prophet ﷺ on his journey to Medina and was his companion in the cave of Thawr, as mentioned in the Quran (Surah At-Tawbah, 9:40).",
+    ref: "Quran 9:40"
+  }
+},
+{
+  id: "cp_UMAR_SHAYTAN_102",
+  difficulty: "moyen",
+  arabic: "مَا سَلَكَ عُمَرُ فَجًّا إِلَّا سَلَكَ شَيْطَانُ فَجًّا غَيْرَ فَجِّهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Selon un hadith authentique rapporté par Al-Bukhari, que disait le Prophète ﷺ au sujet du chemin emprunté par \’Umar ibn al-Khattab ?",
+    options: [
+      "Que le Shaytan emprunte un autre chemin que celui d\’Umar.",
+      "Qu\’Umar marchait toujours plus vite que tout le monde.",
+      "Qu\’Umar ne voyageait jamais la nuit.",
+      "Qu\’Umar préférait les chemins côtiers."
+    ],
+    explanation: "Le Prophète ﷺ a indiqué la fermeté et la piété d\’Umar en disant que le Shaytan évite le chemin qu\’emprunte Umar.",
+    ref: "Sahih al-Bukhari 3683"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "وفقاً لحديث صحيح رواه البخاري، ماذا قال النبي ﷺ عن الفج أو الطريق الذي يسلكه عمر بن الخطاب؟",
+    options: [
+      "ما سلك عمر فجاً إلا سلك شيطان فجاً غير فجه",
+      "كان عمر أسرع الصحابة مشياً في السفر",
+      "لم يكن عمر يسافر قط في الليل",
+      "كان عمر يفضل الطرق الساحلية دائماً"
+    ],
+    explanation: "بين النبي ﷺ هيبة عمر وقوته في الحق بأن الشيطان يسلك طريقاً مخالفاً لطريقه رضي الله عنه.",
+    ref: "صحيح البخاري 3683"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "According to an authentic hadith in Bukhari, what did the Prophet ﷺ say about the path taken by \’Umar ibn al-Khattab?",
+    options: [
+      "Satan takes a different path from the one Umar takes.",
+      "Umar always walked faster than everyone else.",
+      "Umar never traveled at night.",
+      "Umar preferred coastal roads."
+    ],
+    explanation: "The Prophet ﷺ highlighted Umar\’s firmness and righteousness by stating that Satan avoids the very path that Umar walks upon.",
+    ref: "Sahih al-Bukhari 3683"
+  }
+},
+{
+  id: "cp_UTHMAN_DHU_NURAYN_103",
+  difficulty: "facile",
+  arabic: "ذُو النُّورَيْنِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel surnom particulier est attribué à \’Uthman ibn Affan en raison de son mariage succesif avec deux filles du Prophète ﷺ ?",
+    options: [
+      "Asadullah (Le lion d\’Allah)",
+      "Sayfullah (L\’épée d\’Allah)",
+      "Dhu an-Nurayn (Celui aux deux lumières)",
+      "Ameen al-Ummah (Le digne de confiance de la communauté)"
+    ],
+    explanation: "\’Uthman ibn Affan a épousé Ruqayyah puis, après son décès, Umm Kulthum, les filles du Prophète ﷺ, ce qui lui valut le titre de Dhu an-Nurayn.",
+    ref: "Sahih al-Bukhari (Kitab Fada\’il al-Sahabah)"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الشهير الذي يُعرف به عثمان بن عفان رضي الله عنه لزواجه من ابنتتي النبي ﷺ؟",
+    options: [
+      "أسد الله",
+      "سيف الله",
+      "ذو النورين",
+      "أمين هذه الأمة"
+    ],
+    explanation: "تزوج عثمان رضي الله عنه رقي ثم أم كلثوم رضي الله عنهما ابنتا النبي ﷺ، فلقب بذو النورين.",
+    ref: "صحيح البخاري (كتاب فضائل الصحابة)"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What special title was given to \’Uthman ibn Affan because he married two of the Prophet\’s ﷺ daughters successively?",
+    options: [
+      "Asadullah (The Lion of Allah)",
+      "Sayfullah (The Sword of Allah)",
+      "Dhu an-Nurayn (The Possessor of Two Lights)",
+      "Ameen al-Ummah (The Trustworthy of the Nation)"
+    ],
+    explanation: "\’Uthman ibn Affan married Ruqayyah and then Umm Kulthum, the daughters of the Prophet ﷺ, earning him the title Dhu an-Nurayn.",
+    ref: "Sahih al-Bukhari (Book of the Virtues of the Companions)"
+  }
+},
+{
+  id: "cp_ALI_KHYBAR_104",
+  difficulty: "moyen",
+  arabic: "لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "À qui le Prophète ﷺ a-t-il confié l\’étendard le jour de la bataille de Khaibar en disant qu\’il aime Allah et Son Messager ?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "\’Umar ibn al-Khattab",
+      "Sa\’d ibn Abi Waqqas",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "Lors de la bataille de Khaibar, le Prophète ﷺ a confié l\’étendard à \’Ali ibn Abi Talib, qu\’Allah l\’agrée, après avoir prononcé ces mots louables.",
+    ref: "Sahih al-Bukhari 3702"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "لمن أعطى النبي ﷺ الراية يوم خيبار وقال إنه يحب الله ورسوله ويحبه الله ورسوله؟",
+    options: [
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "سعد بن أبي وقاص",
+      "علي بن أبي طالب"
+    ],
+    explanation: "أعطى النبي ﷺ الراية لعلي بن أبي طالب رضي الله عنه يوم خيبار ففتح الله على يديه.",
+    ref: "صحيح البخاري 3702"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "To whom did the Prophet ﷺ give the banner on the day of Khaibar, stating that he loves Allah and His Messenger?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "\’Umar ibn al-Khattab",
+      "Sa\’d ibn Abi Waqqas",
+      "Ali ibn Abi Talib"
+    ],
+    explanation: "During the Battle of Khaibar, the Prophet ﷺ entrusted the banner to \’Ali ibn Abi Talib, may Allah be pleased with him, after praising his love for Allah and His Messenger.",
+    ref: "Sahih al-Bukhari 3702"
+  }
+},
+{
+  id: "cp_BILAL_CALL_105",
+  difficulty: "facile",
+  arabic: "بِلَالٌ يُؤَذِّنُ بِلَيْلٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel était le rôle très honoré confié par le Prophète ﷺ à Bilal ibn Rabah à Médine ?",
+    options: [
+      "Trésorier de l\’État",
+      "Muezzin officiel pour l\’appel à la prière",
+      "Commandant des armées",
+      "Secrétaire personnel"
+    ],
+    explanation: "Bilal ibn Rabah était le premier muezzin de l\’Islam, choisi par le Prophète ﷺ pour appeler les croyants à la prière.",
+    ref: "Sahih al-Bukhari 603"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي المهمة العظيمة التي كلف بها النبي ﷺ بلال بن رباح رضي الله عنه في المدينة؟",
+    options: [
+      "حفظ أموال المسلمين",
+      "مؤذن النبي ﷺ لرفع أذان الصلوات",
+      "قيادة جيوش المسلمين",
+      "كتابة الوحي"
+    ],
+    explanation: "بلال بن رباح رضي الله عنه هو مؤذن رسول الله ﷺ الذي عُرف بصوته الشجي وثباته العظيم على الإيمان.",
+    ref: "صحيح البخاري 603"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What highly honored role was given by the Prophet ﷺ to Bilal ibn Rabah in Medina?",
+    options: [
+      "State Treasurer",
+      "Official Muezzin to call the Adhan",
+      "Army Commander",
+      "Personal Secretary"
+    ],
+    explanation: "Bilal ibn Rabah was the first muezzin of Islam, chosen by the Prophet ﷺ to call the believers to prayer.",
+    ref: "Sahih al-Bukhari 603"
+  }
+},
+{
+  id: "cp_KHADIJA_SALAM_106",
+  difficulty: "moyen",
+  arabic: "اقْرَأْ عَلَيْهَا السَّلَامَ مِنْ رَبِّهَا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Selon un hadith authentique, quel message l\’ange Jibril (Gabriel) a-t-il demandé de transmettre à Khadija, l\’épouse du Prophète ﷺ ?",
+    options: [
+      "Qu\’elle construirait une grande mosquée.",
+      "Qu\’elle serait la femme la plus riche de la Mecque.",
+      "Qu\’Allah le Très-Haut lui transmet le salam (la paix).",
+      "Qu\’elle voyagerait pour enseigner le Coran."
+    ],
+    explanation: "Jibril est venu dire au Prophète ﷺ qu\’Allah transmet Ses salutations à Khadija, en lui annonçant une maison de perles au Paradis.",
+    ref: "Sahih al-Bukhari 3820"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "وفقاً لحديث صحيح، ماذا طلب جبريل عليه السلام من النبي ﷺ أن يبلغ خديجة رضي الله عنها؟",
+    options: [
+      "أن تبني مسجداً عظيماً في مكة",
+      "أنها ستصبح أغنى امرأة في الجزيرة",
+      "أن الله عز وجل يقرئها السلام",
+      "أن تسافر لتعليم القرآن للنساء"
+    ],
+    explanation: "أتى جبريل النبي ﷺ فقال: يا رسول الله هذه خديجة قد أتت... فاقرأ عليها السلام من ربها ومني، وبشرها بيوت في الجنة من قصب.",
+    ref: "صحيح البخاري 3820"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "According to an authentic hadith, what message did the angel Jibril ask the Prophet ﷺ to convey to Khadija?",
+    options: [
+      "That she would build a grand mosque.",
+      "That she would be the wealthiest woman in Mecca.",
+      "That Allah the Almighty sends His greetings (salam) to her.",
+      "That she would travel to teach the Quran."
+    ],
+    explanation: "Jibril came to the Prophet ﷺ and told him that Allah sends His salam to Khadija, along with tidings of a palace of pearls in Paradise.",
+    ref: "Sahih al-Bukhari 3820"
+  }
+},
+{
+  id: "cp_TEN_PARADISE_107",
+  difficulty: "moyen",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Comment appelle-t-on le groupe de dix compagnons illustres auxquels le Prophète ﷺ a explicitement annoncé qu\’ils iraient au Paradis de leur vivant ?",
+    options: [
+      "Al-Ashara al-Mubasharun bil-Jannah",
+      "Ahl al-Suffah",
+      "Les Compagnons de Badr",
+      "Les Ansars de Médine"
+    ],
+    explanation: "Ces dix compagnons (incluant les quatre califes, Talha, Zubayr, Sa\’d, Sa\’id, Abdur-Rahman et Abu Ubaidah) ont reçu cette heureuse annonce de la part du Prophète ﷺ.",
+    ref: "Sunan At-Tirmidhi 3747"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو الاسم الذي يطلق على الصحابة العشرة الذين بشَّرهم النبي ﷺ بالجنة في حديث واحد؟",
+    options: [
+      "العشرة المبشرون بالجنة",
+      "أهل الصفة",
+      "أصحاب بدر",
+      "أنصار المدينة"
+    ],
+    explanation: "هم العشرة الذين عينهم النبي ﷺ في الحديث الشهير، ويضمون الخلفاء الراشدين وستة آخرين رضي الله عنهم أجمعين.",
+    ref: "سنن الترمذي 3747"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the collective term for the ten prominent companions whom the Prophet ﷺ explicitly gave glad tidings of Paradise to during their lifetime?",
+    options: [
+      "Al-Ashara al-Mubasharun bil-Jannah (The Ten Promised Paradise)",
+      "Ahl al-Suffah (The People of the Bench)",
+      "The Companions of Badr",
+      "The Ansar of Medina"
+    ],
+    explanation: "These ten companions (including the four caliphs, Talha, Zubayr, Sa\’d, Sa\’id, Abdur-Rahman, and Abu Ubaidah) received this special glad tidings from the Prophet ﷺ.",
+    ref: "Sunan At-Tirmidhi 3747"
+  }
+},
+{
+  id: "cp_AIHA_KNOWLEDGE_108",
+  difficulty: "difficile",
+  arabic: "خُذُوا نِصْفَ دِينِكُمْ عَنْ هُمَيْمِيْرَةَ",
+  correctIndex: 3,
+  needsVerification: true,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quelle épouse du Prophète ﷺ fut une immense savante de l\’Islam, transmettant des milliers de hadiths et consultée par les grands compagnons pour les questions de jurisprudence ?",
+    options: [
+      "Sawda bint Zama\’a",
+      "Zainab bint Jahsh",
+      "Umm Salama",
+      "\’Aïcha bint Abi Bakr"
+    ],
+    explanation: "\’Aïcha, la Mère des Croyants, a rapporté un nombre considérable de ahadith et fut une référence incontournable en matière de science religieuse et de jurisprudence.",
+    ref: "Al-Isabah fi Tamyiz al-Sahabah (Ibn Hajar)"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هي أم المؤمنين التي عُرفت بغزارة علمها وكثرة روايتها للحديث ولجأ إليها الصحابة رضي الله عنهم في الفتوى؟",
+    options: [
+      "سودة بنت زمعة",
+      "زينب بنت جحش",
+      "أم سلمة",
+      "عائشة بنت أبي بكر"
+    ],
+    explanation: "عائشة رضي الله عنها روت آلاف الأحاديث وكانت فقيهة الأمة ومرجعاً كبيراً للصحابة في الأحكام والسنن.",
+    ref: "الإصابة في تمييز الصحابة (ابن حجر)"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which wife of the Prophet ﷺ was a renowned scholar of Islam, transmitting thousands of hadiths and consulted by senior companions on matters of jurisprudence?",
+    options: [
+      "Sawda bint Zama\’a",
+      "Zainab bint Jahsh",
+      "Umm Salama",
+      "\’Aisha bint Abi Bakr"
+    ],
+    explanation: "\’Aisha, the Mother of the Faithful, narrated a vast number of hadiths and was a primary reference for Islamic knowledge and legal rulings.",
+    ref: "Al-Isabah fi Tamyiz al-Sahabah (Ibn Hajar)"
+  }
+},

@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-04-52)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_01",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "De quelle sourate est tiré le verset « Quand la terre tremblera d’un violent tremblement » ?",
+    options: [
+      "Sourate Az-Zalzalah",
+      "Sourate An-Nasr",
+      "Sourate Al-Qadr",
+      "Sourate Al-Asr"
+    ],
+    explanation: "Ce verset est le premier de la sourate Az-Zalzalah (La Secousse), qui décrit les grands événements du Jour dernier.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "من أي سورة أُخذ قوله تعالى: « إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا »؟",
+    options: [
+      "سورة الزلزلة",
+      "سورة النصر",
+      "سورة القدر",
+      "سورة العصر"
+    ],
+    explanation: "هذه الآية هي الأولى من سورة الزلزلة التي تصف أهوال يوم القيامة.",
+    ref: "القرآن الكريم 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "From which Surah is the verse: \"When the earth is shaken with its [final] earthquake\"?",
+    options: [
+      "Surah Az-Zalzalah",
+      "Surah An-Nasr",
+      "Surah Al-Qadr",
+      "Surah Al-Asr"
+    ],
+    explanation: "This verse is the first of Surah Az-Zalzalah, which describes the major events of the Last Day.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_SHAMS_02",
+  difficulty: "moyen",
+  arabic: "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le Hadith rapporté par Abou Dhar, quel est le sens du « مستقر » (lieu de repos) de l\’orbe du soleil sous le Trône ?",
+    options: [
+      "Il se cache derrière les nuages la nuit",
+      "Il se prosterne sous le Trône d\’Allah",
+      "Il s\’arrête définitivement à la fin des temps",
+      "Il se désaltère dans une source céleste"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que le soleil se déplace jusqu\’à se prosterner sous le Trône d\’Allah, attendant l\’ordre de repartir.",
+    ref: "Sahih Muslim 7584"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بحسب الحديث الذي رواه أبو ذر، ما هو معنى «مستقر» الشمس تحت العرش؟",
+    options: [
+      "تختفي خلف السحب ليلاً",
+      "تسجد تحت عرش الله عز وجل",
+      "تتوقف نهائياً في نهاية الزمان",
+      "ترتوي من عين سماوية"
+    ],
+    explanation: "بين النبي ﷺ أن الشمس تجري حتى تسجد تحت العرش وتستأذن في الرجوع.",
+    ref: "صحيح مسلم 7584"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to the Hadith narrated by Abu Dharr, what is the meaning of the sun\’s resting place under the Throne?",
+    options: [
+      "It hides behind the clouds at night",
+      "It prostrates beneath the Throne of Allah",
+      "It stops permanently at the end of time",
+      "It drinks from a heavenly spring"
+    ],
+    explanation: "The Prophet ﷺ explained that the sun travels until it prostrates under Allah\’s Throne, waiting for the command to return.",
+    ref: "Sahih Muslim 7584"
+  }
+},
+{
+  id: "qr_QURAN_REVEAL_03",
+  difficulty: "difficile",
+  arabic: "وَمَا كَانَ هَذَا الْقُرْآنُ أَنْ يُفْتَرَى مِنْ دُونِ اللَّهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Comment le Coran se qualifie-t-il lui-même concernant son origine divine face aux doutes des sceptiques ?",
+    options: [
+      "Une poésie inspirée par les sages d\’Arabie",
+      "Un recueil de récits historiques anciens",
+      "Une révélation exempte de doute émanant du Seigneur des mondes",
+      "Un ensemble de conseils philosophiques modifiables"
+    ],
+    explanation: "Le Coran affirme à plusieurs reprises qu\’il provient indiscutablement d\’Allah et qu\’aucun être humain ne pourrait l\’inventer.",
+    ref: "Sahih Muslim 7568"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "كيف يصف القرآن الكريم نفسه من حيث مصدره الإلهي في ردّه على المشككين؟",
+    options: [
+      "شعر ألهمه حكماء العرب",
+      "مجموعة من القصص التاريخية القديمة",
+      "تنزيل لا ريب فيه من رب العالمين",
+      "مجموعة نصائح فلسفية قابلة للتعديل"
+    ],
+    explanation: "يؤكد القرآن في مواضع عدة أنه تنزيل من رب العالمين وأنه لا يمكن لأحد افتراؤه.",
+    ref: "صحيح مسلم 7568"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "How does the Quran describe its divine origin when addressing the doubts of skeptics?",
+    options: [
+      "As poetry inspired by the wise men of Arabia",
+      "As a collection of ancient historical tales",
+      "As a revelation without doubt from the Lord of the worlds",
+      "As a set of adaptable philosophical advice"
+    ],
+    explanation: "The Quran repeatedly affirms that it is unquestionably from Allah and that no human being could ever invent it.",
+    ref: "Sahih Muslim 7568"
+  }
+},
+{
+  id: "qr_SURA_COUNT_04",
+  difficulty: "facile",
+  arabic: "القرآن الكريم",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Combien de sourates compte le Noble Coran ?",
+    options: [
+      "100 sourates",
+      "120 sourates",
+      "114 sourates",
+      "130 sourates"
+    ],
+    explanation: "Le Coran est composé de 114 sourates, de la sourate Al-Fatihah jusqu\’à la sourate An-Nas.",
+    ref: "Taysir al-Karim ar-Rahman"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "كم عدد سور القرآن الكريم؟",
+    options: [
+      "١٠٠ سورة",
+      "١٢٠ سورة",
+      "١١٤ سورة",
+      "١٣٠ سورة"
+    ],
+    explanation: "يتكون القرآن الكريم من ١١٤ سورة، تبدأ سورة الفاتحة وتختتم بسورة الناس.",
+    ref: "تيسير الكريم الرحمن في تفسير كلام المنان"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "How many Surahs are there in the Noble Quran?",
+    options: [
+      "100 Surahs",
+      "120 Surahs",
+      "114 Surahs",
+      "130 Surahs"
+    ],
+    explanation: "The Quran consists of 114 Surahs, beginning with Surah Al-Fatihah and ending with Surah An-Nas.",
+    ref: "Taysir al-Karim ar-Rahman"
+  }
+},
+{
+  id: "qr_AYAT_KURSI_05",
+  difficulty: "moyen",
+  arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans quelle sourate se trouve le verset immensément connu sous le nom d\’Ayat al-Kursi (Le Verset du Piédestal) ?",
+    options: [
+      "Sourate Ali \’Imran",
+      "Sourate Al-Baqarah",
+      "Sourate Al-Ma\’idah",
+      "Sourate Al-An\’am"
+    ],
+    explanation: "Ayat al-Kursi est le verset 255 de la sourate Al-Baqarah, reconnu pour ses immenses mérites et sa description de la grandeur d\’Allah.",
+    ref: "Coran 2:255"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في أي سورة توجد آية الكرسي العظيمة؟",
+    options: [
+      "سورة آل عمران",
+      "سورة البقرة",
+      "سورة المائدة",
+      "سورة الأنعام"
+    ],
+    explanation: "آية الكرسي هي الآية رقم ٢٥٥ من سورة البقرة، وتتميز بفضلها العظيم ووصفها لعظمة الله.",
+    ref: "القرآن الكريم ٢:٢٥٥"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In which Surah is Ayat al-Kursi (The Verse of the Throne) located?",
+    options: [
+      "Surah Ali \’Imran",
+      "Surah Al-Baqarah",
+      "Surah Al-Ma\’idah",
+      "Surah Al-An\’am"
+    ],
+    explanation: "Ayat al-Kursi is verse 255 of Surah Al-Baqarah, renowned for its immense virtues and description of Allah\’s majesty.",
+    ref: "Quran 2:255"
+  }
+},
+{
+  id: "qr_EASE_HARDSHIP_06",
+  difficulty: "moyen",
+  arabic: "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelle sourate nous réconforte en affirmant : « Certes, avec la difficulté vient la facilité » ?",
+    options: [
+      "Sourate Ash-Sharh (Al-Inshirah)",
+      "Sourate Ad-Duha",
+      "Sourate At-Tin",
+      "Sourate Al-Qadr"
+    ],
+    explanation: "La sourate Ash-Sharh rappelle au Prophète ﷺ et aux croyants qu\’après chaque épreuve, Allah accorde aisance et soulagement.",
+    ref: "Coran 94:5"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي السورة التي تطمئننا بقوله تعالى: « فَإِنَّ مَعَ الْعُسْرِ يُسْرًا »؟",
+    options: [
+      "سورة الشرح",
+      "سورة الضحى",
+      "سورة التين",
+      "سورة القدر"
+    ],
+    explanation: "تذكرنا سورة الشرح أن مع كل عسرة يسراً، وهو وعد إلهي بالفرج بعد الصبر.",
+    ref: "القرآن الكريم ٩٤:٥"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "Which Surah comforts us with the verse: \"Indeed, with hardship [will be] ease\"?",
+    options: [
+      "Surah Ash-Sharh",
+      "Surah Ad-Duha",
+      "Surah At-Tin",
+      "Surah Al-Qadr"
+    ],
+    explanation: "Surah Ash-Sharh reminds the Prophet ﷺ and believers that after every difficulty, Allah grants ease and relief.",
+    ref: "Quran 94:5"
+  }
+},
+{
+  id: "qr_LONGEST_SURA_07",
+  difficulty: "facile",
+  arabic: "سُورَةُ الْبَقَرَةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelle est la plus longue sourate du Noble Coran ?",
+    options: [
+      "Sourate Ali \’Imran",
+      "Sourate Al-Ma\’idah",
+      "Sourate An-Nisa",
+      "Sourate Al-Baqarah"
+    ],
+    explanation: "Sourate Al-Baqarah est la plus longue sourate du Coran, contenant de nombreux préceptes, lois et récits prophétiques.",
+    ref: "Taysir al-Karim ar-Rahman"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي أطول سورة في القرآن الكريم؟",
+    options: [
+      "سورة آل عمران",
+      "سورة المائدة",
+      "سورة النساء",
+      "سورة البقرة"
+    ],
+    explanation: "سورة البقرة هي أطول سور القرآن، وتحتوي على العديد من الأحكام والتشريعات والقصص.",
+    ref: "تيسير الكريم الرحمن"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is the longest Surah in the Noble Quran?",
+    options: [
+      "Surah Ali \’Imran",
+      "Surah Al-Ma\’idah",
+      "Surah An-Nisa",
+      "Surah Al-Baqarah"
+    ],
+    explanation: "Surah Al-Baqarah is the longest Surah in the Quran, containing numerous rulings, laws, and prophetic stories.",
+    ref: "Taysir al-Karim ar-Rahman"
+  }
+},
+{
+  id: "qr_TAQWA_VERSE_08",
+  difficulty: "difficile",
+  arabic: "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَى",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le verset 13 de la sourate Al-Hujurat, quel est le seul critère véritable de noblesse et de supériorité auprès d\’Allah ?",
+    options: [
+      "L\’origine ethnique ou tribale",
+      "La piété (At-Taqwa)",
+      "La richesse matérielle",
+      "L\’éloquence et le statut social"
+    ],
+    explanation: "Allah enseigne dans ce verset que l\’humanité entière descend d\’Adam et Ève, et que le plus noble auprès d\’Allah est celui qui est le plus pieux.",
+    ref: "Coran 49:13"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بحسب الآية ١٣ من سورة الحجرات، ما هو المعيار الحقيقي الوحيد للتفاضل عند الله؟",
+    options: [
+      "الأصل العرقي أو القبلي",
+      "التقوى",
+      "الثروة والمال",
+      "الفصاحة والمكانة الاجتماعية"
+    ],
+    explanation: "يبيّن الله في هذه الآية أن الناس جميعاً لآدم وحواء، وأن أكرمهم عند الله أتقاهم.",
+    ref: "القرآن الكريم ٤٩:١٣"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to verse 13 of Surah Al-Hujurat, what is the only true criterion of nobility and honor in the sight of Allah?",
+    options: [
+      "Ethnic or tribal origin",
+      "Righteousness and God-consciousness (Taqwa)",
+      "Material wealth",
+      "Eloquence and social status"
+    ],
+    explanation: "Allah teaches in this verse that all humanity descends from Adam and Eve, and the most honored of you in the sight of Allah is the most righteous.",
+    ref: "Quran 49:13"
+  }
+},

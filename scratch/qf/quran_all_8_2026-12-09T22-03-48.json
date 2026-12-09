@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T22:03:48.506Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_1",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel est le sujet principal décrit au début de la sourate Az-Zalzalah (Coran 99) ?",
+        "options": [
+          "Un violent tremblement de la terre",
+          "La création des sept cieux",
+          "Le récit des compagnons de la caverne",
+          "Les règles du jeûne du mois de Ramadan"
+        ],
+        "explanation": "La sourate Az-Zalzalah commence par décrire le séisme puissant qui secouera la terre le Jour de la Résurrection.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو الموضوع الأساسي الذي تبدأ به سورة الزلزلة (القرآن 99)؟",
+        "options": [
+          "زلزال شديد تصاب به الأرض",
+          "خلق السماوات السبع",
+          "قصة أصحاب الكهف",
+          "أحكام صيام شهر رمضان"
+        ],
+        "explanation": "تبدأ سورة الزلزلة بوصف الزلزال العظيم الذي تحدثه الأرض يوم القيامة.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What is the primary subject described at the beginning of Surah Az-Zalzalah (Quran 99)?",
+        "options": [
+          "A violent earthquake of the earth",
+          "The creation of the seven heavens",
+          "The story of the companions of the cave",
+          "The rules of fasting in Ramadan"
+        ],
+        "explanation": "Surah Az-Zalzalah opens by describing the mighty tremor that will shake the earth on the Day of Resurrection.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_SHAM_2",
+      "difficulty": "moyen",
+      "arabic": "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le Messager d'Allah ﷺ interrogé sur le verset « Et le soleil court vers un gîte qui lui est propre », où se rend le soleil ?",
+        "options": [
+          "Dans l'océan le plus profond",
+          "Sous le Trône d'Allah",
+          "Vers l'étoile la plus lointaine",
+          "Derrière les sept cieux invisibles"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué que le مستقر (le gîte ou lieu de repos) du soleil se trouve sous le Trône d'Allah.",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "عن النبي ﷺ عندما سُئل عن قول الله تعالى ﴿وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا﴾، أين مستقرها؟",
+        "options": [
+          "في أعمق محيطات الأرض",
+          "تحت العرش",
+          "إلى أبعد نجم في السماء",
+          "وراء السماوات السبع"
+        ],
+        "explanation": "أوضح النبي ﷺ أن مستقر الشمس يكون تحت العرش تسجد هناك وتستأذن بالرجوع.",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to the Messenger of Allah ﷺ when asked about the verse «And the sun runs to its fixed resting place», where does the sun go?",
+        "options": [
+          "Into the deepest ocean",
+          "Under the Throne of Allah",
+          "Toward the farthest star",
+          "Behind the seven invisible heavens"
+        ],
+        "explanation": "The Prophet ﷺ explained that the resting place of the sun is under the Throne of Allah.",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_QURAN_REVELATION_3",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَيَّ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Qu'est-ce que le Prophète ﷺ a principalement désigné comme le miracle vivant et la révélation majeure qui lui a été accordée par excellence ?",
+        "options": [
+          "La fente de la lune",
+          "L'eau jaillissant de ses doigts",
+          "Le Coran révélé par Allah",
+          "Le voyage nocturne (Al-Isra)"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que ce qu'il a reçu par excellence comme révélation permanente est le Coran.",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما الذي بيّن النبي ﷺ أنه أعظم ما أُوتي من الوحي والمعجزة الخالدة؟",
+        "options": [
+          "انشقاق القمر",
+          "نماء الماء بين أصابعه",
+          "القرآن الذي أوحاه الله إليه",
+          "رحلة الإسراء والمعراج"
+        ],
+        "explanation": "بيّن النبي ﷺ أن المعجزة الكبرى التي أُوتيها هي الوحي الذي أوحى الله إليه، أي القرآن الكريم.",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What did the Prophet ﷺ primarily designate as the major revelation and enduring miracle granted to him?",
+        "options": [
+          "The splitting of the moon",
+          "Water flowing from his fingers",
+          "The Quran revealed by Allah",
+          "The Night Journey (Al-Isra)"
+        ],
+        "explanation": "The Prophet ﷺ indicated that what he was specially given as revelation is the Holy Quran.",
+        "ref": "Sahih Muslim 7568"
+      }
+    },
+    {
+      "id": "qr_PARENT_KINDNESS_4",
+      "difficulty": "facile",
+      "arabic": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans le Coran (Sourate Al-Isra, 17:23), à quel ordre majeur l'adoration d'Allah est-elle immédiatement associée ?",
+        "options": [
+          "La bienfaisance envers les père et mère",
+          "L'acquittement de la Zakat obligatoire",
+          "Le jeûne du mois de Ramadan",
+          "La patience lors des épreuves"
+        ],
+        "explanation": "Le verset associe directement l'unicité d'Allah (Tawhid) au devoir de bienfaisance envers les parents.",
+        "ref": "Coran 17:23"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في سورة الإسراء (17:23)، بأي أمر عظيم قرن الله سبحانه وتعالى عبادته وحده؟",
+        "options": [
+          "الإحسان إلى الوالدين",
+          "إيتاء الزكاة المفروضة",
+          "صيام شهر رمضان",
+          "الصبر عند المصائب"
+        ],
+        "explanation": "قرن الله تعالى عبادته ببر الوالدين والإحسان إليهما دلالة على عظمة حقهما.",
+        "ref": "القرآن 17:23"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In Surah Al-Isra (17:23), worshiping Allah alone is immediately paired with which major command?",
+        "options": [
+          "Good treatment toward parents",
+          "Giving the obligatory Zakat",
+          "Fasting the month of Ramadan",
+          "Patience during hardships"
+        ],
+        "explanation": "The verse directly links the worship of Allah with showing kindness and dutifulness to parents.",
+        "ref": "Quran 17:23"
+      }
+    },
+    {
+      "id": "qr_PATIENCE_SOLACE_5",
+      "difficulty": "moyen",
+      "arabic": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quelle sourate du Coran rappelle par deux fois la promesse divine rassurante : « Certes, avec la difficulté vient la facilité » ?",
+        "options": [
+          "Sourate Ad-Duha (93)",
+          "Sourate Ash-Sharh (94)",
+          "Sourate Al-Asr (103)",
+          "Sourate Al-Inshiraq (91)"
+        ],
+        "explanation": "C'est dans la sourate Ash-Sharh (ou Al-Inshirah, sourate 94) qu'Allah répète cette formule porteuse d'espoir pour consoler le cœur.",
+        "ref": "Coran 94:5-6"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في أي سورة وردت الآية المكررة تأكيداً للبشرى: ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾؟",
+        "options": [
+          "سورة الضحى",
+          "سورة الشرح",
+          "سورة العصر",
+          "سورة الفجر"
+        ],
+        "explanation": "وردت هذه البشارة في سورة الشرح (94) لتخفيف الهموم وتأكيد أن الفرج قريب.",
+        "ref": "القرآن 94:5-6"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "Which Surah of the Quran twice repeats the comforting divine promise: «Indeed, with hardship comes ease»?",
+        "options": [
+          "Surah Ad-Duha (93)",
+          "Surah Ash-Sharh (94)",
+          "Surah Al-Asr (103)",
+          "Surah Al-Fajr (89)"
+        ],
+        "explanation": "It is in Surah Ash-Sharh (Quran 94) that Allah repeats this verse to bring solace and hope.",
+        "ref": "Quran 94:5-6"
+      }
+    },
+    {
+      "id": "qr_DIVERSITY_NATIONS_6",
+      "difficulty": "moyen",
+      "arabic": "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le verset 13 de la sourate Al-Hujurat (49), qu'est-ce qui établit la véritable valeur d'une personne auprès d'Allah ?",
+        "options": [
+          "Sa richesse financière",
+          "Son appartenance à une grande tribu",
+          "Sa piété (la crainte pieuse)",
+          "Son origine géographique"
+        ],
+        "explanation": "Le verset enseigne que le plus noble d'entre vous auprès d'Allah est le plus pieux (at-taqwa).",
+        "ref": "Coran 49:13"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بناءً على الآية 13 من سورة الحجرات، ما هو المعيار الحقيقي لتفاضل الناس عند الله تعالى؟",
+        "options": [
+          "المال والجاه",
+          "الانتماء لعشيرة كبيرة",
+          "التقوى والعمل الصالح",
+          "البلد الأصلي"
+        ],
+        "explanation": "يقول الله تعالى: ﴿إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ﴾، فالتقوى هي مناط التفاضل.",
+        "ref": "القرآن 49:13"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to verse 13 of Surah Al-Hujurat (49), what establishes a person's true nobility and worth with Allah?",
+        "options": [
+          "Their financial wealth",
+          "Their lineage in a great tribe",
+          "Their God-consciousness and piety (Taqwa)",
+          "Their place of birth"
+        ],
+        "explanation": "The verse teaches that the most noble of people in the sight of Allah is the most righteous (Taqwa).",
+        "ref": "Quran 49:13"
+      }
+    },
+    {
+      "id": "qr_GRATITUDE_INCREASE_7",
+      "difficulty": "facile",
+      "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans le verset 7 de la sourate Ibrahim, que promet Allah à ceux qui se montrent reconnaissants pour Ses bienfaits ?",
+        "options": [
+          "Il augmentera Ses bienfaits pour eux",
+          "Il pardonnera tous leurs péchés futurs",
+          "Il les dispensera de toute épreuve",
+          "Il facilitera leurs voyages terrestres"
+        ],
+        "explanation": "La promesse divine est claire : la gratitude (ash-shukr) est la cause de l'augmentation des bienfaits.",
+        "ref": "Coran 14:7"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في الآية 7 من سورة إبراهيم، ما هو وعد الله لمن شكر نعمه؟",
+        "options": [
+          "لأزيدنكم من نعمائي وفضلي",
+          "لأغفرن لكم ما تقدم من ذنبكم",
+          "لأعصينكم من كل ابتلاء",
+          "لأيسرن لكم أرزاقكم الدنيوية"
+        ],
+        "explanation": "وعد الله الشاكرين بالزيادة: ﴿لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ﴾.",
+        "ref": "القرآن 14:7"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In verse 7 of Surah Ibrahim, what does Allah promise to those who show gratitude for His favors?",
+        "options": [
+          "He will surely increase His favors to them",
+          "He will forgive all their future sins",
+          "He will protect them from all trials",
+          "He will make their worldly travels easy"
+        ],
+        "explanation": "The divine promise is explicit: showing gratitude (shukr) leads to an increase in blessings.",
+        "ref": "Quran 14:7"
+      }
+    },
+    {
+      "id": "qr_PATIENCE_PRAYER_8",
+      "difficulty": "moyen",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quels sont les deux grands appuis mentionnés dans la sourate Al-Baqarah (2:153) pour surmonter les difficultés de la vie ?",
+        "options": [
+          "La richesse et la générosité",
+          "La patience et la prière",
+          "Le jeûne et l'aumône",
+          "Le savoir et le voyage"
+        ],
+        "explanation": "Allah ordonne aux croyants de chercher du secours dans la patience (as-sabr) et la prière (as-salah).",
+        "ref": "Coran 2:153"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هما الوسيلتان الأساسيتان اللتان أُمِر المؤمنون الاستعانة بهما في سورة البقرة (2:153)؟",
+        "options": [
+          "المال والصدقة الكثيرة",
+          "الصبر والصلاة",
+          "العلم والرحلات النافعة",
+          "الصيام والذكر المستمر"
+        ],
+        "explanation": "أمر الله تعالى عباده المؤمنين بالاستعانة بالصبر والصلاة في كل أمورهم ومصائبهم.",
+        "ref": "القرآن 2:153"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What are the two primary pillars mentioned in Surah Al-Baqarah (2:153) to seek help through in times of difficulty?",
+        "options": [
+          "Wealth and generosity",
+          "Patience and prayer",
+          "Fasting and charity",
+          "Knowledge and travel"
+        ],
+        "explanation": "Allah instructs the believers to seek strength and assistance through patience (sabr) and prayer (salah).",
+        "ref": "Quran 2:153"
+      }
+    }
+  ],
+  "rejected": []
+}

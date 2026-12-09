@@ -1,0 +1,89 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-54-04)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "adab_salam_nour_1",
+  difficulty: "facile",
+  arabic: "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Parmi les actions suivantes, laquelle fait partie des meilleures qualités en Islam selon le hadith rapporté par `Abdullah ibn `Amr (qu\’Allah l\’agrée) ?",
+    options: [
+      "Courir très vite dans la rue",
+      "Nourrir les gens et passer le salam à ceux qu\’on connaît et qu\’on ne connaît pas",
+      "Ne parler qu\’à ses meilleurs amis",
+      "Dormir toute la journée"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que nourrir les gens et propager le salam (aux connus et inconnus) est l\’une des meilleures actions en Islam.",
+    ref: "Sahih al-Bukhari 12"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مِنْ خَيْرِ خِصَالِ الْإِسْلَامِ كَمَا وَرَدَ فِي حَدِيثِ عَبْدِ اللَّهِ بْنِ عَمْرٍو رَضِيَ اللَّهُ عَنْهُمَا:",
+    options: [
+      "الْجَرْيُ بِسُرْعَةٍ فِي الشَّارِعِ",
+      "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+      "الْكَلَامُ مَعَ الْأَصْدِقَاءِ الْمُقَرَّبِينَ فَقَطْ",
+      "النَّوْمُ طِوَالَ الْيَوْمِ"
+    ],
+    explanation: "سُئِلَ النَّبِيُّ ﷺ أَيُّ الْإِسْلَامِ خَيْرٌ؟ فَقَالَ: (تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ).",
+    ref: "صحيح البخاري ١٢"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the hadith narrated by `Abdullah bin `Amr (may Allah be pleased with them), which of the following is considered one of the best traits in Islam?",
+    options: [
+      "Running very fast in the street",
+      "Feeding people and greeting with Salam both those you know and those you do not know",
+      "Speaking only to your best friends",
+      "Sleeping all day long"
+    ],
+    explanation: "The Prophet ﷺ was asked what deeds in Islam are good, and he replied to feed the food and spread the greeting of Salam to acquaintances and strangers alike.",
+    ref: "Sahih al-Bukhari 12"
+  }
+},
+{
+  id: "adab_haya_nour_2",
+  difficulty: "moyen",
+  arabic: "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que nous enseigne le Prophète ﷺ dans le hadith rapporté par Abu Hurayra (qu\’Allah l\’agrée) concernant la pudeur (al-Haya) ?",
+    options: [
+      "Qu\’elle n\’a aucun lien avec la religion",
+      "Qu\’elle est réservée uniquement aux adultes",
+      "Qu\’elle est une branche de la foi",
+      "Qu\’elle est un défaut à éviter"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante branches, et que la pudeur (al-Haya) en est une partie essentielle.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا يُعَلِّمُنَا النَّبِيُّ ﷺ فِي حَدِيثِ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ عَنِ الْحَيَاءِ؟",
+    options: [
+      "أَنَّهُ لَيْسَ لَهُ صِلَةٌ بِالدِّينِ",
+      "أَنَّهُ خَاصٌّ بِالْكِبَارِ فَقَطْ",
+      "أَنَّهُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+      "أَنَّهُ صِفَةٌ يَجَبُ اجْتِنَابُهَا"
+    ],
+    explanation: "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ (الْإِيمَانَ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ).",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What does the Prophet ﷺ teach us in the hadith narrated by Abu Hurayrah (may Allah be pleased with him) regarding modesty (Haya)?",
+    options: [
+      "That it has no connection to religion",
+      "That it is only for adults",
+      "That it is a branch of faith",
+      "That it is a flaw to be avoided"
+    ],
+    explanation: "The Prophet ﷺ stated that faith consists of numerous branches, and Haya (modesty and self-respect) is one of its essential parts.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},

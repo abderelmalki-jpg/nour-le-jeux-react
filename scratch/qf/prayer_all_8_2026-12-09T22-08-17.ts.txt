@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-08-17)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILLIER_ISLAM_079721",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Parmi les cinq piliers de l\’islam mentionnés par le Prophète ﷺ, à quelle place se trouve la prière (as-salat) ?",
+    options: [
+      "En premier, avant l\’attestation de foi",
+      "En deuxième, après l\’attestation de foi",
+      "En troisième, avant le jeûne de Ramadan",
+      "En dernier, après le pèlerinage"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’islam est bâti sur cinq piliers, plaçant l\’attestation de foi en premier et l\’obligation de la prière en second.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هي مرتبة الصلاة في أركان الإسلام الخمسة التي ذكرها النبي ﷺ؟",
+    options: [
+      "الأولى، قبل شهادة أن لا إله إلا الله",
+      "الثانية، بعد شهادة أن لا إله إلا الله",
+      "الثالثة، قبل صيام رمضان",
+      "الأخيرة، بعد الحج"
+    ],
+    explanation: "بيّن النبي ﷺ أن الإسلام بني على خمس، وجعل شهادة أن لا إله إلا الله أولها وإقام الصلاة ثانيها.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Among the five pillars of Islam mentioned by the Prophet ﷺ, what position does the prayer (as-salat) hold?",
+    options: [
+      "First, before the testimony of faith",
+      "Second, after the testimony of faith",
+      "Third, before fasting in Ramadan",
+      "Last, after the pilgrimage"
+    ],
+    explanation: "The Prophet ﷺ taught that Islam is built upon five pillars, placing the testimony of faith first and the establishment of prayer second.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_QIBLA_MADINA_079722",
+  difficulty: "moyen",
+  arabic: "كَانَ يُعْجِبُهُ أَنْ تَكُونَ قِبْلَتُهُ قِبَلَ الْكَعْبَةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Vers quelle direction le Prophète ﷺ a-t-il prié pendant environ 16 ou 17 mois après son arrivée à Médine, avant que la direction ne change vers la Kaaba ?",
+    options: [
+      "Vers l\’Est",
+      "Vers la Kaaba directement",
+      "Vers Bayt al-Maqdis (Jérusalem)",
+      "Vers Damas"
+    ],
+    explanation: "À son arrivée à Médine, le Prophète ﷺ a prié en direction de Bayt al-Maqdis pendant seize ou dix-sept mois, tout en aimant que sa qibla soit orientée vers la Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هي الوجهة التي صلى إليها النبي ﷺ نحو ستة عشر أو سبعة عشر شهراً بعد قدومه المدينة قبل أن تتحول القبلة نحو الكعبة؟",
+    options: [
+      "نحو الشرق",
+      "نحو الكعبة مباشرة",
+      "نحو بيت المقدس",
+      "نحو دمشق"
+    ],
+    explanation: "عندما قدم النبي ﷺ المدينة صلى قِبل بيت المقدس ستة عشر أو سبعة عشر شهراً، وكان يحب أن تكون قبلته قِبل الكعبة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Towards which direction did the Prophet ﷺ pray for about 16 or 17 months after arriving in Medina, before the direction changed towards the Kaaba?",
+    options: [
+      "Towards the East",
+      "Towards the Kaaba directly",
+      "Towards Bayt al-Maqdis (Jerusalem)",
+      "Towards Damascus"
+    ],
+    explanation: "Upon arriving in Medina, the Prophet ﷺ prayed facing Bayt al-Maqdis for sixteen or seventeen months while wishing his qibla would be the Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLAT_AL_QADR_079723",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle est la promesse faite à celui qui passe la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+    options: [
+      "Ses péchés antérieurs sont pardonnés",
+      "Il obtient la richesse immédiate",
+      "Il ne ressent plus jamais la fatigue",
+      "Il visite le Prophète ﷺ en rêve la nuit même"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que quiconque se lève en prière la nuit du destin avec foi et en cherchant l\’agrément d\’Allah verra tous ses péchés passés pardonnés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هو الجزاء لمن قام ليلة القدر إيماناً واحتساباً كما ورد في السنة؟",
+    options: [
+      "غفر له ما تقدم من ذنبه",
+      "رزق مالاً وفيراً فوراً",
+      "لا يمسّه تعب أبداً",
+      "رأى النبي ﷺ في المنام تلك الليلة"
+    ],
+    explanation: "أخبر النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the reward promised to the one who spends the Night of Decree (Laylat al-Qadr) in prayer with sincere faith and seeking Allah\’s reward?",
+    options: [
+      "His past sins are forgiven",
+      "He receives immediate wealth",
+      "He never feels tired again",
+      "He sees the Prophet ﷺ in a dream that very night"
+    ],
+    explanation: "The Prophet ﷺ stated that whoever establishes prayers on the Night of Qadr out of sincere faith and hoping to attain Allah\’s rewards will have all past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_RAMADAN_QIYAM_079724",
+  difficulty: "facile",
+  arabic: "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que qualifie-t-on par l\’expression « qiyam Ramadan » (ou prières de tarawih) accomplies avec foi et piété ?",
+    options: [
+      "Le jeûne de la journée",
+      "L\’aumône obligatoire (zakat)",
+      "Les prières surérogatoires de nuit pendant le mois de Ramadan",
+      "Le pèlerinage accompli en famille"
+    ],
+    explanation: "Le qiyam Ramadan désigne le fait de se tenir debout en prière pendant les nuits du mois béni de Ramadan pour rechercher la satisfaction d\’Allah.",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا يُقصد بـ \"قيام رمضان\" الذيحث عليه النبي ﷺ في الحديث الشريف؟",
+    options: [
+      "صيام النهار فقط",
+      "إخراج الزكاة الواجبة",
+      "صلاة التطوع في ليالي شهر رمضان",
+      "أداء العمرة في رمضان"
+    ],
+    explanation: "قيام رمضان هو إحياء لياليه بالصلاة (مثل التراويح والتهجد) إيماناً واحتساباً لطلب الأجر.",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is meant by \’Qiyam Ramadan\’ (night prayers during Ramadan) performed with faith and sincerity?",
+    options: [
+      "Fasting during the daytime",
+      "Paying mandatory charity (zakat)",
+      "The voluntary night prayers during the month of Ramadan",
+      "Performing the pilgrimage"
+    ],
+    explanation: "Qiyam Ramadan refers to establishing voluntary prayers during the nights of the blessed month of Ramadan seeking Allah\’s reward.",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_CONDITIONS_ISLAM_079725",
+  difficulty: "moyen",
+  arabic: "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le hadith rapporté par Ibn Umar (qu\’Allah l\’agrée), parmi les obligations fondamentales mentionnées aux côtés de l\’attestation de foi, figure :",
+    options: [
+      "La construction d\’une mosquée",
+      "L\’accomplissement parfait de la prière",
+      "Le voyage annuel pour le commerce",
+      "L\’apprentissage de tous les hadiths"
+    ],
+    explanation: "Le Prophète ﷺ a mentionné l\’obligation d\’attester de l\’unicité divine et de la mission de Muhammad ﷺ, d\’accomplir la prière et d\’acquitter la zakat.",
+    ref: "Sahih al-Bukhari 25"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "بحسب الحديث الذي رواه ابن عمر رضي الله عنهما، ما هي العبادة المقرونة بشهادة أن لا إله إلا الله في حفظ الحقوق؟",
+    options: [
+      "بناء المساجد الكبيرة",
+      "إقام الصلاة وإيتاء الزكاة",
+      "السفر التجاري في الأرض",
+      "حفظ القرآن كاملاً"
+    ],
+    explanation: "أمر النبي ﷺ بإقام الصلاة وإيتاء الزكاة إلى جانب شهادة التوحيد في هذا الحديث الشريف.",
+    ref: "صحيح البخاري ٢٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the hadith narrated by Ibn Umar (may Allah be pleased with them), which core obligation is mentioned alongside the testimony of faith?",
+    options: [
+      "Building a large mosque",
+      "Performing the prayer perfectly",
+      "Traveling annually for trade",
+      "Memorizing all hadiths"
+    ],
+    explanation: "The Prophet ﷺ mentioned establishing the prayer and giving the obligatory charity right after testifying to the oneness of Allah and His Messenger.",
+    ref: "Sahih al-Bukhari 25"
+  }
+},
+{
+  id: "pr_ADAB_MOSQUE_079726",
+  difficulty: "facile",
+  arabic: "تحية المسجد",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que recommande-t-on généralement de faire lorsqu\’on entre dans la mosquée avant de s\’asseoir, selon la Sunnah ?",
+    options: [
+      "Accomplir deux unités de prière (rak\’atayn) de salutation de la mosquée",
+      "Saluer tout le monde à haute voix en criant",
+      "Boire de l\’eau avant toute chose",
+      "Lire le Coran en restant debout"
+    ],
+    explanation: "La Sunnah enseigne que lorsqu\’il entre dans la mosquée, l\’on ne doit pas s\’asseoir avant d\’avoir accompli deux rak\’at (prière de salutation de la mosquée).",
+    ref: "Sahih al-Bukhari 444"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا يُستحب للمسلم فعله عند دخول المس وقبل الجلوس فيه، وفقاً للسنة النبوية؟",
+    options: [
+      "صلاة ركعتين تحية المسجد",
+      "السلام بصوت مرتفع جداً",
+      "شرب الماء فوراً",
+      "قراءة القرآن واقفاً"
+    ],
+    explanation: "من السنة لمن دخل المسجد ألا يجلس حتى يصلي ركعتين تحية المسجد.",
+    ref: "صحيح البخاري ٤٤٤"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is generally recommended to do when entering the mosque before sitting down, according to the Sunnah?",
+    options: [
+      "Perform two units of prayer (rak\’atayn) as a greeting to the mosque",
+      "Greet everyone out loud by shouting",
+      "Drink water before anything else",
+      "Read the Quran while standing"
+    ],
+    explanation: "The Sunnah teaches that when anyone enters the mosque, they should not sit down until they have prayed two rak\’as.",
+    ref: "Sahih al-Bukhari 444"
+  }
+},
+{
+  id: "pr_WUDU_LAVAGE_079727",
+  difficulty: "moyen",
+  arabic: "غَسْلُ الأَعْضَاءِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans la description générale des ablutions (wudu) rapportée dans les hadiths authentiques, combien de fois les membres sont-ils généralement lavés dans leur forme de base complète ?",
+    options: [
+      "Quatre fois obligatoirement",
+      "Une seule fois sans exception",
+      "Cinq fois pour chaque membre",
+      "Une, deux ou trois fois selon la sunnah"
+    ],
+    explanation: "Les hadiths authentiques montrent que le Prophète ﷺ a fait ses ablutions en lavant ses membres une fois, deux fois ou trois fois.",
+    ref: "Sahih al-Bukhari 157"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "في الصفة الثابتة للوضوء في الأحاديث الصحيحة، كم مرة يُغسل العضو في الغالب؟",
+    options: [
+      "أربع مرات وجوباً",
+      "مرة واحدة بلا استثناء",
+      "خمس مرات لكل عضو",
+      "مرة أو مرتان أو ثلاثاً"
+    ],
+    explanation: "ثبت في الأحاديث الصحيحة أن النبي ﷺ توضأ مرة مرة، ومرتين مرتين، وثلاثاً ثلاثاً.",
+    ref: "صحيح البخاري ١٥٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In the general description of ablution (wudu) found in authentic hadiths, how many times are the limbs typically washed in the full recommended manner?",
+    options: [
+      "Four times obligatorily",
+      "Only once without exception",
+      "Five times for each limb",
+      "Once, twice, or three times according to the sunnah"
+    ],
+    explanation: "Authentic hadiths show that the Prophet ﷺ performed wudu by washing his limbs once, twice, or three times.",
+    ref: "Sahih al-Bukhari 157"
+  }
+},
+{
+  id: "pr_SUTRA_PRIERE_079728",
+  difficulty: "difficile",
+  arabic: "الصَّلَاةُ إِلَى سُتْرَةٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quel est l\’objectif principal d\’une « sutra » (objet servant de repère ou obstacle) placée devant la personne qui prie ?",
+    options: [
+      "Décorer l\’espace de prière",
+      "Empêcher quelqu\’un de passer juste devant le prieur et orienter le regard",
+      "Indiquer l\’heure exacte de la prière suivante",
+      "Servir de support pour poser le Coran"
+    ],
+    explanation: "La sutra est placée devant celui qui prie pour empêcher le passage entre lui et l\’objet, protégeant ainsi sa concentration.",
+    ref: "Sahih al-Bukhari 493"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هي الغاية الأساسية من اتخاذ \"الستر\" (السترة) أمام المصلي؟",
+    options: [
+      "تزيين مكان الصلاة فقط",
+      "منع المرور بين يدي المصلي وتحديد مكانه",
+      "معرفة وقت دخول الصلاة التالية",
+      "وضع المصحف فوقها باستمرار"
+    ],
+    explanation: "السترة تشرع لمن يصلي ليمنع من يمر بين يديه وتقرب خشوعه.",
+    ref: "صحيح البخاري ٤٩٣"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the primary purpose of a \’sutra\’ (barrier or marker) placed in front of a person who is praying?",
+    options: [
+      "To decorate the prayer space",
+      "To prevent anyone from passing right in front of the person praying",
+      "To indicate the exact time of the next prayer",
+      "To serve as a stand for placing the Quran"
+    ],
+    explanation: "The sutra is placed in front of the one praying to prevent passage between him and the marker, safeguarding his concentration.",
+    ref: "Sahih al-Bukhari 493"
+  }
+},

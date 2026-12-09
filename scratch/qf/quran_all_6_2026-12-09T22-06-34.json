@@ -1,0 +1,273 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T22:06:34.467Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 6,
+    "generated": 6,
+    "valid": 6,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_101",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "De quelle sourate est tiré le verset « Quand la terre tremblera d’un violent tremblement » ?",
+        "options": [
+          "Sourate Az-Zalzalah (99)",
+          "Sourate An-Nas (114)",
+          "Sourate Al-Ikhlas (112)",
+          "Sourate Al-Fatihah (1)"
+        ],
+        "explanation": "Ce verset est le premier de la sourate Az-Zalzalah (La Secousse), qui décrit les grands événements du Jour de la Résurrection.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من أي سورة أخذ قول الله تعالى: « إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا »؟",
+        "options": [
+          "سورة الزلزلة (99)",
+          "سورة الناس (114)",
+          "سورة الإخلاص (112)",
+          "سورة الفاتحة (1)"
+        ],
+        "explanation": "هذه الآية الكريمة هي بداية سورة الزلزلة التي تصف أهوال يوم القيامة.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "From which Surah is the verse: « When the earth is shaken with its [final] earthquake »?",
+        "options": [
+          "Surah Az-Zalzalah (99)",
+          "Surah An-Nas (114)",
+          "Surah Al-Ikhlas (112)",
+          "Surah Al-Fatihah (1)"
+        ],
+        "explanation": "This verse is the very first of Surah Az-Zalzalah, which describes the great events of the Day of Judgment.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_SUN_THRONE_7584",
+      "difficulty": "moyen",
+      "arabic": "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "D'après un hadith sahih rapporté par Muslim, où se rend le soleil pour son « مستقر » (lieu de repos) mentionné dans le Coran ?",
+        "options": [
+          "Dans l'océan",
+          "Derrière les montagnes de l'Est",
+          "Sous le Trône d'Allah",
+          "Dans le centre de la galaxie"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué que le soleil poursuit sa course jusqu'à se prosterner sous le Trône d'Allah, attendant la permission de repartir.",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "حسب حديث صحيح رواه مسلم، أين تذهب الشمس لتصل إلى مستقرها المذكور في قول الله تعالى: ﴿وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا﴾؟",
+        "options": [
+          "في المحيط",
+          "وراء جبال الشرق",
+          "تحت العرش",
+          "في مركز المجرة"
+        ],
+        "explanation": "وضح النبي ﷺ أن الشمس تسير حتى تسجد تحت العرش وتستأذن في الرجوع.",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to an authentic hadith in Sahih Muslim, where does the sun go to reach its resting place mentioned in the Quran?",
+        "options": [
+          "Into the ocean",
+          "Behind the eastern mountains",
+          "Under the Throne of Allah",
+          "At the center of the galaxy"
+        ],
+        "explanation": "The Prophet ﷺ explained that the sun glides until it prostrates under the Throne of Allah, awaiting permission to rise again.",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_TAFSIR_SADI_147",
+      "difficulty": "difficile",
+      "arabic": "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans le Tafsir de Sheikh as-Sa'di, comment est généralement expliquée la récompense liée au verset « Si vous êtes reconnaissants, très certainement J'augmenterai [mes bienfaits] pour vous » ?",
+        "options": [
+          "Une augmentation uniquement matérielle et financière",
+          "Une augmentation des bienfaits ici-bas et l'obtention de la félicité dans l'au-delà",
+          "La promesse de ne plus jamais éprouver de difficultés",
+          "L'obligation de donner toute sa richesse en aumône"
+        ],
+        "explanation": "Sheikh as-Sa'di explique dans son Tafsir que la gratitude (shukr) envers Allah préserve les bienfaits existants et attire de surcroît les grâces futures, spirituelles et matérielles.",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di), Coran 14:7"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في تفسير الشيخ السعدي، كيف يُفسر عادةً ثواب الآية الكريمة: ﴿لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ﴾؟",
+        "options": [
+          "زيادة مادية ومالية فقط",
+          "زيادة النعم في الدنيا والفوز بالنعيم في الآخرة",
+          "الوعد بعدم مواجهة أي صعوبة مجدداً",
+          "وجوب التصدق بكل المال"
+        ],
+        "explanation": "يوضح الشيخ السعدي في تفسيره أن شكر الله يحفظ النعم القائمة ويجلب نعمًا أخرى دينية ودنيوية.",
+        "ref": "تيسير الكريم الرحمن (تفسير السعدي)، القرآن 14:7"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In the Tafsir of Sheikh as-Sa'di, how is the reward of the verse « If you are grateful, I will surely increase you [in favor] » generally explained?",
+        "options": [
+          "Only a material and financial increase",
+          "An increase in blessings in this life and ultimate success in the hereafter",
+          "A promise never to face hardships again",
+          "The obligation to give away all wealth"
+        ],
+        "explanation": "Sheikh as-Sa'di explains in his Tafsir that showing true gratitude to Allah preserves current blessings and attracts further spiritual and worldly bounties.",
+        "ref": "Taysir al-Karim ar-Rahman (Tafsir as-Sa'di), Quran 14:7"
+      }
+    },
+    {
+      "id": "qr_FAST_QURAN_7568",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "D'après un hadith de Sahih Muslim, qu'est-ce que le Prophète ﷺ a reçu principalement comme miracle durable (wahy) par rapport aux autres prophètes ?",
+        "options": [
+          "La capacité de fendre la lune à volonté",
+          "Un bâton qui se transforme en serpent",
+          "Le pouvoir de parler aux animaux",
+          "La Révélation du Coran qu'Allah lui a inspirée"
+        ],
+        "explanation": "Le Prophète ﷺ indique qu'il a reçu la Révélation (le Coran) qu'Allah lui a inspirée, espérant de ce fait avoir le plus grand nombre de suivantes et de suiveurs le Jour dernier.",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "حسب حديث في صحيح مسلم، ما هو المعجزة الكبرى والوحي الأساسي الذي خُص به النبي ﷺ مقارنة بالأنبياء قبله؟",
+        "options": [
+          "القدرة على شق القمر متى شاء",
+          "عصا تحولت إلى ثعبان",
+          "القدرة على كلام الحيوانات",
+          "الوحي الذي أوحاه الله إليه (القرآن)"
+        ],
+        "explanation": "بين النبي ﷺ أن الذي أوتيه هو الوحي الذي أوحاه الله إليه، ويرجو أن يكون أكثر الأنبياء تابعاً.",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to a hadith in Sahih Muslim, what was the primary divine revelation (wahy) and lasting sign given specifically to the Prophet ﷺ?",
+        "options": [
+          "The ability to split the moon at will",
+          "A staff that turns into a serpent",
+          "The power to speak with animals",
+          "The divine revelation of the Quran"
+        ],
+        "explanation": "The Prophet ﷺ mentioned that the primary sign he was given is the revelation (the Quran) revealed to him by Allah, hoping to have the greatest number of followers.",
+        "ref": "Sahih Muslim 7568"
+      }
+    },
+    {
+      "id": "qr_AQIDAH_TAWHID_7309",
+      "difficulty": "difficile",
+      "arabic": "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا لاَ إِلَهَ إِلاَّ اللَّهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans le contexte du hadith de Sahih Muslim concernant le combat contre ceux qui refusaient de s'acquitter des obligations après la mort du Prophète ﷺ, quelle condition protège les biens et les vies selon la formule prophétique ?",
+        "options": [
+          "Le simple fait de résider dans la Péninsule arabique",
+          "Le témoignage qu'il n'y a de divinité qu'Allah (et l'accomplissement des droits qui y sont liés)",
+          "Le paiement d'un impôt exceptionnel sans conditions",
+          "L'appartenance exclusive à une tribu précise"
+        ],
+        "explanation": "Le Messager d'Allah ﷺ a indiqué qu'il lui a été ordonné de combattre les gens jusqu'à ce qu'ils atteste de la ilaha illa Allah, ce qui leur garantit la protection de leurs vies et de leurs biens, sauf en vertu d'un droit légitime.",
+        "ref": "Sahih Muslim 7309"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في سياق حديث صحيح مسلم حول قتال مانعي الزكاة وغيرهم، ما هو الشرط الذي يعصم به الإنسان ماله ونفسه بحسب توجيه النبي ﷺ؟",
+        "options": [
+          "مجرد الإقامة في الجزيرة العربية",
+          "قول: لا إله إلا الله (وما يستتبعه من حقوقها)",
+          "دفع ضريبة استثنائية دون شروط",
+          "الانتساب إلى قبيلة معينة حصراً"
+        ],
+        "explanation": "أمر النبي ﷺ بقاتل الناس حتى يقولوا لا إله إلا الله، فإذا قالوها عصموا دماءهم وأموالهم إلا بحقها.",
+        "ref": "صحيح مسلم 7309"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In the context of the hadith in Sahih Muslim regarding fighting those who withheld obligatory duties, what condition secures a person's life and property according to the Prophet's instruction?",
+        "options": [
+          "Merely residing in the Arabian Peninsula",
+          "Declaring that there is no god but Allah (and upholding its rightful obligations)",
+          "Paying a special tax unconditionally",
+          "Belonging exclusively to a specific tribe"
+        ],
+        "explanation": "The Messenger of Allah ﷺ stated he was commanded to fight people until they testify that there is no god but Allah, thereby protecting their blood and property except for a legal right.",
+        "ref": "Sahih Muslim 7309"
+      }
+    },
+    {
+      "id": "qr_SURAH_COUNT_BASICS",
+      "difficulty": "facile",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Combien de sourates composent en total le Saint Coran ?",
+        "options": [
+          "99 sourates",
+          "104 sourates",
+          "114 sourates",
+          "120 sourates"
+        ],
+        "explanation": "Le Saint Coran est composé de 114 sourates, allant de la sourate Al-Fatihah jusqu'à la sourate An-Nas.",
+        "ref": "Organisation générale du Coran (Mushaf)"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "كم عدد سور القرآن الكريم كاملةً؟",
+        "options": [
+          "99 سورة",
+          "104 سورة",
+          "114 سورة",
+          "120 سورة"
+        ],
+        "explanation": "يتكون القرآن الكريم من 114 سورة، تبدأ بسورة الفاتحة وتنتهي بسورة الناس.",
+        "ref": "ترتيب المصحف الشريف"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "How many Surahs (chapters) are there in total in the Holy Quran?",
+        "options": [
+          "99 Surahs",
+          "104 Surahs",
+          "114 Surahs",
+          "120 Surahs"
+        ],
+        "explanation": "The Holy Quran consists of 114 Surahs, beginning with Surah Al-Fatihah and ending with Surah An-Nas.",
+        "ref": "Standard Mushaf Arrangement"
+      }
+    }
+  ],
+  "rejected": []
+}

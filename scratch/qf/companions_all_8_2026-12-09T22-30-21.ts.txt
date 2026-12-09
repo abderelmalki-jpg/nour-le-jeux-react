@@ -1,0 +1,304 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-30-21)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_1",
+  difficulty: "facile",
+  arabic: "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel est le célèbre surnom d\’Abû Bakr, le premier calife de l\’Islam ?",
+    options: [
+      "As-Siddîq (Le véridique)",
+      "Al-Fârûq (Celui qui distingue le vrai du faux)",
+      "Dhû an-Nûrayn (Celui aux deux lumières)",
+      "Asadullâh (Le lion d\’Allah)"
+    ],
+    explanation: "Abû Bakr a reçu le surnom d\’As-Siddîq en raison de sa foi inébranlable et de sa promptitude à croire le Prophète ﷺ, notamment lors du voyage nocturne (Al-Isrâ wal-Mi\’râj).",
+    ref: "Sahih al-Bukhari 3665"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الشهير لأبي بكر الصديق رضي الله عنه، أول خلفاء المسلمين؟",
+    options: [
+      "الصِّدِّيق",
+      "الفَارُوق",
+      "ذُو النُّورَيْن",
+      "أَسَدُ اللَّهِ"
+    ],
+    explanation: "لُقِّب أبو بكر بالصديق لتصديقه المطلق للنبي صلى الله عليه وسلم في كل ما يأتيه من خبر السماء ولا سيما في حادثة الإسراء والمعراج.",
+    ref: "صحيح البخاري 3665"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the famous title of Abu Bakr, the first Caliph of Islam?",
+    options: [
+      "As-Siddiq (The Truthful)",
+      "Al-Faruq (The Distinguisher)",
+      "Dhu an-Nurayn (Possessor of the Two Lights)",
+      "Asadullah (The Lion of Allah)"
+    ],
+    explanation: "Abu Bakr was given the title As-Siddiq due to his unwavering faith and immediate belief in the Prophet ﷺ, especially regarding the Night Journey.",
+    ref: "Sahih al-Bukhari 3665"
+  }
+},
+{
+  id: "cp_UMAR_2",
+  difficulty: "facile",
+  arabic: "عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel titre a été attribué à \’Umar ibn al-Khattâb par le Prophète ﷺ pour désigner celui qui sépare la vérité du mensonge ?",
+    options: [
+      "As-Siddîq",
+      "Al-Fârûq",
+      "Amîr al-Mu\’minîn",
+      "Dhû an-Nûrayn"
+    ],
+    explanation: "Le Prophète ﷺ et les compagnons ont appelé \’Umar \’Al-Fârûq\’ car Allah a manifesté l\’Islam ouvertement grâce à lui, marquant la distinction claire entre la vérité et le faux.",
+    ref: "Sahih al-Bukhari 3684"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الذي أُطلق على عمر بن الخطاب رضي الله عنه لأنه يفرق بين الحق والباطل؟",
+    options: [
+      "الصِّدِّيق",
+      "الفَارُوق",
+      "أَمِيرُ الْمُؤْمِنِينَ",
+      "ذُو النُّورَيْن"
+    ],
+    explanation: "لُقِّب عمر بالفاروق لأن الله أَعزَّ به الإسلام وأظهر به الحق وفرق به بين الحق والباطل.",
+    ref: "صحيح البخاري 3684"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What title was given to \’Umar ibn al-Khattab by the Prophet ﷺ, signifying the one who distinguishes between truth and falsehood?",
+    options: [
+      "As-Siddiq",
+      "Al-Faruq",
+      "Amir al-Mu\’minin",
+      "Dhu an-Nurayn"
+    ],
+    explanation: "Umar was called Al-Faruq because through him Allah established Islam openly and clearly separated truth from falsehood.",
+    ref: "Sahih al-Bukhari 3684"
+  }
+},
+{
+  id: "cp_ALI_4",
+  difficulty: "moyen",
+  arabic: "عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel lien familial unissait \’Ali ibn Abî Tâlib au Prophète Muhammad ﷺ avant même l\’Islam ?",
+    options: [
+      "C\’était son grand frère.",
+      "C\’était son oncle maternel.",
+      "C\’était son fils adoptif.",
+      "C\’était son cousin germain et il a grandi dans sa maison."
+    ],
+    explanation: "\’Ali ibn Abî Tâlib était le fils d\’Abû Tâlib, l\’oncle du Prophète ﷺ. Pour soulager son oncle dans une période difficile, le Prophète ﷺ a pris \’Ali sous sa charge alors qu\’il était enfant.",
+    ref: "Sahih al-Bukhari 3701"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي القرابة التي كانت تربط علي بن أبي طالب بالنبي محمد صلى الله عليه وسلم قبل الإسلام؟",
+    options: [
+      "كان أخاه الأكبر.",
+      "كان خالَه.",
+      "كان ابنه بالتبني.",
+      "كان ابن عمه وتربى في بيته."
+    ],
+    explanation: "علي بن أبي طالب هو ابن عم النبي صلى الله عليه وسلم (أبو طالب عمه)، وقد تكفل النبي صلى الله عليه وسلم علياً وهو صغيّر خفيفاً لعبء أبيه.",
+    ref: "صحيح البخاري 3701"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What family relationship connected \’Ali ibn Abi Talib to the Prophet Muhammad ﷺ even before Islam?",
+    options: [
+      "He was his older brother.",
+      "He was his maternal uncle.",
+      "He was his adopted son.",
+      "He was his paternal cousin and grew up in his household."
+    ],
+    explanation: "Ali ibn Abi Talib was the son of Abu Talib, the Prophet\’s uncle. To help his uncle during a difficult time, the Prophet ﷺ took Ali into his home when he was a child.",
+    ref: "Sahih al-Bukhari 3701"
+  }
+},
+{
+  id: "cp_BILAL_5",
+  difficulty: "facile",
+  arabic: "بِلَالُ بْنُ رَبَاحٍ رَضِيَ اللَّهُ عَنْهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel rôle éminent Bilal ibn Rabâah a-t-il exercé auprès du Prophète ﷺ à Médine ?",
+    options: [
+      "Il était le premier muadhdhin (muezzin) de l\’Islam.",
+      "Il était le scribe principal des révélations.",
+      "Il était le commandant des armées.",
+      "Il était le gardien des clés de la Kaaba."
+    ],
+    explanation: "Bilal ibn Rabâah était l\’illustre muezzin du Prophète ﷺ, connu pour sa voix magnifique et sa constance extraordinaire dans l\’épreuve de la persécution à La Mecque.",
+    ref: "Sahih al-Bukhari 603"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي المهمة العظيمة التي تولاها بلال بن رباح رضي الله عنه مع النبي صلى الله عليه وسلم؟",
+    options: [
+      "كان أول مؤذن في الإسلام.",
+      "كان كاتباً للوحي.",
+      "كان قائد جيوش المسلمين.",
+      "كان سادن الكعبة المشرفة."
+    ],
+    explanation: "كان بلال بن رباح رضي الله عنه مؤذن رسول الله صلى الله عليه وسلم، واشتهر بصوته العذب وصبره العظيم على التعذيب في مكة.",
+    ref: "صحيح البخاري 603"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What prominent role did Bilal ibn Rabah perform for the Prophet ﷺ in Medina?",
+    options: [
+      "He was the first Muadhdhin (caller to prayer) in Islam.",
+      "He was the chief scribe of the revelation.",
+      "He was the commander of the armies.",
+      "He was the keeper of the keys of the Kaaba."
+    ],
+    explanation: "Bilal ibn Rabah was the illustrious caller to prayer for the Prophet ﷺ, known for his beautiful voice and extraordinary steadfastness during persecution in Mecca.",
+    ref: "Sahih al-Bukhari 603"
+  }
+},
+{
+  id: "cp_KHADIJA_6",
+  difficulty: "moyen",
+  arabic: "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ رَضِيَ اللَّهُ عَنْهَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Comment l\’ange Jibrîl (Gabriel) a-t-il honoré Khadîja رضي الله عنها selon un hadith authentique ?",
+    options: [
+      "Il lui a apporté une couronne d\’or.",
+      "Il a transmis les salutations d\’Allah et ses propres salutations à travers le Prophète ﷺ.",
+      "Il lui a enseigné le Coran en entier.",
+      "Il lui a construit un palais au paradis de ses propres mains."
+    ],
+    explanation: "Le Prophète ﷺ a dit à Khadîja : « Ô Khadîja, voici Jibrîl qui te transmet les salutations de ton Seigneur et les siennes. »",
+    ref: "Sahih al-Bukhari 3820"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "كيف أكرَمَ الملك جبريلُ عليه السلام خديجة رضي الله عنها كما ورد في الحديث الصحيح؟",
+    options: [
+      "أنزل عليها تاجاً من ذهب.",
+      "أقرأها السلام من ربها ومنه عبر النبي صلى الله عليه وسلم.",
+      "علمها القرآن كاملاً.",
+      "بنى لها قصراً في الجنة بيديه."
+    ],
+    explanation: "قال النبي صلى الله عليه وسلم لخديجة: «يا خديجة، هذا جبريل يقرأ عليك السلام من ربه ومني»، مما يدل على مكانتها العظيمة.",
+    ref: "صحيح البخاري 3820"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "How did the angel Jibril (Gabriel) honor Khadija رضي الله عنها according to an authentic hadith?",
+    options: [
+      "He brought her a crown of gold.",
+      "He conveyed greetings from Allah and from himself through the Prophet ﷺ.",
+      "He taught her the entire Quran.",
+      "He built her a palace in Paradise with his own hands."
+    ],
+    explanation: "The Prophet ﷺ told Khadija: \’O Khadija, this is Jibril conveying greetings to you from your Lord and from me.\’",
+    ref: "Sahih al-Bukhari 3820"
+  }
+},
+{
+  id: "cp_TEN_PARADISE_7",
+  difficulty: "difficile",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Parmi les compagnons suivants, quel est celui qui fait partie des Dix promus au Paradis (Al-\’Ashara al-Mubashsharûn bi-l-Janna) dans le même célèbre hadith ?",
+    options: [
+      "Hamza ibn \’Abd al-Muttalib",
+      "Abû Hurayra",
+      "Sa\’d ibn Abî Waqqâs",
+      "Abdullâh ibn Mas\’ûd"
+    ],
+    explanation: "Dans le célèbre hadith rapporté par Sa\’id ibn Zayd, le Prophète ﷺ a mentionné dix compagnons promis au Paradis, parmi lesquels figurent les quatre califes, Talha, Zubayr, \’Abd ar-Rahmân ibn \’Awf, Sa\’d ibn Abî Waqqâs, Sa\’id ibn Zayd et Abû \’Ubayda ibn al-Jarrâh.",
+    ref: "Sunan at-Tirmidhi 3748"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الذي ورد ضمن العشرة المبشرين بالجنة في الحديث الشهير نفسه؟",
+    options: [
+      "حمزة بن عبد المطلب",
+      "أبو هريرة",
+      "سعد بن أبي وقاص",
+      "عبد الله بن مسعود"
+    ],
+    explanation: "في الحديث الذي رواه سعيد بن زيد عن النبي صلى الله عليه وسلم أنه ذكر عشرة من الصحابة في الجنة، منهم الخلفاء الأربعة، وطلحـة، والزبير، وعبد الرحمن بن عوف، وسعد بن أبي وقاص، وسعيد بن زيد، وأبو عبيدة بن الجراح.",
+    ref: "سنن الترمذي 3748"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which of the following companions is among the Ten Promised Paradise (Al-\’Ashara al-Mubashsharuun) in the same famous hadith?",
+    options: [
+      "Hamza ibn \’Abd al-Muttalib",
+      "Abu Hurayra",
+      "Sa\’d ibn Abi Waqqas",
+      "Abdullah ibn Mas\’ud"
+    ],
+    explanation: "In the famous hadith narrated by Sa\’id ibn Zayd, the Prophet ﷺ listed ten companions promised Paradise, which includes Sa\’d ibn Abi Waqqas along with the four caliphs and others.",
+    ref: "Sunan at-Tirmidhi 3748"
+  }
+},
+{
+  id: "cp_AISHA_8",
+  difficulty: "moyen",
+  arabic: "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ رَضِيَ اللَّهُ عَنْهَا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel domaine de la science islamique \’Aïcha, Mère des Croyants, a-t-elle particulièrement marqué par ses transmissions et sa science ?",
+    options: [
+      "La fabrication des armes",
+      "L\’astronomie et la navigation",
+      "L\’architecture des mosquées",
+      "Le fiqh (jurisprudence) et la transmission des hadiths et de la Sunna"
+    ],
+    explanation: "\’Aïcha رضي الله عنها était l\’une des savantes les plus éminentes de la Umma, transmettant un nombre immense de hadiths et consultant les grands compagnons sur les règles de jurisprudence.",
+    ref: "Sahih al-Bukhari 205"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو المجال العلمي البارز الذي اشتهرت فيه أم المؤمنين عائشة رضي الله عنها بنقل العلم والفتاوى؟",
+    options: [
+      "صناعة الأسلحة",
+      "علم الفلك والبحار",
+      "هندسة المساجد",
+      "الفقه ورواية الحديث الشريف والسنة النبوية"
+    ],
+    explanation: "كانت عائشة رضي الله عنها من أعلم نساء الأمة بل ومن أعلم الصحابة عموماً، حيث روت أحاديث جليلة ورجعت إليها الصحابة في مسائل الفقه والعلم.",
+    ref: "صحيح البخاري 205"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What field of Islamic knowledge did \’Aisha, Mother of the Believers, particularly distinguish herself in through her transmissions and legal acumen?",
+    options: [
+      "The manufacturing of weapons",
+      "Astronomy and navigation",
+      "Mosque architecture",
+      "Fiqh (jurisprudence) and the transmission of Hadith and Sunnah"
+    ],
+    explanation: "\’Aisha رضي الله عنها was one of the most prominent scholars of the Ummah, transmitting a vast number of hadiths and being a primary reference for legal rulings among the companions.",
+    ref: "Sahih al-Bukhari 205"
+  }
+},

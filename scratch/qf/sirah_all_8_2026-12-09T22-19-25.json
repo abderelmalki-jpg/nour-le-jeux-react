@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "sirah",
+  "generatedAt": "2026-12-09T22:19:25.699Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "sr_INTENTIONS_752431",
+      "difficulty": "moyen",
+      "arabic": "إِنَّمَا الأَعْمَالُ بِالنَّيَّاتِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Selon le célèbre hadith rapporté par Umar ibn al-Khattab, sur quoi repose principalement la valeur de nos actions ?",
+        "options": [
+          "Sur les intentions et ce que chaque personne a eu l'intention de faire",
+          "Uniquement sur le nombre de pas faits vers la mosquée",
+          "Sur la quantité d'argent dépensée en public",
+          "Sur l'avis des voisins et des amis"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la valeur et la récompense des actes dépendent de l'intention sincère qui les motive.",
+        "ref": "Sahih al-Bukhari 1"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "على ماذا تعتمد قيمة الأعمال وأجرها، بحسب الحديث الشهير الذي رواه عمر بن الخطاب رضي الله عنه؟",
+        "options": [
+          "على النيات وأن لكل امرئ ما نوى",
+          "فقط على عدد الخطوات إلى المسجد",
+          "على مقدار المال المدفوع علناً",
+          "على رأي الجيران والأصدقاء"
+        ],
+        "explanation": "علمنا النبي ﷺ أن الأعمال بالنيات وأن ثوابها مرتبط بالنية الخالصة.",
+        "ref": "صحيح البخاري 1"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "According to the famous hadith narrated by Umar ibn al-Khattab, upon what do the reward and value of deeds depend?",
+        "options": [
+          "Upon intentions, and every person will get what they intended",
+          "Only upon the number of steps taken to the mosque",
+          "Upon the amount of wealth spent publicly",
+          "Upon the opinion of neighbors and friends"
+        ],
+        "explanation": "The Prophet ﷺ taught that deeds are judged by intentions and every person receives the reward of what they intended.",
+        "ref": "Sahih al-Bukhari 1"
+      }
+    },
+    {
+      "id": "sr_CAVE_HIRA_752432",
+      "difficulty": "facile",
+      "arabic": "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Par quelle forme a débuté la Révélation (Wahy) adressée au Prophète Muhammad ﷺ avant l'arrivée de l'ange Jibril dans la grotte de Hira ?",
+        "options": [
+          "Par des messages écrits tombés du ciel",
+          "Par des rêves pieux et véridiques qui se réalisaient comme la clarté de l'aube",
+          "Par des éclairs et du tonnerre continu",
+          "Par un discours prononcé en public à La Mecque"
+        ],
+        "explanation": "Selon Aïcha (qu'Allah l'agrée), le début de la Révélation s'est manifesté par de superbes rêves véridiques.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ما هي الصورة التي بدأ بها الوحي على رسول الله ﷺ في بداياته قبل مجيء الملك في غار حراء؟",
+        "options": [
+          "برسائل مكتوبة تسقط من السماء",
+          "بالرؤيا الصالحة الصادقة التي كانت تأتي مثل فلق الصبح",
+          "بالبروق والرعد المستمر",
+          "بخطبة أُلقيت علناً في مكة"
+        ],
+        "explanation": "أخبرت أم المؤمنين عائشة رضي الله عنها أن أول ما بُدئ به الوحي كان الرؤيا الصادقة في النوم.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "In what form did the Divine Revelation (Wahy) to the Prophet Muhammad ﷺ begin before the angel came to him in the cave of Hira?",
+        "options": [
+          "Through written messages falling from the sky",
+          "Through good and true dreams that came true like bright daylight",
+          "Through continuous lightning and thunder",
+          "Through a public speech delivered in Mecca"
+        ],
+        "explanation": "Aisha (may Allah be pleased with her) reported that the commencement of the Divine Inspiration was in the form of good dreams.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "sr_BROTHERHOOD_752433",
+      "difficulty": "facile",
+      "arabic": "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Qu'a enseigné le Prophète ﷺ concernant l'amour pour son frère ou sa sœur en islam ?",
+        "options": [
+          "Il faut l'ignorer totalement",
+          "Il faut lui donner uniquement ce qui ne nous sert plus",
+          "Nul d'entre vous n'a la foi complète tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même",
+          "Il est interdit de partager ses biens"
+        ],
+        "explanation": "Ce noble hadith enseigne la générosité du cœur, l'empathie et la fraternité sincère entre croyants.",
+        "ref": "Sahih al-Bukhari 13"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ماذا عُلِّم المسلمون في حديث النبي ﷺ عن محبة الأخ في الإسلام؟",
+        "options": [
+          "يجب تجاهله كلياً",
+          "يجب إعطاؤه الأشياء القديمة فقط",
+          "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه",
+          "يحرم مشاركة الممتلكات الشخصية"
+        ],
+        "explanation": "هذا الحديث الشريف يضع أساساً عظيماً للأخوة والمحبة الصادقة والألفة بين المؤمنين.",
+        "ref": "صحيح البخاري 13"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "What did the Prophet ﷺ teach regarding loving for one's brother or sister in Islam?",
+        "options": [
+          "One should ignore them completely",
+          "One should only give them unwanted items",
+          "None of you will have true faith until you love for your brother what you love for yourself",
+          "It is forbidden to share belongings"
+        ],
+        "explanation": "This noble hadith teaches true brotherhood, kindness, and wishing the best for others just as one wishes for oneself.",
+        "ref": "Sahih al-Bukhari 13"
+      }
+    },
+    {
+      "id": "sr_QURAN_RECITATION_752434",
+      "difficulty": "moyen",
+      "arabic": "لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Pourquoi le Prophète ﷺ remuait-il rapidement ses lèvres lors de la descente de la Révélation, avant qu'Allah ne l'apaise ?",
+        "options": [
+          "Pour répéter immédiatement le Coran de peur de l'oublier tant il tenait à le retenir",
+          "Parce qu'il récitait de la poésie arabe ancienne",
+          "Parce qu'il avait soif et demandait de l'eau",
+          "Pour parler aux compagnons présents autour de lui"
+        ],
+        "explanation": "Ibn Abbas a expliqué que le Prophète ﷺ subissait de la difficulté au début et remuait ses lèvres pour mémoriser rapidement le Coran.",
+        "ref": "Sahih al-Bukhari 5"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "لماذا كان النبي ﷺ يحرك شفتيه بسرعة أثناء نزول الوحي قبل أن يطمئنه الله تعالى؟",
+        "options": [
+          "ليعجل بحفظ القرآن خوفاً من أن ينساه من حرصه عليه",
+          "لأنه كان يقرأ الشعر العربي القديم",
+          "لأنه كان عطشاناً ويطلب الماء",
+          "ليتحدث إلى الصحابة الحاضرين حوله"
+        ],
+        "explanation": "فَسَّر ابن عباس رضي الله عنهما أن النبي ﷺ كان يعالج من التنزيل شدة وكان يحرك شفتيه لسرعة حفظه.",
+        "ref": "صحيح البخاري 5"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "Why did the Prophet ﷺ move his lips quickly when the Revelation was descending, before Allah reassured him?",
+        "options": [
+          "To hasten reciting the Quran out of eagerness and fear of forgetting it",
+          "Because he was reciting ancient Arabic poetry",
+          "Because he was thirsty and asking for water",
+          "To speak to the companions around him"
+        ],
+        "explanation": "Ibn Abbas explained that the Prophet ﷺ used to bear the revelation with great trouble and moved his lips quickly to retain it.",
+        "ref": "Sahih al-Bukhari 5"
+      }
+    },
+    {
+      "id": "sr_HERACLIUS_752435",
+      "difficulty": "difficile",
+      "arabic": "أَرْسَلَ إِلَيْهِ فِي رَكْبٍ مِنْ قُرَيْشٍ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "À quel dirigeant Abu Sufyan a-t-il raconté son entretien et témoigné du message du Prophète ﷺ lors du célèbre échange consigné dans les recueils ?",
+        "options": [
+          "Le Négus d'Abyssinie",
+          "Khosroès, roi de Perse",
+          "Héraclius, empereur de Rome (Byzance)",
+          "Le gouverneur d'Égypte"
+        ],
+        "explanation": "Héraclius avait convoqué Abu Sufyan et ses compagnons marchands à Jérusalem pour les interroger sur le Prophète Muhammad ﷺ.",
+        "ref": "Sahih al-Bukhari 7"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "من هو الحاكم الذي سأل أبا سفيان عن صفات النبي ﷺ وأخباره في الحديث الطويل الشهير؟",
+        "options": [
+          "النجاشي ملك الحبشة",
+          "كسرى ملك فارس",
+          "هرقل قيصر الروم",
+          "مقوقس مصر"
+        ],
+        "explanation": "أرسل هرقل قيصر الروم إلى أبي سفيان وكان في ركب من قريش بالشام ليسأله عن رسول الله ﷺ.",
+        "ref": "صحيح البخاري 7"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "To which ruler did Abu Sufyan recount his testimony regarding the Prophet ﷺ during their famous historical encounter?",
+        "options": [
+          "The Negus of Abyssinia",
+          "Chosroes, King of Persia",
+          "Heraclius, Emperor of Rome (Byzantium)",
+          "The Governor of Egypt"
+        ],
+        "explanation": "Heraclius had sent for Abu Sufyan and his caravan companions while they were trading in Sham to question them about the Prophet ﷺ.",
+        "ref": "Sahih al-Bukhari 7"
+      }
+    },
+    {
+      "id": "sr_SALAAM_752436",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Parmi les nobles conseils d'adab répétés par le Prophète ﷺ dès son arrivée à Médine, que recommandait-il vivement de propager ?",
+        "options": [
+          "Les histoires fantastiques",
+          "Le Salam (la salutation) entre les gens, ainsi que de nourrir les autres",
+          "La compétition sportive excessive",
+          "Le commerce de la soie"
+        ],
+        "explanation": "Le Prophète ﷺ a encouragé à propager la paix (le Salam), nourrir les gens et prier la nuit pour entrer au Paradis en paix.",
+        "ref": "Sahih al-Bukhari 6236"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "من الآداب النبوية العظيمة التي أمر بها النبي ﷺ عند قدومه للمدينة المنورة، حث الناس على نشر ماذا؟",
+        "options": [
+          "القصص الخيالية",
+          "إفشاء السلام وإطعام الطعام",
+          "المنافسة الرياضية المفرطة",
+          "تجارة الحرير"
+        ],
+        "explanation": "حث النبي ﷺ المسلمين على إفشاء السلام وإطعام الطعام وصلة الأرحام لدخول الجنة بسلام.",
+        "ref": "صحيح البخاري 6236"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "Among the noble manners frequently recommended by the Prophet ﷺ upon his arrival in Medina was to spread what?",
+        "options": [
+          "Fairy tales and legends",
+          "As-Salam (peaceful greetings) and feeding people",
+          "Excessive athletic competition",
+          "The trade of silk garments"
+        ],
+        "explanation": "The Prophet ﷺ strongly encouraged spreading the greeting of peace, feeding others, and maintaining family ties.",
+        "ref": "Sahih al-Bukhari 6236"
+      }
+    },
+    {
+      "id": "sr_GREETING_HOUSE_752437",
+      "difficulty": "moyen",
+      "arabic": "فَإِذَا دَخَلْتُمُ بُيُوتًا فَسَلِّمُوا عَلَىٰ أَنفُسِكُمْ تَحِيَّةً مِّنْ عِندِ اللَّهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Quelle belle habitude le Prophète ﷺ enseignait-il d'observer lorsqu'on entre chez soi ou dans une maison ?",
+        "options": [
+          "Entrer en silence sans dire un mot",
+          "Frapper trois fois puis repartir si personne n'ouvre",
+          "Saluer sa famille par la salutation bénie d'Allah (As-Salamu 'alaykum)",
+          "Allumer toutes les lumières immédiatement"
+        ],
+        "explanation": "Le Coran et la Sunna enseignent de saluer les gens de la maison avec la salutation prescrite par Allah.",
+        "ref": "Coran 24:61"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ما هي السنة النبوية والأدب الإسلامي الجميل عند الدخول إلى البيت أو البيوت؟",
+        "options": [
+          "الدخول في صمت تام دون التفوه بكلمة",
+          "الطرق ثلاث مرات ثم الانصراف إن لم يُفتح الباب",
+          "تحية أهل البيت بالسلام المبارك (السلام عليكم)",
+          "إشعال جميع الأضواء فوراً"
+        ],
+        "explanation": "يوجهنا القرآن والسنة إلى بدء دخول البيوت بإلقاء التحية المباركة طلباً للبركة والسلام.",
+        "ref": "سورة النور 24:61"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "What wonderful prophetic etiquette was taught regarding entering one's home or houses?",
+        "options": [
+          "Entering in absolute silence without saying a word",
+          "Knocking three times and leaving if no one answers",
+          "Greeting the household with the blessed greeting prescribed by Allah (As-Salamu 'alaykum)",
+          "Turning on all the lights immediately"
+        ],
+        "explanation": "The Quran and Sunnah teach believers to greet the members of the household with the greeting of peace.",
+        "ref": "Quran 24:61"
+      }
+    },
+    {
+      "id": "sr_SLEEP_ADAB_752438",
+      "difficulty": "facile",
+      "arabic": "كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Vie du Prophète ﷺ",
+        "question": "Que faisait habituellement le Prophète ﷺ chaque soir avant de s'endormir dans son lit ?",
+        "options": [
+          "Il lisait un long livre d'histoire",
+          "Il faisait du sport pour se fatiguer",
+          "Il buvait un grand bol de vinaigre",
+          "Il joignait ses mains, soufflait dedans en y lisant les sourates protectrices (Al-Ikhlas, Al-Falaq, An-Nas)"
+        ],
+        "explanation": "Selon Aïcha (qu'Allah l'agrée), le Prophète ﷺ joignait ses mains, soufflait dedans et y récitait les sourates de protection avant de les passer sur son corps.",
+        "ref": "Sahih al-Bukhari 5017"
+      },
+      "ar": {
+        "category": "سِيرَةُ النَّبِيِّ ﷺ",
+        "question": "ماذا كان يفعل النبي ﷺ كل ليلة إذا أوا إلى فراشه لينام؟",
+        "options": [
+          "يقرأ كتاباً طويلاً في التاريخ",
+          "يمارس الرياضة ليتعب جسمه",
+          "يشرب كبيراً من الخل",
+          "يجمع كفيه فينفث فيهما ويقرأ المعوذات (الإخلاص والفلق والناس) ويمسح بهما جسده"
+        ],
+        "explanation": "أخبرت أم المؤمنين عائشة رضي الله عنها أن النبي ﷺ كان يجمع كفيه وينفث فيهما بقل هو الله أحد والمعوذتين ويمسح ما استطاع من جسده.",
+        "ref": "صحيح البخاري 5017"
+      },
+      "en": {
+        "category": "Life of the Prophet ﷺ",
+        "question": "What did the Prophet ﷺ routinely do every night before going to sleep in his bed?",
+        "options": [
+          "He read a long history book",
+          "He exercised to get tired",
+          "He drank a bowl of vinegar",
+          "He would cup his hands together, blow into them, recite the protective chapters (Al-Ikhlas, Al-Falaq, An-Nas), and wipe his body"
+        ],
+        "explanation": "Aisha (may Allah be pleased with her) reported that before sleeping every night, the Prophet ﷺ would join his palms, blow into them, recite the last three chapters of the Quran, and wipe over his body.",
+        "ref": "Sahih al-Bukhari 5017"
+      }
+    }
+  ],
+  "rejected": []
+}

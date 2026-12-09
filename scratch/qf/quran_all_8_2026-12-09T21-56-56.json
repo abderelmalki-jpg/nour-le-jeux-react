@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T21:56:56.642Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_101",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel événement spectaculaire est décrit au début de la sourate Az-Zalzalah (99:1) ?",
+        "options": [
+          "Un violent tremblement de terre",
+          "Une pluie torrentielle",
+          "Une éclipse totale de soleil",
+          "Un vent glacial"
+        ],
+        "explanation": "Le verset 1 de la sourate Az-Zalzalah annonce que la terre tremblera d'un violent tremblement lors des grands bouleversements de la fin des temps.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو الحدث العظيم الذي تبدأ به سورة الزلزلة (الآية 1)؟",
+        "options": [
+          "زلزال شديد وزلزالها",
+          "مطر غزير ورعد",
+          "كسوف تام للشمس",
+          "رياح صرصر عاتية"
+        ],
+        "explanation": "تخبر الآية الأولى من سورة الزلزلة أن الأرض ستتزلزل وتتحرك بشدة في مشاهد القيامة.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What major event is described at the very beginning of Surah Az-Zalzalah (99:1)?",
+        "options": [
+          "A violent earthquake",
+          "A torrential rain",
+          "A total solar eclipse",
+          "A freezing wind"
+        ],
+        "explanation": "Verse 1 of Surah Az-Zalzalah states that the earth will be shaken with its final and violent earthquake.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_SUN_THRONE_102",
+      "difficulty": "difficile",
+      "arabic": "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le Sahih Muslim, qu'a répondu le Prophète ﷺ lorsqu'on l'a interrogé sur le lieu où le soleil se rend (son « مستقر ») ?",
+        "options": [
+          "Il retourne à l'orient pour se lever",
+          "Il s'arrête au zénith",
+          "Son lieu de repos est sous le Trône",
+          "Il disparaît dans une mer de feu"
+        ],
+        "explanation": "D'après Abou Dhar (qu'Allah l'agrée) dans Sahih Muslim, le Prophète ﷺ a expliqué que le soleil poursuit sa course jusqu'à atteindre son lieu de repos sous le Trône d'Allah.",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "وفقاً لصحيح مسلم، ماذا بين النبي ﷺ عن مستقر الشمس عند تفسير قوله تعالى {والشمس تجري لمستقر لها}؟",
+        "options": [
+          "تعود من حيث أتى الشروق",
+          "تتوقف في وسط السماء تماماً",
+          "مستقرها تحت العرش",
+          "تغيب في بحر مظلم"
+        ],
+        "explanation": "سأل أبو ذر رضي الله عنه النبي ﷺ عن الآية، فأجاب بأن مستقرها تحت العرش تسجد وتستأذن بالرجوع.",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to Sahih Muslim, where does the sun go to its resting place (« مستقر ») as explained by the Prophet ﷺ?",
+        "options": [
+          "It returns to the eastern horizon",
+          "It stops at the highest point of the sky",
+          "Its resting place is under the Throne",
+          "It fades away in a fiery ocean"
+        ],
+        "explanation": "Based on the narration of Abu Dharr in Sahih Muslim, the Prophet ﷺ explained that the sun's appointed resting place is under the Throne of Allah.",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_REVELATION_103",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَيَّ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "D'après un hadith rapporté dans Sahih Muslim, quelle est la plus grande preuve (signe) que le Prophète ﷺ a reçue par rapport aux prophètes précédents ?",
+        "options": [
+          "Le voyage nocturne (Al-Isra)",
+          "La Révélation du Coran (Wahiy)",
+          "La fente de la lune",
+          "La source d'eau jaillissante"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué qu'il a reçu une révélation divine spécifique — le Saint Coran — espérant ainsi avoir le plus grand nombre de suivis le Jour dernier.",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بحسب حديث في صحيح مسلم، ما هي المعجزة الكبرى التي خُص بها النبي ﷺ مقارنة بالأنبياء السابقين؟",
+        "options": [
+          "رحلة الإسراء والمعراج",
+          "الوحي الذي أوحاه الله إليه (القرآن)",
+          "معجزة انشقاق القمر",
+          "البركة في الطعام والشراب"
+        ],
+        "explanation": "أوضح النبي ﷺ أن لكل نبي آيات آمن بها قومه، وأما هو فقد أُوتي وحياً (القرآن الكريم) يرجو أن يكون أكثر الأنبياء تابعاً به.",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to a narration in Sahih Muslim, what primary sign was bestowed upon the Prophet ﷺ above other prophets?",
+        "options": [
+          "The Night Journey (Al-Isra)",
+          "The Revelation of the Quran",
+          "The splitting of the moon",
+          "The flowing water springs"
+        ],
+        "explanation": "The Prophet ﷺ explained that every prophet was given signs, but what he was specifically given was the divine Revelation (the Quran), hoping to have the most followers.",
+        "ref": "Sahih Muslim 7568"
+      }
+    },
+    {
+      "id": "qr_NEIGHBOR_104",
+      "difficulty": "facile",
+      "arabic": "لاَ يَدْخُلُ الْجَنَّةَ مَنْ لاَ يَأْمَنُ جَارُهُ بَوَائِقَهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel avertissement important le Prophète ﷺ donne-t-il concernant le comportement envers le voisin dans Sahih Muslim ?",
+        "options": [
+          "Celui dont le voisin n'est pas à l'abri des nuisances n'entrera pas au Paradis",
+          "Il est interdit de manger avant d'avoir salué son voisin",
+          "Il faut obligatoirement partager sa maison avec lui",
+          "Il ne faut jamais lui parler de religion"
+        ],
+        "explanation": "Le Prophète ﷺ insiste sur le fait qu'un comportement malveillant ou nuisible envers son voisin est un péché grave qui menace l'entrée au Paradis.",
+        "ref": "Sahih Muslim 7356"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو التحذير النبوي الشريف الوارد في صحيح مسلم بخصوص معاملة الجار؟",
+        "options": [
+          "لا يدخل الجنة من لا يأمن جاره بوائقَه (شره)",
+          "لا يجوز بناء منزل أعلى من منزل الجار",
+          "يجب إعطاء نصف الراتب الشهري للجار",
+          "يحرم زيارة الجار غير المسلم نهائياً"
+        ],
+        "explanation": "يبين الحديث الشريف أهمية حقوق الجار وأن الأذى والظلم تجاهه من الكبائر التي تحرم دخول الجنة.",
+        "ref": "صحيح مسلم 7356"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What important warning regarding neighbors is mentioned in Sahih Muslim?",
+        "options": [
+          "He will not enter Paradise whose neighbor is not secure from his wrongful conduct",
+          "It is forbidden to build a fence higher than your neighbor's",
+          "You must share half your income with your neighbor",
+          "You should never speak to your neighbor about worldly matters"
+        ],
+        "explanation": "The Prophet ﷺ emphasizes that causing harm or distress to one's neighbor is a serious offense that bars entry into Paradise.",
+        "ref": "Sahih Muslim 7356"
+      }
+    },
+    {
+      "id": "qr_MOURNING_105",
+      "difficulty": "moyen",
+      "arabic": "لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ أَوْ شَقَّ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Que réprouve sévèrement le Prophète ﷺ dans le hadith de Sahih Muslim concernant les réactions face au deuil ou au malheur ?",
+        "options": [
+          "Verser des larmes de tristesse",
+          "Garder le silence pendant trois jours",
+          "Se frapper les joues, déchirer ses vêtements ou appeler aux cris de la Jahiliyyah",
+          "Demander pardon pour le défunt"
+        ],
+        "explanation": "Le Prophète ﷺ se désolidarise de ceux qui, par impatience excessive face au malheur, adoptent les attitudes destructrices de la période préislamique.",
+        "ref": "Sahih Muslim 7468"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما الذي ينهى عنه النبي ﷺ أشد النهي في صحيح مسلم عند وقوع المصائب والموت؟",
+        "options": [
+          "البكاء بصمت وخشوع",
+          "الدعاء للميت بالثبات",
+          "ضرب الخدود، شق الجيوب، والدعوى بدعوى الجاهلية",
+          "إطعام أهل الميت وتخفيف مصابهم"
+        ],
+        "explanation": "يبين الحديث أن النوح ولطم الخدود وتمزيق الثياب من خصال الجاهلية وليست من صبر الإسلام.",
+        "ref": "صحيح مسلم 7468"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What behavior during a calamity or grief is strongly condemned by the Prophet ﷺ in Sahih Muslim?",
+        "options": [
+          "Shedding tears quietly out of mercy",
+          "Remaining silent for three days of reflection",
+          "Beating the cheeks, tearing clothes, and crying out with pre-Islamic slogans",
+          "Asking for forgiveness for the deceased person"
+        ],
+        "explanation": "The Prophet ﷺ dissociates himself from those who display uncontrolled despair and un-Islamic mourning practices during grief.",
+        "ref": "Sahih Muslim 7468"
+      }
+    },
+    {
+      "id": "qr_ABUBAKR_FIGHT_106",
+      "difficulty": "difficile",
+      "arabic": "أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quelle raison fondamentale le Prophète ﷺ donnait-il pour expliquer le cadre de son combat, rappelée lors de la discussion entre Omar et Abou Bakr (Sahih Muslim) ?",
+        "options": [
+          "Pour conquérir de nouveaux territoires politiques",
+          "Jusqu'à ce que les gens attestent qu'il n'y a de divinité qu'Allah et croient en Lui",
+          "Pour s'emparer des richesses des tribus",
+          "Pour venger des injustices familiales"
+        ],
+        "explanation": "Le hadith rappelle le principe fondamental de la prédication et du combat prophétique lié à la proclamation de la Testation de foi (Shahada) et à la protection des biens et vies.",
+        "ref": "Sahih Muslim 7309"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو الأصل الذي استند إليه أبو بكر الصديق رضي الله عنه في قتال مانعي الزكاة، مستنداً للحديث النبوي في صحيح مسلم؟",
+        "options": [
+          "توسيع رقعة الدولة الإسلامية فقط",
+          "أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله",
+          "جمع الغنائم للأسر الفقيرة في المدينة",
+          "معاقبة القبائل على تحالفاتهم السياسية"
+        ],
+        "explanation": "يوضح الحديث القاعدة النبوية في بيان حرمة الدماء والأموال إلا بحقها ودخول الناس في التوحيد.",
+        "ref": "صحيح مسلم 7309"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What fundamental reason did the Prophet ﷺ state regarding his mission, referenced during the dialogue between Umar and Abu Bakr in Sahih Muslim?",
+        "options": [
+          "To establish political dominance over neighboring lands",
+          "Until people testify that there is no god but Allah and establish the faith",
+          "To collect taxes for worldly expansion",
+          "To settle tribal disputes and vendettas"
+        ],
+        "explanation": "The narration highlights the prophetic mission centered on the declaration of faith (Shahada) and the protection of life and property except by its legal right.",
+        "ref": "Sahih Muslim 7309"
+      }
+    },
+    {
+      "id": "qr_SUN_WORSHIP_107",
+      "difficulty": "moyen",
+      "arabic": "أتدريل أين تذهب هذه الشمس؟",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "À qui le Prophète ﷺ posait-il la question « Savez-vous où va ce soleil ? » dans le récit rapporté par Abou Dhar (Sahih Muslim) ?",
+        "options": [
+          "À ses compagnons présents",
+          "Aux enfants de Médine",
+          "Aux délégations de passage",
+          "À ses épouses"
+        ],
+        "explanation": "Le Prophète ﷺ profitait des moments du quotidien pour enseigner la grandeur de la création d'Allah à ses Compagnons.",
+        "ref": "Sahih Muslim 7581"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من خاطب النبي ﷺ بسؤاله الإيماني التربوي: «أتدريل أين تذهب هذه الشمس؟» في رواية أبي ذر في صحيح مسلم؟",
+        "options": [
+          "أصحابه رضي الله عنهم",
+          "أهل مكة قبل الهجرة",
+          "وفد قبيلة بني تميم",
+          "أهل الكتاب في المدينة"
+        ],
+        "explanation": "كان النبي ﷺ يوجه أنظار أصحابه إلى آيات الكون العظيمة لتعظيم الخالق عز وجل.",
+        "ref": "صحيح مسلم 7581"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "To whom was the Prophet ﷺ asking the question « Do you know where this sun goes? » in the narration of Abu Dharr (Sahih Muslim)?",
+        "options": [
+          "His Companions present with him",
+          "The children playing in Medina",
+          "The visiting delegations",
+          "His honorable wives"
+        ],
+        "explanation": "The Prophet ﷺ used observational moments to teach his Companions profound realities about Allah's creation and His dominion.",
+        "ref": "Sahih Muslim 7581"
+      }
+    },
+    {
+      "id": "qr_QURAN_BLESSING_108",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans quelle partie du Coran trouve-t-on la sourate Az-Zalzalah ?",
+        "options": [
+          "Dans le premier Juz'",
+          "Au milieu du Coran (Juz' 15)",
+          "Dans le Juz' Tabarak (29)",
+          "Dans le dernier Juz' (Amma / 30)"
+        ],
+        "explanation": "La sourate Az-Zalzalah fait partie des courtes sourates de la fin du Coran, situées dans le trentième Juz' (Juz' 'Amma).",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في أي جزء من القرآن الكريم تقع سورة الزلزلة المباركة؟",
+        "options": [
+          "في الجزء الأول",
+          "في منتصف القرآن (الجزء 15)",
+          "في جزء تبارك (الجزء 29)",
+          "في الجزء الثلاثين (جزء عم)"
+        ],
+        "explanation": "تعد سورة الزلزلة من السور القصيرة الواقعة في نهاية المصحف الشريف ضمن جزء عم.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In which section (Juz') of the Quran is Surah Az-Zalzalah located?",
+        "options": [
+          "In the first Juz'",
+          "In the middle of the Quran (Juz' 15)",
+          "In Juz' Tabarak (29)",
+          "In the final Juz' (Amma / 30)"
+        ],
+        "explanation": "Surah Az-Zalzalah is among the short chapters found at the very end of the Quran in the 30th Juz' (Juz' 'Amma).",
+        "ref": "Quran 99:1"
+      }
+    }
+  ],
+  "rejected": []
+}

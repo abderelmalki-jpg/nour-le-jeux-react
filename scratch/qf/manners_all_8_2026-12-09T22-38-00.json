@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:38:00.766Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_ETH_SALAM_868884",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Parmi ces actions quotidiennes, laquelle le Prophète ﷺ nous a-t-il encouragés à propager pour répandre l'amour entre nous ?",
+        "options": [
+          "Répandre le salut (dire As-salamu 'alaykum)",
+          "Courir vite dans la rue",
+          "Parler très fort",
+          "Ne jamais sourire"
+        ],
+        "explanation": "Le Prophète ﷺ nous a enseigné que répandre le Salam (le salut islamique) favorise l'affection et la fraternité entre les croyants.",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي الفضيلة التي حثنا النبي ﷺ على نشرها بيننا لزيادة المحبة؟",
+        "options": [
+          "إفشاء السلام بين الناس",
+          "الجري بسرعة في الشارع",
+          "التحدث بصوت عالٍ جداً",
+          "العبوس طوال الوقت"
+        ],
+        "explanation": "أمرنا النبي ﷺ بإفشاء السلام لأنه يورث المحبة والألفة بين المؤمنين.",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which daily practice did the Prophet ﷺ encourage us to spread among ourselves to foster love?",
+        "options": [
+          "Spreading the greeting of peace (Salam)",
+          "Running fast in the streets",
+          "Speaking very loudly",
+          "Never smiling at anyone"
+        ],
+        "explanation": "The Prophet ﷺ taught us that spreading As-Salam increases affection and brotherhood among believers.",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "mn_ETH_DOAA_868885",
+      "difficulty": "facile",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation est recommandée de dire lorsque l'on sort de sa maison ?",
+        "options": [
+          "Al-Hamdulillah avant de dormir",
+          "Bismillahi, tawakkaltu 'ala Allah...",
+          "Allahu Akbar en mangeant",
+          "Subhan Allah en entrant aux toilettes"
+        ],
+        "explanation": "En sortant de chez soi, il est sunna de dire : « Bismillah, tawakkaltu 'ala Allah, la hawla wa la quwwata illa billah ».",
+        "ref": "Sunan Abi Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر المستحب قوله عند الخروج من المنزل؟",
+        "options": [
+          "الحمد لله قبل النوم",
+          "بسم الله، توكلت على الله...",
+          "الله أكبر عند الأكل",
+          "سبحان الله عند دخول الخلاء"
+        ],
+        "explanation": "من السنة عند الخروج من البيت قول: بسم الله، توكلت على الله، لا حول ولا قوة إلا بالله.",
+        "ref": "سنن أبي داود 5095"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication is recommended to say when leaving one's home?",
+        "options": [
+          "Praise be to Allah before sleeping",
+          "In the name of Allah, I place my trust in Allah...",
+          "Allah is the Greatest while eating",
+          "Glory be to Allah when entering the restroom"
+        ],
+        "explanation": "When leaving the house, it is the Sunnah to say: 'Bismillah, tawakkaltu 'ala Allah, la hawla wa la quwwata illa billah.'",
+        "ref": "Sunan Abi Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_ETH_REPAS_868886",
+      "difficulty": "facile",
+      "arabic": "كُلْ مِمَّا يَلِيكَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Qu'a enseigné le Prophète ﷺ à Umar ibn Abi Salamah concernant la manière de manger dans un plat commun ?",
+        "options": [
+          "Manger en fermant les yeux",
+          "Manger avec la main gauche",
+          "Manger de ce qui se trouve près de soi",
+          "Manger le plus vite possible"
+        ],
+        "explanation": "Le Prophète ﷺ a dit au jeune Umar : « Ô enfant, prononce le nom d'Allah, mange de ta main droite et mange de ce qui est près de toi. »",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا علم النبي ﷺ عمر بن أبي سلمة عندما كان يمد يده في الصحفة؟",
+        "options": [
+          "أن يأكل وهو مغمض العينين",
+          "أن يأكل باليد اليسرى",
+          "أن يأكل مما يليه",
+          "أن يأكل بسرعة فائقة"
+        ],
+        "explanation": "قال النبي ﷺ لعمر: «يا غلام، سم الله، وكل بيمينك، وكل مما يليك».",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What did the Prophet ﷺ teach Umar ibn Abi Salamah regarding proper eating manners?",
+        "options": [
+          "To eat with eyes closed",
+          "To eat using the left hand",
+          "To eat what is directly in front of you",
+          "To eat as fast as possible"
+        ],
+        "explanation": "The Prophet ﷺ told him: 'O young boy, mention Allah's name, eat with your right hand, and eat from what is near you.'",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_ETH_PAROLE_868887",
+      "difficulty": "moyen",
+      "arabic": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon un hadith authentique, que doit faire une personne qui croit en Allah et au Jour dernier lorsqu'elle souhaite s'exprimer ?",
+        "options": [
+          "Parler le plus longtemps possible",
+          "Critiquer les autres en secret",
+          "Crier pour se faire entendre",
+          "Dire du bien ou garder le silence"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Que celui qui croit en Allah and au Jour dernier dise du bien ou qu'il se taise. »",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "وفقاً لحديث صحيح، ماذا يفعل من يؤمن بالله واليوم الآخر إذا أراد الكلام؟",
+        "options": [
+          "يتحدث بأكبر قدر ممكن من الكلمات",
+          "ينتقد الآخرين سراً",
+          "يرفع صوته ليسمعه الجميع",
+          "ليقل خيراً أو ليصمت"
+        ],
+        "explanation": "قال النبي ﷺ: «من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت».",
+        "ref": "صحيح البخاري 6018"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to an authentic hadith, what should a person who believes in Allah and the Last Day do when they want to speak?",
+        "options": [
+          "Speak for as long as possible",
+          "Criticize others in secret",
+          "Shout to be heard by everyone",
+          "Speak good or remain silent"
+        ],
+        "explanation": "The Prophet ﷺ said: 'He who believes in Allah and the Last Day should either speak good or remain silent.'",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    },
+    {
+      "id": "mn_ETH_SOMMEIL_868888",
+      "difficulty": "moyen",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il traditionnellement au moment de s'allonger pour dormir ?",
+        "options": [
+          "« Bismika Allahumma amutu wa ahya »",
+          "« Alhamdulillah alladhi at'amana... »",
+          "« Astaghfirullah al-'azim »",
+          "« Subhan Allahi wa bihamdihi »"
+        ],
+        "explanation": "Avant de dormir, le Prophète ﷺ disait : « Bismika Allahumma amutu wa ahya » (En Ton nom, ô Allah, je meurs et je vis).",
+        "ref": "Sahih al-Bukhari 6314"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الدعاء الذي كان النبي ﷺ يقوله عند النوم؟",
+        "options": [
+          "«باسمك اللهم أموت وأحيا»",
+          "«الحمد لله الذي أطعمنا...»",
+          "«أستغفر الله العظيم»",
+          "«سبحان الله وبحمده»"
+        ],
+        "explanation": "كان النبي ﷺ إذا أخذ مضجعه قال: «باسمك اللهم أموت وأحيا».",
+        "ref": "صحيح البخاري 6314"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication did the Prophet ﷺ typically say when lying down to sleep?",
+        "options": [
+          "'In Your name, O Allah, I die and I live'",
+          "'Praise be to Allah Who has fed us...'",
+          "'I seek forgiveness from Allah the Almighty'",
+          "'Glory be to Allah and His is the praise'"
+        ],
+        "explanation": "Before sleeping, the Prophet ﷺ would say: 'Bismika Allahumma amutu wa ahya.'",
+        "ref": "Sahih al-Bukhari 6314"
+      }
+    },
+    {
+      "id": "mn_ETH_SALAM_VISITE_868889",
+      "difficulty": "moyen",
+      "arabic": "عِيَادَةِ الْمَرِيضِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que nous enseigne la Sunna concernant l'attitude à adopter lorsqu'on rend visite à un proche ou un ami malade ?",
+        "options": [
+          "Rester de longues heures pour l'épuiser",
+          "L'implorer d'avoir bon espoir et l'apaiser",
+          "Lui interdire de prendre des remèdes",
+          "Ne jamais lui parler de sa santé"
+        ],
+        "explanation": "La visite du malade ('iyadat al-marid) fait partie des droits du musulman ; il est recommandé de le rassurer, de l'encourager et de lui invoquer la guérison.",
+        "ref": "Sahih al-Bukhari 1240"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا تعلمنا السنة في التعامل عند عيادة المريض؟",
+        "options": [
+          "البقاء ساعات طويلة حتى يتعب",
+          "الدعاء له بالشفاء وبث الأمل في نفسه",
+          "منعه من تناول الأدوية",
+          "عدم التحدث معه نهائياً"
+        ],
+        "explanation": "عيادة المريض من حق المسلم على المسلم، ومن السنة الدعاء له بالشفاء وتخفيف روحه المعنوية.",
+        "ref": "صحيح البخاري 1240"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What does the Sunnah teach us regarding visiting a sick person?",
+        "options": [
+          "Staying for many hours to tire them",
+          "Reassuring them, offering hope, and praying for their healing",
+          "Telling them to stop taking any medicine",
+          "Never asking how they feel"
+        ],
+        "explanation": "Visiting the sick is a right of a Muslim; the Sunnah encourages comforting them, bringing hope, and making du'a for recovery.",
+        "ref": "Sahih al-Bukhari 1240"
+      }
+    },
+    {
+      "id": "mn_ETH_ETALON_868890",
+      "difficulty": "difficile",
+      "arabic": "مَنْ غَشَّ فَلَيْسَ مِنَّا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quel principe fondamental du commerce et de l'honnêteté le Prophète ﷺ a-t-il rappelé en passant près d'un tas de nourriture dont l'intérieur était humide ?",
+        "options": [
+          "Le vendeur fixe le prix qu'il souhaite sans condition",
+          "Il est permis de cacher un défaut si l'acheteur ne pose pas de question",
+          "Celui qui triche ne fait pas partie de nous",
+          "Le commerce sans bénéfice est interdit"
+        ],
+        "explanation": "Le Prophète ﷺ a mis sa main dans le tas de blé, a touché l'humidité et a dit : « Qu'est-ce que cela, ô propriétaire de la marchandise ? » Il a ensuite énoncé : « Celui qui triche ne fait pas partie de nous. »",
+        "ref": "Sahih Muslim 102"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما القاعدة النبوية التي أعلنها النبي ﷺ عندما أدخل يده في صبرة طعام فوجد فيها بللاً؟",
+        "options": [
+          "للبائع تحديد السعر الذي يراه مناسباً بلا قيود",
+          "يجوز إخفاء العيب إن لم يسأل المشتري",
+          "من غش فليس منا",
+          "البيع بلا ربح محرم"
+        ],
+        "explanation": "أدخل النبي ﷺ يده في طعام فنالت أصابعه بللاً، فقال: «ما هذا يا صاحب الطعام؟» ثم قال: «من غش فليس منا».",
+        "ref": "صحيح مسلم 102"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What fundamental principle of honesty in trade did the Prophet ﷺ state when he found hidden wet grain inside a pile?",
+        "options": [
+          "The seller can set any price without accountability",
+          "It is permitted to hide a defect if the buyer doesn't ask",
+          "He who cheats is not one of us",
+          "Commerce without profit is forbidden"
+        ],
+        "explanation": "The Prophet ﷺ touched the damp grain and asked: 'What is this, O owner of the food?' Then he declared: 'He who cheats is not of us.'",
+        "ref": "Sahih Muslim 102"
+      }
+    },
+    {
+      "id": "mn_ETH_SABR_868891",
+      "difficulty": "difficile",
+      "arabic": "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle vérité essentielle sur la patience (As-Sabr) le Prophète ﷺ a-t-il enseignée à une femme qui pleurait près d'une tombe ?",
+        "options": [
+          "Il est interdit de verser une seule larme",
+          "La patience n'est utile qu'après plusieurs jours",
+          "Le deuil ne doit pas excéder trois heures",
+          "La vraie patience se manifeste au tout début du choc"
+        ],
+        "explanation": "Le Prophète ﷺ a dit à cette femme de patienter, et voyant qu'elle ne l'avait pas reconnu, il lui a rappelé que la véritable patience méritoire est celle manifestée dès le premier choc de l'épreuve.",
+        "ref": "Sahih al-Bukhari 1283"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي الحقيقة العميقة حول الصبر التي بينها النبي ﷺ لامرأة تبكي عند قبر؟",
+        "options": [
+          "يحرم ذرف أي دمعة حزن على الإطلاق",
+          "الصبر النافع يكون فقط بعد مرور أيام",
+          "الحداد لا يجوز أن يتجاوز ثلاث ساعات",
+          "إنما الصبر عند الصدمة الأولى"
+        ],
+        "explanation": "أمرها النبي ﷺ بالصبر، فلما لم تتعرف عليه قال لها موضحاً: «إنما الصبر عند الصدمة الأولى».",
+        "ref": "صحيح البخاري 1283"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What profound truth about patience (As-Sabr) did the Prophet ﷺ teach a woman weeping by a grave?",
+        "options": [
+          "Shedding a single tear is strictly forbidden",
+          "Patience is only effective after several days have passed",
+          "Mourning must not exceed three hours",
+          "Verily, patience is at the first stroke of affliction"
+        ],
+        "explanation": "The Prophet ﷺ advised her to have patience, and when she did not recognize him, he stated that true patience is shown at the very onset of a trial.",
+        "ref": "Sahih al-Bukhari 1283"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-53-10)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "adab_langue_main_171001",
+  difficulty: "facile",
+  arabic: "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le Prophète ﷺ, quel musulman a la meilleure pratique de l\’Islam ?",
+    options: [
+      "Celui qui prie toute la nuit sans s\’arrêter",
+      "Celui dont les musulmans sont à l\’abri de la langue et de la main",
+      "Celui qui voyage le plus pour le commerce",
+      "Celui qui possède le plus de livres de science"
+    ],
+    explanation: "Le Prophète ﷺ a défini le meilleur musulman comme étant celui qui préserve autrui de la nuisance de sa langue et de ses mains, soulignant l\’importance majeure du bon comportement social.",
+    ref: "Sahih al-Bukhari 11"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "عَنْ أَبِي مُوسَى ـ رَضِيَ اللَّهُ عَنْهُ ـ، قَالَ: قَالُوا: يَا رَسُولَ اللَّهِ، أَيُّ الْإِسْلَامِ أَفْضَلُ؟ قَالَ:",
+    options: [
+      "مَنْ صَامَ الدَّهْرَ وَلَمْ يُفْطِرْ",
+      "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "مَنْ تَصَدَّقَ بِجَمِيعِ مَالِهِ",
+      "مَنْ حَجَّ الْبَيْتَ مَرَّاتٍ كَثِيرَةً"
+    ],
+    explanation: "أوضح النبي ﷺ أن تمام الإسلام وحسن الخلق يتجلى في كف الأذى عن الناس، فلا يؤذيهم بلسانه ولا بيده.",
+    ref: "صحيح البخاري 11"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the Prophet ﷺ, whose Islam is the best?",
+    options: [
+      "The one who fasts every single day",
+      "The one from whose tongue and hands the Muslims are safe",
+      "The one who travels the furthest for trade",
+      "The one who owns the most books"
+    ],
+    explanation: "The Prophet ﷺ taught that a truly good Muslim is characterized by peacefulness and refraining from harming others physically or verbally.",
+    ref: "Sahih al-Bukhari 11"
+  }
+},
+{
+  id: "adab_haya_171002",
+  difficulty: "moyen",
+  arabic: "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelle place occupe la pudeur (al-Haya) par rapport à la foi, d\’après un hadith rapporté par Abou Hourayra ﷺ ?",
+    options: [
+      "Elle est l\’unique pilier de la foi",
+      "Elle n\’a pas de lien direct avec la foi",
+      "Elle est une branche parmi les nombreuses branches de la foi",
+      "Elle annule les péchés majeurs"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante ou soixante-dix branches, et que la pudeur (al-Haya) en est l\’une des branches essentielles.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا قَالَ النَّبِيُّ ﷺ عَنِ الْحَيَاءِ فِي حَدِيثِ شُعَبِ الْإِيمَانِ؟",
+    options: [
+      "الْحَيَاءُ هُوَ الإِيمَانُ كُلُّهُ",
+      "الْحَيَاءُ لا علاقة له بالإيمان",
+      "الْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+      "الْحَيَاءُ صفة مكروهة"
+    ],
+    explanation: "بيّن النبي ﷺ أن الإيمان يتكون من شعب عديدة، وأن الحياء خلق نبيل يعد جزءاً لا يتجزأ من الإيمان.",
+    ref: "صحيح البخاري 9"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What is the status of modesty (Haya) in relation to faith, according to the Prophet ﷺ?",
+    options: [
+      "It is the only pillar of faith",
+      "It has no connection to faith",
+      "It is a branch of faith",
+      "It replaces the obligatory prayers"
+    ],
+    explanation: "The Prophet ﷺ explained that faith consists of numerous branches, and modesty (Haya) is explicitly one of those vital branches.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "adab_nourriture_salam_171003",
+  difficulty: "moyen",
+  arabic: "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Lorsqu\’un homme interrogea le Prophète ﷺ sur les meilleures actions de l\’Islam, que lui répondit-il en premier ?",
+    options: [
+      "Nourrir les gens et passer le salam à ceux que tu connais et ceux que tu ne connais pas",
+      "Jeûner tous les mois blancs et veiller les nuits",
+      "Construire une mosquée et creuser un puits",
+      "Apprendre par cœur tout le Coran en un mois"
+    ],
+    explanation: "Le Prophète ﷺ a mis en avant la générosité (nourrir) et la diffusion de la paix (saluer tout le monde, connu ou inconnu) comme expressions majeures d\’un bel Islam.",
+    ref: "Sahih al-Bukhari 12"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو رَضِيَ اللَّهُ عَنْهُمَا، أَنَّ رَجُلًا سَأَلَ النَّبِيَّ ﷺ: أَيُّ الْإِسْلَامِ خَيْرٌ؟ قَالَ:",
+    options: [
+      "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+      "تُصَلِّي اللَّيْلَ وَالنَّاسُ نِيَامٌ",
+      "تَجُودُ بِمَالِكَ كُلِّهِ فِي السِّرِّ",
+      "تَسْتَغْفِرُ لِوَالِدَيْكَ كُلَّ عَشِيَّةٍ"
+    ],
+    explanation: "أرشدنا النبي ﷺ إلى أن إطعام الطعام وإفشاء السلام على من عرفنا ومن لم نعرف هما من خير أعمال الإسلام وأسباب المحبة.",
+    ref: "صحيح البخاري 12"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "When asked about the best qualities of Islam, what did the Prophet ﷺ mention alongside feeding people?",
+    options: [
+      "Greeting both those you know and those you do not know",
+      "Praying all night without resting",
+      "Traveling to distant lands for trade",
+      "Fasting every other day of the year"
+    ],
+    explanation: "The Prophet ﷺ highlighted generosity through feeding the hungry and spreading the Islamic greeting (Salam) universally as excellent traits.",
+    ref: "Sahih al-Bukhari 12"
+  }
+},
+{
+  id: "adab_voisin_171004",
+  difficulty: "facile",
+  arabic: "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelle insistance le Prophète ﷺ a-t-il manifestée concernant le voisin ?",
+    options: [
+      "Il n\’en a parlé qu\’une seule fois",
+      "L\’ange Jibril (Gabriel) n\’a cessé de lui recommander le voisin, au point qu\’il pensa qu\’il allait l\’heriter",
+      "Il a interdit de lui parler si l\’on ne le connaissait pas",
+      "Il a demandé de ne l\’aider qu\’en cas de grande pauvreté"
+    ],
+    explanation: "L\’insistance répétée de l\’ange Jibril auprès du Prophète ﷺ concernant les droits du voisin montre l\’importance capitale du bon voisinage en Islam.",
+    ref: "Sahih al-Bukhari 6014"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا قَالَ النَّبِيُّ ﷺ عَنْ تَكْرَارِ الْوَصِيَّةِ بِالْجَارِ؟",
+    options: [
+      "أوصاني أبي بالجار خيراً",
+      "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ",
+      "الجار ليس له حقوق إلا عند المرض",
+      "لا تُلقِ بالاً لجارك إن كان مزعجاً"
+    ],
+    explanation: "هذا الحديث يوضح عظم حق الجار في الإسلام، حيث بلغ من شدة توصية جبريل عليه السلام للنبي ﷺ أن ظن أنه سيجعله وارثاً.",
+    ref: "صحيح البخاري 6014"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What did the Prophet ﷺ say regarding the persistence of the Angel Jibril (Gabriel) concerning neighbors?",
+    options: [
+      "Jibril only mentioned it once before leaving",
+      "Jibril kept recommending the neighbor to him to the point that he thought he would make him an heir",
+      "Jibril advised to ignore the neighbor unless he asks for help",
+      "Jibril forbade speaking to neighbors outside the mosque"
+    ],
+    explanation: "The repeated emphasis by Angel Jibril highlights the immense rights and respect due to neighbors in Islamic ethics.",
+    ref: "Sahih al-Bukhari 6014"
+  }
+},
+{
+  id: "adab_parole_silence_171005",
+  difficulty: "moyen",
+  arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le hadith enseignant les bonnes manières de la parole, que doit faire celui qui croit en Allah et au Jour dernier ?",
+    options: [
+      "Parler constamment pour ne pas laisser de silence",
+      "Dire tout ce qui lui traverse l\’esprit sans filtre",
+      "Dire du bien ou se taire",
+      "Critiquer les erreurs des autres en public"
+    ],
+    explanation: "Ce principe fondamental enseigné par le Prophète ﷺ rappelle que la préservation de la langue est un signe de la foi sincère.",
+    ref: "Sahih al-Bukhari 6018"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ...",
+    options: [
+      "شِعْرًا أَوْ لِيَخْطُبْ",
+      "رَأْيَهُ وَإِنْ أَخْطَأَ",
+      "خَيْرًا أَوْ لِيَصْمُتْ",
+      "كَذِبًا لِيُضْحِكَ الْقَوْمَ"
+    ],
+    explanation: "هذا توجيه نبوي كريم يحث المؤمن على ضبط لسانه، فلا ينطق إلا بما فيه خير ومنفعة، وإلا فالصمت أتم وأسلم.",
+    ref: "صحيح البخاري 6018"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the famous advice of the Prophet ﷺ regarding speech, what should a person who believes in Allah and the Last Day do?",
+    options: [
+      "Speak loudly in every gathering",
+      "Share every passing thought with others",
+      "Speak what is good or remain silent",
+      "Argue until they win the debate"
+    ],
+    explanation: "This profound Prophethood maxim teaches self-control, encouraging believers to use their speech productively or keep silent.",
+    ref: "Sahih al-Bukhari 6018"
+  }
+},
+{
+  id: "adab_sourire_sadaqa_171006",
+  difficulty: "facile",
+  arabic: "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+  correctIndex: 0,
+  needsVerification: true,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Comment le Prophète ﷺ a-t-il qualifié le simple sourire adressé à son frère ou sa sœur en Islam ?",
+    options: [
+      "Comme une aumône (sadaqa)",
+      "Comme une perte de temps",
+      "Comme un acte sans importance",
+      "Comme une obligation formelle"
+    ],
+    explanation: "L\’Islam valorise les petits gestes bienveillants du quotidien. Un visage souriant réchauffe les cœurs et est compté comme une aumône.",
+    ref: "Jami\’ at-Tirmidhi 1956"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا قَالَ النَّبِيُّ ﷺ عَنْ تَبَسُّمِ الْمُسْلِمِ فِي وَجْهِ أَخِيهِ؟",
+    options: [
+      "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+      "التَّبَسُّمُ مكروه في الصلاة",
+      "لا يجوز الابتسام إلا للأقارب",
+      "الابتسامة وحدها لا تكفي أبداً"
+    ],
+    explanation: "يبين هذا الحديث أن حسن الخلق والبشاشة في وجوه الناس يعتبران من الصدقات التي يثاب عليها المسلم.",
+    ref: "جامع الترمذي 1956"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "How did the Prophet ﷺ describe smiling in the face of your Muslim brother or sister?",
+    options: [
+      "As a form of charity (Sadaqa)",
+      "As a waste of time",
+      "As something discouraged",
+      "As a strict obligation"
+    ],
+    explanation: "Islam encourages gentle manners and positivity; even a warm, cheerful smile is recognized and rewarded as charity.",
+    ref: "Jami\’ at-Tirmidhi 1956"
+  }
+},
+{
+  id: "adab_salutation_age_171007",
+  difficulty: "moyen",
+  arabic: "يُسَلِّمُ الصَّغِيرُ عَلَى الْكَبِيرِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Parmi les règles de bienséance de la salutation (Salam) enseignées par le Prophète ﷺ, qui doit saluer en premier ?",
+    options: [
+      "Le plus âgé salue le plus jeune",
+      "Le plus jeune salue le plus âgé, et le passant salue celui qui est assis",
+      "Seuls les responsables de la communauté saluent",
+      "Il n\’y a aucune règle établie pour le salut"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné un ordre harmonieux de politesse : le petit salue le grand, celui qui marche salue celui qui est assis, et le petit groupe salue le grand groupe.",
+    ref: "Sahih al-Bukhari 6234"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مِنْ آدَابِ السَّلَامِ النَّبَوِيَّةِ، مَنْ يَبْدَأُ بِالتَّسْلِيمِ غَالِبًا؟",
+    options: [
+      "الكبير يبدأ الصغير دائماً",
+      "يُسَلِّمُ الصَّغِيرُ عَلَى الْكَبِيرِ، وَالْمَارُّ عَلَى الْقَاعِدِ",
+      "لا يَسْلِمُ أحد إلا بعد الاستئذان",
+      "يقتصر السلام على الأصدقاء المقربين فقط"
+    ],
+    explanation: "حرص الإسلام على تواضع النفوس، فشرع أن يبدأ الصغير والماره ومن قلّ عددهم بإلقاء السلام تواضعاً وأدباً.",
+    ref: "صحيح البخاري 6234"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the etiquette of greeting taught by the Prophet ﷺ, who should initiate the Salam?",
+    options: [
+      "The older person must always greet the younger one first",
+      "The younger person greets the older one, and the one passing by greets the one sitting",
+      "Only the community leaders should initiate greetings",
+      "There is no specific etiquette for greetings"
+    ],
+    explanation: "The Prophet ﷺ outlined beautiful social etiquette where the younger, the one walking, or the smaller group initiates the greeting out of humility.",
+    ref: "Sahih al-Bukhari 6234"
+  }
+},
+{
+  id: "adab_colere_maitrise_171008",
+  difficulty: "difficile",
+  arabic: "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Comment le Prophète ﷺ a-t-il redéfini la véritable force physique et morale chez l\’être humain ?",
+    options: [
+      "La force réside dans la maîtrise de soi lors de la colère",
+      "La force se mesure uniquement au nombre de victoires au combat",
+      "La force est la capacité de soulever les objets les plus lourds",
+      "La force est de ne jamais ressentir d\’émotions"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que le véritable champion n\’est pas celui qui terrasse les gens à la lutte, mais celui qui se maîtrise lorsqu\’il est en colère.",
+    ref: "Sahih al-Bukhari 6114"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا قَالَ النَّبِيُّ ﷺ عَنْ حَقِيقَةِ الشِّدَّةِ وَالْقُوَّةِ؟",
+    options: [
+      "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+      "الشديد هو من كَثُرَ مَالُهُ وَوَلَدُهُ",
+      "القوة هي القدرة على الصراخ بصوت أعلى",
+      "الشديد هو من غلِب خصومه في النزال"
+    ],
+    explanation: "هذا الحديث يقلب المفهوم الجاهلي للقوة؛ فالقوة الحقيقية تكمن في الحلم وضبط النفس وكبح جماح الغضب.",
+    ref: "صحيح البخاري 6114"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "How did the Prophet ﷺ redefine true strength and power?",
+    options: [
+      "True strength is controlling oneself when angry",
+      "Strength is measured solely by physical combat victories",
+      "Strength is the ability to lift heavy weights easily",
+      "Strength is never showing any facial expression"
+    ],
+    explanation: "The Prophet ﷺ corrected the common misconception by teaching that a truly strong person is the one who restrains their temper during anger.",
+    ref: "Sahih al-Bukhari 6114"
+  }
+},

@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:35:51.177Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_ETHIQUE_101",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle action le Prophète ﷺ nous a-t-il conseillé de propager pour répandre l'amour entre nous ?",
+        "options": [
+          "Offrir des cadeaux tous les jours",
+          "Répandre le Salam (salutation)",
+          "Parler à haute voix dans la rue",
+          "Courir vite dans la mosquée"
+        ],
+        "explanation": "Le Prophète ﷺ nous a incités à propager le Salam en disant : « Vous ne croirez pas tant que vous ne vous aimerez pas. Voulez-vous que je vous indique une chose qui, si vous la faites, vous aimerez ? Répandez le Salam entre vous. »",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي الفعْلَةُ التي أَوْصَانَا النبيُّ ﷺ بِإِفْشَائِهَا لِتَنْشُرَ الْمَحَبَّةَ بَيْنَنَا؟",
+        "options": [
+          "إِهْدَاءُ الْهَدَايَا كُلَّ يَوْمٍ",
+          "إِفْشَاءُ السَّلَامِ بَيْنَكُمْ",
+          "التَّحَدُّثُ بِصَوْتٍ عَالٍ فِي الشَّارِعِ",
+          "الرَّكْضُ سَرِيعًا دَاخِلَ الْمَسْجِدِ"
+        ],
+        "explanation": "أَرْشَدَنَا النبيُّ ﷺ إلى إِفْشَاءِ السَّلَامِ قَائِلاً: «لَا تَدْخُلُونَ الْجَنَّةَ حَتَّى تُؤْمِنُوا، وَلَا تُؤْمِنُوا حَتَّى تَحَابُّوا... أَوَ لَا أَدُلُّكُمْ عَلَى شَيْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ؟ أَفْشُوا السَّلَامَ بَيْنَكُمْ».",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which action did the Prophet ﷺ advise us to spread in order to increase love among one another?",
+        "options": [
+          "Giving gifts every day",
+          "Spreading the Salam (greeting)",
+          "Speaking loudly in the street",
+          "Running fast inside the mosque"
+        ],
+        "explanation": "The Prophet ﷺ encouraged us to spread the greeting of peace by saying: 'You will not enter Paradise until you believe, and you will not believe until you love one another... Spread the Salam amongst yourselves.'",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "mn_REPAS_ETHIQUE_102",
+      "difficulty": "facile",
+      "arabic": "كُلْ بِيَمِينِكَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Avec quelle main le Prophète ﷺ nous a-t-il enseigné de manger ?",
+        "options": [
+          "La main gauche",
+          "Les deux mains en même temps",
+          "La main droite",
+          "Peu importe la main"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné aux enfants et aux croyants les bonnes manières à table, en disant à Umar ibn Abi Salamah : « ô jeune homme, prononce le Nom d'Allah (Bismillah), mange de ta main droite et mange de ce qui est près de toi. »",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "بِأَيِّ يَدٍ عَلَّمَنَا النبيُّ ﷺ أَنْ نَأْكُلَ؟",
+        "options": [
+          "الْيَدِ الْيُسْرَى",
+          "كِلْتَا الْيَدَيْنِ مَعًا",
+          "الْيَدِ الْيُمْنَى",
+          "لَا يُهِمُّ أَيُّ يَدٍ"
+        ],
+        "explanation": "عَلَّمَ النبيُّ ﷺ آدَابَ الطَّعَامِ عِنْدَمَا قَالَ لِعُمَرَ بْنِ أَبِي سَلَمَةَ: «يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ».",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "With which hand did the Prophet ﷺ teach us to eat?",
+        "options": [
+          "The left hand",
+          "Both hands at the same time",
+          "The right hand",
+          "It doesn't matter which hand"
+        ],
+        "explanation": "The Prophet ﷺ taught good table manners, saying to Umar ibn Abi Salamah: 'O young boy, mention the Name of Allah (Bismillah), eat with your right hand, and eat from what is directly in front of you.'",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_SOMMEIL_ETHIQUE_103",
+      "difficulty": "moyen",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait généralement le Prophète ﷺ au moment de s'allonger pour dormir ?",
+        "options": [
+          "« O Allah, en Ton nom je meurs et je vis »",
+          "« Louange à Allah qui nous a nourris »",
+          "« Au nom d'Allah, je place ma confiance en Allah »",
+          "« Ô Allah, protège-moi contre le Feu »"
+        ],
+        "explanation": "D'après Hudhaifa (qu'Allah l'agrée), lorsque le Prophète ﷺ voulait dormir, il plaçait sa main sous sa joue et disait : « Ô Allah, en Ton nom je meurs et je vis » (Bismika Allahumma amutu wa ahya).",
+        "ref": "Sahih al-Bukhari 6314"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَاذَا كَانَ النبيُّ ﷺ يَقُولُ غَالِبًا عِنْدَمَا يَأْوَى إِلَى فِرَاشِهِ لِيَنَامَ؟",
+        "options": [
+          "« بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا »",
+          "« الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا »",
+          "« بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ »",
+          "« اللَّهُمَّ قِنِي عَذَابَ النَّارِ »"
+        ],
+        "explanation": "عَنْ حُذَيْفَةَ رَضِيَ اللَّهُ عَنْهُ، أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا أَرَادَ أَنْ يَنَامَ وَضَعَ يَدَهُ تَحْتَ خَدِّهِ ثُمَّ يَقُولُ: «بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا».",
+        "ref": "صحيح البخاري 6314"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What did the Prophet ﷺ usually say when lying down to sleep?",
+        "options": [
+          "\"O Allah, in Your name I die and I live\"",
+          "\"Praise be to Allah who has fed us\"",
+          "\"In the name of Allah, I place my trust in Allah\"",
+          "\"O Allah, protect me from the Fire\""
+        ],
+        "explanation": "According to Hudhaifah (may Allah be pleased with him), when the Prophet ﷺ wanted to sleep, he would place his hand under his cheek and say: 'In Your name, O Allah, I die and I live.'",
+        "ref": "Sahih al-Bukhari 6314"
+      }
+    },
+    {
+      "id": "mn_SORTIE_MAISON_104",
+      "difficulty": "moyen",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation est recommandée de prononcer au moment de quitter sa maison ?",
+        "options": [
+          "« Louange à Allah qui m'a rhabillé »",
+          "« Gloire à Allah et louange à Lui »",
+          "« Au nom d'Allah, je m'en remets à Allah, il n'y a de force ni de puissance qu'en Allah »",
+          "« Ô Allah, ouvre-moi les portes de Ta miséricorde »"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que lorsqu'une personne sort de chez elle en disant : « Bismillahi, tawakkaltu 'ala Allahi, wa la hawla wa la quwwata illa billah », il lui est dit : « Tu es guidé, suffisé et protégé », et le Shaytan s'écarte de lui.",
+        "ref": "Sunan Abi Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَا ههو الذِّكْرُ الْمُسْتَحَبُّ قِرَاءَتُهُ عِنْدَ الْخُرُوجِ مِنَ الْبَيْتِ؟",
+        "options": [
+          "« الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي »",
+          "« سُبْحَانَ اللَّهِ وَبِحَمْدِهِ »",
+          "« بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ »",
+          "« اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ »"
+        ],
+        "explanation": "أَرْشَدَ النبيُّ ﷺ مَنْ يَخْرُجُ مِنْ بَيْتِهِ أَنْ يَقُولَ: «بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ»، فَيُقَالُ لَهُ: هُدِيتَ وَكُفِيتَ وَوُقِيتَ، وَيَتَنَحَّى عَنْهُ الشَّيْطَانُ.",
+        "ref": "سنن أبي داود 5095"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What is the recommended supplication to say when leaving one's home?",
+        "options": [
+          "\"Praise be to Allah who clothed me\"",
+          "\"Glory be to Allah and praise be to Him\"",
+          "\"In the name of Allah, I place my trust in Allah, there is no might nor power except with Allah\"",
+          "\"O Allah, open for me the doors of Your mercy\""
+        ],
+        "explanation": "The Prophet ﷺ taught that when a person leaves their home and says: 'Bismillahi, tawakkaltu 'ala Allahi, wa la hawla wa la quwwata illa billah', it is said to them: 'You have been guided, provided for, and protected,' and the Shaytan distances himself.",
+        "ref": "Sunan Abi Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_PAROLE_BIENFAISANTE_105",
+      "difficulty": "moyen",
+      "arabic": "الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon un hadith authentique, qu'a dit le Prophète ﷺ concernant la bonne parole ?",
+        "options": [
+          "« Le silence est toujours meilleur que la parole »",
+          "« La bonne parole est une aumône (Sadaqa) »",
+          "« Ne parlez jamais aux gens que vous ne connaissez pas »",
+          "« Parlez uniquement pour enseigner la science »"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que chaque bonne action est une aumône, et il a explicitement affirmé : « Et la bonne parole est une aumône. »",
+        "ref": "Sahih al-Bukhari 2989"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "بِحَسَبِ حَدِيثٍ صَحِيحٍ، مَاذَا قَالَ النبيُّ ﷺ عَنِ الْكَلِمَةِ الطَّيِّبَةِ؟",
+        "options": [
+          "« الصَّمْتُ دَائِمًا خَيْرٌ مِنَ الْكَلَامِ »",
+          "« وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ »",
+          "« لَا تُكَلِّمُوا أَبَدًا مَنْ لَا تَعْرِفُونَهُ »",
+          "« تَكَلَّمُوا فَقَطْ لِتَعْلِيمِ الْعِلْمِ »"
+        ],
+        "explanation": "بَيَّنَ النبيُّ ﷺ أَنَّ كُلَّ عَمَلِ خَيْرٍ صَدَقَةٌ، وَنَصَّ صَرَاحَةً عَلَى قَوْلِهِ: «وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ».",
+        "ref": "صحيح البخاري 2989"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to an authentic hadith, what did the Prophet ﷺ say regarding a good word?",
+        "options": [
+          "\"Silence is always better than speech\"",
+          "\"And a good word is a charity (Sadaqa)\"",
+          "\"Never speak to people you do not know\"",
+          "\"Speak only to teach knowledge\""
+        ],
+        "explanation": "The Prophet ﷺ taught that every good deed is a charity, and he explicitly stated: 'And a good word is a charity.'",
+        "ref": "Sahih al-Bukhari 2989"
+      }
+    },
+    {
+      "id": "mn_VISITE_MALADE_106",
+      "difficulty": "difficile",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il lorsqu'il visitait un malade ?",
+        "options": [
+          "« Ne crains rien, c'est une purification si Allah le veut »",
+          "« Puisse Allah guérir ta maladie immédiatement »",
+          "« Ô Allah, enlève toute douleur de ce corps »",
+          "« Louange à Allah qui m'a épargné cette épreuve »"
+        ],
+        "explanation": "Lorsqu'il visitait un malade, le Prophète ﷺ lui rendait visite et lui disait pour le réconforter : « La ba'sa tahurun in sha' Allah » (Ne crains rien, c'est une purification si Allah le veut).",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَا الدُّعَاءُ الَّذِي كَانَ النبيُّ ﷺ يَقُولُهُ عِنْدَمَا يَعُودُ مَرِيضًا؟",
+        "options": [
+          "« لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ »",
+          "« شَفَى اللَّهُ مَرَضَكَ فَوْرًا »",
+          "« اللَّهُمَّ أَزِلْ كُلَّ أَلَمٍ مِنْ هَذَا الْجَسَدِ »",
+          "« الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلَاكَ بِهِ »"
+        ],
+        "explanation": "عِنْدَمَا كَانَ النبيُّ ﷺ يَدْخُلُ عَلَى الْمَرِيضِ يَعُودُهُ، كَانَ يَقُولُ لَهُ مُواسِيًا: «لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ».",
+        "ref": "صحيح البخاري 5656"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication did the Prophet ﷺ make when visiting a sick person?",
+        "options": [
+          "\"Do not worry, it is a purification, if Allah wills\"",
+          "\"May Allah cure your illness immediately\"",
+          "\"O Allah, remove all pain from this body\"",
+          "\"Praise be to Allah who saved me from this trial\""
+        ],
+        "explanation": "When visiting a sick person, the Prophet ﷺ would comfort them by saying: 'La ba'sa tahurun in sha' Allah' (Do not worry, it is a purification, if Allah wills).",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_PLUIE_INVOC_107",
+      "difficulty": "difficile",
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait le Prophète ﷺ en voyant la pluie tomber ?",
+        "options": [
+          "« Ô Allah, épargne-nous les inondations »",
+          "« Ô Allah, fais cesser cette pluie »",
+          "« Ô Allah, fais-en une pluie abondante et bénéfique »",
+          "« Louange à Allah pour toute cette eau »"
+        ],
+        "explanation": "Selon Aïcha (qu'Allah l'agrée), lorsque le Prophète ﷺ voyait la pluie tomber, il disait : « Allahumma sayyiban nafi'an » (Ô Allah, fais-en une pluie abondante et bénéfique).",
+        "ref": "Sahih al-Bukhari 1032"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَاذَا كَانَ النبيُّ ﷺ يَقُولُ إِذَا رَأَى الْمَطَرَ يَنْزِلُ؟",
+        "options": [
+          "« اللَّهُمَّ احْفَظْنَا مِنَ الْغَرَقِ »",
+          "« اللَّهُمَّ اصْرِفْ عَنَّا هَذَا الْمَطَرَ »",
+          "« اللَّهُمَّ صَيِّبًا نَافِعًا »",
+          "« الْحَمْدُ لِلَّهِ عَلَى هَذَا الْمَاءِ »"
+        ],
+        "explanation": "عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ إِذَا رَأَى الْمَطَرَ قَالَ: «اللَّهُمَّ صَيِّبًا نَافِعًا».",
+        "ref": "صحيح البخاري 1032"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What did the Prophet ﷺ say upon seeing rain fall?",
+        "options": [
+          "\"O Allah, protect us from flooding\"",
+          "\"O Allah, stop this rain from falling\"",
+          "\"O Allah, make it a beneficial, pouring rain\"",
+          "\"Praise be to Allah for all this water\""
+        ],
+        "explanation": "According to Aisha (may Allah be pleased with her), when the Prophet ﷺ saw rain falling, he would say: 'Allahumma sayyiban nafi'an' (O Allah, make it a beneficial, pouring rain).",
+        "ref": "Sahih al-Bukhari 1032"
+      }
+    },
+    {
+      "id": "mn_COMMERCE_HONNETE_108",
+      "difficulty": "difficile",
+      "arabic": "مَنْ غَشَّ فَلَيْسَ مِنَّا",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quel principe fondamental du commerce honnête le Prophète ﷺ a-t-il affirmé ?",
+        "options": [
+          "« Le profit prime sur la méthode »",
+          "« Il est permis de cacher les défauts d'un objet »",
+          "« Le mensonge est toléré en affaires »",
+          "« Quiconque nous trompe n'est pas des nôtres »"
+        ],
+        "explanation": "Dans un hadith rapporté par Muslim, le Prophète ﷺ passa près d'un tas de nourriture, y plongea sa main, toucha du humide et dit : « Qu'est-ce donc ô vendeur ? » Il répondit : « La pluie l'a touché. » Le Prophète ﷺ dit : « Pourquoi ne l'as-tu pas mis sur le dessus pour que les gens le voient ? Quiconque nous trompe n'est pas des nôtres. »",
+        "ref": "Sahih Muslim 102"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "مَا هُوَ الْمَبْدَأُ الْأَسَاسِيُّ لِلتِّجَارَةِ النَّزِيهَةِ الَّذِي أَكَّدَ عَلَيْهِ النبيُّ ﷺ؟",
+        "options": [
+          "« الرِّبْحُ يُبَرِّرُ الطَّرِيقَةَ »",
+          "« يَجُوزُ إِخْفَاءُ عُيُوبِ السِّلْعَةِ »",
+          "« الْكَذِبُ مُبَاحٌ فِي التِّجَارَةِ »",
+          "« مَنْ غَشَّ فَلَيْسَ مِنَّا »"
+        ],
+        "explanation": "فِي حَدِيثٍ صَحِيحٍ رَوَاهُ مُسْلِمٌ، مَرَّ النبيُّ ﷺ عَلَى صُبْرَةِ طَعَامٍ فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلًا، فَقَالَ: «مَا هَذَا يَا صَاحِبَ الطَّعَامِ؟» قَالَ: أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللَّهِ. قَالَ: «أَفَلَا جَعَلْتَهُ فَوْقَ الطَّعَامِ كَيْ يَرَاهُ النَّاسُ؟ مَنْ غَشَّ فَلَيْسَ مِنَّا».",
+        "ref": "صحيح مسلم 102"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What fundamental principle of honest trade did the Prophet ﷺ affirm?",
+        "options": [
+          "\"Profit comes before method\"",
+          "\"It is permissible to hide product defects\"",
+          "\"Lying is tolerated in business\"",
+          "\"Whoever deceives us is not of us\""
+        ],
+        "explanation": "In a hadith narrated by Muslim, the Prophet ﷺ passed by a heap of food, put his hand into it, and his fingers felt dampness. He said: 'What is this, O merchant?' He replied: 'Rain fell on it, O Messenger of Allah.' The Prophet ﷺ said: 'Why did you not put it on top of the food so that people could see it? Whoever deceives us is not of us.'",
+        "ref": "Sahih Muslim 102"
+      }
+    }
+  ],
+  "rejected": []
+}

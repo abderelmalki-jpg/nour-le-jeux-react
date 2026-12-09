@@ -1,0 +1,304 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-54-42)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "aq_BUNYAN_ISLAM_264429",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Sur combien de piliers majeurs l\’Islam est-il bâti, selon le célèbre hadith rapporté par Ibn Umar ?",
+    options: [
+      "Cinq piliers",
+      "Quatre piliers",
+      "Six piliers",
+      "Sept piliers"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’Islam repose sur cinq fondements essentiels : l\’attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "على كم مبنىً أساسي بُني الإسلام بحسب الحديث الشريف الذي رواه ابن عمر رضي الله عنهما؟",
+    options: [
+      "خمسة أركان",
+      "أربعة أركان",
+      "ستة أركان",
+      "سبعة أركان"
+    ],
+    explanation: "أخبر النبي صلى الله عليه وسلم أن الإسلام بني على خمسة أسس عظيمة: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإتاء الزكاة، والحج، وصوم رمضان.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "On how many fundamental pillars is Islam built, according to the well-known hadith narrated by Ibn Umar?",
+    options: [
+      "Five pillars",
+      "Four pillars",
+      "Six pillars",
+      "Seven pillars"
+    ],
+    explanation: "The Prophet ﷺ taught that Islam is built upon five essential foundations: the testimony of faith, prayer, zakat, fasting Ramadan, and pilgrimage.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "aq_IMAN_BRANCHES_264429",
+  difficulty: "moyen",
+  arabic: "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "D\’après le hadith d\’Abu Hurayrah, combien de branches environ comporte la foi (al-îmân) ?",
+    options: [
+      "Moins de dix branches",
+      "Exactement vingt branches",
+      "Plus de soixante branches",
+      "Exactement cent branches"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante (ou soixante-dix) branches, dont la plus haute est la parole \’La ilaha illa Allah\’ et la plus basse est d\’écarter un obstacle du chemin.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "بحسب حديث أبي هريرة رضي الله عنه، كم عدد شعب الإيمان تقريباً؟",
+    options: [
+      "أقل من عشر شعب",
+      "عشرون شعبة بالضبط",
+      "بضع وستون شعبة",
+      "مائة شعبة بالضبط"
+    ],
+    explanation: "أوضح النبي صلى الله عليه وسلم أن الإيمان بضع وستون شعبة، أعلاها قول لا إله إلا الله وأدناها إماطة الأذى عن الطريق.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the hadith of Abu Hurayrah, approximately how many branches does faith (al-îmân) consist of?",
+    options: [
+      "Less than ten branches",
+      "Exactly twenty branches",
+      "More than sixty branches",
+      "Exactly one hundred branches"
+    ],
+    explanation: "The Prophet ﷺ stated that faith consists of more than sixty branches, the highest of which is the declaration of Tawhid and the lowest is removing a harmful object from the road.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "aq_HAYA_IMAN_264429",
+  difficulty: "facile",
+  arabic: "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quelle belle qualité morale le Prophète ﷺ a-t-il explicitement rattachée à la foi dans le Sahih al-Bukhari ?",
+    options: [
+      "L\’eloquence",
+      "La pudeur (al-hayâ\’)",
+      "La richesse",
+      "La force physique"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que \’la pudeur (al-hayâ\’) fait partie de la foi\’, encourageant ainsi le bon comportement et la retenue.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هي الصفة الأخلاقية الجميلة التي ربطها النبي صلى الله عليه وسلم بالإيمان صراحةً في صحيح البخاري؟",
+    options: [
+      "الْبلاغة",
+      "الْحياء",
+      "الْغنى",
+      "الْقوة البدنية"
+    ],
+    explanation: "بين النبي صلى الله عليه وسلم أن \’الحياء شعبة من الإيمان\’، مما يحث المسلم على التحلي بالأخلاق الحسنة والحشمة.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "Which beautiful moral quality did the Prophet ﷺ explicitly connect to faith in Sahih al-Bukhari?",
+    options: [
+      "Eloquence",
+      "Modesty (al-hayâ\’)",
+      "Wealth",
+      "Physical strength"
+    ],
+    explanation: "The Prophet ﷺ taught that \’modesty is a branch of faith\’, encouraging noble character and self-respect.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "aq_LOVE_BROTHER_264429",
+  difficulty: "moyen",
+  arabic: "حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Selon le hadith rapporté par Anas ibn Malik, que doit souhaiter un croyant à son frère pour que sa foi soit complète ?",
+    options: [
+      "D\’avoir plus de biens que lui",
+      "De réussir uniquement dans le commerce",
+      "De ne jamais commettre d\’erreurs",
+      "De lui souhaiter ce qu\’il aime pour lui-même"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « N\’est pas [parfaitement] croyant l\’un de vous jusqu\’à ce qu\’il aime pour son frère ce qu\’il aime pour lui-même. »",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "بناءً على حديث أنس بن مالك رضي الله عنه، ماذا يجب أن يتمنى المسلم لأخيه ليبلغ كمال الإيمان؟",
+    options: [
+      "أن يكون أغنى منه مالاً",
+      "أن ينجح في التجارة فقط",
+      "ألا يقع في أي خطأ أبداً",
+      "أن يحب له ما يحب لنفسه من الخير"
+    ],
+    explanation: "قال النبي صلى الله عليه وسلم: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه»، وهو دليل على نقاء قلب المؤمن وحبه للخير للآخرين.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the hadith narrated by Anas ibn Malik, what must a believer wish for his brother for his faith to be complete?",
+    options: [
+      "To have more wealth than himself",
+      "To succeed only in trade",
+      "To never make any mistakes",
+      "To wish for him what he loves for himself"
+    ],
+    explanation: "The Prophet ﷺ said: \’None of you will have faith till he wishes for his brother what he likes for himself.\’",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "aq_LOVE_PROPHET_264429",
+  difficulty: "moyen",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Dans le serment du Prophète ﷺ rapporté par Abu Hurayrah, à qui doit-on le préférer pour goûter à la pleine foi ?",
+    options: [
+      "À son père, à ses enfants et à toute l\’humanité",
+      "Uniquement à ses amis proches",
+      "Seulement à ses biens matériels",
+      "Uniquement à ses voisins"
+    ],
+    explanation: "Le Prophète ﷺ a juré : « Par Celui qui tient mon âme dans Sa Main, nul d\’entre vous ne croira [pleinement] tant que je ne lui serai pas plus cher que son père et ses enfants. »",
+    ref: "Sahih al-Bukhari 14"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "في قسم النبي صلى الله عليه وسلم الذي رواه أبو هريرة رضي الله عنه، بمن يجب أن نستهدي في محبة النبي صلى الله عليه وسلم لتمام الإيمان؟",
+    options: [
+      "أن يكون أحب إلى المرء من والده وولده والناس أجمعين",
+      "أن يُفضل على الأصدقاء المقربين فقط",
+      "أن يُفضل على الأموال والمتاع وحده",
+      "أن يُفضل على الجيران فحسب"
+    ],
+    explanation: "قال رسول الله صلى الله عليه وسلم: «فوالذي نفسي بيده لا يؤمن أحدكم حتى أكون أحب إليه من والده وولده»، تعظيماً لمكانته العالية.",
+    ref: "صحيح البخاري ١٤"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "In the oath of the Prophet ﷺ narrated by Abu Hurayrah, who must he be dearer to than oneself in order to attain complete faith?",
+    options: [
+      "His father, his children, and all people",
+      "Only his close friends",
+      "Only his material possessions",
+      "Only his neighbors"
+    ],
+    explanation: "The Prophet ﷺ swore: \’By Him in Whose Hands my life is, none of you will have faith till I am more beloved to him than his father and his children.\’",
+    ref: "Sahih al-Bukhari 14"
+  }
+},
+{
+  id: "aq_TAWHID_BASE_264429",
+  difficulty: "difficile",
+  arabic: "شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quel est le tout premier fondement mentionné dans le hadith sur les piliers de l\’Islam (Sahih al-Bukhari n°8) ?",
+    options: [
+      "L\’accomplissement de la prière",
+      "L\’attestation qu\’il n\’y a de divinité qu\’Allah et que Muhammad est Son Messager",
+      "Le versement de la zakat",
+      "Le jeûne du mois de Ramadan"
+    ],
+    explanation: "Le hadith commence par l\’affirmation du Tawhid : l\’attestation qu\’aucune divinité n\’est digne d\’être adorée si ce n\’est Allah, et que Muhammad est Son Messager, qui constitue la base de toute la religion.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هو الركن الأول الذي ذكره النبي صلى الله عليه وسلم في حديث بني الإسلام على خمس (صحيح البخاري رقم ٨)؟",
+    options: [
+      "إقام الصلاة",
+      "شهادة أن لا إله إلا الله وأن محمداً رسول الله",
+      "إيتاء الزكاة",
+      "صوم رمضان"
+    ],
+    explanation: "يبدأ الحديث العظيم بأساس التوحيد والعقيدة الصحيحة وهو الشهادتان، فهما المفتاح لدخول الإسلام وبناء الدين عليه.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What is the very first foundation mentioned in the hadith regarding the pillars of Islam (Sahih al-Bukhari no. 8)?",
+    options: [
+      "Establishing regular prayer",
+      "The testimony that none has the right to be worshipped but Allah and Muhammad is His Messenger",
+      "Paying the obligatory Zakat",
+      "Fasting the month of Ramadan"
+    ],
+    explanation: "The hadith begins with the declaration of Tawhid: testifying that none has the right to be worshipped except Allah, and that Muhammad is His Messenger, which forms the foundation of the entire religion.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "aq_WAY_REVELATION_264429",
+  difficulty: "difficile",
+  arabic: "كَيْفَ يَأْتِيكَ الْوَحْىُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Dans le célèbre dialogue entre Al-Harith ibn Hisham et le Prophète ﷺ, à quoi est parfois comparée la venue de la révélation la plus difficile pour lui ?",
+    options: [
+      "Au murmure du vent dans les arbres",
+      "À la lumière douce d\’une étoile",
+      "Au son d\’une cloche",
+      "Au bruit de vagues sur le rivage"
+    ],
+    explanation: "Le Prophète ﷺ a répondu qu\’il lui arrivait de recevoir la révélation \’comme le son d\’une cloche, et c\’est la forme la plus dure pour moi\’.",
+    ref: "Sahih al-Bukhari 2"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "في الحوار الشهير بين الحارث بن هشام والنبي صلى الله عليه وسلم، بماذا تشابه أحياناً أشد حالات نزول الوحي عليه؟",
+    options: [
+      "كصوت حفيف الأوراق في الشجر",
+      "كنور النجم الهادئ في الليل",
+      "مثل صلصلة الجرس",
+      "كصوت الأمواج على الشاطئ"
+    ],
+    explanation: "أجاب النبي صلى الله عليه وسلم بأن الوحي يأتيه أحياناً \’مثل صلصلة الجرس، وهو أشده عليه\’، ثم يفصم عنه وقد وعى ما قال.",
+    ref: "صحيح البخاري ٢"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "In the famous dialogue between Al-Harith bin Hisham and the Prophet ﷺ, what is the hardest form of divine revelation sometimes compared to?",
+    options: [
+      "The gentle whispering of the wind",
+      "The soft light of a distant star",
+      "The ringing of a bell",
+      "The sound of waves on the shore"
+    ],
+    explanation: "The Prophet ﷺ replied that revelation sometimes comes to him \’like the ringing of a bell, and this form of inspiration is the hardest of all for me\’.",
+    ref: "Sahih al-Bukhari 2"
+  }
+},

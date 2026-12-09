@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-10-08)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILLIER_188554",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le hadith sur les piliers de l\’islam, à quelle position se trouve la prière (as-salah) parmi les fondements après l\’attestation de foi ?",
+    options: [
+      "En troisième position",
+      "En deuxième position",
+      "En quatrième position",
+      "En cinquième position"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que l\’islam est bâti sur cinq piliers, plaçant l\’établissement de la prière immédiatement après l\’attestation de foi (shahada).",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "بحسب حديث بني الإسلام على خمس، في أي مرتبة تأتي الصلاة بعد شهادة أن لا إله إلا الله وأن محمداً رسول الله؟",
+    options: [
+      "في المرتبة الثالثة",
+      "في المرتبة الثانية",
+      "في المرتبة الرابعة",
+      "في المرتبة الخامسة"
+    ],
+    explanation: "بين النبي ﷺ أن الإسلام بني على خمس، وجعل إقام الصلاة مباشرة بعد الشهادتين.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the hadith on the foundations of Islam, in which position is the prayer (salah) mentioned right after the testimony of faith?",
+    options: [
+      "In the third position",
+      "In the second position",
+      "In the fourth position",
+      "In the fifth position"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built on five pillars, placing the establishment of prayer immediately after the testimony of faith.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_QIBLA_188555",
+  difficulty: "moyen",
+  arabic: "فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Avant que la direction ne soit fixée vers la Ka\’ba à La Mecque, vers quel endroit le Prophète ﷺ a-t-il prié pendant environ seize ou dix-sept mois à Médine ?",
+    options: [
+      "Vers le mont Sinaï",
+      "Vers Damas",
+      "Vers Bayt al-Maqdis (Jérusalem)",
+      "Vers l\’Est de Médine"
+    ],
+    explanation: "À son arrivée à Médine, le Prophète ﷺ a prié en direction de Bayt al-Maqdis (Jérusalem) durant 16 ou 17 mois avant que le verset ne ordonne de se tourner vers la Ka\’ba.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "قبل أن يُوجه المسلمون إلى الكعبة المشرفة، نحو أي مكان كان النبي ﷺ يصلي في المدينة لمدة ستة عشر أو سبعة عشر شهراً؟",
+    options: [
+      "نحو جبل طور سيناء",
+      "نحو دمشق",
+      "نحو بيت المقدس",
+      "نحو شرق المدينة"
+    ],
+    explanation: "عندما قدم النبي ﷺ المدينة، صلى نحو بيت المقدس ستة عشر أو سبعة عشر شهراً قبل تحويل القبلة إلى الكعبة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Before the direction was changed toward the Ka\’bah in Mecca, toward which place did the Prophet ﷺ pray for about sixteen or seventeen months in Medina?",
+    options: [
+      "Toward Mount Sinai",
+      "Toward Damascus",
+      "Toward Bayt al-Maqdis (Jerusalem)",
+      "Toward the East of Medina"
+    ],
+    explanation: "Upon arriving in Medina, the Prophet ﷺ prayed facing Bayt al-Maqdis (Jerusalem) for 16 or 17 months before being commanded to face the Ka\’bah.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLATUL_QADR_188556",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle est la promesse rapportée pour celui qui veille la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+    options: [
+      "Le pardon de ses péchés passés",
+      "L\’exaucement immédiat de tous ses vœux matériels",
+      "Un pèlerinage gratuit accordé dans l\’année",
+      "L\’immunité totale contre toute épreuve terrestre"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que quiconque passe la nuit du destin en prière, poussé par la foi et l\’espérance sincère, verra ses péchés passés pardonnés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما الجزاء الوارد لمن يقوم ليلة القدر إيماناً واحتساباً بحسب ما ورد في السنة الصحيحة؟",
+    options: [
+      "غفر له ما تقدم من ذنبه",
+      "استجابة كل دعاء دنيوي فوراً",
+      "الحصول على حجّة مبرورة في نفس العام",
+      "العصمة التامة من كل مصيبة في الدنيا"
+    ],
+    explanation: "أخبر النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the reward mentioned for the person who spends the Night of Decree (Laylat al-Qadr) in prayer with faith and seeking reward?",
+    options: [
+      "All his past sins are forgiven",
+      "Immediate granting of all worldly wishes",
+      "A guaranteed pilgrimage within the year",
+      "Complete immunity from any worldly hardship"
+    ],
+    explanation: "The Prophet ﷺ taught that whoever establishes prayers on the night of Qadr out of sincere faith and seeking Allah\’s reward will have their past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_RAMADAN_QIYAM_188557",
+  difficulty: "facile",
+  arabic: "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que signifie veiller les nuits de Ramadan (Qiyam Ramadan) \’i\’manan wa ihtisaban\’ ?",
+    options: [
+      "Prier uniquement en cachette chez soi",
+      "Prier avec une foi sincère et en espérant la récompense d\’Allah",
+      "Prier en écoutant uniquement de longs récits",
+      "Prier sans jamais s\’asseoir pendant toute la nuit"
+    ],
+    explanation: "Les termes \’i\’manan wa ihtisaban\’ signifient accomplir l\’acte avec une pleine conviction de la foi et en cherchant exclusivement l\’agrément et la récompense d\’Allah.",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما المقصود بقوله صلى الله عليه وسلم «إيماناً واحتساباً» في قيام رمضان؟",
+    options: [
+      "الصلاة في السر حصراً",
+      "الإيمان الصادق بالله وابتغاء ثوابه وحده",
+      "الاستماع للقصص الطويلة أثناء القيام",
+      "الصلاة طوال الليل دون جلوس نهائياً"
+    ],
+    explanation: "معنى إيماناً واحتساباً أي تصديقاً بفرضيتها وفضلها، وطلباً للأجر والثواب من الله سبحانه وتعالى لا رياءً.",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does \’i\’manan wa ihtisaban\’ mean when performing night prayers in Ramadan?",
+    options: [
+      "Praying only in secret at home",
+      "Praying with sincere faith and hoping for Allah\’s reward",
+      "Praying while listening only to long stories",
+      "Praying without ever sitting down all night"
+    ],
+    explanation: "The phrase means performing the act with firm belief in its legitimacy and seeking reward exclusively from Allah, without showing off.",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_WUDU_BASIS_188558",
+  difficulty: "facile",
+  arabic: "لَا تُقْبَلُ صَلَاةُ مَنْ أَحْدَثَ حَتَّى يَتَوَضَّأَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Parmi les éléments suivants, lequel est une condition indispensable (shart) pour que la prière soit valide ?",
+    options: [
+      "Porter des vêtements de couleur blanche",
+      "Connaître toutes les sourates par cœur",
+      "Être en état de pureté (wudu)",
+      "Prier obligatoirement en plein air"
+    ],
+    explanation: "La purification rituelle (wudu) est une condition obligatoire (shart) sans laquelle la prière d\’une personne en état d\’impureté mineure n\’est pas acceptée.",
+    ref: "Sahih al-Bukhari 135 / Sahih Muslim 225"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "أي مما يلي يُعد شرطاً أساسياً لصحة الصلاة ولا تصح دونه؟",
+    options: [
+      "ارتداء ملابس بيضاء اللون حصراً",
+      "حفظ القرآن الكريم كاملاً",
+      "الطهارة والوضوء",
+      "الصلاة حصراً في العراء"
+    ],
+    explanation: "الوضوء والطهارة من الحدث شرط أساسي لا تقبل الصلاة دونه لقول النبي صلى الله عليه وسلم.",
+    ref: "صحيح البخاري ١٣٥ وصحيح مسلم ٢٢٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Among the following, which one is an essential condition (shart) for the validity of the prayer?",
+    options: [
+      "Wearing exclusively white clothes",
+      "Knowing all chapters of the Quran by heart",
+      "Being in a state of ritual purity (wudu)",
+      "Praying strictly outdoors"
+    ],
+    explanation: "Ritual purification (wudu) is an obligatory condition without which the prayer of someone in a state of minor impurity is not accepted.",
+    ref: "Sahih al-Bukhari 135 / Sahih Muslim 225"
+  }
+},
+{
+  id: "pr_TAYAMMUM_188559",
+  difficulty: "moyen",
+  arabic: "فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans quelle situation exceptionnelle l\’Islam autorise-t-il de recourir au tayammum (purification avec de la terre propre) pour la prière ?",
+    options: [
+      "Quand on est fatigué par une longue journée",
+      "Quand l\’eau est introuvable ou en cas d\’incapacité médicale à l\’utiliser",
+      "Uniquement pendant le mois de Ramadan",
+      "Dès qu\’il fait trop froid pour se laver"
+    ],
+    explanation: "Le tayammum est une alternative légitime accordée par la miséricorde divine lorsqu\’on ne trouve pas d\’eau ou qu\’on ne peut pas l\’utiliser en raison d\’une maladie.",
+    ref: "Sourate An-Nisa 4:43 / Sahih al-Bukhari 344"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "في أي حالة تُشرع رخصة التيمم بالصعيد الطيب بدلاً من الماء للصلاة؟",
+    options: [
+      "عند الشعور بالتعب من العمل الطويل",
+      "عند عدم وجود الماء أو العجز عن استعماله لمرض",
+      "خلال شهر رمضان المبارك حصراً",
+      "عندما يكون الجو بارداً جداً فقط"
+    ],
+    explanation: "التيمم رخصة رحيمة شرعها الله عند فقد الماء أو التعذر الفعلي عن استخدامه لضرر صحي.",
+    ref: "سورة النساء ٤:٤٣ / صحيح البخاري ٣٤٤"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In what exceptional situation does Islam permit the use of tayammum (purification with clean earth) for prayer?",
+    options: [
+      "When feeling tired from a long day",
+      "When water is unavailable or cannot be used due to illness",
+      "Only during the month of Ramadan",
+      "Whenever the weather is too cold for washing"
+    ],
+    explanation: "Tayammum is a merciful alternative granted when water cannot be found or cannot be used safely due to illness or injury.",
+    ref: "Surah An-Nisa 4:43 / Sahih al-Bukhari 344"
+  }
+},
+{
+  id: "pr_ADAB_MASJID_188560",
+  difficulty: "facile",
+  arabic: "فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon la Sunna, que recommande-t-on de faire de préférence lorsqu\’on entre dans la mosquée avant de s\’asseoir ?",
+    options: [
+      "Accomplir deux unités de prière (Tahiyyat al-Masjid)",
+      "Saluer chaque personne présente à haute voix",
+      "Lire immédiatement un chapitre du Coran",
+      "Boire un verre d\’eau bénite"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que lorsqu\’l\’un d\’entre vous entre à la mosquée, il ne doit pas s\’asseoir avant d\’avoir prié deux raka\’at (salutation de la mosquée).",
+    ref: "Sahih al-Bukhari 444 / Sahih Muslim 714"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا يُستحب للمسلم فعله بحسب السنة النبوية فور دخوله المس وقبل أن يجلس؟",
+    options: [
+      "صلاة ركعتين (تحية المسجد)",
+      "مصافحة كل شخص بصوت عالٍ",
+      "قراءة جزء كامل من القرآن الكريم",
+      "شرب الماء فوراً"
+    ],
+    explanation: "قال النبي صلى الله عليه وسلم: «إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين».",
+    ref: "صحيح البخاري ٤٤٤ وصحيح مسلم ٧١٤"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the Sunnah, what is recommended to do when entering the mosque before sitting down?",
+    options: [
+      "Offer two units of prayer (Tahiyyat al-Masjid)",
+      "Greet everyone present out loud",
+      "Read a chapter of the Quran immediately",
+      "Drink a glass of water"
+    ],
+    explanation: "The Prophet ﷺ taught that when anyone enters the mosque, they should not sit down until they have prayed two raka\’at (greeting of the mosque).",
+    ref: "Sahih al-Bukhari 444 / Sahih Muslim 714"
+  }
+},
+{
+  id: "pr_JAMA_AH_188561",
+  difficulty: "moyen",
+  arabic: "صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle est la supériorité de la prière en groupe (jama\’a) par rapport à la prière accomplie seul, selon les hadiths authentiques ?",
+    options: [
+      "Elle est égale en récompense",
+      "Elle vaut sept fois plus",
+      "Elle vaut dix fois plus",
+      "Elle dépasse la prière individuelle de vingt-cinq ou vingt-sept degrés"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la prière en congrégation surpasse la prière solitaire de vingt-cinq ou de vingt-sept degrés.",
+    ref: "Sahih al-Bukhari 645 / Sahih Muslim 650"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "بكم تزيد صلاة الجماعة عن صلاة الفرد الواحد بحسب الأحاديث الصحيحة؟",
+    options: [
+      "هي مساوية لها في الأجر",
+      "تزيد عنها سبعة أضعاف",
+      "تزيد عنها عشرة أضعاف",
+      "تفضل صلاة الفذ بخمس وعشرين أو سبع وعشرين درجات"
+    ],
+    explanation: "بين النبي صلى الله عليه وسلم أن صلاة الجماعة تفضل صلاة الفرد بسبع وعشرين درجة (وفي رواية بخمس وعشرين).",
+    ref: "صحيح البخاري ٦٤٥ وصحيح مسلم ٦٥٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "How much superior is the congregational prayer (jama\’a) compared to praying alone, according to authentic hadiths?",
+    options: [
+      "It is equal in reward",
+      "It is seven times better",
+      "It is ten times better",
+      "It surpasses praying alone by twenty-five or twenty-seven degrees"
+    ],
+    explanation: "The Prophet ﷺ stated that the congregational prayer exceeds individual prayer by twenty-five or twenty-seven degrees.",
+    ref: "Sahih al-Bukhari 645 / Sahih Muslim 650"
+  }
+},

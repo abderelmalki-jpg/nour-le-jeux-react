@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-25-13)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOU_NUITS_405101",
+  difficulty: "facile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de nuits le Prophète Moussa (Moïse) a-t-il passé au rendez-vous fixé par Allah sur le monte Sinai ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Allah mentionne dans le Coran qu\’Il a donné un rendez-vous à Moussa pendant quarante nuits sur la montagne.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم ليلة واعد الله فيها موسى عليه السلام؟",
+    options: [
+      "ثلاثين ليلة",
+      "أربعين ليلة",
+      "خمسين ليلة",
+      "عشراً"
+    ],
+    explanation: "ذكر الله عز وجل في القرآن أنه واعد موسى أربعين ليلة في الجبل.",
+    ref: "Coran 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "How many nights did Prophet Musa (Moses) spend at the appointment decreed by Allah?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "Allah mentions in the Quran that He appointed forty nights for Musa.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOU_LIVRE_531002",
+  difficulty: "facile",
+  arabic: "وإذ ءاتينا موسى الكتاب والفرقان",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel Livre Allah a-t-Il donné au Prophète Moussa pour guider son peuple ?",
+    options: [
+      "L\’Évangile (Injil)",
+      "Le Coran",
+      "La Thora (Tawrat)",
+      "Les Psaumes (Zabur)"
+    ],
+    explanation: "Allah a accordé à Moussa le Livre et le Discernement (la Thora) afin que les gens soient guidés.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الكتاب الذي أنزله الله على موسى عليه السلام هداية لقومه؟",
+    options: [
+      "الإنجيل",
+      "القرآن",
+      "التوراة",
+      "الزبور"
+    ],
+    explanation: "آتى الله موسى الكتاب والفرقان (التوراة) ليكون سبباً في هداية بني إسرائيل.",
+    ref: "Coran 2:53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which Book did Allah give to Prophet Musa to guide his people?",
+    options: [
+      "The Gospel (Injil)",
+      "The Quran",
+      "The Torah (Tawrat)",
+      "The Psalms (Zabur)"
+    ],
+    explanation: "Allah gave Musa the Book and the Criterion (the Torah) so that they might be guided.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_MOU_VEAU_541003",
+  difficulty: "moyen",
+  arabic: "بِٱتِّخَاذِكُمُ ٱلْعِجْلَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quelle idole le peuple de Moussa a-t-il tort de fabriquer et d\’adorer en l\’absence de leur prophète ?",
+    options: [
+      "Un veau en or",
+      "Une statue en pierre",
+      "Un taureau en argent",
+      "Un serpent en bronze"
+    ],
+    explanation: "En l\’absence de Moussa monté sur la montagne, son peuple a pris un veau pour idole, commettant ainsi une injustice envers eux-mêmes.",
+    ref: "Coran 2:54"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو المخلوق الذي اتخذه قوم موسى معبوداً من دون الله في غيابه؟",
+    options: [
+      "عجل من ذهب",
+      "تمثال من حجر",
+      "ثور من فضة",
+      "حية من نحاس"
+    ],
+    explanation: "في غياب موسى عليه السلام، عبد قومه العجل مظلمين بذلك أنفسهم حتى تاب الله عليهم.",
+    ref: "Coran 2:54"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What false object of worship did the people of Musa wrongly make during his absence?",
+    options: [
+      "A golden calf",
+      "A stone statue",
+      "A silver bull",
+      "A bronze serpent"
+    ],
+    explanation: "During Musa\’s absence, his people took a calf as an idol, wronging themselves until Allah accepted their repentance.",
+    ref: "Quran 2:54"
+  }
+},
+{
+  id: "pp_MOU_VOIR_551004",
+  difficulty: "moyen",
+  arabic: "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى ٱللَّهَ جَهْرَةً",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Qu\’a exigé une partie du peuple de Moussa pour accepter de le croire ?",
+    options: [
+      "De l\’or et de l\’argent",
+      "De voir les anges descendre",
+      "De traverser la mer une seconde fois",
+      "De voir Allah clairement de leurs yeux"
+    ],
+    explanation: "Ils ont dit à Moussa qu\’ils ne le croiraient qu\’après avoir vu Allah clairement, ce qui leur a valu d\’être saisis par la foudre.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا طلب بعض قوم موسى منه لكي يؤمنوا به؟",
+    options: [
+      "نزول كنز من السماء",
+      "رؤية الملائكة عياناً",
+      "عبور البحر مرة أخرى",
+      "أن يروا الله جهرةً"
+    ],
+    explanation: "قالوا لن نؤمن لك حتى نَرى الله جهرةً، فأخذتهم الصاعقة وهم ينظرون.",
+    ref: "Coran 2:55"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did some of Musa\’s people demand before they would believe him?",
+    options: [
+      "Gold and silver",
+      "To see the angels descending",
+      "To cross the sea a second time",
+      "To see Allah clearly with their own eyes"
+    ],
+    explanation: "They told Musa they would not believe him until they saw Allah manifestly, whereupon the thunderbolt seized them.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_MOU_FOUDRE_552005",
+  difficulty: "difficile",
+  arabic: "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel châtiment immédiat a frappé ceux qui ont exigé de voir Allah en présence de Moussa ?",
+    options: [
+      "Une inondation soudaine",
+      "Une foudre fulgurante sous leurs yeux",
+      "Une tempête de sable",
+      "Une éclipse totale"
+    ],
+    explanation: "Le verset indique que la foudre les a saisis alors qu\’ils regardaient, à cause de leur demande excessive.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هي الآفة أو العقوبة الفورية التي نزلت بمن طلبوا رؤية الله جهرةً مع موسى؟",
+    options: [
+      "طوفان مفاجئ",
+      "صاعقة أخذتهم وهم ينظرون",
+      "ريح عاصفة مهلكة",
+      "زلزال شديد"
+    ],
+    explanation: "أخبرنا القرآن أن الصاعقة أخذتهم بينما كانوا ينظرون عقوبةً لهم على تعنتهم.",
+    ref: "Coran 2:55"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What immediate punishment struck those who demanded to see Allah in front of Musa?",
+    options: [
+      "A sudden flood",
+      "A thunderbolt while they were looking",
+      "A fierce sandstorm",
+      "A total eclipse"
+    ],
+    explanation: "The verse states that the thunderbolt seized them while they were looking due to their arrogant demand.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_GEN_TAWBA_21006",
+  difficulty: "moyen",
+  arabic: "إِنَّهُۥ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Après l\’épisode du Veau d\’or, qu\’a ordonné Moussa à son peuple pour revenir vers leur Créateur ?",
+    options: [
+      "De quitter immédiatement le pays",
+      "De jeûner pendant trois mois",
+      "De se repentir auprès de leur Créateur",
+      "De construire un nouveau temple"
+    ],
+    explanation: "Moussa leur a dit : « Revenez donc à votre Créateur... Il est Le Repentant, Le Miséricordieux. »",
+    ref: "Coran 2:54"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا طلب موسى من قومه بعد توبتهم من عبادة العجل؟",
+    options: [
+      "مغادرة الأرض فوراً",
+      "صيام ثلاثة أشهر متتالية",
+      "أن يتوبوا إلى بارئهم",
+      "بناء معبد جديد"
+    ],
+    explanation: "قال لهم موسى: فتوبوا إلى بارئكم.. إنه هو التواب الرحيم.",
+    ref: "Coran 2:54"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "After the incident of the golden calf, what did Musa instruct his people to do to turn back to their Creator?",
+    options: [
+      "To leave the land immediately",
+      "To fast for three months",
+      "To turn in repentance to their Creator",
+      "To build a new temple"
+    ],
+    explanation: "Musa told them: \’So turn in repentance to your Creator... Indeed, He is the Accepting of Repentance, the Merciful.\’",
+    ref: "Quran 2:54"
+  }
+},
+{
+  id: "pp_MOU_NUITS_407007",
+  difficulty: "difficile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel événement majeur s\’est préparé durant les quarante nuits du rendez-vous de Moussa sur le mont Sinaï ?",
+    options: [
+      "La réception des Tables de la Loi (le Livre)",
+      "La construction de l\’Arche d\’alliance",
+      "La source d\’eau jaillissante",
+      "La purification de la Terre Sainte"
+    ],
+    explanation: "Ce séjour de quarante nuits a conduit à la transmission du Livre et du Discernement pour guider les croyants.",
+    ref: "Coran 2:51-53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الحدث الجلل الذي تلى مواعدة موسى عليه السلام أربعين ليلة؟",
+    options: [
+      "إنزال الكتاب والفرقان عليه",
+      "بناء تابوت العهد",
+      "تفجر العيون الاثنتي عشرة",
+      "تطهير الأرض المقدسة"
+    ],
+    explanation: "تم خلال هذه الفترة إعداد موسى لتلقي الكتاب والفرقان هداية لبني إسرائيل.",
+    ref: "Coran 2:51-53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What major milestone was prepared during Musa\’s forty-night appointment on Mount Sinai?",
+    options: [
+      "The reception of the Book and Criterion",
+      "The construction of the Ark of the Covenant",
+      "The springing of the water streams",
+      "The purification of the Holy Land"
+    ],
+    explanation: "This forty-night period culminated in the giving of the Book and Guidance to Musa.",
+    ref: "Quran 2:51-53"
+  }
+},
+{
+  id: "pp_MOU_RAPPEL_808008",
+  difficulty: "facile",
+  arabic: "يَٰقَوْمِ إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Comment Moussa a-t-il qualifié l\’acte de son peuple lorsqu\’ils ont adopté le Veau d\’or ?",
+    options: [
+      "Une simple erreur sans gravité",
+      "Un acte de sagesse",
+      "Un tort qu\’ils se sont fait à eux-mêmes",
+      "Une ruse contre les ennemis"
+    ],
+    explanation: "Moussa leur a rappelé : « Ô mon peuple! Certes, vous vous êtes fait du tort à vous-mêmes en prenant le Veau. »",
+    ref: "Coran 2:54"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كيف وصف موسى فعل قومه عندما عبدوا العجل؟",
+    options: [
+      "خطأ بسيط مغفور",
+      "تصرف حكيم",
+      "ظلم أنفسهم باتخاذه",
+      "مكر بالعدو"
+    ],
+    explanation: "قال لهم موسى: إنكم ظلمتم أنفسكم باتخاذكم العجل.",
+    ref: "Coran 2:54"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "How did Musa describe the action of his people when they took the golden calf for worship?",
+    options: [
+      "A minor mistake",
+      "A wise decision",
+      "An injustice they committed against themselves",
+      "A clever trick against enemies"
+    ],
+    explanation: "Musa told them: \’O my people, indeed you have wronged yourselves by your taking of the calf.\’",
+    ref: "Quran 2:54"
+  }
+},

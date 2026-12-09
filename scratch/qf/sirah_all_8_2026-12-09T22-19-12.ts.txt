@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-19-12)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "sr_INTENTION_740420",
+  difficulty: "facile",
+  arabic: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon le célèbre hadith rapporté par Omar ibn al-Khattāb, sur quoi repose principalement la valeur de nos actions ?",
+    options: [
+      "Sur l\’avis des gens",
+      "Sur les intentions",
+      "Sur la fatigue ressentie",
+      "Sur le lieu où elles sont faites"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que les actions ne valent que par les intentions qui les motivent, et chacun récoltera selon ce qu\’il a intentionné.",
+    ref: "Sahih al-Bukhari 1"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "حسب الحديث الشهير الذي رواه عمر بن الخطاب، على ماذا تبنى قيمة أعمالنا أساساً؟",
+    options: [
+      "على آراء الناس",
+      "على النيات",
+      "على التعب الجسدي",
+      "على المكان الذي تُنفذ فيه"
+    ],
+    explanation: "علمنا النبي ﷺ أن الأعمال بالنيات، وأن لكل امرئ ما نوى.",
+    ref: "صحيح البخاري 1"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to the famous hadith narrated by Umar ibn al-Khattab, upon what do our deeds primarily depend?",
+    options: [
+      "The opinion of people",
+      "Intentions",
+      "The physical effort involved",
+      "The place where they are done"
+    ],
+    explanation: "The Prophet ﷺ taught that the reward of deeds depends upon intentions, and every person will get what they intended.",
+    ref: "Sahih al-Bukhari 1"
+  }
+},
+{
+  id: "sr_DEBUTREVE_740420",
+  difficulty: "moyen",
+  arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Sous quelle forme la Révélation a-t-elle commencé pour le Prophète ﷺ avant la venue de l\’ange Jibril dans la grotte ?",
+    options: [
+      "Des rêves véridiques et lumineux",
+      "Une voix venant du ciel en plein jour",
+      "Un message écrit trouvé chez lui",
+      "Une vision pendant qu\’il dormait la nuit"
+    ],
+    explanation: "D\’après Aïcha رضي الله عنها, les débuts de la Révélation se sont manifestés par de bonnes visions véridiques qui se realizaient comme la clarté de l\’aube.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "بأي شكل بدأت الوحي للنبي ﷺ قبل مجيء الملك جبريل عليه السلام في الغار؟",
+    options: [
+      "الرؤيا الصادقة والواضحة كفلق الصبح",
+      "صوت من السماء في النهار",
+      "رسالة مكتوبة وجدها في بيته",
+      "رؤيا رآها أثناء نومه ليلاً"
+    ],
+    explanation: "عن عائشة رضي الله عنها، كان أول ما بدئ به رسول الله صلى الله عليه وسلم من الوحي الرؤيا الصادقة في النوم.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In what form did the Divine Revelation begin for the Prophet ﷺ before the angel Gabriel came to him in the cave?",
+    options: [
+      "True dreams coming like bright daylight",
+      "A voice from the sky during the day",
+      "A written message found at home",
+      "A vision seen while sleeping at night"
+    ],
+    explanation: "According to Aisha (may Allah be pleased with her), the commencement of the Divine Inspiration was in the form of good dreams which came true like bright daylight.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_GROTTEHIRA_740420",
+  difficulty: "facile",
+  arabic: "غَارِ حِرَاءٍ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans quel endroit le Prophète ﷺ aimait-il se retirer pour méditer et adorer Allah avant le début de la Révélation ?",
+    options: [
+      "Dans la mosquée de La Mecque",
+      "Sur le mont Ouhoud",
+      "Dans la grotte de Hira",
+      "Près du puits de Zamzam"
+    ],
+    explanation: "Le Prophète ﷺ aimait la solitude et se retirait pour adorer Allah dans la grotte de Hira, située sur le mont An-Nour.",
+    ref: "Sahih al-Bukhari 3"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "ما هو المكان الذي كان النبي ﷺ يحب الخلوة فيه للتعبد والتفكر قبل نزول الوحي؟",
+    options: [
+      "مسجد مكة",
+      "جبل أحد",
+      "غار حراء",
+      "بئر زمزم"
+    ],
+    explanation: "حُبِّبَ إلى النبي ﷺ الخلاء، فكان يذهب ويتعبد في غار حراء ليالي عديدة.",
+    ref: "صحيح البخاري 3"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In which place did the Prophet ﷺ love to go in seclusion to worship and reflect before the revelation began?",
+    options: [
+      "In the mosque of Makkah",
+      "On Mount Uhud",
+      "In the cave of Hira",
+      "Near the well of Zamzam"
+    ],
+    explanation: "The love of seclusion was bestowed upon the Prophet ﷺ, and he used to worship continuously in the cave of Hira.",
+    ref: "Sahih al-Bukhari 3"
+  }
+},
+{
+  id: "sr_FREREFRATER_740420",
+  difficulty: "moyen",
+  arabic: "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Selon le hadith enseigné par le Prophète ﷺ rapporté par Anas ibn Malik, que doit souhaiter un vrai croyant pour son frère en islam ?",
+    options: [
+      "D\’avoir plus de richesses que lui",
+      "Ce qu\’il aime pour lui-même",
+      "De réussir tous ses examens uniquement",
+      "De vivre dans un autre pays"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « N\’est pas [parfaitement] croyant l\’un de vous jusqu\’à ce qu\’il aime pour son frère ce qu\’il aime pour lui-même. »",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "حسب الحديث الذي علمه النبي ﷺ ورواه أنَس بن مالك، ماذا يجب أن يتمنى المؤمن لأخيه المسلم؟",
+    options: [
+      "أن يملك مالاً أكثر منه",
+      "ما يحبه لنفسه",
+      "أن ينجح في دراسته فقط",
+      "أن يسكن في بلد آخر"
+    ],
+    explanation: "قال النبي ﷺ: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه».",
+    ref: "صحيح البخاري 13"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "According to the hadith taught by the Prophet ﷺ and narrated by Anas ibn Malik, what should a true believer wish for their Muslim brother or sister?",
+    options: [
+      "To have more wealth than themselves",
+      "What they like for themselves",
+      "To pass school exams only",
+      "To live in a different country"
+    ],
+    explanation: "The Prophet ﷺ said, \"None of you will have faith till he wishes for his (Muslim) brother what he likes for himself.\"",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "sr_CORANLANGUE_740420",
+  difficulty: "difficile",
+  arabic: "لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Pourquoi le Prophète ﷺ remuait-il rapidement ses lèvres lors de la descente de certains versets, comme l\’explique Ibn Abbas ?",
+    options: [
+      "Parce qu\’il avait froid pendant la révélation",
+      "Parce qu\’il parlait à l\’ange Jibril en secret",
+      "Parce qu\’il essayait de répéter et retenir le Coran très vite par peur de l\’oublier",
+      "Parce qu\’il récitait une invocation personnelle"
+    ],
+    explanation: "Le Prophète ﷺ endurait de grandes difficultés au début de la Révélation et remuait ses lèvres pour mémoriser rapidement le Coran, d\’où le verset lui demandant de ne pas se presser.",
+    ref: "Sahih al-Bukhari 5"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "لماذا كان النبي ﷺ يحرك شفتيه بسرعة عند نزول الوحي، كما يوضح ابن عباس رضي الله عنهما؟",
+    options: [
+      "لأنه كان يشعر بالبرد",
+      "لأنه كان يتحدث مع جبريل سراً",
+      "لأنه كان يعالج شدة النزيل ويحاول حفظ القرآن بسرعة خوفاً من نسيانه",
+      "لأنه كان يدعو دعاء خاصاً"
+    ],
+    explanation: "كان رسول الله صلى الله عليه وسلم يعالج من التنزيل شدة، وكان يحرك شفتيه لسرعة الحفظ قبل أن يكمله الملك.",
+    ref: "صحيح البخاري 5"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Why did the Prophet ﷺ quickly move his lips when some verses were being revealed, as explained by Ibn Abbas?",
+    options: [
+      "Because he was cold during revelation",
+      "Because he was talking to Gabriel in secret",
+      "Because he tried to repeat and memorize the Quran quickly out of fear of forgetting it",
+      "Because he was reciting a personal supplication"
+    ],
+    explanation: "The Prophet ﷺ used to bear the revelation with great difficulty and moved his lips quickly to memorize it before completion.",
+    ref: "Sahih al-Bukhari 5"
+  }
+},
+{
+  id: "sr_HERACLIUS_740420",
+  difficulty: "difficile",
+  arabic: "أَرْسَلَ إِلَيْهِ فِي رَكْبٍ مِنْ قُرَيْشٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Quel empereur romain a interrogé Abou Sufyan au sujet du Prophète ﷺ alors qu\’il était en voyage de commerce au Sham ?",
+    options: [
+      "Héraclius",
+      "César Auguste",
+      "Constantin",
+      "Néron"
+    ],
+    explanation: "Le grand empereur romain Héraclius a envoyé chercher Abou Sufyan et les marchands de Qoraych pour l\’interroger sur les caractéristiques et l\’enseignement du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 7"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "من هو الإمبراطور الروماني الذي أرسل في طلب أبي سفيان ليقرأ عليه أسئلة تخص النبي ﷺ أثناء رحلة تجارية إلى الشام؟",
+    options: [
+      "هرقل",
+      "قيصر أغسطس",
+      "قسطنطين",
+      "نيرون"
+    ],
+    explanation: "أرسل هرقل إلى أبي سفيان في ركب من قريش وكانوا تجاراً بالشام ليسأله عن صفات النبي صلى الله عليه وسلم.",
+    ref: "صحيح البخاري 7"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "Which Roman emperor questioned Abu Sufyan about the Prophet ﷺ while he was on a trading journey in Sham?",
+    options: [
+      "Heraclius",
+      "Caesar Augustus",
+      "Constantine",
+      "Nero"
+    ],
+    explanation: "Heraclius sent a messenger to Abu Sufyan and the Quraish merchants while they were doing business in Sham to ask them about the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari 7"
+  }
+},
+{
+  id: "sr_COUVERTURE_740420",
+  difficulty: "moyen",
+  arabic: "زَمِّلُونِي زَمِّلُونِي",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Après avoir vu l\’ange Jibril assis sur une chaise entre le ciel et la terre, que demanda le Prophète ﷺ en rentrant chez lui effrayé ?",
+    options: [
+      "« Donnez-moi à boire ! »",
+      "« Enveloppez-moi de couvertures ! »",
+      "« Appelez mes compagnons ! »",
+      "« Allumez un feu ! »"
+    ],
+    explanation: "Saisi d\’effroi après cette vision grandiose de l\’ange dans le ciel, le Prophète ﷺ rentra chez lui en disant : « Enveloppez-moi ! Enveloppez-moi ! »",
+    ref: "Sahih al-Bukhari 4"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "بعد أن رأى النبي ﷺ الملك جبريل جالساً على كرسي بين السماء والأرض، ماذا قال لأهله عندما رجع خائفاً؟",
+    options: [
+      "«اسقوني ماء!»",
+      "«زملوني زملوني!»",
+      "«نادوا أصحابي!»",
+      "«أوقدوا ناراً!»"
+    ],
+    explanation: "رجع النبي ﷺ مرعوباً فقال: «زملوني زملوني»، فأنزل الله تعالى عليه آاحثات المدثر.",
+    ref: "صحيح البخاري 4"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "After seeing the angel Gabriel sitting on a chair between the sky and the earth, what did the Prophet ﷺ ask for when he returned home frightened?",
+    options: [
+      "\"Give me water to drink!\"",
+      "\"Wrap me in blankets!\"",
+      "\"Call my companions!\"",
+      "\"Light a fire!\""
+    ],
+    explanation: "Feeling afraid after seeing the angel, the Prophet ﷺ came back home and said, \"Wrap me (in blankets).\"",
+    ref: "Sahih al-Bukhari 4"
+  }
+},
+{
+  id: "sr_TESTAMENT_740420",
+  difficulty: "moyen",
+  arabic: "ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Vie du Prophète ﷺ",
+    question: "Dans le Coran (Sourate Al-Baqarah, verset 180), que prescrit-on aux croyants lorsque la mort est proche et s\’ils laissent des biens ?",
+    options: [
+      "De donner tous leurs biens à la mosquée",
+      "De distribuer l\’argent aux pauvres de la ville",
+      "De faire un testament en règle pour ses parents et ses proches",
+      "De cacher son argent aux enfants"
+    ],
+    explanation: "Le verset indique qu\’il est prescrit, quand la mort approche et qu\’on laisse des biens, de faire un testament convenable pour ses parents et proches.",
+    ref: "Coran 2:180"
+  },
+  ar: {
+    category: "سِيرَةُ النَّبِيِّ ﷺ",
+    question: "في القرآن الكريم (سورة البقرة، الآية 180)، ماذا يُكتب على المؤمنين إذا حضر أحدَهم الموتُ إن ترك خيراً؟",
+    options: [
+      "التصدق بكل الأموال للمسجد",
+      "توزيع المال على فقراء المدينة",
+      "الوصية للوالدين والأقربين بالمعروف",
+      "إخفاء المال عن الأطفال"
+    ],
+    explanation: "كتب الله عليكم إذا حضر أحدكم الموت إن ترك خيراً الوصية للوالدين والأقربين بالمعروف حقاً على المتقين.",
+    ref: "البقرة 2:180"
+  },
+  en: {
+    category: "Life of the Prophet ﷺ",
+    question: "In the Quran (Surah Al-Baqarah, verse 180), what is prescribed for believers when death approaches one of them and they leave wealth behind?",
+    options: [
+      "To give all wealth to the mosque",
+      "To distribute money to the poor of the city",
+      "To make a proper will for parents and close relatives",
+      "to hide the money from children"
+    ],
+    explanation: "It is prescribed for you, when death approaches any of you if he leaves wealth, to make a bequest to parents and near relatives with fairness.",
+    ref: "Quran 2:180"
+  }
+},

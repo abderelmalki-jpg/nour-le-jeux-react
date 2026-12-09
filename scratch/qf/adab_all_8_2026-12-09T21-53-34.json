@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T21:53:34.727Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "adab_salam_nour_190742",
+      "difficulty": "facile",
+      "arabic": "وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon un hadith authentique de Sahih al-Bukhari, parmi les meilleures actions de l'Islam, que faut-il faire aux personnes que l'on connaît et que l'on ne connaît pas ?",
+        "options": [
+          "Leur donner des cadeaux",
+          "Leur passer le salam (les saluer)",
+          "Leur sourire uniquement",
+          "Les inviter à manger"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que nourrir les gens et passer le salam à toute personne, connue ou inconnue, fait partie des meilleures qualités de l'Islam.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو ـ رَضِيَ اللَّهُ عَنْهُمَا ـ أَنَّ رَجُلاً سَأَلَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَيُّ الْإِسْلَامِ خَيْرٌ؟ قَالَ:",
+        "options": [
+          "تُعْطِيَ الصَّدَقَةَ",
+          "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+          "تُصَلِّيَ اللَّيْلَ",
+          "تَصُومَ الرَّمَضَانَ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّ إِطْعَامَ الطَّعَامِ وَإِفْشَاءَ السَّلَامِ لِمَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ هُوَ مِنْ خَيْرِ خِصَالِ الْإِسْلَامِ.",
+        "ref": "صحيح البخاري 12"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to Sahih al-Bukhari, when a man asked the Prophet (ﷺ) what is the best quality of Islam, what did he reply regarding people you know and do not know?",
+        "options": [
+          "To give them charity",
+          "To feed food and greet with Salam",
+          "To help them travel",
+          "To teach them knowledge"
+        ],
+        "explanation": "The Prophet (ﷺ) answered that feeding people and spreading the greeting of Salam to those you know and those you do not know is among the best traits of Islam.",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "adab_muslim_harm_190743",
+      "difficulty": "moyen",
+      "arabic": "الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Comment le Prophète ﷺ a-t-il défini le véritable musulman dans le hadith rapporté par Abû Mûsâ al-Ash'arî ?",
+        "options": [
+          "Celui qui prie toute la nuit sans s'arrêter",
+          "Celui qui voyage pour apprendre la science",
+          "Celui dont les musulmans sont à l'abri de sa langue et de sa main",
+          "Celui qui possède beaucoup de richesses"
+        ],
+        "explanation": "Le Prophète ﷺ enseigne que le bon musulman veille à ne jamais nuire aux autres ni par ses paroles (médisance, mensonge) ni par ses actes (violence).",
+        "ref": "Sahih al-Bukhari 11"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنْ أَبِي مُوسَى رَضِيَ اللَّهُ عَنْهُ قَالَ: قَالُوا يَا رَسُولَ اللَّهِ، أَيُّ الْإِسْلَامِ أَفْضَلُ؟ قَالَ:",
+        "options": [
+          "مَنْ صَامَ النَّهَارَ وَقَامَ اللَّيْلَ",
+          "مَنْ تَصَدَّقَ بِأَمْوَالِهِ",
+          "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+          "مَنْ حَجَّ الْبَيْتَ وَاعْتَمَرَ"
+        ],
+        "explanation": "هَدَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى أَنَّ كَمَالَ الْإِسْلَامِ يَظْهَرُ فِي حِفْظِ اللِّسَانِ وَالْيَدِ عَنْ إِيذَاءِ النَّاسِ.",
+        "ref": "صحيح البخاري 11"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the narration of Abu Musa (RA) in Sahih al-Bukhari, whose Islam is considered the best?",
+        "options": [
+          "The one who fasts continuously",
+          "The one who gives all his wealth away",
+          "The one from whose tongue and hands the Muslims are safe",
+          "The one who travels to distant lands"
+        ],
+        "explanation": "The Prophet (ﷺ) highlighted that a true, excellent Muslim is characterized by harmlessness toward others, keeping both his tongue and hands away from harming anyone.",
+        "ref": "Sahih al-Bukhari 11"
+      }
+    },
+    {
+      "id": "adab_haya_faith_190744",
+      "difficulty": "facile",
+      "arabic": "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "D'après le célèbre hadith sur les branches de la foi (îmân), quelle place occupe la pudeur (al-hayâ') ?",
+        "options": [
+          "C'est une branche de la foi",
+          "C'est la totalité de la foi",
+          "Ce n'est pas lié à la foi",
+          "C'est réservé uniquement aux savants"
+        ],
+        "explanation": "Le Prophète ﷺ a dit que la foi comporte plus de soixante branches, et que la pudeur (al-hayâ') est l'une de ces branches essentielles.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَ...»",
+        "options": [
+          "الْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+          "الصَّبْرُ نِصْفُ الإِيمَانِ",
+          "الدُّعَاءُ هُوَ الْعِبَادَةُ",
+          "الطُّهُورُ شَطْرُ الإِيمَانِ"
+        ],
+        "explanation": "أَخْبَرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّ الْحَيَاءَ خُلُقٌ نَبِيلٌ يَعُدُّ جزءاً أساسياً مِنْ شُعَبِ الْإِيمَانِ.",
+        "ref": "صحيح البخاري 9"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the narration of Abu Hurayrah (RA), what did the Prophet (ﷺ) say about modesty (Haya)?",
+        "options": [
+          "Haya is a branch of faith",
+          "Haya is the whole of faith",
+          "Haya is only for the elderly",
+          "Haya has no relation to faith"
+        ],
+        "explanation": "The Prophet (ﷺ) explained that faith consists of numerous branches, and Haya (modesty, self-respect, and bashfulness) is explicitly one of them.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "adab_parents_duty_190745",
+      "difficulty": "moyen",
+      "arabic": "وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Dans le Coran, dans la sourate Al-Isrâ' (17:23), à quel ordre majeur le bon comportement envers les parents est-il immédiatement associé ?",
+        "options": [
+          "L'obligation de faire le pèlerinage",
+          "L'ordre de n'adorer qu'Allah Seul",
+          "L'interdiction de manger du porc",
+          "L'obligation de jeûner le ramadan"
+        ],
+        "explanation": "Le Coran associe directement l'adoration exclusive d'Allah à l'obligation de traiter ses parents avec bienfaisance et respect.",
+        "ref": "Coran 17:23"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "فِي سُورَةِ الْإِسْرَاءِ (الآية 23)، قَرَنَ اللَُّه تَعَالَى الْإِحْسَانَ إِلَى الْوَالِدَيْنِ بِعِبَادَتِهِ وَحْدَهُ، فَمَا هُوَ النَّصُّ الْقُرْآنِيُّ الْمُوَافِقُ لِذَلِكَ؟",
+        "options": [
+          "وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا وَبِالْوَالِدَيْنِ إِحْسَانًا",
+          "وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+          "وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا",
+          "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ"
+        ],
+        "explanation": "يُبَيِّنُ هَذَا التَّوْجِيرُ الْقُرْآنِيُّ الْعَظِيمُ مَكَانَةَ بِرِّ الْوَالِدَيْنِ بِأَنَّهُ جُعِلَ مُبَاشَرَةً بَعْدَ تَوْحِيدِ اللَّهِ عَزَّ وَجَلَّ.",
+        "ref": "سورة الإسراء، الآية 23"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "In Surah Al-Isra (17:23), the command to show kindness to parents is directly linked to which fundamental command?",
+        "options": [
+          "To establish daily prayers at fixed times",
+          "To worship none but Him Alone",
+          "To fast during the month of Ramadan",
+          "To give charity to the poor neighbors"
+        ],
+        "explanation": "Allah ties the duty of honoring and being good to one's parents directly to His absolute right of being worshipped alone without any partners.",
+        "ref": "Quran 17:23"
+      }
+    },
+    {
+      "id": "adab_truthfulness_190746",
+      "difficulty": "difficile",
+      "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le célèbre hadith sur la véracité (as-sidq) rapporté par Abd Allah ibn Mas'ud, vers quoi mène la véracité ?",
+        "options": [
+          "Vers la richesse matérielle",
+          "Vers l'oubli des fautes passées",
+          "Vers la piété (al-birr), qui mène au Paradis",
+          "Vers la solitude et l'isolement"
+        ],
+        "explanation": "Le Prophète ﷺ nous enseigne que la véracité conduit à la piété, et que la piété conduit au Paradis, tandis que le mensonge mène à la perversité et à l'Enfer.",
+        "ref": "Sahih al-Bukhari 6094"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِنَّ الصِّدْقَ يَهْدِي إِلَى...»",
+        "options": [
+          "الرِّزْقِ الْوَاسِعِ",
+          "الْمَالِ وَالْوَلَدِ",
+          "الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+          "السِّيَادَةِ فِي النَّاسِ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّ التَّزَامَ الصِّدْقِ يُورثُ طُمَأْنِينَةً وَيَهْدِي صَاحِبَهُ إِلَى طُرُقِ الْبِرِّ وَالْخَيْرِ الْمُوصِلَةِ لِلْجَنَّةِ.",
+        "ref": "صحيح البخاري 6094"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the famous narration of Abdullah ibn Mas'ud (RA) regarding truthfulness (Sidq), where does truthfulness lead?",
+        "options": [
+          "To worldly fame and status",
+          "To accumulating wealth",
+          "To righteousness (Al-Birr), which leads to Paradise",
+          "To a life of complete seclusion"
+        ],
+        "explanation": "The Prophet (ﷺ) explained that truthfulness leads to righteousness, and righteousness leads to Paradise, while falsehood leads to wickedness and the Fire.",
+        "ref": "Sahih al-Bukhari 6094"
+      }
+    },
+    {
+      "id": "adab_anger_control_190747",
+      "difficulty": "moyen",
+      "arabic": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Comment le Prophète ﷺ a-t-il défini la véritable force (ou le courage) dans un hadith de référence ?",
+        "options": [
+          "Celui qui maîtrise sa colère lorsqu'il est irrité",
+          "Celui qui gagne tous les combats physiques",
+          "Celui qui court le plus vite",
+          "Celui qui soulève les objets les plus lourds"
+        ],
+        "explanation": "La vraie force en Islam ne réside pas dans la force physique ou la violence, mais dans la capacité à se contrôler et à maîtriser sa colère.",
+        "ref": "Sahih al-Bukhari 6114"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ...»",
+        "options": [
+          "الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+          "الَّذِي يَغْلِبُ خَصْمَهُ فِي الْمُسَابَقَةِ",
+          "الَّذِي يَصْبِرُ عَلَى فَقْدِ الْمَالِ",
+          "الَّذِي يُطِيعُ وَالِدَيْهِ دَائِمًا"
+        ],
+        "explanation": "عَلَّمَنَا النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّ الْقُوَّةَ الْحَقِيقِيَّةَ هِيَ حِلْمُ النَّفْسِ وَسَيْطَرَتُهَا عِنْدَ ثَوَرَانِ الْغَضَبِ.",
+        "ref": "صحيح البخاري 6114"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "How did the Prophet (ﷺ) define true strength and courage in a well-known Sahih al-Bukhari hadith?",
+        "options": [
+          "The one who controls himself when he is angry",
+          "The one who wins wrestling matches easily",
+          "The one who runs the fastest in a race",
+          "The one who travels the furthest distances"
+        ],
+        "explanation": "True strength is not measured by physical dominance or wrestling ability, but by self-restraint and emotional control during moments of anger.",
+        "ref": "Sahih al-Bukhari 6114"
+      }
+    },
+    {
+      "id": "adab_guest_hospitality_190748",
+      "difficulty": "facile",
+      "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le Prophète ﷺ, quel comportement est directement lié à la foi en Allah et au Jour Dernier concernant un invité ?",
+        "options": [
+          "Lui demander de l'argent",
+          "L'ignorer poliment",
+          "L'interroger sur sa vie privée",
+          "Honorer son invité (l'accueillir généreusement)"
+        ],
+        "explanation": "L'hospitalité et l'accueil généreux des invités font partie des nobles caractères exigés du croyant qui croit en Allah et au Jugement dernier.",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنْ أَبِي شُرَيْحٍ الْخُزَاعِيِّ رَضِيَ اللَّهُ عَنْهُ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: «مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ...»",
+        "options": [
+          "جَارَهُ",
+          "صَحَابِيَّهُ",
+          "وَلَدَهُ",
+          "ضَيْفَهُ"
+        ],
+        "explanation": "رَبَطَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حُسْنَ ضِيَافَةِ الضَّيْفِ وَإِكْرَامِهِ بِكَمَالِ الْإِيمَانِ بِاللَّهِ وَالْيَوْمِ الْآخِرِ.",
+        "ref": "صحيح البخاري 6018"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet (ﷺ), what noble action regarding guests is explicitly linked to having true belief in Allah and the Last Day?",
+        "options": [
+          "To charge them for staying",
+          "To leave them alone in a room",
+          "To ask them to leave quickly",
+          "To honor and host one's guest generously"
+        ],
+        "explanation": "Islam places great emphasis on hospitality, making the generous treatment of guests a practical expression of one's faith in Allah and the Last Day.",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    },
+    {
+      "id": "adab_eating_manners_190749",
+      "difficulty": "facile",
+      "arabic": "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quels sont les trois conseils d'adab que le Prophète ﷺ a donnés au jeune Umar ibn Abi Salamah lorsqu'ils mangeaient ensemble ?",
+        "options": [
+          "Manger vite, parler fort et partager",
+          "Dire Bismillah, manger de sa main droite et manger ce qui est près de soi",
+          "Manger debout, remercier et se laver les mains",
+          "Ne pas parler, utiliser une cuillère et boire de l'eau"
+        ],
+        "explanation": "Ce célèbre enseignement prophétique enseigne les bonnes manières fondamentales à table : invoquer le nom d'Allah, utiliser sa main droite et manger ce qui se trouve devant soi.",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنْ عُمَرَ بْنِ أَبِي سَلَمَةَ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: كُنْتُ غُلَامًا فِي حِجْرِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَكَانَتْ يَدِي تَطِيشُ فِي الصَّحْفَةِ، فَقَالَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ:",
+        "options": [
+          "كُلْ بِكِلْتَا يَدَيْكَ وَمِمَّا يَحْلُو لَكَ",
+          "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ",
+          "دَعِ الطَّعَامَ حَتَّى يَبْرُدَ تَمَامًا",
+          "لَا تَأْكُلْ حَتَّى يَأْكُلَ الْجَمِيعُ"
+        ],
+        "explanation": "هَذَا التَّوْجِيهُ النَّبَوِيُّ الرَّحِيمُ يُعَلِّمُ الْأَطْفَالَ وَالْكِبَارَ آدَابَ الطَّعَامِ الْأَسَاسِيَّةَ: التَّسْمِيَةُ، وَالْأَكْلُ بِالْيَمِينِ، وَالْأَكْلُ مِمَّا يَلِي الْآكِلَ.",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What three etiquettes did the Prophet (ﷺ) teach young Umar ibn Abi Salamah while eating together from a shared dish?",
+        "options": [
+          "Eat quickly, speak softly, and share food",
+          "Mention Allah's name (Bismillah), eat with your right hand, and eat from what is directly in front of you",
+          "Wash your hands, use a spoon, and do not speak",
+          "Sit on the floor, drink water first, and eat sweets last"
+        ],
+        "explanation": "This beautiful Prophetic guidance teaches essential dining manners: saying Bismillah, eating with the right hand, and eating from the closest portion of the dish.",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-57-54)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_101",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "De quelle sourate est tiré le verset « Quand la terre tremblera d’un violent tremblement » ?",
+    options: [
+      "Sourate Az-Zalzalah",
+      "Sourate Al-Qariah",
+      "Sourate Al-Zukhruf",
+      "Sourate Al-Waqiah"
+    ],
+    explanation: "Ce verset est le premier de la sourate Az-Zalzalah (La Secousse), qui décrit les grands événements du Jour de la Résurrection.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "من أي سورة أُخذ قول الله تعالى: «إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا»؟",
+    options: [
+      "سورة الزلزلة",
+      "سورة القارعة",
+      "سورة الزخرف",
+      "سورة الواقعة"
+    ],
+    explanation: "هذه الآية الكريمة هي أول سورة الزلزلة، وهي سورة عظيمة تصف أهوال يوم القيامة.",
+    ref: "القرآن 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "From which Surah is the verse « When the earth is shaken with its [final] earthquake » taken?",
+    options: [
+      "Surah Az-Zalzalah",
+      "Surah Al-Qariah",
+      "Surah Al-Zukhruf",
+      "Surah Al-Waqiah"
+    ],
+    explanation: "This verse is the very first of Surah Az-Zalzalah, which describes the immense events of the Day of Judgment.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_SHAMS_7584",
+  difficulty: "moyen",
+  arabic: "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le Hadith rapporté par Abû Dharr dans Sahih Muslim, quel est le « مستقر » (lieu de repos) de l\’orbe du soleil sous le Trône ?",
+    options: [
+      "Il s\’agit d\’un lieu caché dont nul ne connaît la nature exacte.",
+      "Il s\’agit de son lieu de repos sous le Trône d\’Allah, où il se prosterne.",
+      "Il s\’agit du centre de la Terre selon les savants astronomes.",
+      "Il s\’agit du point le plus haut des cieux."
+    ],
+    explanation: "Le Prophète ﷺ a explicitement expliqué que le soleil poursuit sa course jusqu\’à son lieu de repos situé sous le Trône d\’Allah, où il se prosterne.",
+    ref: "Sahih Muslim 7584"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "وفقاً لما ورد في صحيح مسلم عن أبي ذر رضي الله عنه في تفسير قوله تعالى: «وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا»، أين مستقرها؟",
+    options: [
+      "في مكان خفي لا يعلمه إلا الله",
+      "تحت العرش حيث تسجد لربها",
+      "في وسط الأرض كما يذكر الفلكيون",
+      "في أقصى السماء الدنيا"
+    ],
+    explanation: "وضح النبي صلى الله عليه وسلم أن مستقر الشمس يكون تحت العرش، حيث تسجد وتستأذن بالرجوع.",
+    ref: "صحيح مسلم 7584"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to the Hadith narrated by Abu Dharr in Sahih Muslim regarding the verse « And the sun runs its course toward a stopping place for it », where is its resting place?",
+    options: [
+      "In a hidden location known only by its Creator.",
+      "Under the Throne of Allah, where it falls in prostration.",
+      "At the exact center of the earth.",
+      "At the highest point of the lowest heaven."
+    ],
+    explanation: "The Prophet ﷺ explained that the sun glides until it reaches its resting place under the Throne, where it prostrates to Allah.",
+    ref: "Sahih Muslim 7584"
+  }
+},
+{
+  id: "qr_REVELATION_7568",
+  difficulty: "difficile",
+  arabic: "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَيَّ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelle est la nature du miracle principal que le Prophète ﷺ a principalement reçu par rapport aux autres prophètes, selon le Sahih Muslim ?",
+    options: [
+      "Un bâton qui se transforme en serpent.",
+      "La capacité de fendre la mer avec sa main.",
+      "Une révélation (le Coran) qu\’Allah lui a inspirée.",
+      "Le pouvoir de ressusciter les morts par la permission d\’Allah."
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que chaque prophète a reçu des signes propres à son époque, mais que ce qui lui a été confié en premier lieu est la Révélation divine (le Coran).",
+    ref: "Sahih Muslim 7568"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي المعجزة الكبرى التي خُص بها النبي صلى الله عليه وسلم مقارنة بالأنبياء قبله كما ورد في صحيح مسلم؟",
+    options: [
+      "عصا تتحول إلى حية تسعى",
+      "القدرة على شق البحر باليد",
+      "وحي أوحاه الله إليه (القرآن الكريم)",
+      "إحياء الموتى بإذن الله تعالى"
+    ],
+    explanation: "بيّن النبي صلى الله عليه وسلم أن الأنبياء أعطوا من الآيات ما آمن عليه البشر، وأما هو فقد أُوتي وحياً أوحاه الله إليه، وهو يرجو أن يكون أكثرهم تابعاً.",
+    ref: "صحيح مسلم 7568"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is the primary sign/miracle that the Prophet ﷺ was given compared to previous prophets, according to Sahih Muslim?",
+    options: [
+      "A staff that turns into a serpent.",
+      "The ability to part the sea.",
+      "Revelation (the Holy Quran) which Allah revealed to him.",
+      "The power to heal the blind by Allah\’s leave."
+    ],
+    explanation: "The Prophet ﷺ noted that every prophet was given signs that people believed in, but what he was primarily given was the divine Revelation (the Quran).",
+    ref: "Sahih Muslim 7568"
+  }
+},
+{
+  id: "qr_NEIGHBOR_7356",
+  difficulty: "moyen",
+  arabic: "لاَ يَدْخُلُ الْجَنَّةَ مَنْ لاَ يَأْمَنُ جَارُهُ بَوَائِقَهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelle est la signification générale du terme « بوائق » (bawā\’iq) dans ce célèbre hadith de Sahih Muslim concernant le voisin ?",
+    options: [
+      "Ses cadeaux et sa générosité",
+      "Ses nuisances, ses torts et son mauvais comportement",
+      "Ses voyages lointains",
+      "Ses biens matériels et sa richesse"
+    ],
+    explanation: "Le mot « bawā\’iq » désigne les méfaits, les injustices et les nuisances qu\’un voisin pourrait faire subir à autrui.",
+    ref: "Sahih Muslim 7356"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما معنى كلمة «بَوَائِقَهُ» في حديث النبي صلى الله عليه وسلم: «لاَ يَدْخُلُ الْجَنَّةَ مَنْ لاَ يَأْمَنُ جَارُهُ بَوَائِقَهُ»؟",
+    options: [
+      "هداياه وعطاياه",
+      "شروره وظلمه وتعديه",
+      "سفره وترحاله",
+      "أمواله وتجارته"
+    ],
+    explanation: "البوائق هي الشرور والغوائل والتعديات التي تلحق الأذى بالآخرين.",
+    ref: "صحيح مسلم 7356"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is the general meaning of the word « bawā\’iq » (wrongful conduct/harassment) in the famous Hadith regarding the neighbor?",
+    options: [
+      "His gifts and generosity",
+      "His wrongful conduct, harm, and evil",
+      "His travels and journeys",
+      "His wealth and possessions"
+    ],
+    explanation: "The term « bawā\’iq » refers to evils, harms, injustices, or wrongful actions that cause distress to others.",
+    ref: "Sahih Muslim 7356"
+  }
+},
+{
+  id: "qr_JAHILIYAH_7468",
+  difficulty: "moyen",
+  arabic: "لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ أَوْ شَقَّ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Que réprouve sévèrement le Prophète ﷺ dans ce hadith rapporté par Ibn Mas\’ûd (Sahih Muslim) ?",
+    options: [
+      "Le fait de pleurer doucement par tristesse",
+      "Le fait de porter des vêtements de couleur foncée lors d\’un deuil",
+      "Les lamentations rituelles de la Jahiliyyah (frapper les joues, déchirer ses vêtements)",
+      "Le fait de ne pas rendre visite aux malades"
+    ],
+    explanation: "L\’Islam enseigne la patience lors des épreuves et interdit les pratiques de la période préislamique (Jahiliyyah) comme se frapper les joues ou déchirer ses vêtements sous le coup du désespoir.",
+    ref: "Sahih Muslim 7468"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما الذي ينهى عنه النبي صلى الله عليه وسلم بشدة في الحديث المروي عن عبد الله بن مسعود رضي الله عنه في صحيح مسلم؟",
+    options: [
+      "البكاء الهادئ حزناً على الميت",
+      "لبس الثياب السوداء في العزاء",
+      "أفعال الجاهلية كاللطم على الخدود وشق الجيوب",
+      "عدم زيارة المريض في بيته"
+    ],
+    explanation: "يحذر النبي صلى الله عليه وسلم من صفات أهل الجاهلية الذين يجزعون بفعل اللطم وشق الثياب والدعوى بدعوى الجاهلية عند المصائب.",
+    ref: "صحيح مسلم 7468"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What behavior does the Prophet ﷺ strongly condemn in this narration from Abdullah ibn Mas\’ud in Sahih Muslim?",
+    options: [
+      "Shedding tears quietly out of sadness",
+      "Wearing dark clothes during periods of mourning",
+      "Jahiliyyah practices like striking cheeks or tearing clothes out of grief",
+      "Failing to visit the sick"
+    ],
+    explanation: "Islam enjoins patience during trials and strictly forbids pre-Islamic practices (Jahiliyyah) such as wailing, striking cheeks, and tearing garments in despair.",
+    ref: "Sahih Muslim 7468"
+  }
+},
+{
+  id: "qr_ABUBAKR_7309",
+  difficulty: "difficile",
+  arabic: "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا لاَ إِلَهَ إِلاَّ اللَّهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans le contexte de ce hadith de Sahih Muslim, quel grand compagnon a questionné Abu Bakr As-Siddiq sur le combat contre ceux qui refusaient de s\’acquitter de certaines obligations après la mort du Prophète ﷺ ?",
+    options: [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Uthman ibn Affan",
+      "Sa\’d ibn Abi Waqqas"
+    ],
+    explanation: "C\’est Umar ibn al-Khattab qui s\’était interrogé au début sur la légitimité du combat avant qu\’Abu Bakr ne lui rappelle les fondements textuels et la sagesse de cette position.",
+    ref: "Sahih Muslim 7309"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في سياق هذا الحديث من صحيح مسلم، من هو الصحابي الجليل الذي راجع أبا بكر الصديق رضي الله عنه في بداية الأمر حول قتال مانعي الزكاة؟",
+    options: [
+      "عمر بن الخطاب رضي الله عنه",
+      "علي بن أبي طالب رضي الله عنه",
+      "عثمان بن عفان رضي الله عنه",
+      "سعد بن أبي وقاص رضي الله عنه"
+    ],
+    explanation: "كان عمر بن الخطاب رضي الله عنه يستفسر عن كيفية مقاتلة من قال لا إله إلا الله، حتى استقر الأمر على موقف أبي بكر الصديق الثابت لحماية أركان الإسلام.",
+    ref: "صحيح مسلم 7309"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In the context of this Hadith from Sahih Muslim, which prominent Companion initially questioned Abu Bakr As-Siddiq regarding fighting those who withheld certain obligations after the Prophet\’s death?",
+    options: [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Uthman ibn Affan",
+      "Sa\’d ibn Abi Waqqas"
+    ],
+    explanation: "Umar ibn al-Khattab initially raised questions about fighting people until Abu Bakr clarified the proper application and preservation of the pillars of Islam.",
+    ref: "Sahih Muslim 7309"
+  }
+},
+{
+  id: "qr_QURAN_GENERAL_1",
+  difficulty: "facile",
+  arabic: "إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel verset affirme la protection divine absolue du Coran contre toute altération ?",
+    options: [
+      "« C\’est Nous qui avons créé les cieux et la terre... »",
+      "« En vérité, c\’ens est Nous qui avons fait descendre le Rappel, et c\’est Nous qui en sommes gardiens. »",
+      "« Louange à Allah, Maître des mondes... »",
+      "« Dis : Il est Allah, Unique... »"
+    ],
+    explanation: "Ce verset (Sourate Al-Hijr, 15:9) est une promesse divine qu\’Allah Lui-même protège le Coran de toute falsification jusqu\’à la fin des temps.",
+    ref: "Coran 15:9"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "أي آية كريمة تؤكد الحفظ الإلهي المطلق للقرآن الكريم من أي تحريف أو تبديل؟",
+    options: [
+      "«رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ»",
+      "«إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ»",
+      "«الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ»",
+      "«قُلْ هُوَ اللَّهُ أَحَدٌ»"
+    ],
+    explanation: "هذه الآية من سورة الحجر (15:9) تعهد فيها سبحانه بحفظ كتابه العزيز خالياً من الزيادة والنقصان إلى قيام الساعة.",
+    ref: "القرآن 15:9"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "Which verse affirms Allah\’s absolute protection of the Quran against any alteration?",
+    options: [
+      "« Indeed, in the creation of the heavens and the earth... »",
+      "« Indeed, it is We who down the message and indeed, We will be its guardian. »",
+      "« All praise is due to Allah, Lord of the worlds... »",
+      "« Say, He is Allah, [who is] One... »"
+    ],
+    explanation: "This verse from Surah Al-Hijr (15:9) contains Allah\’s direct promise to preserve the Quran from any distortion or corruption until the Last Day.",
+    ref: "Quran 15:9"
+  }
+},
+{
+  id: "qr_FATIHA_VIRTUE",
+  difficulty: "facile",
+  arabic: "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel est le nom de la sourate d\’ouverture du Coran, récitée obligatoirement dans chaque unité (raka\’ah) de la prière ?",
+    options: [
+      "Al-Fatiha",
+      "Al-Ikhlas",
+      "An-Nas",
+      "Al-Baqarah"
+    ],
+    explanation: "Sourate Al-Fatiha (L\’Ouverture) est la mère du Coran (Umm al-Quran) et sa lecture est un pilier indispensable de la prière quotidienne.",
+    ref: "Coran 1:2"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو اسم السورة التي تفتح بها مصاحفنا والتي تُقرأ في كل ركعة من ركعات الصلاة؟",
+    options: [
+      "سورة الفاتحة",
+      "سورة الإخلاص",
+      "سورة الناس",
+      "سورة البقرة"
+    ],
+    explanation: "سورة الفاتحة هي أم الكتاب وأعظم سور القرآن، وركن أساسي لا تصح الصلاة إلا به.",
+    ref: "القرآن 1:2"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is the name of the opening chapter of the Quran, which must be recited in every single unit (rak\’ah) of prayer?",
+    options: [
+      "Al-Fatiha",
+      "Al-Ikhlas",
+      "An-Nas",
+      "Al-Baqarah"
+    ],
+    explanation: "Surah Al-Fatiha (The Opening) is known as the Mother of the Quran, and its recitation is a mandatory pillar of the daily prayers.",
+    ref: "Quran 1:2"
+  }
+},

@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:36:36.719Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_FAM_101",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation ou formule prophétique est-il recommandé de propager largement entre musulmans pour répandre l'amour ?",
+        "options": [
+          "Passer le Salam (dire As-salamu 'alaykum)",
+          "Dire Al-Hamdulillah à chaque instant",
+          "Souhaiter la bienvenue avec un poème",
+          "Offrir un cadeau obligatoire chaque matin"
+        ],
+        "explanation": "Le Prophète ﷺ nous a incités à propager le Salam (dire As-salamu 'alaykum) afin de fortifier les liens d'affection au sein de la communauté.",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي التحية النبوية التي أمر النبي صلى الله عليه وسلم بإفشائها بين المسلمين لنشر المحبة؟",
+        "options": [
+          "إفشاء السلام (قول السلام عليكم)",
+          "قول الحمد لله في كل وقت",
+          "الترحيب بالقصائد الشعرية",
+          "إهداء هدية إلزامية كل صباح"
+        ],
+        "explanation": "حثنا النبي صلى الله عليه وسلم على إفشاء السلام لتقوية روابط المحبة والأخوة في المجتمع.",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which prophetic greeting is it strongly recommended to spread widely among Muslims to foster love?",
+        "options": [
+          "Spreading the Salam (saying As-salamu 'alaykum)",
+          "Saying Al-Hamdulillah constantly",
+          "Welcoming others with a poem",
+          "Gifting a mandatory present every morning"
+        ],
+        "explanation": "The Prophet ﷺ encouraged us to spread the Salam to strengthen bonds of affection within the community.",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "mn_DOA_EAT_102",
+      "difficulty": "facile",
+      "arabic": "بِسْمِ اللَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que doit dire un musulman avant de commencer à manger ou à boire ?",
+        "options": [
+          "Al-Hamdulillah",
+          "Bismillah",
+          "Subhanallah",
+          "Allahu Akbar"
+        ],
+        "explanation": "Il est sunna de prononcer le nom d'Allah (Bismillah) au début du repas. Si l'on oublie, on dit : Bismillah fi awwalihi wa akhirih.",
+        "ref": "Riyad as-Salihin 736"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا ينبغي للمسلم أن يقول قبل البدء في الطعام أو الشراب؟",
+        "options": [
+          "الحمد لله",
+          "بسم الله",
+          "سبحان الله",
+          "الله أكبر"
+        ],
+        "explanation": "من السنة أن يُسمي المسلم الله (يقول بسم الله) عند بداية الأكل، فإن نسي قال: بسم الله في أوله وآخره.",
+        "ref": "رياض الصالحين 736"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What should a Muslim say before beginning to eat or drink?",
+        "options": [
+          "Al-Hamdulillah",
+          "Bismillah",
+          "Subhanallah",
+          "Allahu Akbar"
+        ],
+        "explanation": "It is the Sunnah to mention Allah's name (Bismillah) at the start of a meal. If forgotten, one says: Bismillah fi awwalihi wa akhirih.",
+        "ref": "Riyad as-Salihin 736"
+      }
+    },
+    {
+      "id": "mn_SLEEP_ADHKAR_103",
+      "difficulty": "moyen",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il traditionnellement au moment de s'allonger pour dormir ?",
+        "options": [
+          "Allahumma anta rabbi la ilaha illa anta...",
+          "Al-hamdu lillahi alladhi at'amana wa saqana...",
+          "Bismika Allahumma amutu wa ahya",
+          "A'udhu bi kalimatillahi at-tammati..."
+        ],
+        "explanation": "D'après Hudhaifa (qu'Allah l'agrée), lorsque le Prophète ﷺ voulait dormir, il disait : 'Bismika Allahumma amutu wa ahya' (C'est en Ton nom, ô Allah, que je meurs et je vis).",
+        "ref": "Sahih al-Bukhari 6314"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر الذي كان النبي صلى الله عليه وسلم يقوله إذا أخذ مضجعه من الليل؟",
+        "options": [
+          "اللهم أنت ربي لا إله إلا أنت...",
+          "الحمد لله الذي أطعمنا وسقانا...",
+          "باسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+          "أعوذ بكلمات الله التامات..."
+        ],
+        "explanation": "عن حذيفة رضي الله عنه أن النبي صلى الله عليه وسلم كان إذا أضجع نَفْسَهُ قال: «باسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا».",
+        "ref": "صحيح البخاري 6314"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which supplication did the Prophet ﷺ traditionally recite when lying down to sleep?",
+        "options": [
+          "Allahumma anta rabbi la ilaha illa anta...",
+          "Al-hamdu lillahi alladhi at'amana wa saqana...",
+          "Bismika Allahumma amutu wa ahya",
+          "A'udhu bi kalimatillahi at-tammati..."
+        ],
+        "explanation": "According to Hudhaifa (may Allah be pleased with him), when the Prophet ﷺ intended to sleep, he would say: 'Bismika Allahumma amutu wa ahya' (In Your name, O Allah, I die and I live).",
+        "ref": "Sahih al-Bukhari 6314"
+      }
+    },
+    {
+      "id": "mn_SICK_VISIT_104",
+      "difficulty": "moyen",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait le Prophète ﷺ lorsqu'il rendait visite à une personne malade pour la réconforter ?",
+        "options": [
+          "La ba'sa tahurun in sha' Allah",
+          "As-salamu 'alayka ya akhi al-mabar",
+          "Shifakallahu min kulli da'in wa balin",
+          "Barakallahu fi umrika wa 'amalika"
+        ],
+        "explanation": "Le Prophète ﷺ disait au malade : « La ba'sa tahurun in sha' Allah » (Pas de mal, c'est une purification si Allah le veut).",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان النبي صلى الله عليه وسلم يقول إذا دخل على مريض يعوده؟",
+        "options": [
+          "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+          "السلام عليك يا أخي المبارك",
+          "شفاك الله من كل داء وبلاء",
+          "بارك الله في عمرك وعملك"
+        ],
+        "explanation": "كان النبي صلى الله عليه وسلم يقول للمريض إذا عاده: «لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ».",
+        "ref": "صحيح البخاري 5656"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What would the Prophet ﷺ say when visiting a sick person to comfort them?",
+        "options": [
+          "La ba'sa tahurun in sha' Allah",
+          "As-salamu 'alayka ya akhi al-mabar",
+          "Shifakallahu min kulli da'in wa balin",
+          "Barakallahu fi umrika wa 'amalika"
+        ],
+        "explanation": "The Prophet ﷺ would say to the sick person: 'La ba'sa tahurun in sha' Allah' (Do not worry, it is a purification, if Allah wills).",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_LEAVE_HOME_105",
+      "difficulty": "moyen",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation est recommandée de prononcer au moment de sortir de chez soi ?",
+        "options": [
+          "Al-hamdu lillahil-ladhi khalaqana",
+          "Subhanallahi wa bihamdihi",
+          "A'udhu bi'izzatillahi wa qudratihi",
+          "Bismillahi, tawakkaltu 'alal-lahi, la hawla wa la quwwata illa billah"
+        ],
+        "explanation": "En sortant de sa maison, il est sunna de dire : Bismillah, tawakkaltu 'alal-lahi, la hawla wa la quwwata illa billah.",
+        "ref": "Riyad as-Salihin 82"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر المستحب قوله عند الخروج من البيت؟",
+        "options": [
+          "الحمد لله الذي خلقنا",
+          "سبحان الله وبحمده",
+          "أعوذ بعزة الله وقدرته",
+          "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ"
+        ],
+        "explanation": "عند الخروج من المنزل، من السنة أن يقول المسلم: بسم الله، توكلت على الله، لا حول ولا قوة إلا بالله.",
+        "ref": "رياض الصالحين 82"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What is the recommended supplication to recite when leaving one's home?",
+        "options": [
+          "Al-hamdu lillahil-ladhi khalaqana",
+          "Subhanallahi wa bihamdihi",
+          "A'udhu bi'izzatillahi wa qudratihi",
+          "Bismillahi, tawakkaltu 'alal-lahi, la hawla wa la quwwata illa billah"
+        ],
+        "explanation": "When leaving the house, it is the Sunnah to say: Bismillah, tawakkaltu 'alal-lahi, la hawla wa la quwwata illa billah.",
+        "ref": "Riyad as-Salihin 82"
+      }
+    },
+    {
+      "id": "mn_SADQA_SMILE_106",
+      "difficulty": "facile",
+      "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon un enseignement prophétique, que représente un sourire adressé à son frère ou sa sœur en Islam ?",
+        "options": [
+          "Une simple marque de politesse sans récompense",
+          "Une aumône (Sadaqa)",
+          "Un acte répréhensible si c'est excessif",
+          "Une obligation cultuelle quotidienne"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le sourire que l'on adresse à son frère est compté comme une aumône (Sadaqa).",
+        "ref": "Riyad as-Salihin 139"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا يُعد التبسم في وجه الأخ أو الأخت في الإسلام بحسب التوجيه النبوي؟",
+        "options": [
+          "مجرد أدب اجتماعي بلا أجر",
+          "صَدَقَةٌ",
+          "فعل مكروه إذا زاد عن حده",
+          "عبادة مفروضة كل يوم"
+        ],
+        "explanation": "بين النبي صلى الله عليه وسلم أن ابتسامتك في وجه أخيك تُحسب لك صدقة.",
+        "ref": "رياض الصالحين 139"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to a prophetic teaching, what is a smile directed at one's brother or sister in Islam considered to be?",
+        "options": [
+          "A simple polite gesture without reward",
+          "A charity (Sadaqa)",
+          "A blameworthy act if done too often",
+          "A mandatory daily ritual"
+        ],
+        "explanation": "The Prophet ﷺ taught that smiling in the face of your brother is counted as a charity (Sadaqa).",
+        "ref": "Riyad as-Salihin 139"
+      }
+    },
+    {
+      "id": "mn_SINCERE_TRAD_107",
+      "difficulty": "difficile",
+      "arabic": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quel grand principe éthique et spirituel ouvre le célèbre recueil de l'Imam al-Bukhari et le recueil des 40 Hadiths de l'Imam an-Nawawi ?",
+        "options": [
+          "L'évaluation des actes repose sur les intentions",
+          "Le commerce honnête mène au Paradis",
+          "La propreté fait partie intégrante de la foi",
+          "Le respect des parents surpasse toute autre œuvre"
+        ],
+        "explanation": "Le hadith 'Innama al-a'malu bin-niyyat' pose le principe fondamental que la valeur des actions dépend de l'intention sincère vouée à Allah.",
+        "ref": "Sahih al-Bukhari 1 & Al-Arba'in an-Nawawiyya 1"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي القاعدة الأخلاقية والروحية الكبرى التي يُفتتح بها صحيح البخاري والأربعون النووية؟",
+        "options": [
+          "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+          "التجارة الصدوقة تقود إلى الجنة",
+          "الطهور شطر الإيمان",
+          "بر الوالدين أعظم الأعمال على الإطلاق"
+        ],
+        "explanation": "حديث «إنما الأعمال بالنيات» يضع القاعدة الأساسية بأن اعتبار الأعمال وقبولها مرتبط بالإنية الخالصة لله تعالى.",
+        "ref": "صحيح البخاري 1 والأربعون النووية 1"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "Which major ethical and spiritual principle opens Imam al-Bukhari's collection and Imam an-Nawawi's 40 Hadiths?",
+        "options": [
+          "Actions are judged by intentions",
+          "Honest trade leads to Paradise",
+          "Cleanliness is half of faith",
+          "Respect for parents surpasses all other deeds"
+        ],
+        "explanation": "The hadith 'Innama al-a'malu bin-niyyat' establishes the fundamental principle that deeds are judged by the sincere intention dedicated to Allah.",
+        "ref": "Sahih al-Bukhari 1 & Al-Arba'in an-Nawawiyya 1"
+      }
+    },
+    {
+      "id": "mn_RAIN_ADHKAR_108",
+      "difficulty": "moyen",
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il traditionnellement lorsqu'il voyait la pluie tomber ?",
+        "options": [
+          "Allahumma ajirni min al-nar",
+          "Allahumma barik lana fiha",
+          "Allahumma sayyiban nafi'an",
+          "Subhanallahi al-ladhi yusabbihu al-ra'du bi hamdihi"
+        ],
+        "explanation": "Selon Aïcha (qu'Allah l'agrée), lorsque le Prophète ﷺ voyait la pluie, il disait : « Allahumma sayyiban nafi'an » (Ô Allah, fais qu'elle soit une pluie abondante et utile).",
+        "ref": "Sahih al-Bukhari 1032"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان النبي صلى الله عليه وسلم يقول إذا رأى المطر ينزل؟",
+        "options": [
+          "اللهم أجرني من النار",
+          "اللهم بارك لنا فيها",
+          "اللَّهُمَّ صَيِّبًا نَافِعًا",
+          "سبحان الذي يسبح الرعد بحمده"
+        ],
+        "explanation": "عن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم كان إذا رأى المطر قال: «اللَّهُمَّ صَيِّبًا نَافِعًا».",
+        "ref": "صحيح البخاري 1032"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication would the Prophet ﷺ traditionally recite when he saw rain falling?",
+        "options": [
+          "Allahumma ajirni min al-nar",
+          "Allahumma barik lana fiha",
+          "Allahumma sayyiban nafi'an",
+          "Subhanallahi al-ladhi yusabbihu al-ra'du bi hamdihi"
+        ],
+        "explanation": "According to Aishah (may Allah be pleased with her), when the Prophet ﷺ saw the rain, he would say: 'Allahumma sayyiban nafi'an' (O Allah, [make it] a beneficial downpour).",
+        "ref": "Sahih al-Bukhari 1032"
+      }
+    }
+  ],
+  "rejected": []
+}

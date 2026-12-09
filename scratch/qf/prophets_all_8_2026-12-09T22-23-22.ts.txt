@@ -1,0 +1,304 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-23-22)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pp_MOUSSA_NUITS_01",
+  difficulty: "facile",
+  arabic: "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Combien de nuits Allah a-t-Il donné en rendez-vous à Moïse (Moussa) sur le mont Sinaï ?",
+    options: [
+      "Trente nuits",
+      "Quarante nuits",
+      "Cinquante nuits",
+      "Dix nuits"
+    ],
+    explanation: "Allah a accordé un rendez-vous de quarante nuits à Moïse (Moussa) avant de lui donner le Livre et le Discernement.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كم ليلة واعد الله موسى عليه السلام؟",
+    options: [
+      "ثلاثين ليلة",
+      "أربعين ليلة",
+      "خمسين ليلة",
+      "عشراً"
+    ],
+    explanation: "واعد الله موسى عليه السلام أربعين ليلة قبل أن يؤتيه الكتاب والفرقان.",
+    ref: "القرآن 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "For how many nights did Allah appoint a meeting with Moses (Musa)?",
+    options: [
+      "Thirty nights",
+      "Forty nights",
+      "Fifty nights",
+      "Ten nights"
+    ],
+    explanation: "Allah appointed a meeting of forty nights with Moses (Musa) before giving him the Scripture and the Criterion.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOUSSA_VEAU_02",
+  difficulty: "moyen",
+  arabic: "فَاتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Qu\’est-ce que le peuple de Moïse a pris injustement pour idole pendant son absence ?",
+    options: [
+      "Une statue en or représentant un oiseau",
+      "Un agneau sculpté par les Égyptiens",
+      "Un veau d\’or",
+      "Le soleil couchant"
+    ],
+    explanation: "Pendant l\’absence de Moïse (Moussa) monté sur la montagne, une partie de son peuple a pris un veau d\’or pour objet d\’adoration, commettant ainsi une grande injustice envers eux-mêmes.",
+    ref: "Coran 2:51"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ماذا اتخذ قوم موسى معبوداً من دونه في غيابه؟",
+    options: [
+      "تمثال طائر من ذهب",
+      "خروفاً منقوشاً",
+      "عجلاً جسداً لها خوار",
+      "غروب الشمس"
+    ],
+    explanation: "في غياب موسى عليه السلام، اتخذ قومه العجل المصنوع من الحلي معبوداً لهم ظلماً.",
+    ref: "القرآن 2:51"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did the people of Moses unjustly take as an idol during his absence?",
+    options: [
+      "A golden statue of a bird",
+      "A sculpted lamb",
+      "A golden calf",
+      "The setting sun"
+    ],
+    explanation: "During the absence of Moses (Musa) on the mountain, some of his people took a golden calf to worship, committing a great wrong against themselves.",
+    ref: "Quran 2:51"
+  }
+},
+{
+  id: "pp_MOUSSA_LIVRE_03",
+  difficulty: "facile",
+  arabic: "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel Livre et quel Discernement Allah a-t-Il donnés à Moïse (Moussa) pour guider son peuple ?",
+    options: [
+      "La Torah (At-Tawrah)",
+      "L\’Évangile (Al-Injiyl)",
+      "Les Psaumes (Az-Zabur)",
+      "Les Feuillets (As-Suhuf)"
+    ],
+    explanation: "Allah a révélé la Torah à Moïse (Moussa) en tant que Livre et Discernement pour guider les Enfants d\’Israël.",
+    ref: "Coran 2:53"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو الكتاب والفرقان الذي أنزله الله على موسى عليه السلام؟",
+    options: [
+      "التَّوْرَاةُ",
+      "الْإِنْجِيلُ",
+      "الزَّبُورُ",
+      "الصُّحُفُ"
+    ],
+    explanation: "أنزل الله التوراة على موسى عليه السلام كتاباً وفرقاناً لهداية بني إسرائيل.",
+    ref: "القرآن 2:53"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which Book and Criterion did Allah give to Moses (Musa) to guide his people?",
+    options: [
+      "The Torah (At-Tawrah)",
+      "The Gospel (Al-Injiyl)",
+      "The Psalms (Az-Zabur)",
+      "The Scriptures (As-Suhuf)"
+    ],
+    explanation: "Allah revealed the Torah to Moses (Musa) as a Book and Criterion to guide the Children of Israel.",
+    ref: "Quran 2:53"
+  }
+},
+{
+  id: "pp_MOUSSA_FOUDRE_04",
+  difficulty: "difficile",
+  arabic: "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Qu\’ont demandé certains des compagnons de Moïse qui a provoqué leur saisie par la foudre sous leurs yeux ?",
+    options: [
+      "De descendre du pain et de l\’eau du ciel",
+      "De voir les anges descendre",
+      "De transformer la mer en or",
+      "De voir Allah clairement (en public)"
+    ],
+    explanation: "Le Coran rappelle le moment où certains dirent à Moïse qu\’ils ne le croiraient pas tant qu\’ils n\’auraient pas vu Allah clairement, ce qui entraîna la foudre sur eux alors qu\’ils regardaient.",
+    ref: "Coran 2:55"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما الذي طلبه قوم موسى منه فأخذتهم على إثره الصاعقة؟",
+    options: [
+      "إنزال المائدة من السماء",
+      "رؤية الملائكة عياناً",
+      "تحويل البحر إلى ذهب",
+      "رؤية الله جهرة"
+    ],
+    explanation: "قالوا لموسى لن نؤمن لك حتى نَرَى اللَّهَ جَهْرَةً، فأخذتهم الصاعقة وهم ينظرون نظير تعنتهم.",
+    ref: "القرآن 2:55"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "What did some of the companions of Moses demand that caused a thunderbolt to strike them while they were looking?",
+    options: [
+      "For bread and water to fall from the sky",
+      "To see the angels descend",
+      "To turn the sea into gold",
+      "To see Allah clearly (with their own eyes)"
+    ],
+    explanation: "The Quran recalls when they told Moses they would not believe him until they saw Allah manifestly, whereupon the thunderbolt seized them while they were looking.",
+    ref: "Quran 2:55"
+  }
+},
+{
+  id: "pp_IBRAHIM_FEU_05",
+  difficulty: "facile",
+  arabic: "يَٰنَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Comment le feu est-il devenu pour le prophète Ibrahim (Abraham) lorsqu\’on l\’y a jeté ?",
+    options: [
+      "Un brasier immense et destructeur",
+      "Une fraîcheur et un salut apaisants",
+      "Une source d\’eau bouillante",
+      "De la fumée noire sans chaleur"
+    ],
+    explanation: "Par l\’ordre d\’Allah, le feu qui devait brûler Ibrahim a été rendu frais et inoffensif pour le sauver de ses persécuteurs.",
+    ref: "Coran 21:69"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "كيف صار النار على إحراق نبي الله إبرهيم عليه السلام بعد أن ألقوه فيها؟",
+    options: [
+      "ناراً عظيمة محرقة",
+      "برداً وسلاماً",
+      "ماءً حاراً غليظاً",
+      "دحاناً أسود بلا حرارة"
+    ],
+    explanation: "أمر الله النار أن تكون برداً وسلاماً على إبراهيم فنجاه الله من كيد قومه.",
+    ref: "القرآن 21:69"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "How did the fire become for the Prophet Ibrahim (Abraham) when he was thrown into it?",
+    options: [
+      "A huge and destructive blaze",
+      "A cool and peaceful safety",
+      "A source of boiling water",
+      "Black smoke without heat"
+    ],
+    explanation: "By Allah\’s command, the fire that was meant to burn Ibrahim became cool and harmless, saving him from his persecutors.",
+    ref: "Quran 21:69"
+  }
+},
+{
+  id: "pp_NOUH_ARCHE_06",
+  difficulty: "moyen",
+  arabic: "وَاصْنَعِ الْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Sous quelle directive divine le prophète Nouh (Noé) a-t-il construit son arche ?",
+    options: [
+      "Sous les yeux d\’Allah et par Sa révélation",
+      "En suivant les plans des peuples voisins",
+      "Selon son propre savoir d\’architecte",
+      "Guidé par le vol des oiseaux migrateurs"
+    ],
+    explanation: "Allah a ordonné à Nouh de fabriquer l\’arche sous Ses yeux et selon Sa révélation, pour sauver les croyants du déluge.",
+    ref: "Coran 11:37"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "بأي إذن وتوجيه صنع نبي الله نوح عليه السلام الفلك؟",
+    options: [
+      "بأعيننا ووحينا",
+      "باتباع هندسة الأمم السابقة",
+      "بخبرته الشخصية في النجارة",
+      "بهداية الطيور المهاجرة"
+    ],
+    explanation: "أمر الله نوحاً أن يصنع السفينة بأعينه ووحيه ليحفظ المؤمنين من الطوفان.",
+    ref: "القرآن 11:37"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Under whose direct guidance and instruction did the Prophet Noah (Nuh) build his ark?",
+    options: [
+      "Under Allah\’s eyes and by His revelation",
+      "By following the blueprints of neighboring nations",
+      "According to his own architectural knowledge",
+      "Guided by the flight of migratory birds"
+    ],
+    explanation: "Allah commanded Noah to build the ark under His observation and revelation to save the believers from the flood.",
+    ref: "Quran 11:37"
+  }
+},
+{
+  id: "pp_YOUNOUS_BALEINE_07",
+  difficulty: "facile",
+  arabic: "فَالْتَقَمَهُ الْحُوتُ وَهُوَ مُلِيمٌ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prophètes & Messagers",
+    question: "Quel animal a avalé le prophète Younouss (Jonas) lorsqu\’il s\’est retrouvé en mer ?",
+    options: [
+      "Un grand requin blanc",
+      "Une gigantesque raie manta",
+      "Un grand poisson (ou baleine)",
+      "Un dauphin géant"
+    ],
+    explanation: "Younouss (Yunus) a quitté son peuple en colère et s\’est retrouvé sur un navire surchargé, puis jeté à la mer où un grand poisson (al-hoot) l\’a avalé.",
+    ref: "Coran 37:142"
+  },
+  ar: {
+    category: "الْأَنْبِيَاءُ وَالرُّسُلُ",
+    question: "ما هو المخلوق الذي التقم نبي الله يونس عليه السلام في البحر؟",
+    options: [
+      "قرش أبيض كبير",
+      "سمكة عملاقة ضخمة",
+      "حوت عظيم",
+      "دلفين بحري عملاق"
+    ],
+    explanation: "التقمه الحوت وهو مليم بعد أن غاضب قومه وركب السفينة فرمي في البحر.",
+    ref: "القرآن 37:142"
+  },
+  en: {
+    category: "Prophets & Messengers",
+    question: "Which sea creature swallowed the Prophet Jonah (Yunus) when he was cast into the sea?",
+    options: [
+      "A great white shark",
+      "A giant manta ray",
+      "A large fish (whale)",
+      "A giant dolphin"
+    ],
+    explanation: "Yunus left his people in anger, boarded a ship, and when cast into the sea, a large fish swallowed him by Allah\’s decree.",
+    ref: "Quran 37:142"
+  }
+},

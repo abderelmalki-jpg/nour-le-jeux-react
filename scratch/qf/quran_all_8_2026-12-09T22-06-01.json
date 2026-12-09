@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "quran",
+  "generatedAt": "2026-12-09T22:06:01.688Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "qr_ZILZAL_101",
+      "difficulty": "facile",
+      "arabic": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "De quelle sourate est tiré le verset « Quand la terre tremblera d’un violent tremblement » ?",
+        "options": [
+          "Sourate Al-Qadr",
+          "Sourate Az-Zalzalah",
+          "Sourate Al-Qari'ah",
+          "Sourate An-Nasr"
+        ],
+        "explanation": "Ce verset est le premier de la sourate Az-Zalzalah (Sourate 99), qui décrit les grands bouleversements du Jour de la Résurrection.",
+        "ref": "Coran 99:1"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "من أي سورة قوله تعالى: «إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا»؟",
+        "options": [
+          "سورة القدر",
+          "سورة الزلزلة",
+          "سورة القارعة",
+          "سورة النصر"
+        ],
+        "explanation": "هذه الآية هي الأولى من سورة الزلزلة، والتي تصف أحداث يوم القيامة العظيمة.",
+        "ref": "القرآن 99:1"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "From which Surah is the verse: « When the earth is shaken with its [final] earthquake »?",
+        "options": [
+          "Surah Al-Qadr",
+          "Surah Az-Zalzalah",
+          "Surah Al-Qari'ah",
+          "Surah An-Nasr"
+        ],
+        "explanation": "This verse is the opening of Surah Az-Zalzalah (Surah 99), which describes the momentous events of the Day of Judgment.",
+        "ref": "Quran 99:1"
+      }
+    },
+    {
+      "id": "qr_KURSI_255",
+      "difficulty": "moyen",
+      "arabic": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans quelle sourate se trouve le verset très célèbre du Piédestal (Ayat al-Kursi) ?",
+        "options": [
+          "Sourate Ali 'Imran",
+          "Sourate Al-An'am",
+          "Sourate Al-Baqarah",
+          "Sourate Al-Kahf"
+        ],
+        "explanation": "Ayat al-Kursi se trouve dans la sourate Al-Baqarah (verset 255). C'est l'un des versets les plus importants du Coran par son immense mérite.",
+        "ref": "Coran 2:255"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في أي سورة توجد آية الكرسي العظيمة؟",
+        "options": [
+          "سورة آل عمران",
+          "سورة الأنعام",
+          "سورة البقرة",
+          "سورة الكهف"
+        ],
+        "explanation": "توجد آية الكرسي في سورة البقرة (الآية 255)، وهي من أعظم آيات القرآن الكريم فضلًا ومكانة.",
+        "ref": "القرآن 2:255"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In which Surah can we find the renowned Verse of the Throne (Ayat al-Kursi)?",
+        "options": [
+          "Surah Ali 'Imran",
+          "Surah Al-An'am",
+          "Surah Al-Baqarah",
+          "Surah Al-Kahf"
+        ],
+        "explanation": "Ayat al-Kursi is located in Surah Al-Baqarah (verse 255) and holds a supreme status and immense virtue in the Quran.",
+        "ref": "Quran 2:255"
+      }
+    },
+    {
+      "id": "qr_SHARH_94",
+      "difficulty": "facile",
+      "arabic": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quel est le message principal rappelé deux fois de suite dans la sourate Al-Inshirah (versets 5 et 6) ?",
+        "options": [
+          "Certes, avec la difficulté vient la facilité.",
+          "Invoquez votre Seigneur avec humilité.",
+          "La prière préserve de la turpitude.",
+          "Patiente donc, car la promesse d'Allah est vraie."
+        ],
+        "explanation": "Allah rappelle dans la sourate Al-Inshirah que la difficulté est toujours accompagnée et suivie d'une facilité, apportant réconfort au croyant.",
+        "ref": "Coran 94:5-6"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هي الحقيقة المريحة التي تكررت مرتين في سورة الشرح (الآيتان 5 و6)؟",
+        "options": [
+          "فإن مع العسر يسرا.",
+          "ادعوا ربكم تضرعاً وخفية.",
+          "إن الصلاة تنهى عن الفحشاء والمنكر.",
+          "فاصبر إن وعد الله حق."
+        ],
+        "explanation": "يؤكد الله تعالى في سورة الشرح أن العسر مهما اشتد فإن اليسر يرافقه ويتبعه، مما يبعث الأمل في قلب المؤمن.",
+        "ref": "القرآن 94:5-6"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What comforting reality is mentioned twice consecutively in Surah Al-Inshirah (verses 5 and 6)?",
+        "options": [
+          "Indeed, with hardship [will be] ease.",
+          "Call upon your Lord in humility.",
+          "Indeed, prayer prohibits immorality.",
+          "So be patient; indeed, the promise of Allah is truth."
+        ],
+        "explanation": "Allah reassures the believers in Surah Al-Inshirah that every difficulty is accompanied and followed by ease.",
+        "ref": "Quran 94:5-6"
+      }
+    },
+    {
+      "id": "qr_HUJURAT_13",
+      "difficulty": "moyen",
+      "arabic": "يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le verset 13 de la sourate Al-Hujurat, quel est le critère qui différencie les êtres auprès d'Allah ?",
+        "options": [
+          "La richesse et les biens matériels",
+          "L'origine ethnique et la famille",
+          "La force physique et le courage",
+          "La piété et la conscience d'Allah (taqwa)"
+        ],
+        "explanation": "Allah rappelle qu'Il a créé les humains en peuples et tribus pour se connaître, et que le plus noble auprès de Lui est le plus pieux.",
+        "ref": "Coran 49:13"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "وفقاً للآية 13 من سورة الحجرات، ما هو المعيار الحقيقي للتفاضل بين البشر عند الله؟",
+        "options": [
+          "المال والأملاك الدنيوية",
+          "النسل والقبيلة والعائلة",
+          "القوة الجسدية والشجاعة",
+          "التقوى والعمل الصالح"
+        ],
+        "explanation": "يبيّن الله تعالى أنه خلق الناس شعوباً وقبائل لتعارفوا، وأن أكرمهم عند الله أتقاهم بغض النظر عن أشكالهم أو ألوانهم.",
+        "ref": "القرآن 49:13"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to verse 13 of Surah Al-Hujurat, what is the true measure of honor and distinction before Allah?",
+        "options": [
+          "Wealth and material possessions",
+          "Lineage and family background",
+          "Physical strength and courage",
+          "Taqwa (piety and righteousness)"
+        ],
+        "explanation": "Allah states that He created humanity into peoples and tribes to know one another, and the most noble of you in the sight of Allah is the most righteous.",
+        "ref": "Quran 49:13"
+      }
+    },
+    {
+      "id": "qr_ISRA_23",
+      "difficulty": "moyen",
+      "arabic": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Dans la sourate Al-Isra (verset 23), quel ordre fondamental est mentionné immédiatement après l'interdiction d'adorer autre qu'Allah ?",
+        "options": [
+          "L'obligation d'accomplir la prière à l'heure",
+          "La bienfaisance envers les père et mère",
+          "L'obligation de s'acquitter de la Zakat",
+          "La bienfaisance envers les pauvres et les orphelins"
+        ],
+        "explanation": "Le Coran associe très souvent l'unicité d'Allah (Tawhid) au bon comportement et à la piété filiale envers les parents.",
+        "ref": "Coran 17:23"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "في سورة الإسراء (الآية 23)، ما هو الأمر العظيم الذي أُقرن مباشرة بعبادة الله وحده؟",
+        "options": [
+          "إقامة الصلاة في أوقاتها",
+          "الإحسان إلى الوالدين",
+          "إيتاء الزكاة للمستحقين",
+          "الإحسان إلى الأيتام والفقراء"
+        ],
+        "explanation": "يقرن الله عز وجل دائماً حقّه في التوحيد الخالص بحق الوالدين وعظم برهما والإحسان إليهما.",
+        "ref": "القرآن 17:23"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "In Surah Al-Isra (verse 23), what fundamental command is mentioned immediately after the command to worship none but Allah?",
+        "options": [
+          "Establishing the daily prayers on time",
+          "Good treatment and kindness to parents",
+          "Giving Zakat to those in need",
+          "Showing kindness to orphans and the poor"
+        ],
+        "explanation": "The Quran frequently pairs the absolute oneness of Allah (Tawhid) with utmost respect, kindness, and duty toward parents.",
+        "ref": "Quran 17:23"
+      }
+    },
+    {
+      "id": "qr_IBRAHIM_7",
+      "difficulty": "facile",
+      "arabic": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Quelle magnifique promesse Allah nous fait-Il dans la sourate Ibrahim (verset 7) si nous exprimons notre gratitude ?",
+        "options": [
+          "Il nous pardonnera tous nos péchés passés.",
+          "Il fera descendre la pluie en abondance.",
+          "Il augmentera Ses bienfaits pour nous.",
+          "Il nous facilitera l'entrée au Paradis."
+        ],
+        "explanation": "Allah dit : « Si vous êtes reconnaissants, je vous augmenterai [mes bienfaits] ; mais si vous êtes ingrats, Mon châtiment sera certes terrible ».",
+        "ref": "Coran 14:7"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "ما هو وعد الله الجميل لمن شكره في سورة إبراهيم (الآية 7)؟",
+        "options": [
+          "سيغفر لنا جميع الذنوب السابقة.",
+          "سينزل علينا الغيث والبركات.",
+          "لأزيدنكم من نعمي وفضلي.",
+          "ليسهلن لنا دخول الجنة."
+        ],
+        "explanation": "يقول الله تعالى: «لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ»، فبالشكر تدوم النعم وتزيد.",
+        "ref": "القرآن 14:7"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "What wonderful promise does Allah make in Surah Ibrahim (verse 7) to those who show gratitude?",
+        "options": [
+          "He will forgive all their past sins.",
+          "He will send down abundant rain.",
+          "He will surely increase His favors upon them.",
+          "He will make entering Paradise easy for them."
+        ],
+        "explanation": "Allah states: « If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe ».",
+        "ref": "Quran 14:7"
+      }
+    },
+    {
+      "id": "qr_SUN_RESTING_PLACE",
+      "difficulty": "difficile",
+      "arabic": "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَّهَا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "Selon le Sahih Muslim, lorsqu'Abû Dharr interrogea le Prophète ﷺ sur le sens du verset « Et le soleil court vers un gîte qui lui est propre » (36:38), que répondit-il ?",
+        "options": [
+          "Que le soleil tourne autour de la Terre sans jamais s'arrêter.",
+          "Que son gîte (son lieu de repos) se trouve sous le Trône d'Allah.",
+          "Qu'il s'arrête chaque soir dans une source boueuse.",
+          "Que sa course prendra fin au Jour de la Résurrection."
+        ],
+        "explanation": "Le Prophète ﷺ a explicitement expliqué que le lieu de repos du soleil, dans sa course ordonnée par Allah, se situe sous le Trône (Sahih Muslim 7584).",
+        "ref": "Sahih Muslim 7584"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بحسب صحيح مسلم، عندما سأل أبو ذر رضي الله عنه النبي ﷺ عن قوله تعالى: ﴿وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَّهَا﴾، بماذا أجابه؟",
+        "options": [
+          "أن الشمس تدور حول الأرض بانتظام دائم.",
+          "أن مستقرها تحت العرش.",
+          "أنها تغرب في عين حامئة كل مساء.",
+          "أن حركتها ستتوقف يوم القيامة فقط."
+        ],
+        "explanation": "أوضح النبي ﷺ أن مستقر الشمس في نهايتها أو في سجودها يكون تحت العرش كما جاء في الحديث الصحيح.",
+        "ref": "صحيح مسلم 7584"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to Sahih Muslim, when Abu Dharr asked the Prophet ﷺ about the verse « And the sun runs toward its resting place » (36:38), what did he reply?",
+        "options": [
+          "That the sun orbits the earth continuously.",
+          "Its appointed resting place is under the Throne.",
+          "That it sets in a spring of murky water every evening.",
+          "That its movement will only end on the Day of Resurrection."
+        ],
+        "explanation": "The Prophet ﷺ explained directly that the resting place of the sun as it travels by Allah's command is under the Throne (Sahih Muslim 7584).",
+        "ref": "Sahih Muslim 7584"
+      }
+    },
+    {
+      "id": "qr_QURAN_REVELATION",
+      "difficulty": "moyen",
+      "arabic": "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَيَّ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Coran & Sourates",
+        "question": "D'après un hadith authentique rapporté dans le Sahih Muslim, qu'est-ce que le Prophète ﷺ a désigné comme étant le miracle et la révélation principale qui lui a été accordée par excellence ?",
+        "options": [
+          "Le Noble Coran révélé par Allah",
+          "La fente de la lune en deux",
+          "Le voyage nocturne et l'ascension (Isra wal-Mi'raj)",
+          "L'eau jaillissant de ses doigts bénis"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que chaque prophète a reçu des miracles spécifiques, mais que ce qui lui a été conféré par excellence est la Révélation divine du Coran (Sahih Muslim 7568).",
+        "ref": "Sahih Muslim 7568"
+      },
+      "ar": {
+        "category": "الْقُرْآنُ وَالسُّوَرُ",
+        "question": "بناءً على حديث صحيح في صحيح مسلم، ما هو المعجزة والوحي الأظم الذي بيّن النبي ﷺ أنه أُوتيه أكثر من غيره؟",
+        "options": [
+          "القرآن الكريم الذي أوحاه الله إليه",
+          "معجزة انشقاق القمر نصفين",
+          "رحلة الإسراء والمعراج العظيمة",
+          "نبع الماء من بين أصابعه الشريفة"
+        ],
+        "explanation": "بيّن النبي ﷺ أن كل نبي أعطي من الآيات ما آمن به البشر، وأن الذي أُوتيه هو وحي أوحاه الله إليه (القرآن العظيم) فيرجى أن يكون أكثرهم تابعاً.",
+        "ref": "صحيح مسلم 7568"
+      },
+      "en": {
+        "category": "Quran & Surahs",
+        "question": "According to an authentic narration in Sahih Muslim, what did the Prophet ﷺ state was the primary revelation and supreme sign granted specifically to him?",
+        "options": [
+          "The Holy Quran revealed to him by Allah",
+          "The splitting of the moon into two halves",
+          "The Night Journey and Ascension (Isra wal-Mi'raj)",
+          "Water gushing forth from his blessed fingers"
+        ],
+        "explanation": "The Prophet ﷺ explained that every prophet was given signs that people believed in, but what he was primarily conferred with was the divine Revelation of the Quran.",
+        "ref": "Sahih Muslim 7568"
+      }
+    }
+  ],
+  "rejected": []
+}

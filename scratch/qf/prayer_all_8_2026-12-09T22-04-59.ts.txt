@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-04-59)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILIERS_ISLAM_887852",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Parmi les cinq piliers de l\’Islam mentionnés par le Prophète ﷺ, quel est le pilier pratique qui vient immédiatement après la attestation de foi ?",
+    options: [
+      "Le jeûne du Ramadan",
+      "L\’accomplissement de la prière",
+      "Le pèlerinage à la Mecque",
+      "Le don de la Zakat"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué dans un hadith authentique que l\’Islam est bâti sur cinq piliers, dont l\’établissement de la prière après la double attestation de foi.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هو الركن العملي الذي ذكر مباشرة بعد الشهادتين في حديث بني الإسلام على خمس؟",
+    options: [
+      "صيام رمضان",
+      "إقام الصلاة",
+      "حج البيت",
+      "إيتاء الزكاة"
+    ],
+    explanation: "بين النبي ﷺ أن الإسلام بني على خمسة أساسيات، أولها الشهادتان ثم إقام الصلاة.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Among the five pillars of Islam mentioned by the Prophet ﷺ, which practical pillar comes immediately after the testimony of faith?",
+    options: [
+      "Fasting Ramadan",
+      "Establishing the prayer",
+      "The pilgrimage to Mecca",
+      "Giving Zakat"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built upon five pillars, with establishing the prayer coming right after the testimony of faith.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_QIBLA_MEDINE_887852",
+  difficulty: "moyen",
+  arabic: "كَانَ يُعْجِبُهُ أَنْ تَكُونَ قِبْلَتُهُ قِبَلَ الْكَعْبَةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Vers quelle direction le Prophète ﷺ a-t-il prié pendant environ 16 ou 17 mois après son arrivee à Médine, avant que la direction ne soit changée vers la Kaaba ?",
+    options: [
+      "Vers l\’Est",
+      "Vers Damas",
+      "Vers Bayt al-Maqdis (Jérusalem)",
+      "Vers le Yémen"
+    ],
+    explanation: "À son arrivée à Médine, le Prophète ﷺ a prié en direction de Bayt al-Maqdis pendant seize ou dix-sept mois, tout en souhaitant se tourner vers la Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "إلى أي وجهة صلى النبي ﷺ لمدة ستة عشر أو سبعة عشر شهراً بعد قدومه المدينة قبل أن تُحول القبلة نحو الكعبة؟",
+    options: [
+      "إلى الشرق",
+      "إلى دمشق",
+      "إلى بيت المقدس",
+      "إلى اليمن"
+    ],
+    explanation: "صلى النبي ﷺ نحو بيت المقدس ستة عشر أو سبعة عشر شهراً وكان يحب أن تكون قبلته نحو الكعبة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Towards which direction did the Prophet ﷺ pray for about 16 or 17 months after arriving in Medina, before the direction was changed towards the Kaaba?",
+    options: [
+      "Towards the East",
+      "Towards Damascus",
+      "Towards Bayt al-Maqdis (Jerusalem)",
+      "Towards Yemen"
+    ],
+    explanation: "Upon arriving in Medina, the Prophet ﷺ prayed facing Bayt al-Maqdis for sixteen or seventeen months while wishing to face the Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLATUL_QADR_887852",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que promet le Prophète ﷺ à celui qui passe la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+    options: [
+      "Le pardon de ses péchés passés",
+      "La réussite dans le commerce",
+      "Une longue vie sur terre",
+      "La connaissance du futur"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que quiconque veille la nuit du destin en ayant la foi et en cherchant l\’agrément d\’Allah verra ses péchés passés pardonnés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما جزاء من قام ليلة القدر إيماناً واحتساباً كما ورد في الحديث الصحيح؟",
+    options: [
+      "غفر له ما تقدم من ذنبه",
+      "رزق مالاً حلالاً كثيراً",
+      "كتب من الشهداء",
+      "استجيبت كل ادعيته الدنيوية"
+    ],
+    explanation: "بين النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does the Prophet ﷺ promise to the person who establishes prayer on the Night of Decree (Laylat al-Qadr) with faith and seeking reward?",
+    options: [
+      "Forgiveness of his past sins",
+      "Success in business",
+      "A long life on earth",
+      "Knowledge of the unseen"
+    ],
+    explanation: "The Prophet ﷺ taught that whoever spends the night of Qadr in prayer out of sincere faith and seeking Allah\’s reward will have their past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_QIYAM_RAMADAN_887852",
+  difficulty: "facile",
+  arabic: "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Comment s\’appelle le fait de veiller les nuits du mois de Ramadan en prière (comme les prières de Tarawih) avec foi et piété ?",
+    options: [
+      "Al-I\’tikaf",
+      "At-Tawaf",
+      "As-Siyam",
+      "Qiyam Ramadan"
+    ],
+    explanation: "Le Prophète ﷺ a encouragé les fidèles à accomplir le Qiyam Ramadan (les prières nocturnes du mois béni) pour obtenir le pardon des péchés.",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا يسمى إحياء ليالي شهر رمضان بالصلاة والعبادة إيماناً واحتساباً؟",
+    options: [
+      "الاعتکاف",
+      "الطواف",
+      "الصيام",
+      "قيام رمضان"
+    ],
+    explanation: "حث النبي ﷺ على قيام رمضان إيماناً واحتساباً لغفران الذنب.",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the term used for standing in prayer during the nights of Ramadan (like Tarawih) with faith and sincerity?",
+    options: [
+      "Al-I\’tikaf",
+      "At-Tawaf",
+      "As-Siyam",
+      "Qiyam Ramadan"
+    ],
+    explanation: "The Prophet ﷺ encouraged believers to perform Qiyam Ramadan (night prayers during the blessed month) to attain the forgiveness of sins.",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_WUDU_FARD_887852",
+  difficulty: "moyen",
+  arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quel verset du Coran énumère les parties du corps obligatoires à laver ou à essuyer lors des ablutions (wudu) ?",
+    options: [
+      "Sourate Al-Baqarah, verset 255",
+      "Sourate Al-Ikhlas, verset 1",
+      "Sourate Al-Ma\’idah, verset 6",
+      "Sourate An-Nur, verset 35"
+    ],
+    explanation: "Le verset 6 de la sourate Al-Ma\’idah détaille les obligations des ablutions : le lavage du visage, des mains jusqu\’aux coudes, l\’essuyage de la tête et le lavage des pieds jusqu\’aux chevilles.",
+    ref: "Coran 5:6"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "أي آية قرآنية كريمة تبين فرائض الوضوء وغسل الأعضاء أو مسحها؟",
+    options: [
+      "آية الكرسي",
+      "سورة الإخلاص آية 1",
+      "سورة المائدة آية 6",
+      "سورة النور آية 35"
+    ],
+    explanation: "قوله تعالى في سورة المائدة (إذا قمتم إلى الصلاة فاغسلوا وجوهكم وأيديكم إلى المرافق وامسحوا برؤوسكم وأرجلكم إلى الكعبين).",
+    ref: "القرآن الكريم 5:6"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Which verse in the Quran lists the mandatory parts of the body to wash or wipe during ablutions (wudu)?",
+    options: [
+      "Surah Al-Baqarah, verse 255",
+      "Surah Al-Ikhlas, verse 1",
+      "Surah Al-Ma\’idah, verse 6",
+      "Surah An-Nur, verse 35"
+    ],
+    explanation: "Verse 6 of Surah Al-Ma\’idah details the obligations of wudu: washing the face, hands up to the elbows, wiping the head, and washing the feet up to the ankles.",
+    ref: "Quran 5:6"
+  }
+},
+{
+  id: "pr_ADAB_MOSQUEE_887852",
+  difficulty: "facile",
+  arabic: "فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que recommande le Prophète ﷺ à toute personne qui entre dans la mosquée avant de s\’asseoir ?",
+    options: [
+      "De saluer tout le monde à haute voix",
+      "D\’accomplir deux unités de prière (Tahiyyat al-Masjid)",
+      "De boire de l\’eau de Zamzam",
+      "De réciter la sourate Al-Kahf"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que lorsqu\’un d\’entre vous entre dans la mosquée, qu\’il ne s\’assoie pas avant d\’avoir prié deux unités (rak\’atayn).",
+    ref: "Sahih al-Bukhari 444"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا أمر النبي ﷺ من دخل المسجد أن يفعله قبل أن يجلس؟",
+    options: [
+      "أن يسلم بصوت عال",
+      "أن يصلي ركعتين (تحية المسجد)",
+      "أن يشرب ماء زمزم",
+      "أن يقرأ سورة الكهف"
+    ],
+    explanation: "قال النبي ﷺ: (إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين).",
+    ref: "صحيح البخاري ٤٤٤"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does the Prophet ﷺ recommend anyone entering the mosque to do before sitting down?",
+    options: [
+      "Greet everyone out loud",
+      "Perform two units of prayer (Tahiyyat al-Masjid)",
+      "Drink Zamzam water",
+      "Recite Surah Al-Kahf"
+    ],
+    explanation: "The Prophet ﷺ taught that when one of you enters the mosque, they should not sit down until they have prayed two units (rak\’atayn).",
+    ref: "Sahih al-Bukhari 444"
+  }
+},
+{
+  id: "pr_JUMUAH_BAISSER_887852",
+  difficulty: "difficile",
+  arabic: "تخطى رقاب الناس يوم الجمعة",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quel comportement le Prophète ﷺ a-t-il qualifié de fâcheux en avertissant un homme qui le faisait pendant le prêche du vendredi ?",
+    options: [
+      "Parler à haute voix avec son voisin",
+      "Arriver au milieu de la prière",
+      "Enjamber les épaules des gens",
+      "S\’endormir contre un pilier"
+    ],
+    explanation: "Le Prophète ﷺ a dit à un homme qui enjambait les rangs pendant le Jumu\’ah : \’Assieds-toi, tu as causé du tort et tu es en retard.\’",
+    ref: "Sunan Abi Dawud 1118"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما الفعل الذي نهاه النبي ﷺ لرجل رأه يفعله أثناء خطبة الجمعة؟",
+    options: [
+      "الكلام بصوت عال مع جاره",
+      "الدخول في منتصف الصلاة",
+      "تخطي رقاب الناس",
+      "النوم قرب السواري"
+    ],
+    explanation: "قال النبي ﷺ لرجل يتخطى الرقاب يوم الجمعة: (اجلس فقد آذيت وآنيت).",
+    ref: "سنن أبي داود ١١١٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What behavior did the Prophet ﷺ forbid a man from doing while reprimanding him during the Friday sermon?",
+    options: [
+      "Talking loudly to his neighbor",
+      "Arriving in the middle of the prayer",
+      "Stepping over people\’s shoulders/necks",
+      "Falling asleep against a pillar"
+    ],
+    explanation: "The Prophet ﷺ said to a man stepping over people\’s rows during Jumu\’ah: \’Sit down, for you have harmed others and come late.\’",
+    ref: "Sunan Abi Dawud 1118"
+  }
+},
+{
+  id: "pr_TAYAMMUM_TERRE_887852",
+  difficulty: "moyen",
+  arabic: "فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Par quoi peut-on remplacer l\’eau pour les ablutions (tayammum) en cas de maladie ou d\’absence d\’eau ?",
+    options: [
+      "Par une terre pure (sa\’id tayyib)",
+      "Par du sable fin mouillé",
+      "Par de l\’huile d\’olive",
+      "Par des feuilles d\’arbres"
+    ],
+    explanation: "Le Coran et la Sunnah enseignent que le tayammum se fait avec une terre pure et propre en se frappant les mains et en s\’essuyant le visage et les mains.",
+    ref: "Coran 4:43 et Sahih al-Bukhari 338"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "بماذا يتمم المسلم عند عدم وجود الماء أو العجز عن استعماله؟",
+    options: [
+      "بالصعيد الطيب (التراب الطاهر)",
+      "بالرمل المبلل بالماء",
+      "بزيت الزيتون الطاهر",
+      "أوراق الأشجار الطاهرة"
+    ],
+    explanation: "شرع الله التيمم بالصعيد الطيِّب ضربة للوجه والكفين عند فقد الماء أو المرض.",
+    ref: "القرآن الكريم 4:43 وصحيح البخاري 338"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What can replace water for ritual purification (tayammum) in case of illness or absence of water?",
+    options: [
+      "Pure earth or dust (sa\’id tayyib)",
+      "Wet fine sand",
+      "Olive oil",
+      "Tree leaves"
+    ],
+    explanation: "The Quran and Sunnah teach that tayammum is performed using pure earth by striking it with the hands and wiping the face and hands.",
+    ref: "Quran 4:43 and Sahih al-Bukhari 338"
+  }
+},

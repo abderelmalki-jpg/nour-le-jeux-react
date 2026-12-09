@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-30-01)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "cp_ABUBAKR_PREMIER_390680",
+  difficulty: "facile",
+  arabic: "أَبُو بَكْرٍ الصِّدِّيقُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel est le nom du premier calife de l\’Islam et compagnon très proche du Prophète ﷺ ?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "\’Umar ibn al-Khattab",
+      "\’Uthman ibn Affan",
+      "\’Ali ibn Abi Talib"
+    ],
+    explanation: "Abu Bakr as-Siddiq (qu\’Allah l\’agrée) a été le premier calife bien guidé et le compagnon le plus proche du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 3655"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اسم الخليفة الأول للإسلام والصاحب الأقرب للنبي ﷺ؟",
+    options: [
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "عثمان بن عفان",
+      "علي بن أبي طالب"
+    ],
+    explanation: "أبو بكر الصديق رضي الله عنه هو أول الخلفاء الراشدين وأقرب الصحابة للنبي ﷺ.",
+    ref: "صحيح البخاري 3655"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What is the name of the first Caliph of Islam and the closest companion of the Prophet ﷺ?",
+    options: [
+      "Abu Bakr as-Siddiq",
+      "\’Umar ibn al-Khattab",
+      "\’Uthman ibn Affan",
+      "\’Ali ibn Abi Talib"
+    ],
+    explanation: "Abu Bakr as-Siddiq (may Allah be pleased with him) was the first rightly guided Caliph and the Prophet\’s closest companion.",
+    ref: "Sahih al-Bukhari 3655"
+  }
+},
+{
+  id: "cp_UMAR_FARUQ_390681",
+  difficulty: "facile",
+  arabic: "عُمَرُ بْنُ الْخَطَّابِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel surnom (laqab), signifiant « celui qui distingue le vrai du faux », a été donné à \’Umar ibn al-Khattab ?",
+    options: [
+      "As-Siddiq",
+      "Al-Faruq",
+      "Dhu-l-Nurayn",
+      "Asadullah"
+    ],
+    explanation: "Le Prophète ﷺ et les compagnons ont surnommé \’Umar ibn al-Khattab « Al-Faruq » car Allah a manifesté par lui la vérité et a séparé la vérité du faux.",
+    ref: "Sahih al-Bukhari 3683"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هو اللقب الذي أُطلق على عمر بن الخطاب رضي الله عنه ويميز بين الحق والباطل؟",
+    options: [
+      "الصديق",
+      "الفاروق",
+      "ذو النورين",
+      "أسد الله"
+    ],
+    explanation: "لُقِّب عمر بن الخطاب رضي الله عنه بالفاروق لأن الله فرق به بين الحق والباطل.",
+    ref: "صحيح البخاري 3683"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What title (laqab), meaning \’the one who distinguishes truth from falsehood\’, was given to \’Umar ibn al-Khattab?",
+    options: [
+      "As-Siddiq",
+      "Al-Faruq",
+      "Dhu-l-Nurayn",
+      "Asadullah"
+    ],
+    explanation: "Umar ibn al-Khattab was called \’Al-Faruq\’ because through him Allah distinguished between truth and falsehood.",
+    ref: "Sahih al-Bukhari 3683"
+  }
+},
+{
+  id: "cp_UTHMAN_NURAYN_390682",
+  difficulty: "moyen",
+  arabic: "ذُو النُّورَيْنِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Pourquoi \’Uthman ibn Affan est-il surnommé « Dhu-l-Nurayn » (Celui aux deux lumières) ?",
+    options: [
+      "Car il priait la nuit et jeûnait le jour",
+      "Car il a unifié les musulmans autour de deux Corans",
+      "Car il a épousé successivement deux filles du Prophète ﷺ",
+      "Car il a illuminé deux villes lors de ses voyages"
+    ],
+    explanation: "\’Uthman a épousé Ruqayyah, puis après son décès, il a épousé sa sœur Umm Kulthum, toutes deux filles du Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 3698"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "لماذا لُقِّب عثمان بن عفان رضي الله عنه بـ «ذي النورين»؟",
+    options: [
+      "لأنه كان يصلي الليل ويصوم النهار",
+      "لأنه جمع المسلمين على مصحفين",
+      "لأنه تزوج ابنتَي النبي ﷺ الواحدة تلو الأخرى",
+      "لأنه أضاء مدينتين في أسفاره"
+    ],
+    explanation: "لُقِّب عثمان رضي الله عنه بذي النورين لأنه تزوج رقبة ثم أم كلثوم ابنتَي رسول الله ﷺ.",
+    ref: "صحيح البخاري 3698"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Why was \’Uthman ibn Affan given the title \’Dhu-l-Nurayn\’ (The Possessor of Two Lights)?",
+    options: [
+      "Because he prayed at night and fasted by day",
+      "Because he united Muslims around two Qurans",
+      "Because he married two daughters of the Prophet ﷺ successively",
+      "Because he illuminated two cities during his journeys"
+    ],
+    explanation: "Uthman married Ruqayyah and, after her passing, her sister Umm Kulthum, both daughters of the Prophet ﷺ.",
+    ref: "Sahih al-Bukhari 3698"
+  }
+},
+{
+  id: "cp_ALI_PORTESH_390683",
+  difficulty: "moyen",
+  arabic: "عَلِيُّ بْنُ أَبِي طَالِبٍ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel lien familial unissait principalement \’Ali ibn Abi Talib au Prophète Muhammad ﷺ avant qu\’il n\’épouse Fatima ?",
+    options: [
+      "Il était son oncle paternel",
+      "Il était son frère de lait",
+      "Il était son beau-frère",
+      "Il était son cousin germain et a grandi dans sa maison"
+    ],
+    explanation: "\’Ali ibn Abi Talib était le fils d\’Abu Talib (l\’oncle du Prophète ﷺ). Le Prophète ﷺ l\’avait pris sous sa charge enfant pour aider son oncle.",
+    ref: "Sahih Muslim 2404"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "ما هي صلة القرابة الرئيسية التي كانت بين علي بن أبي طالب والنبي ﷺ قبل زواجه فاطمة؟",
+    options: [
+      "كان عمه من أبيه",
+      "كان أخاه في الرضاعة",
+      "كان صهره",
+      "كان ابن عمه وتربى في بيته"
+    ],
+    explanation: "علي بن أبي طالب هو ابن عم النبي ﷺ (أبو طالب عمه)، وقد تربى علي في بيت النبي ﷺ.",
+    ref: "صحيح مسلم 2404"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What family relationship primarily connected \’Ali ibn Abi Talib to the Prophet Muhammad ﷺ before he married Fatima?",
+    options: [
+      "He was his paternal uncle",
+      "He was his foster brother",
+      "He was his brother-in-law",
+      "He was his first cousin and grew up in his household"
+    ],
+    explanation: "\’Ali ibn Abi Talib was the son of Abu Talib (the Prophet\’s uncle), and he grew up under the care of the Prophet ﷺ.",
+    ref: "Sahih Muslim 2404"
+  }
+},
+{
+  id: "cp_BILAL_HABASHI_390684",
+  difficulty: "facile",
+  arabic: "بِلَالُ بْنُ رَبَاحٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Quel célèbre compagnon, ancien esclave connu pour sa patience face aux persécutions à La Mecque, est devenu le premier muadhin (muezzin) de l\’Islam ?",
+    options: [
+      "Bilal ibn Rabah",
+      "Zayd ibn Harithah",
+      "Ammar ibn Yasir",
+      "Suhaib ar-Rumi"
+    ],
+    explanation: "Bilal ibn Rabah (qu\’Allah l\’agrée) a été choisi par le Prophète ﷺ pour appeler les musulmans à la prière en raison de sa belle voix et de sa foi immense.",
+    ref: "Sahih al-Bukhari 501"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هو الصحابي الجليل والمؤذن الأول في الإسلام الذي صبر على تعذيب قريش؟",
+    options: [
+      "بلال بن رباح",
+      "زيد بن حارثة",
+      "عمار بن ياسر",
+      "صيب الرومي"
+    ],
+    explanation: "بلال بن رباح رضي الله عنه هو أول مؤذن في الإسلام، عُرف بصبره وثباته على الإيمان.",
+    ref: "صحيح البخاري 501"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Which famous companion, a former slave known for his perseverance against persecution in Mecca, became the first muadhin of Islam?",
+    options: [
+      "Bilal ibn Rabah",
+      "Zayd ibn Harithah",
+      "Ammar ibn Yasir",
+      "Suhaib ar-Rumi"
+    ],
+    explanation: "Bilal ibn Rabah (may Allah be pleased with him) was chosen by the Prophet ﷺ to call the Muslims to prayer due to his beautiful voice and immense faith.",
+    ref: "Sahih al-Bukhari 501"
+  }
+},
+{
+  id: "cp_KHADIJA_PREMIERE_390685",
+  difficulty: "facile",
+  arabic: "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Qui fut la première épouse du Prophète Muhammad ﷺ et la première personne à embrasser l\’Islam ?",
+    options: [
+      "\’Aïcha bint Abi Bakr",
+      "Khadija bint Khuwaylid",
+      "Umm Salama",
+      "Hafsa bint \’Umar"
+    ],
+    explanation: "Khadija bint Khuwaylid (qu\’Allah l\’agrée) a soutenu le Prophète ﷺ dès les premiers instants de la révélation avec son cœur et ses biens.",
+    ref: "Sahih al-Bukhari 3811"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "من هي أول زوجة للنبي محمد ﷺ وأول من أسلم من الناس؟",
+    options: [
+      "عائشة بنت أبي بكر",
+      "خديجة بنت خويلد",
+      "أم سلمة",
+      "حفصة بنت عمر"
+    ],
+    explanation: "خديجة بنت خويلد رضي الله عنها آمنت بالنبي ﷺ ودعمته بكل مالها وجهدها منذ اللحظة الأولى للوحي.",
+    ref: "صحيح البخاري 3811"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "Who was the first wife of the Prophet Muhammad ﷺ and the very first person to accept Islam?",
+    options: [
+      "\’Aïcha bint Abi Bakr",
+      "Khadija bint Khuwaylid",
+      "Umm Salama",
+      "Hafsa bint \’Umar"
+    ],
+    explanation: "Khadija bint Khuwaylid (may Allah be pleased with her) supported the Prophet ﷺ from the very beginning of the revelation with her heart and wealth.",
+    ref: "Sahih al-Bukhari 3811"
+  }
+},
+{
+  id: "cp_AICHA_SAVANTE_390686",
+  difficulty: "moyen",
+  arabic: "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "De quoi \’Aïcha, Mère des Croyants, était-elle particulièrement reconnue pour sa science immense transmise à la Umma ?",
+    options: [
+      "La fabrication des armes",
+      "L\’architecture des mosquées",
+      "La transmission d\’un nombre immense de hadiths et de règles de jurisprudence",
+      "La poésie épique préislamique"
+    ],
+    explanation: "\’Aïcha (qu\’Allah l\’agrée) faisait partie des compagnons ayant transmis le plus grand nombre de hadiths et était consultée par les grands compagnons pour les questions de fiqh.",
+    ref: "Sahih al-Bukhari 4409"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "بماذا اشتهرت أم المؤمنين عائشة رضي الله عنها بشكل خاص في خدمة الأمة الإسلامية؟",
+    options: [
+      "صناعة الأسلحة",
+      "هندسة المساجد",
+      "رواية عدد هائل من الأحاديث وأحكام الفقه",
+      "الشعر الجاهلي الملحمي"
+    ],
+    explanation: "عائشة رضي الله عنها كانت من أكثر الصحابة رواية للحديث ومرجعاً كبيراً في الفقه وعلوم الشريعة.",
+    ref: "صحيح البخاري 4409"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "What was \’Aïcha, Mother of the Believers, particularly renowned for imparting immense knowledge to the Ummah?",
+    options: [
+      "Weapon crafting",
+      "Mosque architecture",
+      "Narrating a vast number of hadiths and legal rulings",
+      "Pre-Islamic epic poetry"
+    ],
+    explanation: "\’Aïcha (may Allah be pleased with her) narrated thousands of hadiths and was a primary reference for the companions in jurisprudence.",
+    ref: "Sahih al-Bukhari 4409"
+  }
+},
+{
+  id: "cp_AL_ASHRAT_ALMUBASHARUN_390687",
+  difficulty: "difficile",
+  arabic: "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Compagnons & Califes",
+    question: "Combien de compagnons sont regroupés sous le nom de « Al-Ashara al-Mubasharun bi-l-Janna » (les Dix promus au Paradis de leur vivant) ?",
+    options: [
+      "4 compagnons",
+      "7 compagnons",
+      "12 compagnons",
+      "10 compagnons"
+    ],
+    explanation: "Ce groupe célèbre mentionné dans un hadith authentique inclut les quatre califes ainsi que six autres compagnons éminents (comme Talha, Zubayr, Sa\’d, etc.).",
+    ref: "Sunan At-Tirmidhi 3747"
+  },
+  ar: {
+    category: "الصَّحَابَةُ وَالْخُلَفَاءُ",
+    question: "كم عدد الصحابة الذين يُعرفون بـ «العشرة المبشرين بالجنة» في حديث واحد؟",
+    options: [
+      "٤ صحابة",
+      "٧ صحابة",
+      "١٢ صحابياً",
+      "١٠ صحابة"
+    ],
+    explanation: "هم عشرة من كبار الصحابة بشرهم النبي ﷺ بالجنة في مجلس واحد، منهم الخلفاء الأربعة وستة آخرون رضي الله عنهم أجمعين.",
+    ref: "سنن الترمذي 3747"
+  },
+  en: {
+    category: "Companions & Caliphs",
+    question: "How many companions are grouped under the title \’Al-Ashara al-Mubasharun bi-l-Janna\’ (the Ten Promised Paradise during their lifetime)?",
+    options: [
+      "4 companions",
+      "7 companions",
+      "12 companions",
+      "10 companions"
+    ],
+    explanation: "This famous group mentioned in an authentic hadith includes the four Caliphs along with six other prominent companions (such as Talha, Zubayr, Sa\’d, etc.).",
+    ref: "Sunan At-Tirmidhi 3747"
+  }
+},

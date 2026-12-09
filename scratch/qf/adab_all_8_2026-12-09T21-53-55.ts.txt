@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-53-55)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "adab_salam_nour_101",
+  difficulty: "facile",
+  arabic: "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Parmi ces actes, lequel fait partie des meilleures actions en Islam selon le Prophète ﷺ dans le hadith rapporté par Abdallah ibn Amr ?",
+    options: [
+      "Courir très vite dans la rue",
+      "Nourrir les gens et saluer ceux qu\’on connaît et qu\’on ne connaît pas",
+      "Ne parler à personne pendant toute la journée",
+      "Dormir toute la matinée"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que le meilleur de l\’Islam consiste notamment à nourrir les gens et à propager la salutation (le Salam) à toute personne, qu\’on la connaisse ou non.",
+    ref: "Sahih al-Bukhari 12"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "من بين هذه الأعمال، أيها يُعد من خير خصال الإسلام كما بيّن النبي ﷺ في الحديث؟",
+    options: [
+      "الجري بسرعة في الشارع",
+      "إطعام الطعام وإفشاء السلام على من عرفت ومن لم تعرف",
+      "عدم التكلم مع أي أحد طوال اليوم",
+      "النوم طوال الصباح"
+    ],
+    explanation: "بين النبي ﷺ أن من خير الإسلام إطعام الطعام وبذل السلام للمعرف ومن لا تعرف.",
+    ref: "صحيح البخاري ١٢"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "Among these deeds, which one is considered among the best qualities in Islam as mentioned by the Prophet ﷺ?",
+    options: [
+      "Running very fast in the street",
+      "Feeding people and spreading the greeting of peace to those you know and those you do not know",
+      "Not speaking to anyone all day long",
+      "Sleeping all morning"
+    ],
+    explanation: "The Prophet ﷺ stated that feeding food and greeting people—both acquaintances and strangers—is among the best aspects of Islam.",
+    ref: "Sahih al-Bukhari 12"
+  }
+},
+{
+  id: "adab_haya_nour_102",
+  difficulty: "moyen",
+  arabic: "الْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le célèbre hadith d\’Abû Hurayra, de quoi la pudeur (al-Haya) fait-elle partie ?",
+    options: [
+      "Des bonnes manières de table uniquement",
+      "Des habitudes culturelles d\’une seule région",
+      "D\’une branche de la foi (al-Iman)",
+      "Des règles du commerce"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la foi comporte plus de soixante branches, et que la pudeur (al-Haya) en est l\’une des branches essentielles.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "بحسب حديث أبي هريرة رضي الله عنه، مما يُعد الحياء؟",
+    options: [
+      "من آداب الطعام فقط",
+      "من العادات الثقافية لمنطقة واحدة",
+      "من شعب الإيمان",
+      "من قواعد التجارة"
+    ],
+    explanation: "أخبر النبي ﷺ أن الإيمان بضع وستون شعبة، وأن الحياء شعبة من الإيمان.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the famous narration by Abu Hurayrah, what is modesty (al-Haya) a part of?",
+    options: [
+      "Table manners only",
+      "The cultural habits of a single region",
+      "A branch of faith (al-Iman)",
+      "Rules of trade"
+    ],
+    explanation: "The Prophet ﷺ taught that faith has over sixty branches, and modesty is one of those branches.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "adab_muslim_best_103",
+  difficulty: "facile",
+  arabic: "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Comment le Prophète ﷺ a-t-il défini le meilleur des musulmans (ou dont l\’Islam est le meilleur) dans un hadith rapporté par Abû Mûsâ ?",
+    options: [
+      "Celui dont les autres musulmans sont à l\’abri du mal de sa langue et de sa main",
+      "Celui qui voyage le plus loin",
+      "Celui qui possède la plus grande maison",
+      "Celui qui ne rit jamais"
+    ],
+    explanation: "Le meilleur musulman est celui qui préserve autrui en ne lui causant aucun tort ni par sa parole (langue) ni par ses actes (main).",
+    ref: "Sahih al-Bukhari 11"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "كيف وصف النبي ﷺ المسلم الأفضل في الحديث الذي رواه أبو موسى الأشعري؟",
+    options: [
+      "من سلم المسلمون من لسانه ويده",
+      "من سافر إلى أبعد الأماكن",
+      "من امتلك أكبر بيت",
+      "من لا يضحك أبداً"
+    ],
+    explanation: "المسلم الحق هو الذي يأمن الناس شرّ لسانه ويده فلا يؤذيهم.",
+    ref: "صحيح البخاري ١١"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "How did the Prophet ﷺ define the best Muslim in the narration of Abu Musa?",
+    options: [
+      "The one from whose tongue and hands other Muslims are safe",
+      "The one who travels the furthest",
+      "The one who owns the biggest house",
+      "The one who never laughs"
+    ],
+    explanation: "The best Muslim is characterized by harmlessness towards others, meaning people are safe from his tongue and his hands.",
+    ref: "Sahih al-Bukhari 11"
+  }
+},
+{
+  id: "adab_parents_respect_104",
+  difficulty: "facile",
+  arabic: "وَبِالْوَالِدَيْنِ إِحْسَانًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Dans le Coran, l\’obligation d\’être bienveillant envers les parents (Ihsan) est très souvent associée immédiatement à quel autre commandement majeur ?",
+    options: [
+      "L\’obligation de faire le hajj chaque année",
+      "L\’interdiction d\’adorer autre qu\’Allah (le Tawhid)",
+      "L\’obligation de jeûner tout l\’hiver",
+      "L\’ordre de construire des mosquées"
+    ],
+    explanation: "Dans plusieurs versets, comme dans la sourate Al-Isra (17:23), Allah associe Son adoration exclusive (le Tawhid) au bon comportement et à la bienveillante piété filiale envers les parents.",
+    ref: "Coran 17:23"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "في القرآن الكريم، غالباً ما يُقرن الإحسان بالوالدين مباشرة بأي أمر عظيم آخر؟",
+    options: [
+      "وجوب الحج كل سنة",
+      "نهي عبادة غير الله (التوحيد)",
+      "وجوب صيام الشتاء كله",
+      "الأمر بناء المساجد"
+    ],
+    explanation: "يوصي الله تعالى في كتابه العزيز بعبادته وحده مقرونة بالإحسان العظيم إلى الوالدين، كما في سورة الإسراء.",
+    ref: "سورة الإسراء ٢٣"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "In the Quran, treating parents with excellence (Ihsan) is very frequently mentioned immediately alongside which other major command?",
+    options: [
+      "The obligation to perform Hajj every year",
+      "The prohibition of worshipping other than Allah (Tawhid)",
+      "The obligation to fast all winter",
+      "The command to build mosques"
+    ],
+    explanation: "In multiple verses, such as Surah Al-Isra (17:23), Allah pairs His exclusive worship (Tawhid) directly with dutifulness and kindness towards parents.",
+    ref: "Quran 17:23"
+  }
+},
+{
+  id: "adab_truthfulness_105",
+  difficulty: "moyen",
+  arabic: "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Vers quoi mène la véracité (as-Sidq) selon l\’enseignement prophétique rapporté notamment par Abdallah ibn Mas\’ud ?",
+    options: [
+      "Vers la piété (al-Birr), qui mène elle-même au Paradis",
+      "Vers la richesse matérielle immédiate",
+      "Vers l\’isolement total de la société",
+      "Vers l\’oubli de la science religieuse"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que la véracité conduit à la piété (al-Birr), et que la piété conduit au Paradis, tandis que le mensonge mène à la perversité et à l\’Enfer.",
+    ref: "Sahih al-Bukhari 6094"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "إلى ماذا يؤدي الصدق بحسب الهدي النبوي الذي رواه عبد الله بن مسعود رضي الله عنه؟",
+    options: [
+      "إلى البر، والبر يهدي إلى الجنة",
+      "إلى الثروة المادية الفورية",
+      "إلى العزلة التامة عن المجتمع",
+      "إلى نسيان العلم الشرعي"
+    ],
+    explanation: "بين النبي ﷺ أن الصدق يهدي إلى البر وأن البر يهدي إلى الجنة، وأن الرجل ليصدق حتى يكتب عند الله صديقاً.",
+    ref: "صحيح البخاري ٦٠٩٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "Where does truthfulness (as-Sidq) lead, according to the prophetic teaching narrated by Abdullah ibn Mas\’ud?",
+    options: [
+      "To righteousness (al-Birr), which in turn leads to Paradise",
+      "To immediate material wealth",
+      "To complete isolation from society",
+      "To forgetting religious knowledge"
+    ],
+    explanation: "The Prophet ﷺ explained that truthfulness leads to righteousness (al-Birr), and righteousness leads to Paradise, while falsehood leads to wickedness and the Fire.",
+    ref: "Sahih al-Bukhari 6094"
+  }
+},
+{
+  id: "adab_guest_neighbor_106",
+  difficulty: "facile",
+  arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelles belles attitudes envers le voisin et l\’invité le Prophète ﷺ associe-t-il directement à la foi en Allah et au Jour Dernier ?",
+    options: [
+      "Vendre des marchandises et compter ses gains",
+      "Voyager en groupe et observer les étoiles",
+      "Honorer son invité et ne pas nuire à son voisin",
+      "Dormir tôt et se lever à midi"
+    ],
+    explanation: "Le Prophète ﷺ a dit : « Que celui qui croit en Allah et au Jour Dernier dise du bien ou qu\’il se taise, et que celui qui croit en Allah et au Jour Dernier honore son voisin, et que celui qui croit en Allah et au Jour Dernier honore son invité. »",
+    ref: "Sahih al-Bukhari 6018"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "ما هي الأخلاق الكريمة مع الجار والضيف التي قرنها النبي ﷺ بالإيمان بالله واليوم الآخر؟",
+    options: [
+      "بيع البضائع وعد الأرباح",
+      "السفر في جماعات ومراقبة النجوم",
+      "إكرام الضيف والإحسان إلى الجار",
+      "النوم مبكراً والاستيقاظ ظهراً"
+    ],
+    explanation: "حث النبي ﷺ على إكرام الجار والضيف، وجعل ذلك من علامات الإيمان الصحيح بالله واليوم الآخر.",
+    ref: "صحيح البخاري ٦٠١٨"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What beautiful manners towards one\’s neighbor and guest did the Prophet ﷺ directly link to belief in Allah and the Last Day?",
+    options: [
+      "Selling goods and counting profits",
+      "Traveling in groups and observing the stars",
+      "Honoring one\’s guest and being good to one\’s neighbor",
+      "Sleeping early and waking up at noon"
+    ],
+    explanation: "The Prophet ﷺ taught that whoever believes in Allah and the Last Day should honor his neighbor and honor his guest.",
+    ref: "Sahih al-Bukhari 6018"
+  }
+},
+{
+  id: "adab_anger_management_107",
+  difficulty: "moyen",
+  arabic: "لَا تَغْضَبْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Un homme a demandé à plusieurs reprises au Prophète ﷺ de lui donner un conseil concis. Que lui a-t-il répondu à chaque fois ?",
+    options: [
+      "« Cours le plus vite possible ! »",
+      "« Ne te mets pas en colère ! »",
+      "« Ne parle à personne de ta journée ! »",
+      "« Mange deux fois plus ! »"
+    ],
+    explanation: "Dans un célèbre hadith rapporté par Abû Hurayra, un homme a dit : « Conseille-moi. » Le Prophète ﷺ a répondu : « Ne te mets pas en colère. » L\’homme a répété sa demande plusieurs fois, et à chaque fois le Prophète a répété : « Ne te mets pas en colère. »",
+    ref: "Sahih al-Bukhari 6116"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "طلب رجل من النبي ﷺ وصية مختصرة، فماذا كان جوابه له عندما تكرر السؤال؟",
+    options: [
+      "« اجر بأسرع ما يمكنك! »",
+      "« لا تغضب! »",
+      "« لا تكلم أحداً طوال يومك! »",
+      "« كل ضعف طعامك! »"
+    ],
+    explanation: "جاء رجل إلى النبي ﷺ فقال: أوصني، قال: «لا تغضب»، فكرر مراراً قال: «لا تغضب».",
+    ref: "صحيح البخاري ٦١١٦"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "A man repeatedly asked the Prophet ﷺ for a short and comprehensive piece of advice. What did the Prophet ﷺ reply each time?",
+    options: [
+      "\"Run as fast as you can!\"",
+      "\"Do not become angry!\"",
+      "\"Do not speak to anyone all day!\"",
+      "\"Eat twice as much!\""
+    ],
+    explanation: "In a famous narration, a man asked for advice and the Prophet ﷺ said: \"Do not become angry.\" The man repeated his request several times, and each time the Prophet replied: \"Do not become angry.\"",
+    ref: "Sahih al-Bukhari 6116"
+  }
+},
+{
+  id: "adab_gentleness_108",
+  difficulty: "moyen",
+  arabic: "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon l\’enseignement du Prophète ﷺ rapporté par Aïcha, que produit la douceur (ar-Rifq) lorsqu\’elle s\’applique à une chose ?",
+    options: [
+      "Elle la détruit et l\’affaiblit",
+      "Elle la rend compliquée et difficile",
+      "Elle n\’a aucun effet particulier",
+      "Elle l\’embellit et son absence la enlaidit"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la douceur (ar-Rifq) n\’est présente dans quelque chose que pour l\’embellir, et qu\’elle n\’en est pas retirée sans l\’enlaidir.",
+    ref: "Sahih Muslim 2594"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "بحسب توجيه النبي ﷺ الذي روته عائشة رضي الله عنها، ماذا يصنع الرفق إذا دخل في شيء؟",
+    options: [
+      "يفسده ويضعفه",
+      "يجعله معقداً وصعباً",
+      "ليس له أي تأثير خاص",
+      "يزينه ويجمعه، وما نُزع من شيء إلا شانه"
+    ],
+    explanation: "بين النبي ﷺ أن الرفق لا يكون في شيء إلا زانه، ولا يُنزع من شيء إلا شانه.",
+    ref: "صحيح مسلم ٢٥٩٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the teaching of the Prophet ﷺ narrated by Aisha, what effect does gentleness (ar-Rifq) have when applied to something?",
+    options: [
+      "It ruins and weakens it",
+      "It makes it complicated and difficult",
+      "It has no special effect",
+      "It beautifies it, and its absence makes it flawed"
+    ],
+    explanation: "The Prophet ﷺ taught that gentleness is not present in anything without adorning it, nor is it stripped from anything without leaving it tarnished.",
+    ref: "Sahih Muslim 2594"
+  }
+},

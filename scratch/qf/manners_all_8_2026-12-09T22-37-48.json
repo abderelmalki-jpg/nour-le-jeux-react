@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:37:48.827Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_01",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle belle habitude le Prophète ﷺ nous a-t-il conseillé de répandre entre nous pour propager l'amour ?",
+        "options": [
+          "Offrir des cadeaux tous les jours",
+          "Répandre le Salam (le salut)",
+          "S'aider pour les devoirs",
+          "Jouer ensemble au football"
+        ],
+        "explanation": "Le Prophète ﷺ nous a incités à propager le Salam en disant : « Vous ne croirez pas tant que vous ne vous aimerez pas. Voulez-vous que je vous indique une chose qui, si vous la faites, vous ferez naître l'amour entre vous ? Répandez le Salam entre vous. »",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي العادة الجميلة التي أمرنا النبي ﷺ بإفشائها بيننا لنشر المحبة؟",
+        "options": [
+          "إهداء الهدايا كل يوم",
+          "إفشاء السلام بيننا",
+          "مساعدة بعضنا في الواجبات",
+          "اللعب معاً في الحديقة"
+        ],
+        "explanation": "حثنا النبي ﷺ على إفشاء السلام بقوله: «لا تؤمنوا حتى تحابوا، ألا أدلكم على شيء إذا فعلتموه تحاببتم؟ أفشوا السلام بينكم».",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What wonderful habit did the Prophet ﷺ advise us to spread among one another to foster love?",
+        "options": [
+          "Giving gifts every single day",
+          "Spreading the greeting of Salam",
+          "Helping each other with homework",
+          "Playing sports together"
+        ],
+        "explanation": "The Prophet ﷺ encouraged us to spread the greeting of peace, saying: « You will not enter Paradise until you believe, and you will not believe until you love one another. Shall I guide you to something which, if you do it, you will love one another? Spread Salam among yourselves. »",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "mn_ADHKAR_02",
+      "difficulty": "facile",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que doit-on dire avant de commencer à manger ou de boire ?",
+        "options": [
+          "Al-Hamdulillah",
+          "SubhanAllah",
+          "Bismillah",
+          "Allahu Akbar"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné à Umar ibn Abi Salamah de dire Bismillah, de manger de sa main droite et de manger de ce qui est près de lui.",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا يجب أن نقول قبل أن نبدأ في الأكل أو الشرب؟",
+        "options": [
+          "الحمد لله",
+          "سبحان الله",
+          "بسم الله",
+          "الله أكبر"
+        ],
+        "explanation": "عَلَّم النبي ﷺ عمر بن أبي سلمة أن يقول «بسم الله»، وأن يأكل بيمينه، وأن يأكل مما يليه.",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What should we say before we begin eating or drinking?",
+        "options": [
+          "Al-Hamdulillah",
+          "SubhanAllah",
+          "Bismillah",
+          "Allahu Akbar"
+        ],
+        "explanation": "The Prophet ﷺ taught Umar ibn Abi Salamah to say Bismillah, eat with his right hand, and eat from what is directly in front of him.",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_SMILE_03",
+      "difficulty": "moyen",
+      "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon le Prophète ﷺ, que vaut le fait de sourire à son frère ou sa sœur en Islam ?",
+        "options": [
+          "Une aumône (Sadaqah)",
+          "Une prière surérogatoire",
+          "Le pèlerinage",
+          "Le jeûne d'un jour"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Ton sourire sur le visage de ton frère est pour toi une aumône (Sadaqah). »",
+        "ref": "Sunan Tirmidhi 1956"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "وفقاً للنبي ﷺ، ماذا يُعتبر تبسمك في وجه أخيك المسلم؟",
+        "options": [
+          "صدقة",
+          "صلاة نافلة",
+          "حجة مقبولة",
+          "صيام يوم كامل"
+        ],
+        "explanation": "قال النبي ﷺ: «تبسمك في وجه أخيك لك صدقة».",
+        "ref": "سنن الترمذي 1956"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to the Prophet ﷺ, what is smiling in the face of your Muslim brother or sister considered to be?",
+        "options": [
+          "A charity (Sadaqah)",
+          "A voluntary prayer",
+          "Hajj",
+          "Fast of a day"
+        ],
+        "explanation": "The Prophet ﷺ said: « Your smiling in the face of your brother is charity for you. »",
+        "ref": "Sunan Tirmidhi 1956"
+      }
+    },
+    {
+      "id": "mn_HOUSE_04",
+      "difficulty": "moyen",
+      "arabic": "بِسْمِ اللَّهِ وَلَجْنَا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation est recommandée lorsqu'on entre chez soi ?",
+        "options": [
+          "Bismillah wa-khalafna",
+          "Bismillah walajna wa-bismillahi kharajna",
+          "Al-Hamdulillah alladhi ahyana",
+          "Subhanallahi wa-bi-hamdih"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné d'invoquer Allah en entrant dans la maison : « Au nom d'Allah nous entrons, au nom d'Allah nous sortons, et en notre Seigneur nous placerons notre confiance. »",
+        "ref": "Sunan Abi Dawud 5096"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر المستحب قوله عند دخول البيت؟",
+        "options": [
+          "بسم الله وخلفنا",
+          "بسم الله ولجنا وبسم الله خرجنا وعلى ربنا توكلنا",
+          "الحمد لله الذي أحيانا",
+          "سبحان الله وبحمده"
+        ],
+        "explanation": "علمنا النبي ﷺ أن نقول عند دخول المنزل: «بسم الله ولجنا، وبسم الله خرجنا، وعلى ربنا توكلنا»، ثم يسلم على أهله.",
+        "ref": "سنن أبي داود 5096"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication is recommended when entering one's home?",
+        "options": [
+          "Bismillah wa-khalafna",
+          "Bismillah walajna wa-bismillahi kharajna",
+          "Al-Hamdulillah alladhi ahyana",
+          "Subhanallahi wa-bi-hamdih"
+        ],
+        "explanation": "The Prophet ﷺ taught us to say when entering the house: « In the name of Allah we enter, in the name of Allah we exit, and upon our Lord we rely. »",
+        "ref": "Sunan Abi Dawud 5096"
+      }
+    },
+    {
+      "id": "mn_SLEEP_05",
+      "difficulty": "moyen",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation prononçait le Prophète ﷺ au moment de s'endormir la nuit ?",
+        "options": [
+          "Allahumma inni as'aluka ilman nafi'a",
+          "Al-Hamdulillah alladhi at'amana",
+          "Bismika Allahumma amutu wa-ahya",
+          "A'udhu bi-kalimatillahi at-tammati"
+        ],
+        "explanation": "Hudhaifah (qu'Allah l'agrée) a rapporté que lorsque le Prophète ﷺ voulait dormir, il disait : « Ô Allah, c'est en Ton nom que je meurs et que je vis. »",
+        "ref": "Sahih al-Bukhari 6312"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر الذي كان يقوله النبي ﷺ عندما يأوي إلى فراشه للنوم؟",
+        "options": [
+          "اللهم إني أسألك علماً نافعاً",
+          "الحمد لله الذي أطعمنا",
+          "باسمك اللهم أموت وأحيا",
+          "أعوذ بكلمات الله التامات"
+        ],
+        "explanation": "عن حذيفة رضي الله عنه أن النبي ﷺ كان إذا أراد أن ينام قال: «باسمك اللهم أموت وأحيا».",
+        "ref": "صحيح البخاري 6312"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication did the Prophet ﷺ say when retiring to bed at night?",
+        "options": [
+          "Allahumma inni as'aluka ilman nafi'a",
+          "Al-Hamdulillah alladhi at'amana",
+          "Bismika Allahumma amutu wa-ahya",
+          "A'udhu bi-kalimatillahi at-tammati"
+        ],
+        "explanation": "Hudhaifah (may Allah be pleased with him) reported that when the Prophet ﷺ wanted to sleep, he would say: « In Your name, O Allah, I die and I live. »",
+        "ref": "Sahih al-Bukhari 6312"
+      }
+    },
+    {
+      "id": "mn_SICK_06",
+      "difficulty": "moyen",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait le Prophète ﷺ lorsqu'il visitait un malade ?",
+        "options": [
+          "Inna lillahi wa-inna ilayhi raji'un",
+          "Barakallahu lak",
+          "Subhanallahi wa-bi-hamdih",
+          "La ba'sa tahurun in sha' Allah"
+        ],
+        "explanation": "Ibn Abbas a rapporté que le Prophète ﷺ entrait chez un malade pour le visiter et lui disait : « Ne crains rien, c'est une purification (des péchés) si Allah le veut. »",
+        "ref": "Sahih al-Bukhari 5656"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان يقول النبي ﷺ عندما يزور المريض؟",
+        "options": [
+          "إنا لله وإنا إليه راجعون",
+          "بارك الله لك",
+          "سبحان الله وبحمده",
+          "لا بأس طهور إن شاء الله"
+        ],
+        "explanation": "عن ابن عباس رضي الله عنهما أن النبي ﷺ دخل على أعرابي يعوده فقال له: «لا بأس، طهور إن شاء الله».",
+        "ref": "صحيح البخاري 5656"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What would the Prophet ﷺ say when visiting a sick person?",
+        "options": [
+          "Inna lillahi wa-inna ilayhi raji'un",
+          "Barakallahu lak",
+          "Subhanallahi wa-bi-hamdih",
+          "La ba'sa tahurun in sha' Allah"
+        ],
+        "explanation": "Ibn Abbas reported that when the Prophet ﷺ visited a sick person, he would say: « Do not worry, it is a purification (from sins), if Allah wills. »",
+        "ref": "Sahih al-Bukhari 5656"
+      }
+    },
+    {
+      "id": "mn_HONESTY_07",
+      "difficulty": "difficile",
+      "arabic": "مَنْ غَشَّ فَلَيْسَ مِنَّا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle mise en garde le Prophète ﷺ a-t-il formulée au marché concernant l'honnêteté et la tromperie (par exemple en cachant un défaut) ?",
+        "options": [
+          "Quiconque vole perd ses biens",
+          "Quiconque nous trompe ne fait pas partie des nôtres",
+          "Le mensonge mène à la pauvreté",
+          "Le commerce sans serment est interdit"
+        ],
+        "explanation": "Le Prophète ﷺ est passé près d'un tas de nourriture, y a introduit sa main et ses doigts ont touché de l'humidité. Il a dit : « Qu'est-ce que cela, ô propriétaire de la nourriture ? » Il répondit : « Ô Messager d'Allah, la pluie l'a mouillée. » Il dit : « Ne l'aurais-tu pas mise sur le dessus afin que les gens la voient ? Quiconque nous trompe ne fait pas partie des nôtres. »",
+        "ref": "Sahih Muslim 102"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما التحذير النبوي الشديد الذي قاله النبي ﷺ لصاحب الطعام الذي أخفى العيب؟",
+        "options": [
+          "من سرق مال أخيه فقد ظلمه",
+          "من غش فليس منا",
+          "الكذب ينسف التجارة",
+          "اليمين الفاجرة تمحق الرزق"
+        ],
+        "explanation": "مر النبي ﷺ على صُبْرَة طعام فأدخل يده فيها فنالت أصابعه بللاً فقال: «ما هذا يا صاحب الطعام؟» قال: أصابته السماء يا رسول الله. قال: «أفلا جعلته فوق الطعام كي يراه الناس، من غش فليس منا».",
+        "ref": "صحيح مسلم 102"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What warning did the Prophet ﷺ give regarding honesty and deception in trade (such as hiding a defect)?",
+        "options": [
+          "Whoever steals will lose his wealth",
+          "Whoever cheats us is not one of us",
+          "Dishonesty leads to poverty",
+          "Trade without honesty has no barakah"
+        ],
+        "explanation": "The Prophet ﷺ passed by a heap of food, inserted his hand into it, and his fingers felt dampness. He said: « O owner of the food, what is this? » He replied: « Rain fell on it, O Messenger of Allah. » He said: « Why did you not put it on top of the food so that people could see it? Whoever cheats is not one of us. »",
+        "ref": "Sahih Muslim 102"
+      }
+    },
+    {
+      "id": "mn_PARENTS_08",
+      "difficulty": "difficile",
+      "arabic": "رِضَى الرَّبِّ فِي رِضَى الْوَالِدَيْنِ",
+      "correctIndex": 2,
+      "needsVerification": true,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Selon le hadith rapporté par At-Tirmidhi concernant les parents, où se trouve l'agrément d'Allah (Radwullah) ?",
+        "options": [
+          "Dans l'accomplissement des prières nocturnes",
+          "Dans l'aumône secrète",
+          "Dans l'agrément des parents",
+          "Dans l'apprentissage du Coran par cœur"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « L'agrément du Seigneur réside dans l'agrément des parents, et Sa colère réside dans la colère des parents. » (Ce hadith a des voies multiples et a été rapporté par At-Tirmidhi, Al-Hakim et Ibn Hibban).",
+        "ref": "Sunan Tirmidhi 1899"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "بحسب الحديث الذي رواه الترمذي في بر الوالدين، أين يكمن رضا الله عز وجل؟",
+        "options": [
+          "في قيام الليل الطويل",
+          "في الصدقة الخفية",
+          "في رضا الوالدين",
+          "في حفظ القرآن كاملاً"
+        ],
+        "explanation": "قال النبي ﷺ: «رضا الرب في رضا الوالد، وسخط الرب في سخط الوالد». (رواه الترمذي وصححه ابن حبان والحاكم).",
+        "ref": "سنن الترمذي 1899"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "According to the hadith narrated by At-Tirmidhi regarding parents, where does the pleasure of the Lord lie?",
+        "options": [
+          "In performing night prayers",
+          "In giving charity in secret",
+          "In the pleasure of the parents",
+          "In memorizing the entire Quran"
+        ],
+        "explanation": "The Prophet ﷺ said: « The pleasure of the Lord is in the pleasure of the parents, and the displeasure of the Lord is in the displeasure of the parents. »",
+        "ref": "Sunan Tirmidhi 1899"
+      }
+    }
+  ],
+  "rejected": []
+}

@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-37-35)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "mn_SALAM_FAMILLE_838930",
+  difficulty: "facile",
+  arabic: "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle est l\’une des recommandations prophétiques les plus importantes pour répandre l\’amour entre les musulmans ?",
+    options: [
+      "Crier dans la rue",
+      "Répandre le salam (la salutation) entre nous",
+      "Ne parler qu\’à sa famille",
+      "Éviter de sourire aux inconnus"
+    ],
+    explanation: "Le Prophète ﷺ nous a encouragés à répandre le salam (dire As-salamu \’alaykum) afin de propager l\’amour et la paix au sein de la communauté.",
+    ref: "Sahih Muslim 54"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هي إحدى الوصايا النبوية العظيمة لنشر المحبة بين المسلمين؟",
+    options: [
+      "الصراخ في الشارع",
+      "إفشاء السلام بينكم",
+      "التحدث فقط مع العائلة",
+      "تجنب الابتسام للغرباء"
+    ],
+    explanation: "حثنا النبي ﷺ على إفشاء السلام لنشر المحبة والسلام بين أفراد المجتمع.",
+    ref: "صحيح مسلم 54"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is one of the important prophetic recommendations to spread love among Muslims?",
+    options: [
+      "Shouting in the street",
+      "Spreading As-Salam (greetings) amongst yourselves",
+      "Speaking only to family members",
+      "Avoiding smiling at strangers"
+    ],
+    explanation: "The Prophet ﷺ encouraged us to spread the greeting of peace (As-salamu \’alaykum) to foster love and harmony in the community.",
+    ref: "Sahih Muslim 54"
+  }
+},
+{
+  id: "mn_REPAS_BISMILLAH_838930",
+  difficulty: "facile",
+  arabic: "كُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que doit dire un musulman avant de commencer à manger ?",
+    options: [
+      "Al-Hamdulillah",
+      "Subhanallah",
+      "Bismillah",
+      "Allahu Akbar"
+    ],
+    explanation: "Il est Sunnah de prononcer le nom d\’Allah (Bismillah) au début du repas, et de dire \’Bismillah wa fi awwalihi wa akhirih\’ si l\’on a oublié.",
+    ref: "Sahih al-Bukhari 5376"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا يقول المسلم قبل أن يبدأ في تناول الطعام؟",
+    options: [
+      "الحمد لله",
+      "سبحان الله",
+      "بسم الله",
+      "الله أكبر"
+    ],
+    explanation: "من السنة ذكر اسم الله (بسم الله) عند بدء الطعام، وإذا نسي في أوله فليقل: بسم الله في أوله وآخره.",
+    ref: "صحيح البخاري 5376"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What should a Muslim say before starting to eat?",
+    options: [
+      "Al-Hamdulillah",
+      "Subhanallah",
+      "Bismillah",
+      "Allahu Akbar"
+    ],
+    explanation: "It is the Sunnah to mention Allah\’s name (Bismillah) at the beginning of eating, and say \’Bismillah wa fi awwalihi wa akhirih\’ if one forgets initially.",
+    ref: "Sahih al-Bukhari 5376"
+  }
+},
+{
+  id: "mn_SORTIE_MAISON_838930",
+  difficulty: "moyen",
+  arabic: "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation est recommandée en sortant de chez soi ?",
+    options: [
+      "Bismillahi, tawakkaltu \’alal-Lah, la hawla wa la quwwata illa billah",
+      "Al-Hamdulillahil-ladhi at\’amana",
+      "Subhanallahi wa bihamdihi",
+      "Allahumma inni as\’aluka \’ilman nafi\’an"
+    ],
+    explanation: "En sortant de la maison, dire cette invocation place la personne sous la protection d\’Allah et indique qu\’elle s\’en remet entièrement à Lui.",
+    ref: "Sunan Abu Dawud 5095"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الذكر المستحب عند الخروج من البيت؟",
+    options: [
+      "بسم الله، توكلت على الله، لا حول ولا قوة إلا بالله",
+      "الحمد لله الذي أطعمنا",
+      "سبحان الله وبحمده",
+      "اللهم إني أسألك علماً نافعاً"
+    ],
+    explanation: "عند الخروج من المنزل، يحفظ هذا الذكر العبد ويجعله في حفظ الله ورعايته بتوكل عليه سبحانه.",
+    ref: "سنن أبي داود 5095"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is the recommended supplication when leaving the house?",
+    options: [
+      "Bismillahi, tawakkaltu \’alal-Lah, la hawla wa la quwwata illa billah",
+      "Al-Hamdulillahil-ladhi at\’amana",
+      "Subhanallahi wa bihamdihi",
+      "Allahumma inni as\’aluka \’ilman nafi\’an"
+    ],
+    explanation: "When leaving home, reciting this du\’a places a person under Allah\’s protection and shows complete reliance on Him.",
+    ref: "Sunan Abu Dawud 5095"
+  }
+},
+{
+  id: "mn_SOMMEIL_ADHKAR_838930",
+  difficulty: "moyen",
+  arabic: "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que disait le Prophète ﷺ au moment de se coucher le soir ?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismika Allahumma amutu wa ahya",
+      "Subhanallah (33 fois)",
+      "La ilaha illa Anta subhanaka"
+    ],
+    explanation: "Le Prophète ﷺ plaçait sa main sous sa joue et disait : \’Bismika Allahumma amutu wa ahya\’ (En Ton nom, ô Allah, je meurs et je vis).",
+    ref: "Sahih al-Bukhari 6314"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا كان يقول النبي ﷺ عندما يأوي إلى فراشه ليلاً؟",
+    options: [
+      "الحمد لله",
+      "باسمك اللهم أموت وأحيا",
+      "سبحان الله (٣٣ مرة)",
+      "لا إله إلا أنت سبحانك"
+    ],
+    explanation: "كان النبي ﷺ يضع يده تحت خده ويقول: «باسمك اللهم أموت وأحيا».",
+    ref: "صحيح البخاري 6314"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What did the Prophet ﷺ say when going to bed at night?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismika Allahumma amutu wa ahya",
+      "Subhanallah (33 times)",
+      "La ilaha illa Anta subhanaka"
+    ],
+    explanation: "The Prophet ﷺ would place his hand under his cheek and say: \’In Your name, O Allah, I die and I live.\’",
+    ref: "Sahih al-Bukhari 6314"
+  }
+},
+{
+  id: "mn_VERIDICITE_PAROLE_838930",
+  difficulty: "moyen",
+  arabic: "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Selon le hadith, vers quoi mène la véracité (le fait de dire la vérité) ?",
+    options: [
+      "Vers la peur",
+      "Vers le mensonge",
+      "Vers la piété (al-birr)",
+      "Vers la solitude"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la véracité mène à la piété, et que la piété mène au Paradis.",
+    ref: "Sahih al-Bukhari 6094"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "بحسب الحديث الشريف، إلى ماذا يهدي الصدق؟",
+    options: [
+      "إلى الخوف",
+      "إلى الكذب",
+      "إلى البر",
+      "إلى الوحدة"
+    ],
+    explanation: "علمنا النبي ﷺ أن الصدق يهدي إلى البر، وأن البر يهدي إلى الجنة.",
+    ref: "صحيح البخاري 6094"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "According to the hadith, what does truthfulness lead to?",
+    options: [
+      "Fear",
+      "Falsehood",
+      "Righteousness (al-birr)",
+      "Loneliness"
+    ],
+    explanation: "The Prophet ﷺ taught that truthfulness leads to righteousness, and righteousness leads to Paradise.",
+    ref: "Sahih al-Bukhari 6094"
+  }
+},
+{
+  id: "mn_VISITE_MALADE_838930",
+  difficulty: "difficile",
+  arabic: "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation le Prophète ﷺ prononçait-il lorsqu\’il visitait un malade ?",
+    options: [
+      "Allahumma Rabban-nas, adhhibil-ba\’s...",
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Inna lillahi wa inna ilayhi raji\’un",
+      "Hasbunallahu wa ni\’mal-wakil"
+    ],
+    explanation: "En visitant un malade, le Prophète ﷺ le réconfortait souvent en disant : \’La ba\’sa tahurun in sha\’ Allah\’ (Pas de mal, c\’est une purification si Allah le veut).",
+    ref: "Sahih al-Bukhari 5656"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الدعاء الذي كان النبي ﷺ يقوله عند عيادة المريض؟",
+    options: [
+      "اللهم رب الناس أذهب البأس...",
+      "لا بأس طهور إن شاء الله",
+      "إنا لله وإنا إليه راجعون",
+      "حسبنا الله ونعم الوكيل"
+    ],
+    explanation: "عند زيارة المريض، كان النبي ﷺ يواسيه بقوله: «لا بأس طهور إن شاء الله».",
+    ref: "صحيح البخاري 5656"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What du\’a did the Prophet ﷺ say when visiting a sick person?",
+    options: [
+      "Allahumma Rabban-nas, adhhibil-ba\’s...",
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Inna lillahi wa inna ilayhi raji\’un",
+      "Hasbunallahu wa ni\’mal-wakil"
+    ],
+    explanation: "When visiting the sick, the Prophet ﷺ would comfort them by saying: \’No harm, it is a purification, if Allah wills.\’",
+    ref: "Sahih al-Bukhari 5656"
+  }
+},
+{
+  id: "mn_PLUIE_INVOCATION_838930",
+  difficulty: "difficile",
+  arabic: "اللَّهُمَّ صَيِّبًا نَافِعًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que disait le Prophète ﷺ en voyant la pluie tomber ?",
+    options: [
+      "Allahumma sayyiban nafi\’an",
+      "Subhanallahi wa bihamdihi",
+      "Allahumma innaka \’afuwwun tuhibbul-\’afwa",
+      "Al-Hamdulillahil-ladhi bini\’matihi tatimmus-salihat"
+    ],
+    explanation: "Lorsque la pluie tombait, le Prophète ﷺ invoquait Allah en disant \’Allahumma sayyiban nafi\’an\’ (Ô Allah, répands une pluie abondante et bénéfique).",
+    ref: "Sahih al-Bukhari 1032"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا كان يقول النبي ﷺ إذا رأى المطر ينزل؟",
+    options: [
+      "اللهم صيباً نافعاً",
+      "سبحان الله وبحمده",
+      "اللهم إنك عفو تحب العفو فاعف عني",
+      "الحمد لله الذي بنعمته تتم الصالحات"
+    ],
+    explanation: "عند نزول المطر، كان النبي ﷺ يدعو قائلاً: «اللهم صيباً نافعاً».",
+    ref: "صحيح البخاري 1032"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What did the Prophet ﷺ say when he saw the rain falling?",
+    options: [
+      "Allahumma sayyiban nafi\’an",
+      "Subhanallahi wa bihamdihi",
+      "Allahumma innaka \’afuwwun tuhibbul-\’afwa",
+      "Al-Hamdulillahil-ladhi bini\’matihi tatimmus-salihat"
+    ],
+    explanation: "When rain fell, the Prophet ﷺ would supplicate: \’O Allah, (bring) beneficial rain clouds.\’",
+    ref: "Sahih al-Bukhari 1032"
+  }
+},
+{
+  id: "mn_SALUTATION_ASSEMBLEE_838930",
+  difficulty: "difficile",
+  arabic: "فَلَا يُسَلِّمْ إِحْدَاهُمَا دُونَ الْأُخْرَى",
+  correctIndex: 3,
+  needsVerification: true,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "D\’après les règles de bienséance (adab) de l\’assemblée, que doit faire une personne lorsqu\’elle arrive ou qu\’elle quitte un groupe ?",
+    options: [
+      "Partir en silence pour ne pas déranger",
+      "Saluer uniquement son meilleur ami",
+      "Dire au revoir sans mentionner le salam",
+      "Passer le salam en arrivant et en repartant"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que le premier salut n\’est pas plus en droit que le dernier, c\’est-à-dire qu\’il convient de saluer l\’assemblée à l\’arrivée et au départ.",
+    ref: "Sunan Tirmidhi 2706"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "وفقاً لأداب المجالس، ماذا ينبغي للمسلم إذا أتى مجلساً أو أراد الانصراف منه؟",
+    options: [
+      "الانصراف في صمت لئلا يزعج أحداً",
+      "السلام على صديقه المقرب فقط",
+      "الوداع دون ذكر السلام",
+      "أن يسلم إذا دخل وإذا خرج"
+    ],
+    explanation: "علمنا النبي ﷺ أن التحية عند الدخول والخروج من الآداب العظيمة للمجالس.",
+    ref: "سنن الترمذي 2706"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "According to the etiquette of gatherings, what should a person do when arriving at or leaving a gathering?",
+    options: [
+      "Leave quietly so as not to disturb anyone",
+      "Greet only their best friend",
+      "Say goodbye without mentioning the salam",
+      "Give the salam upon arriving and upon leaving"
+    ],
+    explanation: "The Prophet ﷺ taught that the greeting upon leaving is no less important than the greeting upon arrival.",
+    ref: "Sunan Tirmidhi 2706"
+  }
+},

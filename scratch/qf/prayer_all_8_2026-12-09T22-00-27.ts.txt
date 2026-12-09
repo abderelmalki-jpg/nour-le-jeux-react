@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-00-27)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILLIERS_ISLAM_712849",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le célèbre hadith rapporté par le Prophète ﷺ, combien de piliers fondamentaux constituent l\’islam ?",
+    options: [
+      "Quatre piliers",
+      "Cinq piliers",
+      "Six piliers",
+      "Sept piliers"
+    ],
+    explanation: "L\’islam est bâti sur cinq piliers essentiels, dont le premier est l\’attestation de foi et le deuxième est l\’accomplissement de la prière.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "على كم مبنى أو ركن أساسي بُني الإسلام بحسب الحديث الشريف؟",
+    options: [
+      "أربعة أركان",
+      "خمسة أركان",
+      "ستة أركان",
+      "سبعة أركان"
+    ],
+    explanation: "بُني الإسلام على خمسة أركان أساسية، أولها الشهادتان وأخبرها الحج، ومن أعظمها إقام الصلاة.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the famous hadith of the Prophet ﷺ, upon how many fundamental pillars is Islam built?",
+    options: [
+      "Four pillars",
+      "Five pillars",
+      "Six pillars",
+      "Seven pillars"
+    ],
+    explanation: "Islam is built upon five essential pillars, the first being the testimony of faith and the second being the establishment of prayer.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_QIBLA_MADINA_384920",
+  difficulty: "moyen",
+  arabic: "صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "À l\’arrivée du Prophète ﷺ à Médine, vers quelle direction les musulmans ont-ils prié pendant environ 16 ou 17 mois avant que la direction ne change vers la Kaaba ?",
+    options: [
+      "Vers l\’Est",
+      "Vers la Kaaba à La Mecque",
+      "Vers Bayt al-Maqdis à Jérusalem",
+      "Vers le Yémen"
+    ],
+    explanation: "Le Prophète ﷺ a prié en direction de Bayt al-Maqdis (Jérusalem) durant seize ou dix-sept mois après son arrivée à Médine, tout en désirant se tourner vers la Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "إلى أي وجهة كان النبي ﷺ يصلي في بداية قدومه إلى المدينة لمدة ستة عشر أو سبعة عشر شهراً؟",
+    options: [
+      "نحو المشرق",
+      "نحو الكعبة المشرفة",
+      "نحو بيت المقدس",
+      "نحو اليمن"
+    ],
+    explanation: "صلى النبي ﷺ نحو بيت المقدس ستة عشر أو سبعة عشر شهراً قبل أن تتحول القبلة إلى الكعبة بمكة المكرمة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "When the Prophet ﷺ arrived in Medina, towards which direction did Muslims pray for about 16 or 17 months before the direction was changed to the Kaaba?",
+    options: [
+      "Towards the East",
+      "Towards the Kaaba in Mecca",
+      "Towards Bayt al-Maqdis in Jerusalem",
+      "Towards Yemen"
+    ],
+    explanation: "The Prophet ﷺ prayed facing Bayt al-Maqdis (Jerusalem) for sixteen or seventeen months after coming to Medina, while wishing to face the Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLAT_AL_QADR_592031",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que promet le Prophète ﷺ à celui qui passe la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense divine ?",
+    options: [
+      "Le pardon de ses péchés passés",
+      "Un palais au Paradis le jour même",
+      "La garantie de ne plus jamais commettre d\’erreur",
+      "L\’exaucement immédiat de tous ses vœux mondains"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que quiconque se lève pour prier la nuit du destin avec foi et recueillement obtiendra le pardon de ses péchés antérieurs.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما الجزاء الذي نالته من قامت ليلة القدر إيماناً واحتساباً بحسب الحديث الصحيح؟",
+    options: [
+      "غفر له ما تقدم من ذنبه",
+      "بُني له قصر في الجنة فوراً",
+      "رأى الملائكة يقظة",
+      "استُجيبت دعوته في الحال"
+    ],
+    explanation: "أخبر النبي ﷺ أن من قام ليلة القدر إيماناً واحتساباً غفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does the Prophet ﷺ promise to the one who spends the Night of Decree (Laylat al-Qadr) in prayer with sincere faith and seeking Allah\’s reward?",
+    options: [
+      "Forgiveness for his past sins",
+      "A palace in Paradise instantly",
+      "Immunity from ever making a mistake again",
+      "The immediate granting of all worldly wishes"
+    ],
+    explanation: "The Prophet ﷺ stated that whoever establishes prayers on the Night of Qadr out of sincere faith and hoping for Allah\’s reward will have all their past sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_WUDU_OBLIGATION_948201",
+  difficulty: "facile",
+  arabic: "لاَ يَقْبَلُ اللَّهُ صَلاَةَ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Parmi les propositions suivantes, laquelle annule les ablutions (wudu) et oblige à les refaire avant de prier ?",
+    options: [
+      "Manger un fruit frais",
+      "Boire de l\’eau",
+      "L\’émission de gaz ou l\’appel natural (sorties des voies)",
+      "Parler avec un ami"
+    ],
+    explanation: "Les petites impuretés (comme les gaz, l\’urine ou les selles) annulent les ablutions, conformément aux enseignements prophétiques.",
+    ref: "Sahih al-Bukhari 135"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "أي من الأمور الآتية ينقض الوضوء ويوجب إعادته قبل الصلاة؟",
+    options: [
+      "أكل فاكهة طازجة",
+      "شرب الماء البارد",
+      "خروج الريح أو قضاء الحاجة",
+      "التحدث مع صديق بصوت هادئ"
+    ],
+    explanation: "نواقض الوضوء المعروفة تتضمن الخارج من السبيلين كالبول والغائط والريح.",
+    ref: "صحيح البخاري ١٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Among the following options, which one invalidates ablution (wudu) and requires renewing it before prayer?",
+    options: [
+      "Eating fresh fruit",
+      "Drinking water",
+      "Passing gas or relieving oneself",
+      "Talking with a friend"
+    ],
+    explanation: "Minor impurities (such as passing gas, urine, or stool) invalidate ablution, in accordance with prophetic teachings.",
+    ref: "Sahih al-Bukhari 135"
+  }
+},
+{
+  id: "pr_RAMADAN_QIYAM_492018",
+  difficulty: "moyen",
+  arabic: "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que gagne le croyant qui accomplit les prières de nuit pendant le mois de Ramadan (Tarawih) avec foi et piété ?",
+    options: [
+      "Un grand trésor sur terre",
+      "Le pardon de ses péchés antérieurs",
+      "La certitude d\’être le premier au Paradis",
+      "La science de tous les hadiths"
+    ],
+    explanation: "Le Prophète ﷺ a promis le pardon des péchés passés à celui qui se lève pour prier les nuits de Ramadan avec foi et espérance de la rétribution divine.",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا ينال المسلم الذي يقوم ليالي رمضان (كالترواح وغيرها) إيماناً واحتساباً؟",
+    options: [
+      "كنزاً من الذهب والفضة",
+      "غفر له ما تقدم من ذنبه",
+      "طول العمر في طاعة الله",
+      "حفظ القرآن كاملاً في يوم واحد"
+    ],
+    explanation: "بشر النبي ﷺ القائمين في رمضان إيماناً واحتساباً بغفران ما تقدم من ذنوبهم.",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does the believer gain who performs the night prayers during the month of Ramadan (Tarawih) with faith and sincerity?",
+    options: [
+      "A great treasure on earth",
+      "Forgiveness for their past sins",
+      "The certainty of entering Paradise first",
+      "Knowledge of all hadiths"
+    ],
+    explanation: "The Prophet ﷺ promised forgiveness of past sins to whoever establishes prayers during the nights of Ramadan faithfully and seeking Allah\’s reward.",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_TAYAMMUM_COND_849201",
+  difficulty: "difficile",
+  arabic: "فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans quelle situation précise l\’Islam autorise-t-il le croyant à recourir au tayammum (ablution sèche avec de la terre propre) ?",
+    options: [
+      "Lorsqu\’on est simplement fatigué de se lever",
+      "Quand l\’eau est trop fraîche mais facilement accessible",
+      "En l\’absence d\’eau ou en cas d\’incapacité médicale à l\’utiliser",
+      "Uniquement pendant les voyages en avion"
+    ],
+    explanation: "Le tayammum est une alternative légale accordée en cas d\’absence d\’eau ou d\’impossibilité d\’en faire usage pour se purifier.",
+    ref: "Coran 4:43 et Sahih al-Bukhari 344"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "في أي حالة شرعية يُباح للمسلم اللجوء إلى التيمم (الطهارة بالصعيد الطيب)؟",
+    options: [
+      "عند الشعور بالكسل عن الوضوء بالماء",
+      "إذا كان الماء بارداً جداً مع توفره في المنزل",
+      "عند عدم وجود الماء أو العجز عن استعماله لمرض",
+      "فقط أثناء السفر بالطائرات الحديثة"
+    ],
+    explanation: "يُشرع التيمم بديلاً عن الوضوء أو الغسل عند فقد الماء أو الخضوع لضرر صحي يمنع استعماله.",
+    ref: "سورة النساء: 43 وصحيح البخاري 344"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In which specific situation does Islam permit a believer to resort to tayammum (dry ablution with clean earth)?",
+    options: [
+      "When feeling too lazy to get up",
+      "When the water is a bit chilly but easily accessible",
+      "In the absence of water or due to a medical inability to use it",
+      "Only during modern airplane travels"
+    ],
+    explanation: "Tayammum is a lawful alternative granted when water is unavailable or when one is unable to use it for purification purposes.",
+    ref: "Quran 4:43 & Sahih al-Bukhari 344"
+  }
+},
+{
+  id: "pr_MOSQUE_ADAB_291048",
+  difficulty: "facile",
+  arabic: "فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que recommande le Prophète ﷺ à toute personne qui entre dans la mosquée avant de s\’asseoir ?",
+    options: [
+      "D\’accomplir deux unités de prière (tahiyyat al-masjid)",
+      "De saluer tout le monde à haute voix",
+      "De boire une gorgée d\’eau",
+      "De lire immédiatement le Coran en position debout"
+    ],
+    explanation: "Selon la sunna, lorsqu\’un d\’entre vous entre à la mosquée, qu\’il ne s\’assoie pas avant d\’avoir prié deux raka\’at.",
+    ref: "Sahih al-Bukhari 444"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ماذا يُستحب للمسلم أن يفعله إذا دخل المسجد بحسب السنة النبوية قبل أن يجلس؟",
+    options: [
+      "أن يصلي ركعتين (تحية المسجد)",
+      "أن يسلم بصوت مرتفع على الحاضرين",
+      "أن يشرب من الماء المبرد",
+      "أن يبدأ بقراءة القرآن واقفاً"
+    ],
+    explanation: "إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين، كما ثبت في الأحاديث الصحيحة.",
+    ref: "صحيح البخاري ٤٤٤"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What does the Prophet ﷺ recommend for anyone entering the mosque before they sit down?",
+    options: [
+      "To pray two units of prayer (tahiyyat al-masjid)",
+      "To greet everyone out loud",
+      "To drink a sip of water",
+      "To immediately start reading the Quran while standing"
+    ],
+    explanation: "According to the Sunnah, when any of you enters the mosque, he should not sit down until he has prayed two raka\’at.",
+    ref: "Sahih al-Bukhari 444"
+  }
+},
+{
+  id: "pr_JAMA_A_VIRTUE_581930",
+  difficulty: "moyen",
+  arabic: "صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle est la supériorité de la prière en groupe (jama\’a) par rapport à la prière accomplie seule, selon l\’indication prophétique authentique ?",
+    options: [
+      "Elle est égale en récompense",
+      "Elle vaut deux fois plus",
+      "Elle vaut dix fois plus",
+      "Elle dépasse la prière individuelle de vingt-sept degrés"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la prière en congrégation surpasse la prière solitaire de vingt-sept degrés.",
+    ref: "Sahih al-Bukhari 645"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "بكم درجة تفضل صلاة الجماعة صلاة الفرد الواحد بحسب ما ثبت في الصحيحين؟",
+    options: [
+      "بدرجة واحدة",
+      "بخمس درجات",
+      "بعشر درجات",
+      "بسبع وعشرين درجة"
+    ],
+    explanation: "أخبر النبي ﷺ أن صلاة الجماعة تفضل صلاة الفذ بسبع وعشرين درجة.",
+    ref: "صحيح البخاري ٦٤٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "How much superior is the congregational prayer (jama\’a) compared to praying alone, according to authentic prophetic teachings?",
+    options: [
+      "It is equal in reward",
+      "It is worth twice as much",
+      "It is worth ten times more",
+      "It surpasses praying alone by twenty-seven degrees"
+    ],
+    explanation: "The Prophet ﷺ taught that praying in congregation outperforms praying individually by twenty-seven degrees.",
+    ref: "Sahih al-Bukhari 645"
+  }
+},

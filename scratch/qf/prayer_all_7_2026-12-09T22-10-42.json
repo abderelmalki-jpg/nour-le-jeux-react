@@ -1,0 +1,316 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prayer",
+  "generatedAt": "2026-12-09T22:10:42.941Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 7,
+    "generated": 7,
+    "valid": 7,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pr_PILLARS_1_228638",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Selon le hadith sur les piliers de l'islam, à quelle place se trouve l'accomplissement de la prière après l'attestation de foi ?",
+        "options": [
+          "En deuxième position",
+          "En première position",
+          "En troisième position",
+          "En quatrième position"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que l'islam repose sur cinq piliers, plaçant la prière (as-salat) juste après les deux attestations de foi (shahadatayn).",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "حسب حديث بني الإسلام على خمس، في أي مرتبة تأتي إقامة الصلاة بعد الشهادتين؟",
+        "options": [
+          "في المرتبة الثانية",
+          "في المرتبة الأولى",
+          "في المرتبة الثالثة",
+          "في المرتبة الرابعة"
+        ],
+        "explanation": "بين النبي صلى الله عليه وسلم أن الإسلام بني على خمس، وجعل إقامة الصلاة مباشرة بعد الشهادتين.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "According to the hadith on the foundations of Islam, in which position is the establishment of prayer mentioned after the testimony of faith?",
+        "options": [
+          "In second position",
+          "In first position",
+          "In third position",
+          "In fourth position"
+        ],
+        "explanation": "The Prophet ﷺ taught that Islam is built upon five pillars, placing the prayer right after the testimony of faith.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "pr_NIGHT_QADR_228638",
+      "difficulty": "moyen",
+      "arabic": "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Quelle est la promesse rapportée pour celui qui veille la nuit du destin (Laylat al-Qadr) en prière avec foi et espérance de la récompense ?",
+        "options": [
+          "L'augmentation de ses biens ici-bas",
+          "Le pardon de ses péchés passés",
+          "L'exaucement immédiat de tous ses vœux mondains",
+          "Un palais construit en or au Paradis"
+        ],
+        "explanation": "Le Messager d'Allah ﷺ a indiqué que quiconque passe la nuit d'al-Qadr en prière avec foi et recueillement se voit pardonner ses péchés passés.",
+        "ref": "Sahih al-Bukhari 35"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما الجزاء الوارد لمن قام ليلة القدر إيمانًا واحتسابًا؟",
+        "options": [
+          "الزيادة في الرزق الدنيوي",
+          "غفران ما تقدم من ذنبه",
+          "استجابة جميع الدعوات الدنيوية فوراً",
+          "بناء قصر من ذهب في الجنة"
+        ],
+        "explanation": "أخبر النبي صلى الله عليه وسلم أن من قام ليلة القدر إيمانًا واحتسابًا غفر له ما تقدم من ذنبه.",
+        "ref": "صحيح البخاري ٣٥"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What is the reward mentioned for the one who spends the night of Al-Qadr in prayer out of faith and seeking Allah's reward?",
+        "options": [
+          "An increase in worldly wealth",
+          "Forgiveness of his past sins",
+          "Immediate fulfillment of all worldly wishes",
+          "A palace built of gold in Paradise"
+        ],
+        "explanation": "The Messenger of Allah ﷺ stated that whoever spends the night of Al-Qadr in prayer with sincere faith and hope of reward will have his past sins forgiven.",
+        "ref": "Sahih al-Bukhari 35"
+      }
+    },
+    {
+      "id": "pr_QIBLA_HIST_228638",
+      "difficulty": "difficile",
+      "arabic": "وَكَانَ يُعْجِبُهُ أَنْ تَكُونَ قِبْلَتُهُ قِبَلَ الْكَعْبَةِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Vers quelle direction le Prophète ﷺ a-t-il prié pendant environ seize ou dix-sept mois après son arrivée à Médine, avant que la direction ne soit changée vers la Kaaba ?",
+        "options": [
+          "Vers l'Est (le soleil levant)",
+          "Vers le mont Uhud",
+          "Vers Bayt al-Maqdis (Jérusalem)",
+          "Vers la grotte de Hira"
+        ],
+        "explanation": "Le Prophète ﷺ a prié en direction de Bayt al-Maqdis (Jérusalem) durant seize ou dix-sept mois à Médine, tout en aimant que sa direction devienne la Kaaba.",
+        "ref": "Sahih al-Bukhari 40"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "إلى أي جهة كان النبي صلى الله عليه وسلم يصلي لمدة ستة عشر أو سبعة عشر شهراً بعد قدومه المدينة قبل تحويل القبلة إلى الكعبة؟",
+        "options": [
+          "نحو المشرق",
+          "نحو جبل أحد",
+          "نحو بيت المقدس",
+          "نحو غار حراء"
+        ],
+        "explanation": "صلى النبي صلى الله عليه وسلم نحو بيت المقدس ستة عشر أو سبعة عشر شهراً، وكان يحب أن تكون قبلته نحو الكعبة.",
+        "ref": "صحيح البخاري ٤٠"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "Towards which direction did the Prophet ﷺ pray for about sixteen or seventeen months after arriving in Madinah, before the direction was changed towards the Kaaba?",
+        "options": [
+          "Towards the East",
+          "Towards Mount Uhud",
+          "Towards Bayt al-Maqdis (Jerusalem)",
+          "Towards the Cave of Hira"
+        ],
+        "explanation": "The Prophet ﷺ prayed facing Bayt al-Maqdis (Jerusalem) for sixteen or seventeen months in Madinah, while wishing for his direction to be the Kaaba.",
+        "ref": "Sahih al-Bukhari 40"
+      }
+    },
+    {
+      "id": "pr_RAMADAN_QIYAM_228638",
+      "difficulty": "moyen",
+      "arabic": "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Quel est le fruit spirituel de l'accomplissement des prières de nuit pendant le mois de Ramadan avec foi et espérance de la rétribution divine ?",
+        "options": [
+          "Le pardon des péchés antérieurs",
+          "L'exemption de jeûner le reste de l'année",
+          "L'obtention automatique du statut de prophète",
+          "La garantie de ne jamais ressentir la faim"
+        ],
+        "explanation": "D'après Abou Houreira, le Prophète ﷺ a annoncé que celui qui veille les nuits de Ramadan dans la prière avec foi et sincerité obtient le pardon de ses péchés passés.",
+        "ref": "Sahih al-Bukhari 37"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ما الأجر المترتب على قيام ليالي رمضان إيمانًا واحتسابًا كما جاء في السنة؟",
+        "options": [
+          "غفران ما تقدم من الذنب",
+          "الإعفاء من صيام ما تبقى من العام",
+          "نيل درجة النبوة مباشرة",
+          "ضمان عدم الشعور بالجوع أبداً"
+        ],
+        "explanation": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال: «من قام رمضان إيمانًا واحتسابًا غفر له ما تقدم من ذنبه».",
+        "ref": "صحيح البخاري ٣٧"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What is the spiritual outcome of establishing night prayers during Ramadan with faith and seeking reward from Allah?",
+        "options": [
+          "Forgiveness of previous sins",
+          "Exemption from fasting the rest of the year",
+          "Automatic attainment of prophetic rank",
+          "Guarantee of never feeling hungry"
+        ],
+        "explanation": "According to Abu Hurairah, the Prophet ﷺ stated that whoever establishes prayers during the nights of Ramadan with faith and sincerity has his past sins forgiven.",
+        "ref": "Sahih al-Bukhari 37"
+      }
+    },
+    {
+      "id": "pr_WUDU_BASICS_228638",
+      "difficulty": "facile",
+      "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Selon le Coran dans la sourate Al-Ma'idah (5:6), que doit-on faire avant de se lever pour la prière si l'on n'est pas en état de pureté ?",
+        "options": [
+          "Boire de l'eau pure",
+          "Dormir un court instant",
+          "Se laver le visage, les mains jusqu'aux coudes, s'essuyer la tête et se laver les pieds jusqu'aux chevilles",
+          "Faire uniquement une invocation verbale"
+        ],
+        "explanation": "Le verset 6 de la sourate Al-Ma'idah détaille les obligations essentielles des ablutions (wudu) avant d'accomplir la prière.",
+        "ref": "Coran 5:6"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "حسب سورة المائدة (الآية 6)، ماذا يجب على المؤمن فعله إذا قام إلى الصلاة وليس على طهارة؟",
+        "options": [
+          "شرب الماء الطاهر",
+          "النوم لفترة قصيرة",
+          "غسل الوجوه والأيدي إلى المرافق ومسح الرؤوس وأرجلهم إلى الكعبين",
+          "الاكتفاء بالدعاء اللفظي فقط"
+        ],
+        "explanation": "أوضحت الآية الكريمة من سورة المائدة الفروض الأساسية للوضوء قبل الشروع في الصلاة.",
+        "ref": "القرآن الكريم 5:6"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "According to Surah Al-Ma'idah (5:6), what must a believer do before standing up for prayer if they are not in a state of purity?",
+        "options": [
+          "Drink pure water",
+          "Take a short nap",
+          "Wash their faces, hands up to the elbows, wipe their heads, and wash their feet up to the ankles",
+          "Simply make a verbal supplication"
+        ],
+        "explanation": "Verse 6 of Surah Al-Ma'idah details the essential obligations of ablution (wudu) before performing the prayer.",
+        "ref": "Quran 5:6"
+      }
+    },
+    {
+      "id": "pr_MOSQUE_ADAB_228638",
+      "difficulty": "moyen",
+      "arabic": "فَلَا يَجْلِسْ حَتَّى يُصَلِّيَ رَكْعَتَيْنِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Que recommande vivement le Prophète ﷺ à toute personne qui entre dans la mosquée avant de s'asseoir ?",
+        "options": [
+          "De saluer à haute voix toute l'assemblée",
+          "D'accomplir deux unités de prière (tahiyyat al-masjid)",
+          "De réciter entièrement une sourate du Coran",
+          "De boire de l'eau de Zamzam si elle est disponible"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que lorsqu'un d'entre vous entre à la mosquée, qu'il ne s'assoie point avant d'avoir prié deux unités (rak'atayn).",
+        "ref": "Sahih al-Bukhari 444"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "ماذا سنت سنة النبي صلى الله عليه وسلم لمن يدخل المسجد قبل أن يجلس؟",
+        "options": [
+          "أن يسلم بصوت عال على الحاضرين",
+          "أن يصلي ركعتين (تحية المسجد)",
+          "أن يقرأ سورة كاملة من القرآن",
+          "أن يشرب من ماء زمزم إن وجد"
+        ],
+        "explanation": "أمر النبي صلى الله عليه وسلم الداخل إلى المسجد ألا يجلس حتى يصلي ركعتين تحية للمسجد.",
+        "ref": "صحيح البخاري ٤٤٤"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "What does the Prophet ﷺ strongly recommend for someone who enters the mosque before sitting down?",
+        "options": [
+          "To greet everyone loudly",
+          "To perform two units of prayer (tahiyyat al-masjid)",
+          "To recite an entire chapter of the Quran",
+          "To drink Zamzam water if available"
+        ],
+        "explanation": "The Prophet ﷺ instructed that when one of you enters the mosque, he should not sit down until he has prayed two units (rak'atayn).",
+        "ref": "Sahih al-Bukhari 444"
+      }
+    },
+    {
+      "id": "pr_SUDJOUD_LIMBS_228638",
+      "difficulty": "difficile",
+      "arabic": "أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prière & Purification",
+        "question": "Sur combien de parties ou os du corps le Prophète ﷺ a-t-il indiqué que l'on doit se prosterner pendant la prière ?",
+        "options": [
+          "Cinq parties",
+          "Neuf parties",
+          "Trois parties",
+          "Sept parties"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Il m'a été ordonné de me prosterner sur sept os : le front (et il désigna son nez avec sa main), les deux mains, les deux genoux et les extrémités des deux pieds. »",
+        "ref": "Sahih al-Bukhari 812"
+      },
+      "ar": {
+        "category": "الصَّلَاةُ وَالطَّهَارَةُ",
+        "question": "على كم عضواً أو عظماً أمر النبي صلى الله عليه وسلم أن يتم السجود في الصلاة؟",
+        "options": [
+          "خمسة أعضاء",
+          "تسعة أعضاء",
+          "ثلاثة أعضاء",
+          "سبعة أعضاء"
+        ],
+        "explanation": "قال النبي صلى الله عليه وسلم: «أمرت أن أسجد على سبعة أعظم: على الجبهة وأشار بيده على أنفه، واليدين، والركبتين، وأطراف القدمين».",
+        "ref": "صحيح البخاري ٨١٢"
+      },
+      "en": {
+        "category": "Prayer & Purification",
+        "question": "On how many bodily parts or bones did the Prophet ﷺ state that prostration (sujud) must be performed during prayer?",
+        "options": [
+          "Five parts",
+          "Nine parts",
+          "Three parts",
+          "Seven parts"
+        ],
+        "explanation": "The Prophet ﷺ said: 'I have been ordered to prostrate on seven bones: the forehead (and he pointed to his nose), both hands, both knees, and the toes of both feet.'",
+        "ref": "Sahih al-Bukhari 812"
+      }
+    }
+  ],
+  "rejected": []
+}

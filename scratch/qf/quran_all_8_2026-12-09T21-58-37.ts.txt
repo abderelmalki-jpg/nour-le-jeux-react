@@ -1,0 +1,304 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-58-37)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_101234",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "De quelle sourate est tiré le verset décrivant le violent tremblement de la terre : « Quand la terre tremblera d’un violent tremblement » ?",
+    options: [
+      "Sourate Az-Zalzalah (99)",
+      "Sourate Al-Zumar (39)",
+      "Sourate Al-Qariah (101)",
+      "Sourate Al-Inshiqaq (84)"
+    ],
+    explanation: "Ce verset d\’ouverture est le premier de la sourate Az-Zalzalah (La Secousse), qui expose les grands évènements de la fin des temps.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "من أي سورة أخذت الآية الكريمة: «إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا»؟",
+    options: [
+      "سورة الزلزلة (99)",
+      "سورة الزمر (39)",
+      "سورة القارعة (101)",
+      "سورة الانشقاق (84)"
+    ],
+    explanation: "هذه الآية هي بداية سورة الزلزلة التي تصف أهوال يوم القيامة وما تخرجه الأرض من أثقالها.",
+    ref: "القرآن 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "From which Surah is the verse describing the violent shaking of the earth: « When the earth is shaken with its [final] earthquake »?",
+    options: [
+      "Surah Az-Zalzalah (99)",
+      "Surah Az-Zumar (39)",
+      "Surah Al-Qariah (101)",
+      "Surah Al-Inshiqaq (84)"
+    ],
+    explanation: "This opening verse is the first of Surah Az-Zalzalah (The Earthquake), which describes the momentous events of the Day of Judgment.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_MUSTAQARR_7584",
+  difficulty: "moyen",
+  arabic: "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "D\’après le Sahih Muslim, qu\’a répondu le Prophète ﷺ lorsqu\’on l\’interrogea sur le sens du « مستقر » (lieu de repos/destination) du soleil dans le verset 36:38 ?",
+    options: [
+      "Il s\’arrête au zénith à midi.",
+      "Il retourne à l\’orient chaque matin.",
+      "Son lieu de repos est sous le Trône (d\’Allah).",
+      "Il se couche dans une source boueuse."
+    ],
+    explanation: "Le Prophète ﷺ a expliqué à Abou Dhar que le lieu où le soleil court et s\’arrête pour se prosterner se trouve sous le Trône d\’Allah.",
+    ref: "Sahih Muslim 7584"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "وفقاً لصحيح مسلم، ماذا بين النبي ﷺ عندما سُئل عن «مستقر» الشمس في قول الله تعالى: «وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا»؟",
+    options: [
+      "تتوقف في كبد السماء عند الظهر",
+      "تعود إلى المشرق كل صباح",
+      "مستقرها تحت العرش",
+      "تغيب في عين حمئة"
+    ],
+    explanation: "وضح النبي ﷺ لأبي ذر رضي الله عنه أن الشمس تجري حتى تنتهي إلى مستقرها تحت العرش لتسجد لربها.",
+    ref: "صحيح مسلم 7584"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to Sahih Muslim, what did the Prophet ﷺ reply when asked about the \’resting place\’ (mustaqarr) of the sun mentioned in verse 36:38?",
+    options: [
+      "It stops at the zenith at noon.",
+      "It returns to the east every morning.",
+      "Its resting place is under the Throne.",
+      "It sets in a muddy spring."
+    ],
+    explanation: "The Prophet ﷺ explained to Abu Dharr that the sun glides until it reaches its resting place under the Throne of Allah to prostrate.",
+    ref: "Sahih Muslim 7584"
+  }
+},
+{
+  id: "qr_KURSIN_25501",
+  difficulty: "facile",
+  arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans quelle sourate se trouve le verset monumental du Trône (Ayat al-Kursi) ?",
+    options: [
+      "Sourate Al-Imran (3)",
+      "Sourate Al-Baqarah (2)",
+      "Sourate An-Nisa (4)",
+      "Sourate Al-A\’raf (7)"
+    ],
+    explanation: "Ayat al-Kursi est le verset 255 de la sourate Al-Baqarah. C\’est le plus grand verset du Coran, qui énonce l\’immensité de la souveraineté d\’Allah.",
+    ref: "Coran 2:255"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في أي سورة توجد آية الكرسي العظيمة؟",
+    options: [
+      "سورة آل عمران (3)",
+      "سورة البقرة (2)",
+      "سورة النساء (4)",
+      "سورة الأعراف (7)"
+    ],
+    explanation: "آية الكرسي هي الآية رقم 255 من سورة البقرة، وهي أعظم آية في كتاب الله وتحتوي على صفات التوحيد والقيومية.",
+    ref: "القرآن 2:255"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In which Surah is the monumental Verse of the Throne (Ayat al-Kursi) located?",
+    options: [
+      "Surah Al-Imran (3)",
+      "Surah Al-Baqarah (2)",
+      "Surah An-Nisa (4)",
+      "Surah Al-A\’raf (7)"
+    ],
+    explanation: "Ayat al-Kursi is verse 255 of Surah Al-Baqarah. It is recognized as the greatest verse in the Quran, detailing Allah\’s absolute sovereignty.",
+    ref: "Quran 2:255"
+  }
+},
+{
+  id: "qr_INSAN_940506",
+  difficulty: "moyen",
+  arabic: "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel réconfort majeur enseignent les versets 5 et 6 de la sourate Al-Inshirah (94) ?",
+    options: [
+      "Certes, avec la difficulté vient la facilité.",
+      "Le jeûne est prescrit afin d\’atteindre la piété.",
+      "Invoquez-moi, Je vous exaucerai.",
+      "La patience est la clé de toute délivrance terrestre."
+    ],
+    explanation: "Le cheikh As-Sa\’di explique dans son Tafsir que ce verset apporte une immense consolation : une seule difficulté ne peut surmonter deux facilités.",
+    ref: "Coran 94:5-6"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي البشارة العظيمة التي تحملها الآيتان 5 و6 من سورة الشرح (الانشراح)؟",
+    options: [
+      "فإن مع العسر يسراً، إن مع العسر يسراً",
+      "كتب عليكم الصيام لعلكم تتقون",
+      "ادعوني أستجب لكم",
+      "إنما يوفى الصابرون أجرهم بغير حساب"
+    ],
+    explanation: "يوضح الشيخ السعدي في تفسيره أن عسراً واحداً لن يغلب يسريْن، مما يبعث على الأمل والطمأنينة في قلب المؤمن.",
+    ref: "القرآن 94:5-6"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What major reassurance is taught in verses 5 and 6 of Surah Al-Inshirah (94)?",
+    options: [
+      "Indeed, with hardship [will be] ease.",
+      "Fast is prescribed so that you may attain piety.",
+      "Call upon Me; I will respond to you.",
+      "Patience is the key to every worldly relief."
+    ],
+    explanation: "Sheikh As-Sa\’di explains in his Tafsir that this verse brings immense comfort: a single hardship can never overcome two eases.",
+    ref: "Quran 94:5-6"
+  }
+},
+{
+  id: "qr_TAQWA_4913",
+  difficulty: "moyen",
+  arabic: "إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le verset 13 de la sourate Al-Hujurat (49), qu\’est-ce qui distingue les êtres humains auprès d\’Allah ?",
+    options: [
+      "La richesse et la prospérité matérielle",
+      "L\’appartenance à une grande tribu",
+      "La piété et la conscience d\’Allah (At-Taqwa)",
+      "Le niveau d\’études et de science mondaine"
+    ],
+    explanation: "Allah rappelle qu\’Il a créé les humains en peuples et tribus pour qu\’ils se connaissent, mais que le critère absolu de noblesse auprès de Lui est la piété (Taqwa).",
+    ref: "Coran 49:13"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بماذا يفضل الله عز وجل بين البشر بحسب الآية 13 من سورة الحجرات؟",
+    options: [
+      "بالثروة والمال الكثير",
+      "بالانتماء إلى قبيلة عريقة",
+      "بالتقوى والعمل الصالح",
+      "بمستوى التعليم والجاه"
+    ],
+    explanation: "يبين الله تعالى أنه خلق الناس شعوباً وقبائل لتعارفوا، وأن أكرمهم عند الله أتقاهم بغض النظر عن ألوانهم أو أنسابهم.",
+    ref: "القرآن 49:13"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to verse 13 of Surah Al-Hujurat (49), what is the true criterion of distinction among human beings before Allah?",
+    options: [
+      "Wealth and material prosperity",
+      "Belonging to a prominent tribe",
+      "Righteousness and God-consciousness (Taqwa)",
+      "Level of worldly education and science"
+    ],
+    explanation: "Allah reminds us that He created humans into nations and tribes so that they may know one another, and the most noble in His sight is the most righteous (Taqwa).",
+    ref: "Quran 49:13"
+  }
+},
+{
+  id: "qr_FATIHA_70123",
+  difficulty: "facile",
+  arabic: "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel autre nom célèbre donne-t-on à la sourate Al-Fatiha en raison de sa position d\’ouverture dans le Coran ?",
+    options: [
+      "As-Sab\’ al-Mathani (Les sept versets répétés)",
+      "Umm al-Quran (La Mère du Coran)",
+      "As-Salah (La Prière, car elle y est indispensable)",
+      "Toutes ces réponses sont correctes"
+    ],
+    explanation: "Al-Fatiha possède plusieurs noms honorifiques rapportés dans la Sunna, dont Umm al-Quran et As-Sab\’ al-Mathani.",
+    ref: "Sahih al-Bukhari 4474 & Tirmidhi 3125"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هو الاسم الآخر الشهير لسورة الفاتحة نظراً لمكانتها وافتتاحها للمصحف؟",
+    options: [
+      "السبع المثاني",
+      "أم القرآن",
+      "الصلاة (لأنها ركن فيها)",
+      "جميع ما ذكر صحيح"
+    ],
+    explanation: "للفاتحة أسماء عديدة ثابتة في السنة النبوية منها أم القرآن والسبع المثاني والشفاء.",
+    ref: "صحيح البخاري 4474 والترمذي 3125"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What other famous name is given to Surah Al-Fatiha due to its opening position in the Quran?",
+    options: [
+      "As-Sab\’ al-Mathani (The Seven Repeated Verses)",
+      "Umm al-Quran (The Mother of the Quran)",
+      "As-Salah (The Prayer, as it is essential to it)",
+      "All of the above answers are correct"
+    ],
+    explanation: "Al-Fatiha has several honorable names established in the Sunnah, including Umm al-Quran and As-Sab\’ al-Mathani.",
+    ref: "Sahih al-Bukhari 4474 & Tirmidhi 3125"
+  }
+},
+{
+  id: "qr_PARENT_172324",
+  difficulty: "moyen",
+  arabic: "وَبِالْوَالِدَيْنِ إِحْسَانًا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Dans quelle sourate le rappel d\’adorer Allah et d\’être bienveillant envers ses parents (notamment s\’ils atteignent la vieillesse) est-il directement lié dans les versets 23 et 24 ?",
+    options: [
+      "Sourate Luqman (31)",
+      "Sourate Al-Isra (17)",
+      "Sourate Al-Ahqaf (46)",
+      "Sourate Maryam (19)"
+    ],
+    explanation: "La sourate Al-Isra (appelée aussi Bani Israil) associe l\’obligation absolue d\’adorer Allah unique au devoir suprême de respect et de tendresse envers les parents.",
+    ref: "Coran 17:23-24"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في أي سورة اقترنت عبادة الله وحده بالاحسان إلى الوالدين وخفض جناح الذل لهما في الآيتين 23 و24؟",
+    options: [
+      "سورة لقمان (31)",
+      "سورة الإسراء (17)",
+      "سورة الأحقاف (46)",
+      "سورة مريم (19)"
+    ],
+    explanation: "سورة الإسراء تربط التوحيد الخالص لله ببر الوالدين والعناية بهما خاصة عند الكبر وضعفهما.",
+    ref: "القرآن 17:23-24"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "In which Surah is the command to worship Allah alone directly linked to being good to one\’s parents in verses 23 and 24?",
+    options: [
+      "Surah Luqman (31)",
+      "Surah Al-Isra (17)",
+      "Surah Al-Ahqaf (46)",
+      "Surah Maryam (19)"
+    ],
+    explanation: "Surah Al-Isra connects the absolute obligation of worshipping Allah with the supreme duty of respect and tenderness toward parents.",
+    ref: "Quran 17:23-24"
+  }
+},

@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-07-06)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pr_PILIERS_ISLAM_014531",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Selon le célèbre hadith rapporté par le Prophète ﷺ, combien de piliers composent l\’édifice de l\’islam, dont la prière fait partie ?",
+    options: [
+      "Cinq",
+      "Quatre",
+      "Six",
+      "Trois"
+    ],
+    explanation: "Le Prophète ﷺ a comparé l\’islam à un bâtiment reposant sur cinq piliers fondamentaux, dont l\’attestation de foi, l\’accomplissement de la prière et la zakat.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "على كم بني الإسلام بحسب الحديث الشريف الذي رواه النبي ﷺ؟",
+    options: [
+      "خمسة",
+      "أربعة",
+      "ستة",
+      "ثلاثة"
+    ],
+    explanation: "بنى النبي ﷺ الإسلام على خمسة أركان أساسية، منها شهادة أن لا إله إلا الله وإقام الصلاة.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "According to the famous hadith of the Prophet ﷺ, upon how many pillars is Islam built, of which prayer is a part?",
+    options: [
+      "Five",
+      "Four",
+      "Six",
+      "Three"
+    ],
+    explanation: "The Prophet ﷺ described Islam as being built upon five fundamental pillars, including the testimony of faith, establishing prayer, and giving Zakat.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pr_QIBLA_MADINA_014532",
+  difficulty: "moyen",
+  arabic: "صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "À son arrivée à Médine, vers quelle direction le Prophète ﷺ et les musulmans ont-ils prié pendant environ 16 ou 17 mois avant que la direction ne soit changée vers la Kaaba ?",
+    options: [
+      "Vers l\’Est",
+      "Vers le Yémen",
+      "Vers Bayt al-Maqdis (Jérusalem)",
+      "Vers l\’Abyssinie"
+    ],
+    explanation: "Le Prophète ﷺ a prié en direction de Bayt al-Maqdis à Jérusalem pendant seize ou dix-sept mois après son arrivée à Médine, tout en désirant se tourner vers la Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "إلى أي وجهة كان النبي ﷺ يصلي في بداية قدومه إلى المدينة قبل أن تُحول القبلة إلى الكعبة؟",
+    options: [
+      "إلى الشرق",
+      "إلى اليمن",
+      "إلى بيت المقدس",
+      "إلى الحبشة"
+    ],
+    explanation: "صلى النبي ﷺ قبل بيت المقدس ستة عشر شهراً أو سبعة عشر شهراً، وكان يحب أن تكون قبلته قبل الكعبة.",
+    ref: "صحيح البخاري ٤٠"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Upon arriving in Medina, towards which direction did the Prophet ﷺ and Muslims pray for about 16 or 17 months before the direction was changed to the Kaaba?",
+    options: [
+      "Towards the East",
+      "Towards Yemen",
+      "Towards Bayt al-Maqdis (Jerusalem)",
+      "Towards Abyssinia"
+    ],
+    explanation: "The Prophet ﷺ prayed facing Bayt al-Maqdis in Jerusalem for sixteen or seventeen months after coming to Medina, while wishing to face the Kaaba.",
+    ref: "Sahih al-Bukhari 40"
+  }
+},
+{
+  id: "pr_LAYLAT_AL_QADR_014533",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Quelle est la promesse faite à celui qui veille la nuit du destin (Laylat al-Qadr) en prière, avec foi et en espérant la récompense d\’Allah ?",
+    options: [
+      "Il obtient un palais au paradis immédiatement",
+      "Ses péchés antérieurs sont pardonnés",
+      "Il mémorise tout le Coran",
+      "Il est protégé de toute épreuve terrestre"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que quiconque passe la nuit du destin en prière avec foi et espérance (ihtisab), ses péchés passés lui sont pardonnés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما جزاء من قام ليلة القدر إيماناً واحتساباً بحسب ما ورد في السنة الصحيحة؟",
+    options: [
+      "يبنى له قصر في الجنة فوراً",
+      "غُفر له ما تقدم من ذنبه",
+      "يحفظ القرآن كاملاً",
+      "يُحفظ من كل ابتلاء في الدنيا"
+    ],
+    explanation: "قال رسول الله ﷺ: «مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ».",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is the reward promised to the one who spends the night of Al-Qadr in prayer with sincere faith and hoping for Allah\’s reward?",
+    options: [
+      "They get a palace in Paradise immediately",
+      "All their past sins are forgiven",
+      "They memorize the entire Quran",
+      "They are protected from all worldly trials"
+    ],
+    explanation: "The Prophet ﷺ stated that whoever establishes prayers on the Night of Qadr out of sincere faith and hoping for reward, all their past sins will be forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pr_RAMADAN_QIYAM_014534",
+  difficulty: "facile",
+  arabic: "مَنْ قَامَ رَمَضَانَ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que se passe-t-il pour la personne qui accomplit les prières de nuit pendant le mois de Ramadan (Tarawih/Qiyam) avec foi et piété ?",
+    options: [
+      "Elle gagne un concours de récitation",
+      "Elle obtient un bien matériel",
+      "Ses péchés futurs sont effacés",
+      "Ses péchés passés sont pardonnés"
+    ],
+    explanation: "Le Prophète ﷺ a promis le pardon des péchés passés à toute personne qui accomplit les prières de nuit du mois de Ramadan avec foi et espérance.",
+    ref: "Sahih al-Bukhari 37"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما جزاء من قام رمضان إيماناً واحتساباً كما أخبر النبي ﷺ؟",
+    options: [
+      "يفوز بمسابقة قرآنية",
+      "ينال رزقاً مادياً واسعاً",
+      "تُمحى ذنوبه المستقبلية",
+      "غُفر له ما تقدم من ذنبه"
+    ],
+    explanation: "قال رسول الله ﷺ: «مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ».",
+    ref: "صحيح البخاري ٣٧"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What happens to the person who establishes night prayers during the month of Ramadan with faith and seeking reward?",
+    options: [
+      "They win a recitation competition",
+      "They receive material wealth",
+      "Their future sins are erased",
+      "Their past sins are forgiven"
+    ],
+    explanation: "The Prophet ﷺ promised the forgiveness of past sins to anyone who performs night prayers in Ramadan with sincere faith and seeking reward.",
+    ref: "Sahih al-Bukhari 37"
+  }
+},
+{
+  id: "pr_COMBAT_PRIERE_014535",
+  difficulty: "difficile",
+  arabic: "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Prière & Purification",
+    question: "Dans le hadith où le Prophète ﷺ dit qu\’il a reçu l\’ordre de lutter contre les gens jusqu\’à ce qu\’ils attestent de la foi, quel acte précis est mentionné aux côtés de l\’attestation et de la zakat ?",
+    options: [
+      "L\’accomplissement parfait de la prière",
+      "Le jeûne de trois jours par mois",
+      "L\’aumône secrète",
+      "Le pèlerinage obligatoire"
+    ],
+    explanation: "Le hadith met l\’accent sur l\’attestation de foi, l\’accomplissement parfait de la prière et le paiement de la zakat comme fondements de la préservation.",
+    ref: "Sahih al-Bukhari 25"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "في حديث أمر النبي ﷺ بقتال الناس حتى يشهدوا، ما هو الركن الفعلي المذكور بجانب إيتاء الزكاة؟",
+    options: [
+      "إقام الصلاة",
+      "صيام ثلاثة أيام شهرياً",
+      "إخراج الصدقة السرية",
+      "أداء الحج الواجب"
+    ],
+    explanation: "قرن النبي ﷺ بين شهادة أن لا إله إلا الله، وإقام الصلاة، وإيتاء الزكاة.",
+    ref: "صحيح البخاري ٢٥"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "In the hadith where the Prophet ﷺ states he was ordered to fight people until they testify to faith, which specific action is mentioned alongside the testimony and Zakat?",
+    options: [
+      "Offering the prayers perfectly",
+      "Fasting three days every month",
+      "Giving secret charity",
+      "Performing the mandatory pilgrimage"
+    ],
+    explanation: "The hadith highlights testifying to the faith, offering the prayers perfectly, and paying Zakat as the criteria for protecting life and wealth.",
+    ref: "Sahih al-Bukhari 25"
+  }
+},
+{
+  id: "pr_CONDITIONS_PRIERE_014536",
+  difficulty: "facile",
+  arabic: "مِفْتَاحُ الْجَنَّةِ الصَّلَاةُ",
+  correctIndex: 2,
+  needsVerification: true,
+  fr: {
+    category: "Prière & Purification",
+    question: "Avant de commencer la prière, quelle obligation fondamentale liée à la purification doit-on accomplir si l\’on a perdu ses ablutions ?",
+    options: [
+      "Se couper les ongles",
+      "Prendre un repas léger",
+      "Faire ses ablutions (wudu)",
+      "Changer de vêtements obligatoirement"
+    ],
+    explanation: "Les ablutions (wudu) sont une condition indispensable pour la validité de la prière lorsque l\’on est en état d\’impureté mineure.",
+    ref: "Umdat al-Ahkam / Bulugh al-Maram"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هو الشرط الأساسي المتعلق بالطهارة الذي يجب فعله قبل الشروع في الصلاة لمن انتقض وضوؤه؟",
+    options: [
+      "قص الأظافر",
+      "تناول وجبة خفيفة",
+      "الوضوء",
+      "تغيير الثياب حصراً"
+    ],
+    explanation: "الوضوء شرط أساسي لصحة الصلاة لمن انتقض وضوؤه، كما تواترت النصوص في ذلك.",
+    ref: "عمدة الأحكام / بلوغ المرام"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Before starting the prayer, what fundamental purification requirement must be fulfilled if one\’s ablution has broken?",
+    options: [
+      "Cutting the nails",
+      "Eating a light meal",
+      "Performing ablution (wudu)",
+      "Mandatory change of clothes"
+    ],
+    explanation: "Ablution (wudu) is an essential condition for the validity of prayer when one is in a state of minor ritual impurity.",
+    ref: "Umdat al-Ahkam / Bulugh al-Maram"
+  }
+},
+{
+  id: "pr_TEMPS_PRIERE_014537",
+  difficulty: "moyen",
+  arabic: "أَوْقَاتُ الصَّلَوَاتِ",
+  correctIndex: 1,
+  needsVerification: true,
+  fr: {
+    category: "Prière & Purification",
+    question: "Parmi les cinq prières quotidiennes, laquelle correspond à la prière du milieu, que le Coran et la Sunna recommandent de préserver particulièrement ?",
+    options: [
+      "Al-Fajr",
+      "Al-Asr",
+      "Al-Maghrib",
+      "Al-Isha"
+    ],
+    explanation: "Plusieurs hadiths authentiques identifient la prière du milieu (salat al-wusta) comme étant la prière de l\’Asr.",
+    ref: "Sahih al-Bukhari et Sahih Muslim"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما هي الصلاة الوسطى التي خصها الله ورسوله ﷺ بالمحافظة عليها في القرآن والسنة؟",
+    options: [
+      "صلاة الفجر",
+      "صلاة العصر",
+      "صلاة المغرب",
+      "صلاة العشاء"
+    ],
+    explanation: "ثبت في الصحيحين أن الصلاة الوسطى هي صلاة العصر، وأكد النبي ﷺ على المحافظة عليها.",
+    ref: "صحيح البخاري وصحيح مسلم"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "Among the five daily prayers, which one corresponds to the middle prayer that the Quran and Sunnah particularly urge us to guard?",
+    options: [
+      "Al-Fajr",
+      "Al-Asr",
+      "Al-Maghrib",
+      "Al-Isha"
+    ],
+    explanation: "Authentic hadiths identify the middle prayer (salat al-wusta) as being the Asr prayer.",
+    ref: "Sahih al-Bukhari and Sahih Muslim"
+  }
+},
+{
+  id: "pr_ADAB_MOSQUEE_014538",
+  difficulty: "facile",
+  arabic: "تَحِيَّةُ الْمَسْجِدِ",
+  correctIndex: 0,
+  needsVerification: true,
+  fr: {
+    category: "Prière & Purification",
+    question: "Que recommande-t-on de faire traditionnellement dès que l\’on entre dans la mosquée, avant de s\’asseoir ?",
+    options: [
+      "Accomplir deux unités de prière (Tahiyyat al-Masjid)",
+      "Saluer tout le monde à haute voix",
+      "Boire de l\’eau de Zamzam",
+      "Faire un rappel religieux"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que lorsqu\’il entre dans la mosquée, il ne faut pas s\’asseoir avant d\’avoir prié deux raka\’at (salutation de la mosquée).",
+    ref: "Sahih al-Bukhari et Sahih Muslim"
+  },
+  ar: {
+    category: "الصَّلَاةُ وَالطَّهَارَةُ",
+    question: "ما الذي يُسن للمسلم فعله فور دخوله المسجد وقبل أن يجلس؟",
+    options: [
+      "صلاة ركعتين تحية المسجد",
+      "السلام على الجميع بصوت عالٍ",
+      "شرب ماء زمزم",
+      "إلقاء موعظة قصيرة"
+    ],
+    explanation: "أمر النبي ﷺ من دخل المسجد ألا يجلس حتى يصلي ركعتين.",
+    ref: "صحيح البخاري وصحيح مسلم"
+  },
+  en: {
+    category: "Prayer & Purification",
+    question: "What is traditionally recommended to do as soon as one enters the mosque, before sitting down?",
+    options: [
+      "Perform two units of prayer (Tahiyyat al-Masjid)",
+      "Greet everyone out loud",
+      "Drink Zamzam water",
+      "Give a religious reminder"
+    ],
+    explanation: "The Prophet ﷺ taught that when entering the mosque, one should not sit down until praying two raka\’at (greeting of the mosque).",
+    ref: "Sahih al-Bukhari and Sahih Muslim"
+  }
+},

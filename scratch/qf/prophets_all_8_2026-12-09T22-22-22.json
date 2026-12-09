@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prophets",
+  "generatedAt": "2026-12-09T22:22:22.854Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pp_MOUSSA_NUITS_101",
+      "difficulty": "facile",
+      "arabic": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Combien de nuits le Prophète Moussa (Moïse) a-t-il eu rendez-vous avec Allah au mont Sinaï ?",
+        "options": [
+          "Trente nuits",
+          "Quarante nuits",
+          "Cinquante nuits",
+          "Dix nuits"
+        ],
+        "explanation": "Allah a accordé un rendez-vous de quarante nuits à Moussa (que la paix soit sur lui) au cours duquel la Torah lui a été révélée.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم ليلة واعد الله فيها موسى عليه السلام؟",
+        "options": [
+          "ثلاثين ليلة",
+          "أربعين ليلة",
+          "خمسين ليلة",
+          "عشراً"
+        ],
+        "explanation": "واعد الله موسى عليه السلام أربعين ليلة، أنزل عليه فيها التوراة والهدى.",
+        "ref": "Quran 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "For how many nights did Allah appoint a meeting with Prophet Musa (Moses)?",
+        "options": [
+          "Thirty nights",
+          "Forty nights",
+          "Fifty nights",
+          "Ten nights"
+        ],
+        "explanation": "Allah appointed a period of forty nights for Musa (peace be upon him) at Mount Sinai, during which the Torah was revealed.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_VEAU_OR_102",
+      "difficulty": "moyen",
+      "arabic": "وَٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Qu'ont adopté à tort certains membres du peuple de Moussa en son absence au mont Sinaï ?",
+        "options": [
+          "Une statue en argent représentant un bélier",
+          "Un temple en pierre",
+          "Un veau façonné en or",
+          "Un autel de feu"
+        ],
+        "explanation": "Pendant l'absence de Moussa parti pour le rendez-vous divin, une partie de son peuple a pris un veau d'or pour idole.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا اتخذ قوم موسى في غيابه عنهم للطاعات؟",
+        "options": [
+          "تمثالاً من فضة",
+          "هيكلاً عظيماً",
+          "عجلاً جسداً له خوار",
+          "نجمًا في السماء"
+        ],
+        "explanation": "اتخذ بعض قوم موسى في غيابه عجلاً جسداً من حليّهم ليعبدوه، وظلموا بذلك أنفسهم.",
+        "ref": "Quran 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did some people among the nation of Musa wrongfully worship in his absence?",
+        "options": [
+          "A silver ram",
+          "A stone temple",
+          "A calf made of gold",
+          "An altar of fire"
+        ],
+        "explanation": "While Musa was away on Mount Sinai meeting Allah, some of his people chose a golden calf as an idol to worship.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_LIVRE_MOUSSA_103",
+      "difficulty": "moyen",
+      "arabic": "وَإِذْ ءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel Livre Allah a-t-Il donné à Moussa pour guider son peuple ?",
+        "options": [
+          "La Torah (At-Tawrah)",
+          "L'Évangile (Al-Injiyl)",
+          "Les Psaumes (Az-Zabur)",
+          "Le Coran (Al-Qur'an)"
+        ],
+        "explanation": "Allah a révélé à Moussa le Livre et le Discernement (la Torah) afin que les Enfants d'Israël soient guidés.",
+        "ref": "Coran 2:53"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الكتاب الذي أنزله الله تعالى على موسى عليه السلام؟",
+        "options": [
+          "التَّوْرَاة",
+          "الْإِنْجِيل",
+          "الزَّبُور",
+          "الْقُرْآن"
+        ],
+        "explanation": "آتى الله موسى عليه السلام الكتاب والفرقان (التوراة) هدى لبني إسرائيل.",
+        "ref": "Quran 2:53"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What Book did Allah give to Musa to guide his people?",
+        "options": [
+          "The Torah (At-Tawrah)",
+          "The Gospel (Al-Injiyl)",
+          "The Psalms (Az-Zabur)",
+          "The Quran (Al-Qur'an)"
+        ],
+        "explanation": "Allah gave Musa the Book and the Criterion (the Torah) so that the Children of Israel might be guided.",
+        "ref": "Quran 2:53"
+      }
+    },
+    {
+      "id": "pp_FOUDRE_ISRAEL_104",
+      "difficulty": "difficile",
+      "arabic": "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle exigence excessive de certains Israélites a provoqué leur foudroiement sous les yeux des autres ?",
+        "options": [
+          "Demander à voir le Paradis immédiatement",
+          "Exiger de l'eau douce au milieu de la mer",
+          "Refuser de manger la manne et les cailles",
+          "Exiger de voir Allah clairement et directement"
+        ],
+        "explanation": "Le Coran rappelle que lorsque certains dirent 'Nous ne croirons qu'après avoir vu Allah clairement', une foudre les frappa alors qu'ils regardaient.",
+        "ref": "Coran 2:55"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الطلب التعجيزي الذي قاله بعض بني إسرائيل لموسى فأخذتهم الصاعقة؟",
+        "options": [
+          "أرنا الجنة جهرة",
+          "أخرج لنا طعاماً من السماء بشروطنا",
+          "بدل لنا البحر ذهباً",
+          "لن نؤمن لك حتى نرى الله جهرة"
+        ],
+        "explanation": "قالوا لموسى: لن نؤمن لك حتى نرى الله جهرة، فأخذتهم الصاعقة بسبب تعنتهم وظلمهم.",
+        "ref": "Quran 2:55"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What rebellious demand made by some Israelites led to a thunderbolt striking them while they watched?",
+        "options": [
+          "Asking to see Paradise instantly",
+          "Demanding fresh fruit in the desert",
+          "Refusing to eat manna and quails",
+          "Demanding to see Allah clearly and openly"
+        ],
+        "explanation": "When they said to Musa, 'We will not believe in you until we see Allah outright,' a thunderbolt overtook them while they were looking.",
+        "ref": "Quran 2:55"
+      }
+    },
+    {
+      "id": "pp_NOUHA_EBEN_105",
+      "difficulty": "facile",
+      "arabic": "يَا بُنَيَّ ارْكَب مَّعَنَا وَلَا تَكُوندْ مَعَ الْكَافِرِينَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel membre de la famille du Prophète Noé (Nouh) a refusé de monter à bord de l'arche lors du déluge ?",
+        "options": [
+          "Son épouse",
+          "L'un de ses fils",
+          "Son père",
+          "Son oncle"
+        ],
+        "explanation": "Noé a appelé son fils qui s'était isolé à monter dans l'arche, mais celui-ci a refusé, espérant se réfugier sur une montagne.",
+        "ref": "Coran 11:42-43"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "من هو الشخص من أهل نوح عليه السلام الذي رفضركوب السفينة فغرق؟",
+        "options": [
+          "زوجته",
+          "أحد أبنائه",
+          "أخوه",
+          "عمه"
+        ],
+        "explanation": "نادَى نوحٌ ابنه وكان في معزلٍ يا بني اركب معنا ولا تكن مع الكافرين، فأبى فكان من المغرقين.",
+        "ref": "Quran 11:42-43"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Which family member of Prophet Nuh (Noah) refused to board the ark during the flood?",
+        "options": [
+          "His wife",
+          "One of his sons",
+          "His father",
+          "His uncle"
+        ],
+        "explanation": "Nuh called out to his son, who stayed behind, urging him to embark, but the son refused and was among the drowned.",
+        "ref": "Quran 11:42-43"
+      }
+    },
+    {
+      "id": "pp_IBRAHIM_FEU_106",
+      "difficulty": "moyen",
+      "arabic": "قُلْنَا يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Comment Allah a-t-Il rendu le feu dans lequel fut jeté le Prophète Ibrahim (Abraham) ?",
+        "options": [
+          "Frais et salutaire",
+          "Brûlant mais invisible",
+          "Transformé en eau limpide",
+          "Éteint instantanément par une pluie torrentielle"
+        ],
+        "explanation": "Par Sa grâce, Allah a ordonné au feu d'être fraîcheur et paix pour Ibrahim, le protégeant ainsi totalement des flammes.",
+        "ref": "Coran 21:69"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كيف جعل الله النار التي أُلقي فيها إبراهيم عليه السلام؟",
+        "options": [
+          "برداً وسلاماً عليه",
+          "ماءً عذباً جارياً",
+          "رماداً أسود بارداً",
+          "هواءً عليلاً"
+        ],
+        "explanation": "أمر الله تعالى النار أن تكون برداً وسلاماً على إبراهيم، فلم تحرقه إلا قيوده.",
+        "ref": "Quran 21:69"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "How did Allah make the fire into which Prophet Ibrahim (Abraham) was thrown?",
+        "options": [
+          "Cool and peaceful for him",
+          "Hot but invisible",
+          "Turned into clear water",
+          "Extinguished by heavy rain"
+        ],
+        "explanation": "Allah commanded the fire to be coolness and safety for Ibrahim, miraculously saving him from harm.",
+        "ref": "Quran 21:69"
+      }
+    },
+    {
+      "id": "pp_YOUSOUF_FRERES_107",
+      "difficulty": "moyen",
+      "arabic": "وَجَاؤُوا أَبَاهُمْ عِشَاءً يَبْكُونَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Qu'ont fait les frères de Youssouf (Joseph) après l'avoir jeté dans le puits ?",
+        "options": [
+          "Ils ont avoué immédiatement leur crime à leur père",
+          "Ils ont vendu Youssouf comme esclave en secret",
+          "Ils ont apporté une fausse chemise tachée de sang",
+          "Ils ont construit une tente près du puits"
+        ],
+        "explanation": "Les frères de Youssouf sont rentrés le soir en pleurant et ont présenté sa chemise tachée d'un faux sang pour faire croire qu'un loup l'avait dévoré.",
+        "ref": "Coran 12:16-17"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ماذا فعل إخوة يوسف عليه السلام بعد أن ألقوه في الجب (البئر)؟",
+        "options": [
+          "أخبروا أبدهم بالحق فوراً",
+          "هربوا إلى بلاد بعيدة خوفاً",
+          "جاءوا أباهم عشاءً يبكون ومعهم قميصه بدم كذب",
+          "انتظروا بجانب البئر حتى أخرجوه"
+        ],
+        "explanation": "جاء إخوة يوسف أباهم يعقوب عشاءً يبكون، وجاؤوا على قميصه بدم كذب ليحتالوا في قصة الذئب.",
+        "ref": "Quran 12:16-17"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did the brothers of Yusuf (Joseph) do after throwing him into the well?",
+        "options": [
+          "They confessed right away to their father",
+          "They sold Yusuf secretly as a servant",
+          "They brought back his shirt stained with fake blood",
+          "They built a shelter near the well"
+        ],
+        "explanation": "They returned to their father at night weeping, bringing Yusuf's shirt stained with false blood to claim a wolf had eaten him.",
+        "ref": "Quran 12:16-17"
+      }
+    },
+    {
+      "id": "pp_AYYOUB_PATIENCE_108",
+      "difficulty": "difficile",
+      "arabic": "إِنَّا وَجَدْنَاهُ صَابِرًا ۚ نِّعْمَ الْعَبْدُ ۖ إِنَّهُ أَوَّابٌ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle épreuve majeure le Prophète Ayyoub (Job) a-t-il endurée avec une immense patience ?",
+        "options": [
+          "Une longue période d'errance dans un désert sans fin",
+          "Une maladie éprouvante touchant son corps ainsi que la perte de ses biens et de ses proches",
+          "Une prison injuste durant de nombreuses années",
+          "La persécution violente de son roi tyran"
+        ],
+        "explanation": "Le Prophète Ayyoub a enduré une longue maladie et la perte de sa famille et de ses biens, restant toujours patient et reconnaissant envers Allah.",
+        "ref": "Coran 38:41-44"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هي طبيعة البلاء العظيم الذي صبر عليه أيوب عليه السلام؟",
+        "options": [
+          "التشريد والنففي عن وطنه سنوات طويلة",
+          "المرض الشديد في جسده وفقدان أهله وماله",
+          "السجن الطويل في بئر مظلمة",
+          "تكذيب قومه ومحاولتهم قتله بالنار"
+        ],
+        "explanation": "ابتلى الله أيوب عليه السلام في جسده وماله وولده زمناً طويلاً، فوجده صابراً منيباً نعْم العبد.",
+        "ref": "Quran 38:41-44"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What major trial did Prophet Ayyoub (Job) endure with exceptional patience?",
+        "options": [
+          "Wandering in a vast desert for decades",
+          "A severe physical illness coupled with the loss of his family and wealth",
+          "Imprisonment for preaching the truth",
+          "Persecution by a wicked tyrant king"
+        ],
+        "explanation": "Ayyoub suffered a long illness and the loss of his wealth and family, yet remained steadfast, patient, and deeply devoted to Allah.",
+        "ref": "Quran 38:41-44"
+      }
+    }
+  ],
+  "rejected": []
+}

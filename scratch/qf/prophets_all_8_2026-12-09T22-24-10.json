@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prophets",
+  "generatedAt": "2026-12-09T22:24:10.763Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pp_MOUSSA_NUITS_01",
+      "difficulty": "facile",
+      "arabic": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Pendant combien de nuits Allah a-t-Il donné rendez-vous à Moïse (Moussa) sur le mont Sinaï ?",
+        "options": [
+          "Trente nuits",
+          "Quarante nuits",
+          "Cinquante nuits",
+          "Dix nuits"
+        ],
+        "explanation": "Allah a accordé un rendez-vous à Moïse (Moussa) pendant quarante nuits, durant lesquelles le Livre lui a été destiné.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كَمْ لَيْلَةً وَاعَدَ اللَّهُ مُوسَى عَلَيْهِ السَّلَامُ؟",
+        "options": [
+          "ثَلَاثِينَ لَيْلَةً",
+          "أَرْبَعِينَ لَيْلَةً",
+          "خَمْسِينَ لَيْلَةً",
+          "عَشْرَ لَيَالٍ"
+        ],
+        "explanation": "وَاعَدَ اللَُّ مُوسَى عَلَيْهِ السَّلَامُ أَرْبَعِينَ لَيْلَةً، كَمَا ذَكَرَ اللَّهُ تَعَالَى فِي الْقُرْآنِ الْكَرِيمِ.",
+        "ref": "القرآن 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "For how many nights did Allah give an appointment to Moses (Musa)?",
+        "options": [
+          "Thirty nights",
+          "Forty nights",
+          "Fifty nights",
+          "Ten nights"
+        ],
+        "explanation": "Allah gave Moses an appointment for forty nights, as mentioned in the Noble Quran.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_VEAU_02",
+      "difficulty": "moyen",
+      "arabic": "وَٱتَّخَذْتُمُ ٱلْعِجْلَ مِنۢ بَعْدِهِۦ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Qu'est-ce que le peuple de Moïse a pris à tort pour idole pendant son absence au monte Sinaï ?",
+        "options": [
+          "Une statue en or massif représentant un bélier",
+          "Un autel en pierre précieuse",
+          "Un veau façonné dans l'or",
+          "Un soleil lumineux sculpté"
+        ],
+        "explanation": "En l'absence de Moïse (Moussa), son peuple a commis une injustice envers eux-mêmes en prenant un veau pour idole.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "مَاذَا اتَّخَذَ قَوْمُ مُوسَى عَلَيْهِ السَّلَامُ مَعْبُودًا فِي غَيْبَتِهِ؟",
+        "options": [
+          "تِمْثَالَ كَبْشٍ",
+          "مَذْبَحًا مِنَ الْحِجَارَةِ",
+          "عِجْلًا جَسَدًا لَهُ خُوَارٌ",
+          "شَمْسًا مُجَسَّدَةً"
+        ],
+        "explanation": "اتَّخَذَ قَوْمُ مُوسَى الْعِجْلَ إِلَهًا مِنْ بَعْدِ ذَهَابِهِ لِلْمِيعَادِ، وَهَذَا ظُلْمٌ عَظِيمٌ ذَكَرَهُ اللَُّ فِي الْقُرْآنِ.",
+        "ref": "القرآن 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What did the people of Moses wrongly take as an idol during his absence?",
+        "options": [
+          "A solid gold ram statue",
+          "A precious stone altar",
+          "A calf made from gold",
+          "A sculpted glowing sun"
+        ],
+        "explanation": "During Moses' absence, his people wronged themselves by taking a calf as an object of worship.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_LIVRE_03",
+      "difficulty": "facile",
+      "arabic": "وَءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel Livre et quel discernement Allah a-t-Il accordés au prophète Moïse (Moussa) ?",
+        "options": [
+          "La Thora (Tawrat)",
+          "L'Évangile (Injil)",
+          "Les Psaumes (Zabur)",
+          "Les Feuillets (Suhuf)"
+        ],
+        "explanation": "Allah a accordé à Moïse (Moussa) le Livre, qui est la Thora (Tawrat), ainsi que le Discernement pour guider son peuple.",
+        "ref": "Coran 2:53"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "مَا هُوَ الْكِتَابُ الَّذِي آتَاهُ اللَّهُ لِمُوسَى عَلَيْهِ السَّلَامُ لِيَهْدِيَ بِهِ قَوْمَهُ؟",
+        "options": [
+          "التَّوْرَاةُ",
+          "الْإِنْجِيلُ",
+          "الزَّبُورُ",
+          "الصُّحُفُ"
+        ],
+        "explanation": "آتَى اللَّهُ مُوسَى التَّوْرَاةَ كِتَابًا وَفُرْقَانًا لِيَهْتَدِيَ بِهَا بَنُو إِسْرَائِيلَ.",
+        "ref": "القرآن 2:53"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Which Book and criterion did Allah give to the prophet Moses (Musa)?",
+        "options": [
+          "The Torah (Tawrat)",
+          "The Gospel (Injil)",
+          "The Psalms (Zabur)",
+          "The Scripture Scrolls (Suhuf)"
+        ],
+        "explanation": "Allah gave Moses the Book, which is the Torah, along with the criterion (Furqan) for guidance.",
+        "ref": "Quran 2:53"
+      }
+    },
+    {
+      "id": "pp_WUH_COMMENCEMENT_04",
+      "difficulty": "moyen",
+      "arabic": "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle fut la toute première forme de révélation (Wahy) reçue par le Prophète Muhammad ﷺ au commencement ?",
+        "options": [
+          "La vision de l'archange Gabriel sous sa forme complète",
+          "Un ordre direct entendu dans les cieux",
+          "La descente des tablettes gravées",
+          "Les bonnes visions véridiques dans le sommeil"
+        ],
+        "explanation": "Selon Aïcha (qu'Allah l'agrée), le début de la révélation fut la bonne vision véridique dans le sommeil, se réalisant comme la clarté de l'aube.",
+        "ref": "Sahih al-Bukhari 3"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "مَا هِيَ أَوَّلُ صِفَةِ بَدْءِ الْوَحْيِ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ؟",
+        "options": [
+          "رُؤْيَةُ جِبْرِيلَ هَيْئَتَهُ الْحَقِيقِيَّةَ",
+          "سَمَاعُ الْأَمْرِ مُبَاشَرَةً مِنَ السَّمَاءِ",
+          "نُزُولُ الْأَلْوَاحِ الْمَكْتُوبَةِ",
+          "الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ"
+        ],
+        "explanation": "عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ: «أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنَ الْوَحْيِ الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ» الثابت في البخاري.",
+        "ref": "صحيح البخاري 3"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What was the very first form of Divine Inspiration (Wahy) experienced by Prophet Muhammad ﷺ?",
+        "options": [
+          "Seeing the Angel Gabriel in his actual form",
+          "Hearing a direct command from the heavens",
+          "The descent of engraved stone tablets",
+          "Good, true dreams in sleep"
+        ],
+        "explanation": "According to Aisha (may Allah be pleased with her), the commencement of the divine inspiration was in the form of good dreams that came true like daylight.",
+        "ref": "Sahih al-Bukhari 3"
+      }
+    },
+    {
+      "id": "pp_WUH_JIBREIL_CHAIR_05",
+      "difficulty": "difficile",
+      "arabic": "جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Où se trouvait l'ange Jibril (Gabriel) lorsque le Prophète ﷺ l'a revu après une interruption de la révélation, tel que rapporté par Jabir ibn Abdillah ?",
+        "options": [
+          "Au sommet de la montagne de Uhud",
+          "Assis sur un siège entre le ciel et la terre",
+          "À l'intérieur de la grotte de Hira",
+          "Près de la Kaaba à la Mecque"
+        ],
+        "explanation": "Jabir ibn Abdillah rapporte qu'en entendant une voix du ciel, il leva les yeux et vit l'ange assis sur un siège entre le ciel et la terre.",
+        "ref": "Sahih al-Bukhari 4"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "أَيْنَ رَأَى جَابِرُ بْنُ عَبْدِ اللَّهِ رَضِيَ اللَّهُ عَنْهُمَا الْمَلَكَ جِبْرِيلَ عَلَيْهِ السَّلَامُ بَعْدَ فَتْرَةِ الْوَحْيِ؟",
+        "options": [
+          "فَوْقَ جَبَلِ أُحُدٍ",
+          "جَالِسًا عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالْأَرْضِ",
+          "دَاخِلَ غَارِ حِرَاءٍ",
+          "عِنْدَ الْكَعْبَةِ الْمُشَرَّفَةِ"
+        ],
+        "explanation": "رَوَى جَابِرُ بْنُ عَبْدِ اللَّهِ رَضِيَ اللَّهُ عَنْهُمَا أَنَّهُ رَأَى الْمَلَكَ الَّذِي جَاءَ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِحِرَاءٍ جَالِسًا عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالْأَرْضِ.",
+        "ref": "صحيح البخاري 4"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Where was the angel Gabriel (Jibril) positioned when the Prophet ﷺ saw him after the pause of revelation, as narrated by Jabir ibn Abdillah?",
+        "options": [
+          "At the summit of Mount Uhud",
+          "Sitting on a chair between the sky and the earth",
+          "Inside the cave of Hira",
+          "Near the Kaaba in Makkah"
+        ],
+        "explanation": "Jabir ibn Abdillah narrated that he looked up and saw the same angel who had visited him at Hira sitting on a chair between the sky and the earth.",
+        "ref": "Sahih al-Bukhari 4"
+      }
+    },
+    {
+      "id": "pp_CORAN_HASTA_06",
+      "difficulty": "moyen",
+      "arabic": "لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Pourquoi le Prophète Muhammad ﷺ agitait-il rapidement ses lèvres lors de la descente de la révélation, selon l'explication d'Ibn Abbas ?",
+        "options": [
+          "Pour répéter les mots immédiatement par peur de les oublier",
+          "Parce qu'il avait froid pendant la nuit",
+          "En raison d'une fatigue physique intense sans lien avec le Coran",
+          "Pour parler aux compagnons présents"
+        ],
+        "explanation": "Ibn Abbas explique que le Prophète ﷺ subissait une grande difficulté au début de la Révélation et remuait ses lèvres hâtivement pour mémoriser le Coran, d'où le verset lui ordonnant de ne pas se presser.",
+        "ref": "Sahih al-Bukhari 5"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "لِمَاذَا كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُحَرِّكُ شَفَتَيْهِ بِسُرْعَةٍ عِنْدَ نُزُولِ الْقُرْآنِ، كَمَا فَسَّرَهُ ابْنُ عَبَّاسٍ؟",
+        "options": [
+          "مُعَالَجَةً لِلتَّنْزِيلِ وَخَوْفًا مِنْ نِسْيَانِهِ",
+          "بِسَبَبِ الْبَرْدِ الشَّدِيدِ لَيْلًا",
+          "بِكَثْرَةِ الْكَلَامِ مَعَ الصَّحَابَةِ",
+          "تَعْبًا جَسَدِيًّا عَادِيًّا"
+        ],
+        "explanation": "قَالَ ابْنُ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يُعَالِجُ مِنَ التَّنْزِيلِ شِدَّةً وَكَانَ يُحَرِّكُ شَفَتَيْهِ (لِتَعْجَلَ بِهِ).",
+        "ref": "صحيح البخاري 5"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Why did Prophet Muhammad ﷺ quickly move his lips during the descent of the revelation, according to Ibn Abbas's explanation?",
+        "options": [
+          "To hasten and preserve the Quran out of fear of forgetting it",
+          "Because he was feeling cold during the night",
+          "Due to ordinary physical fatigue",
+          "To speak to the companions around him"
+        ],
+        "explanation": "Ibn Abbas explained that the Prophet ﷺ used to bear the revelation with great trouble and move his lips quickly to repeat it, before Allah instructed him not to rush.",
+        "ref": "Sahih al-Bukhari 5"
+      }
+    },
+    {
+      "id": "pp_RAMADAN_GENEROSITY_07",
+      "difficulty": "moyen",
+      "arabic": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel ange rencontrait le Prophète ﷺ chaque nuit pendant le mois de Ramadan pour lui enseigner le Coran ?",
+        "options": [
+          "Israfil",
+          "Malik",
+          "Jibril (Gabriel)",
+          "Mikail"
+        ],
+        "explanation": "Le Prophète ﷺ était le plus généreux des hommes, et sa générosité atteignait son paroxysme durant le Ramadan lorsque Jibril le rencontrait chaque nuit pour réviser et lui enseigner le Coran.",
+        "ref": "Sahih al-Bukhari 6"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "مَنْ هُوَ الْمَلَكُ الَّذِي كَانَ يَلْقَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كُلَّ لَيْلَةٍ فِي رَمَضَانَ لِيُدَارِسَهُ الْقُرْآنَ؟",
+        "options": [
+          "إِسْرَافِيلُ",
+          "مَالِكٌ خَازِنُ النَّارِ",
+          "جِبْرِيلُ عَلَيْهِ السَّلَامُ",
+          "مِيكَائِيلُ"
+        ],
+        "explanation": "كَانَ جِبْرِيلُ عَلَيْهِ السَّلَامُ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ الْقُرْآنَ، وَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَجْوَدَ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ.",
+        "ref": "صحيح البخاري 6"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Which angel used to meet the Prophet ﷺ every night during Ramadan to study the Quran with him?",
+        "options": [
+          "Israfil",
+          "Malik",
+          "Jibril (Gabriel)",
+          "Mikail"
+        ],
+        "explanation": "Gabriel used to meet the Prophet ﷺ every night of Ramadan to teach him the Quran, and the Prophet was the most generous of all people during this time.",
+        "ref": "Sahih al-Bukhari 6"
+      }
+    },
+    {
+      "id": "pp_WUH_BELL_08",
+      "difficulty": "difficile",
+      "arabic": "مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "À quoi le Prophète ﷺ a-t-il comparé l'une des formes les plus difficiles de la descente de la Révélation, lorsqu'il fut interrogé par Al-Harith ibn Hisham ?",
+        "options": [
+          "Au bruit d'un tonnerre lointain",
+          "Au tintement d'une cloche",
+          "Au souffle d'un vent violent",
+          "Au bourdonnement d'une source d'eau"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué que la Révélation lui venait parfois comme le tintement d'une cloche, ce qui était la forme la plus ardue pour lui avant qu'il n'en assimile le contenu.",
+        "ref": "Sahih al-Bukhari 2"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "بِمَ شَبَّهَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَصْعَبَ صُوَرِ نُزُولِ الْوَحْيِ عَلَيْهِ عِنْدَمَا سَأَلَهُ الْحَارِثُ بْنُ هِشَامٍ؟",
+        "options": [
+          "بِصَوْتِ الرَّعْدِ الْبَعِيدِ",
+          "مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+          "بِعَصْفِ الرِّيَاحِ الشَّدِيدَةِ",
+          "بِخَرِيرِ الْمَاءِ الْجَارِي"
+        ],
+        "explanation": "أَجَابَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّ الْوَحْيَ يَأْتِيهِ أَحْيَانًا مِثْلَ صَلْصَلَةِ الْجَرَسِ، وَهْوَ أَشَدُّهُ عَلَيْهِ فَيَفْصِمُ عَنْهُ وَقَدْ وَعَى عَنْهُ مَا قَالَ.",
+        "ref": "صحيح البخاري 2"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "To what did the Prophet ﷺ compare one of the hardest forms of Divine Inspiration when asked by Al-Harith bin Hisham?",
+        "options": [
+          "The sound of distant thunder",
+          "The ringing of a bell",
+          "The howling of a fierce wind",
+          "The rushing of water"
+        ],
+        "explanation": "The Prophet ﷺ replied that revelation sometimes comes like the ringing of a bell, which was the hardest form of all for him to bear.",
+        "ref": "Sahih al-Bukhari 2"
+      }
+    }
+  ],
+  "rejected": []
+}

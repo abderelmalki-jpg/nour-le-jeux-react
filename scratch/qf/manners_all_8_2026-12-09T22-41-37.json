@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "manners",
+  "generatedAt": "2026-12-09T22:41:37.732Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "mn_SALAM_085966",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Par quelle salutation prophétique est-il recommandé de saluer les personnes que l'on connaît et celles que l'on ne connaît pas ?",
+        "options": [
+          "As-salamu 'alaykum",
+          "Bonjour et bienvenue",
+          "Salut mon ami",
+          "Excellente journée"
+        ],
+        "explanation": "Le Prophète ﷺ nous a enseigné de répandre le Salam parmi nous, ce qui renforce l'amour et la fraternité entre les croyants.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي التحية النبوية التي يُستحب نشرها بين الناس سواء عرفتهم أو لم تعرفهم؟",
+        "options": [
+          "السلام عليكم",
+          "صباح الخير",
+          "أهلاً وسهلاً",
+          "مرحباً بك"
+        ],
+        "explanation": "علمنا النبي ﷺ أن نفشي السلام بيننا، مما يزيد المحبة والأخوة بين المؤمنين.",
+        "ref": "صحيح البخاري 12"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What is the prophetic greeting that is recommended to spread among people, whether you know them or not?",
+        "options": [
+          "As-salamu 'alaykum",
+          "Good morning",
+          "Welcome my friend",
+          "Have a nice day"
+        ],
+        "explanation": "The Prophet ﷺ taught us to spread the Salam among ourselves, which increases love and brotherhood among believers.",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "mn_MANGA_085967",
+      "difficulty": "facile",
+      "arabic": "بِسْمِ اللَّهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que doit-on dire avant de commencer à manger ou à boire ?",
+        "options": [
+          "Al-Hamdulillah",
+          "Bismillah",
+          "Masha'Allah",
+          "Subhan'Allah"
+        ],
+        "explanation": "Le Prophète ﷺ a conseillé à Umar ibn Abi Salamah de prononcer le nom d'Allah (Bismillah), de manger de sa main droite et de manger de ce qui est près de lui.",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا يجب أن نقول قبل البدء في الأكل أو الشرب؟",
+        "options": [
+          "الحمد لله",
+          "بسم الله",
+          "ما شاء الله",
+          "سبحان الله"
+        ],
+        "explanation": "أمر النبي ﷺ عمر بن أبي سلمة فقال: «سم الله، وكل بيمينك، وكل مما يليك».",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What should we say before starting to eat or drink?",
+        "options": [
+          "Al-Hamdulillah",
+          "Bismillah",
+          "Masha'Allah",
+          "Subhan'Allah"
+        ],
+        "explanation": "The Prophet ﷺ advised Umar ibn Abi Salamah to mention Allah's name (Bismillah), eat with his right hand, and eat from what is directly in front of him.",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    },
+    {
+      "id": "mn_AWW_085968",
+      "difficulty": "moyen",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle invocation le Prophète ﷺ prononçait-il généralement lorsqu'il se réveillait le matin ?",
+        "options": [
+          "Bismillah tawakkaltu 'ala Allah",
+          "Allahumma inni as'aluka 'ilman nafi'an",
+          "Al-Hamdulillah alladhi ahyana ba'da ma amatana wa ilayhi an-nushur",
+          "Subhanaka Allahumma wa bihamdika"
+        ],
+        "explanation": "D'après Hudhaifa (qu'Allah l'agrée), lorsque le Prophète ﷺ s'veillait, il disait cette belle invocation de remerciement envers Allah pour la vie après le sommeil.",
+        "ref": "Sahih al-Bukhari 6312"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الدعاء الذي كان النبي ﷺ يَقُولُهُ إذا استيقظ من النوم؟",
+        "options": [
+          "بسم الله توكلت على الله",
+          "اللهم إني أسألك علماً نافعاً",
+          "الحمد لله الذي أحيانا بعد ما أماتنا وإليه النشور",
+          "سبحانك اللهم وبحمدك"
+        ],
+        "explanation": "عن حذيفة رضي الله عنه أن النبي ﷺ كان إذا استيقظ قال: «الحمد لله الذي أحيانا بعد ما أماتنا وإليه النشور».",
+        "ref": "صحيح البخاري 6312"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What supplication did the Prophet ﷺ usually say when he woke up from sleep?",
+        "options": [
+          "Bismillah tawakkaltu 'ala Allah",
+          "Allahumma inni as'aluka 'ilman nafi'an",
+          "Al-Hamdulillah alladhi ahyana ba'da ma amatana wa ilayhi an-nushur",
+          "Subhanaka Allahumma wa bihamdika"
+        ],
+        "explanation": "According to Hudhaifah (may Allah be pleased with him), when the Prophet ﷺ woke up, he would say this praise thanking Allah for giving life after sleep.",
+        "ref": "Sahih al-Bukhari 6312"
+      }
+    },
+    {
+      "id": "mn_MAJ_085969",
+      "difficulty": "moyen",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle formule est recommandée à la fin d'une assise pour effacer les paroles superflues qui y ont été prononcées (Kaffarat al-Majlis) ?",
+        "options": [
+          "La ilaha illa anta astaghfiruka wa atubu ilayk",
+          "Subhanaka Allahumma wa bihamdika ashhadu an la ilaha illa anta astaghfiruka wa atubu ilayk",
+          "Rabbighfir li wa tub 'alayya innaka anta at-tawwabur-rahim",
+          "Al-hamdu lillahi rabbil 'alamin"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné cette invocation de clôture d'assemblée pour purifier les paroles échangées.",
+        "ref": "Sunan an-Nasa'i 1344"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الذكر المستحب قوله عند نهاية المجلس (كفارة المجلس)؟",
+        "options": [
+          "لا إله إلا أنت أستغفرك وأتوب إليك",
+          "رب اغفر لي وتب علي إنك أنت التواب الرحيم",
+          "الحمد لله رب العالمين",
+          "سبحانك اللهم وبحمدك أشهد أن لا إله إلا أنت أستغفرك وأتوب إليك"
+        ],
+        "explanation": "علمنا النبي ﷺ هذا الذكر ليكون كفارة لما يكون في المجلس من لغو أو كلام زائد.",
+        "ref": "سنن النسائي 1344"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What is the recommended phrase to say at the end of a gathering to expiate any idle talk (Kaffarat al-Majlis)?",
+        "options": [
+          "La ilaha illa anta astaghfiruka wa atubu ilayk",
+          "Rabbighfir li wa tub 'alayya innaka anta at-tawwabur-rahim",
+          "Al-hamdu lillahi rabbil 'alamin",
+          "Subhanaka Allahumma wa bihamdika ashhadu an la ilaha illa anta astaghfiruka wa atubu ilayk"
+        ],
+        "explanation": "The Prophet ﷺ taught this gathering-closing supplication to purify any unnecessary words spoken during the meeting.",
+        "ref": "Sunan an-Nasa'i 1344"
+      }
+    },
+    {
+      "id": "mn_MAIZ_085970",
+      "difficulty": "difficile",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que dit-on traditionnellement en quittant sa maison, selon le hadith rapporté par Anas ibn Malik (qu'Allah l'agrée) ?",
+        "options": [
+          "Bismillahi tawakkaltu 'ala Allahi, la hawla wa la quwwata illa billah",
+          "Al-hamdu lillahi alladhi hadana lihadha",
+          "A'udhu bi kalimatillahi at-tammati min sharri ma khalaq",
+          "Allahumma inni as'aluka min khayriha wa khayri ahliha"
+        ],
+        "explanation": "Il est rapporté qu'en sortant de chez soi, dire cette invocation protège la personne, la guide et l'éloigne de Satan.",
+        "ref": "Sunan Abi Dawud 5095"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا يقول المسلم عند الخروج من منزله، بحسب الحديث الذي رواه أنس بن مالك رضي الله عنه؟",
+        "options": [
+          "بسم الله توكلت على الله، لا حول ولا قوة إلا بالله",
+          "الحمد لله الذي هدانا لهذا وما كنا لنهتدي لولا أن هدانا الله",
+          "أعوذ بكلمات الله التامات من شر ما خلق",
+          "اللهم إني أسألك خيرها وخير أهلها"
+        ],
+        "explanation": "ورد أنه يقال عند الخروج من البيت لكي يحفظه الله ويكفيه ويقيه من الشيطان.",
+        "ref": "سنن أبي داود 5095"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What is traditionally said when leaving one's home, according to the narration of Anas ibn Malik (may Allah be pleased with him)?",
+        "options": [
+          "Bismillahi tawakkaltu 'ala Allahi, la hawla wa la quwwata illa billah",
+          "Al-hamdu lillahi alladhi hadana lihadha",
+          "A'udhu bi kalimatillahi at-tammati min sharri ma khalaq",
+          "Allahumma inni as'aluka min khayriha wa khayri ahliha"
+        ],
+        "explanation": "It is reported that saying this upon leaving the house provides protection, guidance, and keeps Shaytan away.",
+        "ref": "Sunan Abi Dawud 5095"
+      }
+    },
+    {
+      "id": "mn_MARA_085971",
+      "difficulty": "moyen",
+      "arabic": "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle belle parole prophétique prononçait-on en rendant visite à un malade ?",
+        "options": [
+          "Shifakallahu wa 'afaak",
+          "La ba'sa tahurun in sha' Allah",
+          "Allahumma rabb an-nas adhhib al-ba's",
+          "As'alullah al-'azhim rabbal 'arshil 'azim an yashfiyak"
+        ],
+        "explanation": "Le Prophète ﷺ entrait chez le malade et lui disait ces mots rassurants signifiant que la maladie purifie des péchés, si Allah le veut.",
+        "ref": "Sahih al-Bukhari 3616"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هي العبارة النبوية الطيبة التي تُقال عند عيادة المريض (زيارته)؟",
+        "options": [
+          "شفاك الله وعفاك",
+          "لا بأس طهور إن شاء الله",
+          "اللهم رب الناس أذهب البأس",
+          "أسأل الله العظيم رب العرش العظيم أن يشفيك"
+        ],
+        "explanation": "كان النبي ﷺ إذا دخل على المريض يعوده قال له: «لا بأس، طهور إن شاء الله»، وهي بشارة بأن المرض كفارة للذنوب.",
+        "ref": "صحيح البخاري 3616"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What comforting prophetic phrase was said when visiting a sick person?",
+        "options": [
+          "Shifakallahu wa 'afaak",
+          "La ba'sa tahurun in sha' Allah",
+          "Allahumma rabb an-nas adhhib al-ba's",
+          "As'alullah al-'azhim rabbal 'arshil 'azim an yashfiyak"
+        ],
+        "explanation": "The Prophet ﷺ would visit the sick and say these reassuring words meaning the illness is a purification from sins, if Allah wills.",
+        "ref": "Sahih al-Bukhari 3616"
+      }
+    },
+    {
+      "id": "mn_SAYF_085972",
+      "difficulty": "facile",
+      "arabic": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Que disait le Prophète ﷺ lorsqu'il voyait la pluie tomber ?",
+        "options": [
+          "Allahumma barik lana fiha",
+          "Subhan alladhi yusabbihu ar-ra'du bihamdihi",
+          "Allahumma sayyiban nafi'an",
+          "Al-hamdu lillahi 'ala kulli hal"
+        ],
+        "explanation": "Selon 'Aïcha (qu'Allah l'agrée), lorsque le Prophète ﷺ voyait la pluie, il disait : 'Allahumma sayyiban nafi'an' (Ô Allah, répands une pluie abondante et utile).",
+        "ref": "Sahih al-Bukhari 1032"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ماذا كان النبي ﷺ يقول إذا رأى المطر ينزل؟",
+        "options": [
+          "اللهم بارك لنا فيها",
+          "سبحان الذي يسبح الرعد بحمده",
+          "اللهم صيباً نافعاً",
+          "الحمد لله على كل حال"
+        ],
+        "explanation": "عن عائشة رضي الله عنها أن رسول الله ﷺ كان إذا رأى المطر قال: «اللهم صيباً نافعاً».",
+        "ref": "صحيح البخاري 1032"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What did the Prophet ﷺ say when he saw the rain falling?",
+        "options": [
+          "Allahumma barik lana fiha",
+          "Subhan alladhi yusabbihu ar-ra'du bihamdihi",
+          "Allahumma sayyiban nafi'an",
+          "Al-hamdu lillahi 'ala kulli hal"
+        ],
+        "explanation": "According to 'Aisha (may Allah be pleased with her), when the Prophet ﷺ saw rain, he would say: 'Allahumma sayyiban nafi'an' (O Allah, [make it] a beneficial rain cloud).",
+        "ref": "Sahih al-Bukhari 1032"
+      }
+    },
+    {
+      "id": "mn_TIJ_085973",
+      "difficulty": "difficile",
+      "arabic": "رَحِمَ اللَّهُ رَجُلًا سَمْحًا",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Éthique & Invocations",
+        "question": "Quelle belle invocation le Prophète ﷺ a-t-il formulée en faveur de la personne indulgente dans le commerce, l'achat et la vente ?",
+        "options": [
+          "Barakallahu laka fi tijaratika",
+          "Allahumma zidhu min fadlik",
+          "Jazakallahu khayran kathira",
+          "Rahimahullahu rajulan samhan idha ba'a wa idha ishtara wa idha iqtada"
+        ],
+        "explanation": "Le Prophète ﷺ a invoqué la miséricorde d'Allah pour celui qui fait preuve de bienveillance, de douceur et d'honnêteté dans ses transactions financières.",
+        "ref": "Sahih al-Bukhari 2076"
+      },
+      "ar": {
+        "category": "الْأَخْلَاقُ وَالْأَذْكَارُ",
+        "question": "ما هو الدعاء النبوي المبارك لمن يحسن التعامل والسهولة في البيع والشراء والتقاضي؟",
+        "options": [
+          "بارك الله لك في تجارتك",
+          "اللهم زده من فضلك",
+          "جزاك الله خيراً كثيراً",
+          "رحم الله رجلاً سمحاً إذا باع وإذا اشترى وإذا اقتضى"
+        ],
+        "explanation": "دعا النبي ﷺ بالرحمة للرجل السمح الذي يتخلق باللين والسماحة وحسن الخلق في المعاملات المالية.",
+        "ref": "صحيح البخاري 2076"
+      },
+      "en": {
+        "category": "Ethics & Supplications",
+        "question": "What beautiful supplication did the Prophet ﷺ make for a person who is lenient and easygoing in business, buying, and selling?",
+        "options": [
+          "Barakallahu laka fi tijaratika",
+          "Allahumma zidhu min fadlik",
+          "Jazakallahu khayran kathira",
+          "Rahimahullahu rajulan samhan idha ba'a wa idha ishtara wa idha iqtada"
+        ],
+        "explanation": "The Prophet ﷺ invoked Allah's mercy for the person who displays kindness, ease, and fairness in their financial transactions.",
+        "ref": "Sahih al-Bukhari 2076"
+      }
+    }
+  ],
+  "rejected": []
+}

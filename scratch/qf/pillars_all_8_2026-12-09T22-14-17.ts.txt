@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-14-17)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "pl_ISLAM_FIVE_433157",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Sur combien de piliers fondamentaux l\’Islam est-il bâti, selon le célèbre hadith rapporté par Ibn Umar ?",
+    options: [
+      "Quatre piliers",
+      "Cinq piliers",
+      "Six piliers",
+      "Sept piliers"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’Islam repose sur cinq piliers : l\’attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage à La Mecque.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "على كم أركان أساسية بُني الإسلام، كما ورد في الحديث الشريف الذي رواه ابن عمر رضي الله عنهما؟",
+    options: [
+      "أربعة أركان",
+      "خمسة أركان",
+      "ستة أركان",
+      "سبعة أركان"
+    ],
+    explanation: "بين النبي ﷺ أن الإسلام بني على خمسة: شهادة أن لا إله إلا الله وأن محمدا رسول الله، وإقام الصلاة، وإيتاء الزكاة، والحج، وصوم رمضان.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "Upon how many foundational pillars is Islam built, according to the famous hadith narrated by Ibn Umar?",
+    options: [
+      "Four pillars",
+      "Five pillars",
+      "Six pillars",
+      "Seven pillars"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built upon five pillars: the testimony of faith, establishing prayer, giving Zakat, fasting Ramadan, and the Hajj pilgrimage.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pl_LAYLATUL_QADR_433158",
+  difficulty: "moyen",
+  arabic: "مَنْ يَقُمْ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Quelle est la récompense promise à celui qui veille la nuit du destin (Laylat al-Qadr) en ayant la foi et en espérant la récompense divine ?",
+    options: [
+      "La moitié de ses péchés sont pardonnés",
+      "Il obtient une récompense équivalente à mille ans d\’or",
+      "Tous ses péchés antérieurs sont pardonnés",
+      "Ses invocations de l\’année sont toutes exaucées instantanément"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que quiconque passe la nuit de Qadr en prière avec foi et espérance en Allah se voit pardonner ses péchés passés.",
+    ref: "Sahih al-Bukhari 35"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ما هو الجزاء الموعود لمن قام ليلة القدر إيمانا واحتسابا لله عز وجل؟",
+    options: [
+      "يغفر له نصف ذنوبه",
+      "ينال أجرا كألف شهر من الذهب",
+      "غُفر له ما تقدم من ذنبه",
+      "تُستجاب جميع أدعيته فورا"
+    ],
+    explanation: "أخبر النبي ﷺ أن من قام ليلة القدر إيمانا واحتسابا (أي طاعة لله ورجاء ثوابه لا رياء)، غفر له ما تقدم من ذنبه.",
+    ref: "صحيح البخاري ٣٥"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What is the reward promised to the one who spends the night of Al-Qadr in prayer out of sincere faith and seeking Allah\’s reward?",
+    options: [
+      "Half of their sins are forgiven",
+      "They receive gold equal to a thousand months",
+      "All their past sins are forgiven",
+      "All their prayers for the year are instantly answered"
+    ],
+    explanation: "The Prophet ﷺ stated that whoever spends the night of Al-Qadr in prayer with faith and seeking reward will have all their previous sins forgiven.",
+    ref: "Sahih al-Bukhari 35"
+  }
+},
+{
+  id: "pl_RAMADAN_QURAN_433159",
+  difficulty: "facile",
+  arabic: "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Quel événement majeur, mentionné dans la sourate Al-Baqarah (verset 185), rend le mois de Ramadan si particulier ?",
+    options: [
+      "La descente et la révélation du Coran",
+      "La construction de la Kaaba",
+      "L\’émigration vers Médine",
+      "La victoire de la bataille de Badr"
+    ],
+    explanation: "Allah mentionne dans le Coran que le mois de Ramadan est celui au cours duquel le Coran a été descendu comme guide pour l\’humanité.",
+    ref: "Coran 2:185"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ما هو الحدث العظيم المذكور في سورة البقرة (الآية ١٨٥) والذي يجعل شهر رمضان مباركا ومميزا؟",
+    options: [
+      "نزول القرآن الكريم فيه هدًى للناس",
+      "بناء الكعبة المشرفة",
+      "الهجرة النبوية إلى المدينة",
+      "انتصار المسلمين في غزوة بدر"
+    ],
+    explanation: "يخبرنا الله تعالى في القرآن الكريم أن شهر رمضان هو الشهر الذي أُنزل فيه القرآن ليقود الناس نحو الحق والنور.",
+    ref: "القرآن 2:185"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What major event, mentioned in Surah Al-Baqarah (verse 185), makes the month of Ramadan so special?",
+    options: [
+      "The descent and revelation of the Quran",
+      "The construction of the Kaaba",
+      "The migration to Medina",
+      "The victory at the Battle of Badr"
+    ],
+    explanation: "Allah mentions in the Quran that the month of Ramadan is when the Quran was sent down as a guidance for humanity.",
+    ref: "Quran 2:185"
+  }
+},
+{
+  id: "pl_GENEROSITY_RAMADAN_433160",
+  difficulty: "moyen",
+  arabic: "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "À quel rythme l\’ange Jibril (Gabriel) rencontrait-il le Prophète ﷺ chaque nuit durant le mois de Ramadan pour réviser le Coran ?",
+    options: [
+      "Une fois par semaine",
+      "Chaque nuit du mois de Ramadan",
+      "Uniquement les dix derniers jours",
+      "Seulement lors de la nuit du destin"
+    ],
+    explanation: "D\’après Ibn Abbas, le Prophète ﷺ était le plus généreux des hommes, et sa générosité atteignait son paroxysme en Ramadan lorsque Jibril le rencontrait chaque nuit pour étudier le Coran.",
+    ref: "Sahih al-Bukhari 6"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "كم مرة كان جبريل عليه السلام يلقى النبي ﷺ في كل ليلة من رمضان لمدارسة القرآن الكريم؟",
+    options: [
+      "مرة واحدة في الأسبوع",
+      "في كل ليلة من ليالي رمضان",
+      "في العشر الأواخر فقط",
+      "في ليلة القدر وحدها"
+    ],
+    explanation: "عن ابن عباس رضي الله عنهما قال: كان رسول الله ﷺ أجود الناس، وكان أجود ما يكون في رمضان حين يلقاه جبريل، وكان يلقاه في كل ليلة من رمضان يدارسه القرآن.",
+    ref: "صحيح البخاري ٦"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "How often did the angel Gabriel (Jibril) meet the Prophet ﷺ every night during Ramadan to review the Quran?",
+    options: [
+      "Once a week",
+      "Every single night of Ramadan",
+      "Only during the last ten days",
+      "Only on the Night of Decree"
+    ],
+    explanation: "According to Ibn Abbas, Allah\’s Messenger ﷺ was the most generous of people, and he reached his peak in generosity during Ramadan when Jibril met him every night to study the Quran.",
+    ref: "Sahih al-Bukhari 6"
+  }
+},
+{
+  id: "pl_EXEMPTION_FAST_433161",
+  difficulty: "facile",
+  arabic: "وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Que doit faire, selon le Coran (2:185), une personne qui est malade ou en voyage pendant le mois de Ramadan et qui ne peut pas jeûner ?",
+    options: [
+      "Nourrir un pauvre pour chaque jour sans rattraper",
+      "Ne rien faire du tout",
+      "Rattraper le nombre de jours manqués plus tard",
+      "Payer une amende à la mosquée"
+    ],
+    explanation: "Le verset 185 de la sourate Al-Baqarah indique explicitement que celui qui est malade ou en voyage doit jeûner un nombre égal d\’autres jours (rattrapage).",
+    ref: "Coran 2:185"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ماذا يجب على المريض أو المسافر الذي أفطر في رمضان، بحسب ما ورد في سورة البقرة (الآية ١٨٥)؟",
+    options: [
+      "إطعام مسكين عن كل يوم دون قضاء",
+      "لا شيء عليه إطلاقا",
+      "صيام عدة أيام أخرى من أوقات لاحقة",
+      "دفع فدية مالية للمسجد"
+    ],
+    explanation: "يوضح القرآن الكريم أن من كان مريضا أو على سفر ولم يتمكن من الصيام، فعليه قضاء تلك الأيام في أيام أُخر يسرها الله له.",
+    ref: "القرآن 2:185"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What must a person do, according to the Quran (2:185), if they are ill or traveling during Ramadan and cannot fast?",
+    options: [
+      "Feed a poor person for each day without making it up",
+      "Do nothing at all",
+      "Make up for the missed days at a later time",
+      "Pay a fine to the local mosque"
+    ],
+    explanation: "Verse 185 of Surah Al-Baqarah explicitly states that anyone who is ill or on a journey should fast an equal number of other days later.",
+    ref: "Quran 2:185"
+  }
+},
+{
+  id: "pl_ZAKAT_PILLAR_433162",
+  difficulty: "moyen",
+  arabic: "وَإِيتَاءِ الزَّكَاةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Dans l\’ordre des piliers de l\’Islam cités dans le Sahih al-Bukhari (hadith n°8), à quel moment l\’obligation de la Zakat est-elle mentionnée par rapport à la prière ?",
+    options: [
+      "Juste après l\’établissement de la prière",
+      "Avant la profession de foi",
+      "Après le pèlerinage",
+      "En dernier, après le jeûne"
+    ],
+    explanation: "Le hadith énumère la foi, la prière, puis l\’acquittement de la Zakat, suivi du Hajj et du jeûne de Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "في ترتيب أركان الإسلام الوارد في صحيح البخاري (الحديث رقم ٨)، متى تُذكر فريضة الزكاة بالنسبة للصلاة؟",
+    options: [
+      "مباشرة بعد إقام الصلاة",
+      "قبل الشهادتين",
+      "بعد أداء الحج",
+      "في المرتبة الأخيرة بعد الصيام"
+    ],
+    explanation: "يرتب الحديث الشريف أركان الإسلام بذكر الشهادتين، ثم إقام الصلاة، ثم إيتاء الزكاة، يليه الحج وصوم رمضان.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "In the order of the pillars of Islam mentioned in Sahih al-Bukhari (hadith no. 8), when is the obligation of Zakat mentioned in relation to prayer?",
+    options: [
+      "Right after establishing the prayer",
+      "Before the testimony of faith",
+      "After the pilgrimage",
+      "Last, after fasting"
+    ],
+    explanation: "The hadith lists the testimony, prayer, and then giving Zakat, followed by Hajj and fasting in Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "pl_BEST_DEED_JIHAD_433163",
+  difficulty: "difficile",
+  arabic: "أَىُّ الْعَمَلِ أَفْضَلُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Selon le célèbre dialogue rapporté par Abu Hurayra dans Sahih al-Bukhari (hadith n°26), quel acte vient en troisième position après la foi en Allah et le Jihad lorsqu\’on interroge le Prophète ﷺ sur la meilleure action ?",
+    options: [
+      "Le jeûne de Ramadan",
+      "Le pèlerinage à La Mecque",
+      "L\’aumône secrète",
+      "Un pèlerinage pur (Hajj mabrur)"
+    ],
+    explanation: "Le Prophète ﷺ a répondu : « La foi en Allah et Son messager », puis « Le Jihad dans le sentier d\’Allah », puis « Un pèlerinage pur (Hajj mabrur) ».",
+    ref: "Sahih al-Bukhari 26"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "حسب الحديث الذي رواه أبو هريرة رضي الله عنه في صحيح البخاري (الحديث رقم ٢٦)، ما هو العمل الذي يأتي في المرتبة الثالثة بعد الإيمان بالله والجهاد عند السؤال عن أفضل الأعمال؟",
+    options: [
+      "صيام شهر رمضان",
+      "أداء فريضة الحج",
+      "الصدقة في السر",
+      "حج مبرور"
+    ],
+    explanation: "سئل النبي ﷺ أي العمل أفضل؟ فقال: «إيمان بالله ورسوله»، قيل: ثم ماذا؟ قال: «الجهاد في سبيل الله»، قيل: ثم ماذا؟ قال: «حج مبرور».",
+    ref: "صحيح البخاري ٢٦"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "According to the narration by Abu Hurayra in Sahih al-Bukhari (hadith no. 26), what deed comes in third place after belief in Allah and Jihad when the Prophet ﷺ is asked about the best deed?",
+    options: [
+      "Fasting in Ramadan",
+      "The pilgrimage to Mecca",
+      "Secret charity",
+      "An accepted pilgrimage (Hajj Mabrur)"
+    ],
+    explanation: "The Prophet ﷺ replied: \’Belief in Allah and His Apostle\’, then \’Jihad in Allah\’s cause\’, and then \’An accepted pilgrimage (Hajj Mabrur).\’",
+    ref: "Sahih al-Bukhari 26"
+  }
+},
+{
+  id: "pl_EASE_NOT_HARDSHIP_433164",
+  difficulty: "moyen",
+  arabic: "يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Jeûne, Zakât & Hajj",
+    question: "Quel principe fondamental concernant la religion et le jeûne est rappelé par Allah à la fin du verset 185 de la sourate Al-Baqarah ?",
+    options: [
+      "La religion exige toujours des efforts extrêmes",
+      "Allah veut pour vous la facilité et ne veut pas la difficulté",
+      "Le jeûne n\’est obligatoire que pour les savants",
+      "Les voyages annulent définitivement toutes les obligations"
+    ],
+    explanation: "Le verset se conclut par cette magnifique parole divine : « Allah veut pour vous la facilité, Il ne veut pas la difficulté pour vous », illustrant la clémence de la législation islamique.",
+    ref: "Coran 2:185"
+  },
+  ar: {
+    category: "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ",
+    question: "ما هي القاعدة العظيمة المتعلقة بالدين والصيام التي تُختتم بها الآية ١٨٥ من سورة البقرة؟",
+    options: [
+      "الدين يتطلب دائما أقصى درجات المشقة البدنية",
+      "يريد الله بكم اليسر ولا يريد بكم العسْر",
+      "الصيام فرض فقط على العلماء والزهاد",
+      "السفر يلغي جميع العبادات للأبد"
+    ],
+    explanation: "تختتم الآية الكريمة بقوله تعالى: «يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ»، مما يبرز سماحة الشريعة الإسلامية ورحمتها بالعباد.",
+    ref: "القرآن 2:185"
+  },
+  en: {
+    category: "Fasting, Zakāt & Hajj",
+    question: "What fundamental principle regarding religion and fasting is highlighted by Allah at the end of verse 185 in Surah Al-Baqarah?",
+    options: [
+      "Religion always requires extreme physical hardship",
+      "Allah intends for you ease and does not intend for you hardship",
+      "Fasting is only obligatory for scholars",
+      "Traveling permanently cancels all religious duties"
+    ],
+    explanation: "The verse concludes with the beautiful divine statement: \’Allah intends for you ease and does not want hardship for you,\’ highlighting the mercy and leniency of Islamic law.",
+    ref: "Quran 2:185"
+  }
+},

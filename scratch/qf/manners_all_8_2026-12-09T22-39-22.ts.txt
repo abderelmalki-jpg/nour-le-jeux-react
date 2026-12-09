@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T22-39-22)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "mn_SALAM_FAMILLE_101",
+  difficulty: "facile",
+  arabic: "السَّلَامُ عَلَيْكُمْ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation simple et prophétique est-il recommandé de dire en entrant chez soi ?",
+    options: [
+      "Saluer sa famille en disant le Salam (Assalamu \’alaykum)",
+      "Dire uniquement \’Bismillah\’ sans saluer",
+      "Faire une invocation à haute voix en courant",
+      "Ne rien dire pour ne pas faire de bruit"
+    ],
+    explanation: "Il est recommandé de saluer les membres de sa famille en prononçant le Salam en entrant chez soi, ce qui apporte la bénédiction et la paix dans le foyer.",
+    ref: "Sahih Muslim 2162"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما الذِّكْرُ أو السَّلَامُ المستحبُّ عند دخول البيت؟",
+    options: [
+      "التَّسْلِيمُ على الأهل بقول (السلام عليكم)",
+      "قول (بسم الله) فقط دون سلام",
+      "الدُّعاء بصوت مرتفع عند الباب",
+      "عدم قول شيء تماماً"
+    ],
+    explanation: "يُستحب للمسلم إذا دخل بيته أن يُسلِّم على أهله، فإن ذلك بركة وسلام على أهل البيت.",
+    ref: "صحيح مسلم 2162"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is the recommended prophetic greeting to say when entering one\’s home?",
+    options: [
+      "Greet one\’s family with the Salam (Assalamu \’alaykum)",
+      "Say only \’Bismillah\’ without greeting",
+      "Make a loud supplication while running",
+      "Say nothing at all"
+    ],
+    explanation: "It is recommended to greet the family with the Salam upon entering the house, which brings blessings and peace to the household.",
+    ref: "Sahih Muslim 2162"
+  }
+},
+{
+  id: "mn_MANIERE_MANGER_102",
+  difficulty: "facile",
+  arabic: "بِسْمِ اللَّهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que doit dire un musulman avant de commencer à manger ?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismillah",
+      "Allahu Akbar",
+      "Subhanallah"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné de mentionner le nom d\’Allah (Bismillah), de manger de la main droite et de manger de ce qui se trouve près de soi.",
+    ref: "Sahih al-Bukhari 5376"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا يقول المسلم قبل أن يبدأ في الأكل؟",
+    options: [
+      "الحمد لله",
+      "بسم الله",
+      "الله أكبر",
+      "سبحان الله"
+    ],
+    explanation: "عن عمر بن أبي سلمة رضي الله عنه أن النبي ﷺ قال له: «سمِّ الله، وكل بيمينك، وكل مما يليك».",
+    ref: "صحيح البخاري 5376"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What should a Muslim say before beginning to eat?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismillah",
+      "Allahu Akbar",
+      "Subhanallah"
+    ],
+    explanation: "The Prophet ﷺ taught to mention the name of Allah (Bismillah), eat with the right hand, and eat from what is directly in front of one.",
+    ref: "Sahih al-Bukhari 5376"
+  }
+},
+{
+  id: "mn_SORTIE_MAISON_103",
+  difficulty: "moyen",
+  arabic: "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle invocation est rapportée lorsqu\’on sort de chez soi ?",
+    options: [
+      "Al-Hamdulillah alladhi at\’amana",
+      "Subhanallahi wa bi-hamdihi",
+      "Bismillah, tawakkaltu \’ala Allah, la hawla wa la quwwata illa billah",
+      "Astaghfirullahal-\’azim"
+    ],
+    explanation: "En sortant de chez soi, il est sunna de dire : « Bismillah, tawakkaltu \’ala Allah, la hawla wa la quwwata illa billah », ce qui signifie placer sa confiance totale en Allah.",
+    ref: "Sunan Abu Dawud 5095"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هو الدعاء المأثور عند الخروج من البيت؟",
+    options: [
+      "الحمد لله الذي أطعمنا",
+      "سبحان الله وبحمده",
+      "بسم الله توكلت على الله لا حول ولا قوة إلا بالله",
+      "استغفر الله العظيم"
+    ],
+    explanation: "عن أنس بن مالك رضي الله عنه أن النبي ﷺ قال إذا خرج الرجل من بيته: «بسم الله توكلت على الله، لا حول ولا قوة إلا بالله».",
+    ref: "سنن أبي داود 5095"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What is the reported supplication when leaving one\’s home?",
+    options: [
+      "Al-Hamdulillah alladhi at\’amana",
+      "Subhanallahi wa bi-hamdihi",
+      "Bismillah, tawakkaltu \’ala Allah, la hawla wa la quwwata illa billah",
+      "Astaghfirullahal-\’azim"
+    ],
+    explanation: "When leaving the house, it is the Sunnah to say: \’Bismillah, tawakkaltu \’ala Allah, la hawla wa la quwwata illa billah\’, meaning placing complete trust in Allah.",
+    ref: "Sunan Abu Dawud 5095"
+  }
+},
+{
+  id: "mn_SOMMEIL_104",
+  difficulty: "facile",
+  arabic: "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que disait généralement le Prophète ﷺ au moment de s\’endormir la nuit ?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismikal-lahumma amutu wa ahya",
+      "Allahu Akbar dix fois",
+      "La ilaha illa Anta subhanaka"
+    ],
+    explanation: "Avant de dormir, le Prophète ﷺ joignait ses mains, soufflait dedans en y lisant les sourates protectrices, et disait aussi : « Bismikal-lahumma amutu wa ahya » (En Ton nom, ô Allah, je meurs et je vis).",
+    ref: "Sahih al-Bukhari 6312"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا كان النبي ﷺ يقول غالباً إذا أخذ مضجعه من الليل للنوم؟",
+    options: [
+      "الحمد لله",
+      "باسمك اللهم أموت وأحيا",
+      "الله أكبر عشر مرات",
+      "لا إله إلا أنت سبحانك"
+    ],
+    explanation: "كان النبي ﷺ إذا أوى إلى فراشه كل ليلة جمع كفَّيه فنفث فيهما وقرأ فيهما، وكان يقول: «باسمك اللهم أموت وأحيا».",
+    ref: "صحيح البخاري 6312"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What did the Prophet ﷺ typically say when retiring to bed at night?",
+    options: [
+      "Al-Hamdulillah",
+      "Bismikal-lahumma amutu wa ahya",
+      "Allahu Akbar ten times",
+      "La ilaha illa Anta subhanaka"
+    ],
+    explanation: "Before sleeping, the Prophet ﷺ would join his hands, blow into them while reciting protective chapters, and say: \’Bismikal-lahumma amutu wa ahya\’ (In Your name, O Allah, I die and I live).",
+    ref: "Sahih al-Bukhari 6312"
+  }
+},
+{
+  id: "mn_VISITE_MALADE_105",
+  difficulty: "moyen",
+  arabic: "لَا بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Quelle belle parole prophétique adresse-t-on traditionnellement à une personne malade lors de sa visite ?",
+    options: [
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Inna lillahi wa inna ilayhi raji\’un",
+      "Baraka allahu fik",
+      "Jazakallahu khayran"
+    ],
+    explanation: "Lorsqu\’il visitait un malade, le Prophète ﷺ lui disait : « La ba\’sa tahurun in sha\’ Allah » (Pas de mal, c\’est une purification si Allah le veut).",
+    ref: "Sahih al-Bukhari 5656"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ما هي الدعوة الطيبة التي يُسنُّ قولها للمريض عند زيارته؟",
+    options: [
+      "لا بأس طهور إن شاء الله",
+      "إنا لله وإنا إليه راجعون",
+      "بارك الله فيك",
+      "جزاك الله خيراً"
+    ],
+    explanation: "كان النبي ﷺ إذا دخل على المريض يعوده قال له: «لا بأس طهور إن شاء الله».",
+    ref: "صحيح البخاري 5656"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What beautiful prophetic phrase is traditionally said when visiting a sick person?",
+    options: [
+      "La ba\’sa tahurun in sha\’ Allah",
+      "Inna lillahi wa inna ilayhi raji\’un",
+      "Baraka allahu fik",
+      "Jazakallahu khayran"
+    ],
+    explanation: "When visiting the sick, the Prophet ﷺ would say: \’La ba\’sa tahurun in sha\’ Allah\’ (Do not worry, it is a purification, God willing).",
+    ref: "Sahih al-Bukhari 5656"
+  }
+},
+{
+  id: "mn_PLUIE_106",
+  difficulty: "moyen",
+  arabic: "اللَّهُمَّ صَيِّبًا نَافِعًا",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Que disait le Prophète ﷺ en voyant la pluie tomber ?",
+    options: [
+      "Allahu Akbar wa lillahil-hamd",
+      "Subhanallahi \’amma yasifun",
+      "Bismillah ar-Rahman ar-Rahim",
+      "Allahumma sayyiban nafi\’an"
+    ],
+    explanation: "Lorsque la pluie tombait, le Prophète ﷺ disait : « Allahumma sayyiban nafi\’an » (Ô Allah, répands une pluie abondante et utile).",
+    ref: "Sahih al-Bukhari 1032"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا كان النبي ﷺ يقول إذا رأى المطر ينزل؟",
+    options: [
+      "الله أكبر ولله الحمد",
+      "سبحان الله عما يصفون",
+      "بسم الله الرحمن الرحيم",
+      "اللهم صيباً نافعاً"
+    ],
+    explanation: "كان النبي ﷺ إذا رأى المطر يقول: «اللهم صيباً نافعاً».",
+    ref: "صحيح البخاري 1032"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "What did the Prophet ﷺ say upon seeing the rain fall?",
+    options: [
+      "Allahu Akbar wa lillahil-hamd",
+      "Subhanallahi \’amma yasifun",
+      "Bismillah ar-Rahman ar-Rahim",
+      "Allahumma sayyiban nafi\’an"
+    ],
+    explanation: "When rain fell, the Prophet ﷺ would say: \’Allahumma sayyiban nafi\’an\’ (O Allah, make it a beneficial downpour).",
+    ref: "Sahih al-Bukhari 1032"
+  }
+},
+{
+  id: "mn_ETHIQUE_PAROLE_107",
+  difficulty: "facile",
+  arabic: "فَلْيَقُلْ خَيْراً أَوْ لِيَصْمُتْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Selon un hadith célèbre, que doit faire celui qui croit en Allah et au Jour dernier lorsqu\’il veut parler ?",
+    options: [
+      "Parler le plus longtemps possible",
+      "Dire du bien ou se taire",
+      "Crier pour se faire entendre",
+      "Critiquer les autres en secret"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné : « Que celui qui croit en Allah et au Jour dernier dise du bien ou qu\’il se taise. »",
+    ref: "Sahih al-Bukhari 6018"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "ماذا أمر النبي ﷺ من كان يؤمن بالله واليوم الآخر أن يفعله في كلامه؟",
+    options: [
+      "التكلم طوال الوقت دون توقف",
+      "أن يقل خيراً أو ليصمت",
+      "رفع الصوت ليكون واضحاً",
+      "الإكثار من المزاح في كل وقت"
+    ],
+    explanation: "عن أبي هريرة رضي الله عنه أن النبي ﷺ قال: «من كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت».",
+    ref: "صحيح البخاري 6018"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "According to a famous hadith, what should a person who believes in Allah and the Last Day do when they wish to speak?",
+    options: [
+      "Speak for as long as possible",
+      "Speak good or remain silent",
+      "Raise their voice to be heard",
+      "Criticize others privately"
+    ],
+    explanation: "The Prophet ﷺ taught: \’Let him who believes in Allah and the Last Day speak good or remain silent.\’",
+    ref: "Sahih al-Bukhari 6018"
+  }
+},
+{
+  id: "mn_SINCERITE_ACTES_108",
+  difficulty: "difficile",
+  arabic: "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Éthique & Invocations",
+    question: "Par quelle phrase fondamentale débute le célèbre recueil des 40 Hadiths de l\’Imam an-Nawawi concernant les intentions ?",
+    options: [
+      "Innamal-a\’malu bin-niyyat",
+      "Ad-dinun nasiha",
+      "Bismillah ar-Rahman ar-Rahim",
+      "Man ahada \’amilan"
+    ],
+    explanation: "Le premier hadith de l\’Arba\’in an-Nawawiyya énonce la règle universelle selon laquelle les actions ne valent que par leurs intentions.",
+    ref: "Al-Arba\’in an-Nawawiyya 1"
+  },
+  ar: {
+    category: "الْأَخْلَاقُ وَالْأَذْكَارُ",
+    question: "بأي جملة مباركة يبدأ كتاب الأربعين النووية للإمام النووي رحمه الله؟",
+    options: [
+      "إنما الأعمال بالنيات",
+      "الدين النصيحة",
+      "بسم الله الرحمن الرحيم",
+      "من أحدث في أمرنا هذا ما ليس منه"
+    ],
+    explanation: "هذا الحديث العظيم هو أصل من أصول الإسلام وقاعدة أساسية في قبول الأعمال بناء على نية القلب.",
+    ref: "الأربعين النووية 1"
+  },
+  en: {
+    category: "Ethics & Supplications",
+    question: "With which fundamental phrase does Imam an-Nawawi\’s famous collection of the 40 Hadiths begin regarding intentions?",
+    options: [
+      "Innamal-a\’malu bin-niyyat",
+      "Ad-dinun nasiha",
+      "Bismillah ar-Rahman ar-Rahim",
+      "Man ahada \’amilan"
+    ],
+    explanation: "The first hadith of Al-Arba\’in an-Nawawiyya establishes the universal rule that actions are judged solely by intentions.",
+    ref: "Al-Arba\’in an-Nawawiyya 1"
+  }
+},

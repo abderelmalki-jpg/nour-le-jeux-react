@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "companions",
+  "generatedAt": "2026-12-09T22:35:11.371Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "cp_ABUBAKR_701463",
+      "difficulty": "facile",
+      "arabic": "أَبُو بَكْرٍ الصِّدِّيقُ رَضِيَ اللَّهُ عَنْهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel est le prénom du premier calife de l'Islam, surnommé As-Siddiq ?",
+        "options": [
+          "Abdullah ibn Abi Quhafa",
+          "Umar ibn al-Khattab",
+          "Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "Abu Bakr, de son vrai nom Abdullah ibn Abi Quhafa, fut le premier calife bien guidé et le plus proche compagnon du Prophète ﷺ.",
+        "ref": "Sahih al-Bukhari"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو الاسم الحقيقي لأبي بكر الصِّدِّيق رضي الله عنه، أول الخلفاء الراشدين؟",
+        "options": [
+          "عبد الله بن أبي قحافة",
+          "عمر بن الخطاب",
+          "عثمان بن عفان",
+          "علي بن أبي طالب"
+        ],
+        "explanation": "أبو بكر، واسمه عبد الله بن أبي قحافة، هو أول الخلفاء الراشدين وأقرب الصحابة إلى النبي ﷺ.",
+        "ref": "صحيح البخاري"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What is the actual name of Abu Bakr As-Siddiq, the first Caliph of Islam?",
+        "options": [
+          "Abdullah ibn Abi Quhafa",
+          "Umar ibn al-Khattab",
+          "Uthman ibn Affan",
+          "Ali ibn Abi Talib"
+        ],
+        "explanation": "Abu Bakr, whose name is Abdullah ibn Abi Quhafa, was the first rightly guided caliph and the closest companion of the Prophet ﷺ.",
+        "ref": "Sahih al-Bukhari"
+      }
+    },
+    {
+      "id": "cp_UMAR_701464",
+      "difficulty": "facile",
+      "arabic": "عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel célèbre titre a été attribué à 'Umar ibn al-Khattab en raison de sa justice ?",
+        "options": [
+          "As-Siddiq",
+          "Al-Faruq",
+          "Dhun-Nurain",
+          "Asadullah"
+        ],
+        "explanation": "Umar ibn al-Khattab fut surnommé Al-Faruq (celui qui distingue le vrai du faux) par le Prophète ﷺ.",
+        "ref": "Sahih al-Bukhari"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو اللقب الشهير الذي أُطلق على عمر بن الخطاب رضي الله عنه لعدله؟",
+        "options": [
+          "الصديق",
+          "الفاروق",
+          "ذو النورين",
+          "أسد الله"
+        ],
+        "explanation": "لُقِّب عمر بن الخطاب بالفاروق لأن الله أفرق به بين الحق والباطل.",
+        "ref": "صحيح البخاري"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What famous title was given to 'Umar ibn al-Khattab because of his justice?",
+        "options": [
+          "As-Siddiq",
+          "Al-Faruq",
+          "Dhun-Nurain",
+          "Asadullah"
+        ],
+        "explanation": "Umar ibn al-Khattab was nicknamed Al-Faruq (the one who distinguishes between truth and falsehood) by the Prophet ﷺ.",
+        "ref": "Sahih al-Bukhari"
+      }
+    },
+    {
+      "id": "cp_UTHMAN_701465",
+      "difficulty": "moyen",
+      "arabic": "عُثْمَانُ بْنُ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Pourquoi 'Uthman ibn Affan est-il surnommé 'Dhun-Nurain' (l'homme aux deux lumières) ?",
+        "options": [
+          "Il récitait tout le Coran la nuit",
+          "Il possédait deux grands jardins",
+          "Il a épousé successivement deux des filles du Prophète ﷺ",
+          "Il portait deux vêtements lumineux"
+        ],
+        "explanation": "Uthman a épousé Ruqayyah, puis après son décès, Um Kulthum, toutes deux filles du Prophète ﷺ.",
+        "ref": "Sahih al-Bukhari"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "لماذا لُقِّب عثمان بن عفان رضي الله عنه بـ «ذي النورين»؟",
+        "options": [
+          "لأنه كان يختم القرآن في ليلة",
+          "لأنه ملك بستانين عظيمين",
+          "لتزوجه ابنتَيْ النبي ﷺ رقية ثم أم كلثوم",
+          "لأنه كان يضيء وجهه ناصع البياض"
+        ],
+        "explanation": "لُقِّب عثمان رضي الله عنه بذلك لتزوجه ابنتَيْ رسول الله ﷺ رقية ثم أم كلثوم بعد وفاتها.",
+        "ref": "صحيح البخاري"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "Why was 'Uthman ibn Affan nicknamed 'Dhun-Nurain' (Possessor of the Two Lights)?",
+        "options": [
+          "He recited the whole Quran at night",
+          "He owned two large gardens",
+          "He successively married two of the Prophet's ﷺ daughters",
+          "He wore two bright garments"
+        ],
+        "explanation": "Uthman married Ruqayyah and, after her passing, Umm Kulthum, both daughters of the Prophet ﷺ.",
+        "ref": "Sahih al-Bukhari"
+      }
+    },
+    {
+      "id": "cp_ALI_701466",
+      "difficulty": "moyen",
+      "arabic": "عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel lien familial unissait Ali ibn Abi Talib au Prophète Muhammad ﷺ en plus d'être son compagnon ?",
+        "options": [
+          "Son oncle paternel",
+          "Son beau-frère seulement",
+          "Son grand-père",
+          "Son cousin germain et son gendre"
+        ],
+        "explanation": "Ali était le fils d'Aby Talib (l'oncle du Prophète ﷺ), donc son cousin, et il a épousé Fatima, la fille bien-aimée du Prophète ﷺ.",
+        "ref": "Sahih Muslim"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هي القرابة التي كانت تربط علي بن أبي طالب بالنبي ﷺ بالإضافة إلى الصحبة؟",
+        "options": [
+          "عمُّه الشقيق",
+          "صهره فقط",
+          "جده لأمه",
+          "ابن عمه وصهره"
+        ],
+        "explanation": "علي بن أبي طالب هو ابن عم النبي ﷺ، وتزوج ابنته فاطمة الزهراء رضي الله عنها.",
+        "ref": "صحيح مسلم"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What family ties united Ali ibn Abi Talib to the Prophet Muhammad ﷺ besides being his companion?",
+        "options": [
+          "His paternal uncle",
+          "His brother-in-law only",
+          "His grandfather",
+          "His first cousin and son-in-law"
+        ],
+        "explanation": "Ali was the son of Abu Talib (the Prophet's uncle), making him his cousin, and he married Fatima, the beloved daughter of the Prophet ﷺ.",
+        "ref": "Sahih Muslim"
+      }
+    },
+    {
+      "id": "cp_BILAL_701467",
+      "difficulty": "facile",
+      "arabic": "بِلَالُ بْنُ رَبَاحٍ رَضِيَ اللَّهُ عَنْهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel rôle très important Bilal ibn Rabah a-t-il exercé auprès du Prophète Muhammad ﷺ ?",
+        "options": [
+          "Il était le premier muadhin (muezzin) de l'Islam",
+          "Il écrivait la révélation",
+          "Il commandait l'armée",
+          "Il était le gardien de la Kaaba"
+        ],
+        "explanation": "Bilal ibn Rabah était le premier muezzin de l'Islam, choisi par le Prophète ﷺ pour appeler à la prière.",
+        "ref": "Sahih al-Bukhari"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هي المهمة العظيمة التي قام بها بلال بن رباح رضي الله عنه مع النبي ﷺ؟",
+        "options": [
+          "أول مؤذن في الإسلام",
+          "كاتب الوحي",
+          "قائد الجيش",
+          "سدانة الكعبة"
+        ],
+        "explanation": "كان بلال بن رباح رضي الله عنه أول مؤذن لرسول الله ﷺ في الإسلام.",
+        "ref": "صحيح البخاري"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What very important role did Bilal ibn Rabah hold alongside the Prophet Muhammad ﷺ?",
+        "options": [
+          "He was the first Muadhin (caller to prayer) in Islam",
+          "He wrote down the revelation",
+          "He commanded the army",
+          "He was the keeper of the Kaaba"
+        ],
+        "explanation": "Bilal ibn Rabah was the first muezzin in Islam, chosen by the Prophet ﷺ to call the people to prayer.",
+        "ref": "Sahih al-Bukhari"
+      }
+    },
+    {
+      "id": "cp_KHADIJA_701468",
+      "difficulty": "moyen",
+      "arabic": "خَدِيجَةُ بِنْتُ خُوَيْلِدٍ رَضِيَ اللَّهُ عَنْهَا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel message l'ange Jibril (Gabriel) a-t-il demandé au Prophète ﷺ de transmettre à Khadija رضي الله عنها ?",
+        "options": [
+          "Qu'elle régnerait sur Médine",
+          "De lui transmettre les salutations de la part d'Allah et de Jibril",
+          "Qu'elle serait enterrée à Jannat al-Baqi",
+          "Qu'elle construirait la première mosquée"
+        ],
+        "explanation": "Jibril est venu dire au Prophète ﷺ : « Fais-lui part des salutations de la part de son Seigneur et de ma part » (Sahih al-Bukhari).",
+        "ref": "Sahih al-Bukhari"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ماذا طلب الملك جبريل عليه السلام من النبي ﷺ أن يبلغ خديجة رضي الله عنها؟",
+        "options": [
+          "أنها ستصبح ملكة المدينة",
+          "أن يقرأ عليها السلام من ربها ومن جبريل",
+          "أنها ستدفن في البقيع",
+          "أنها ستبني أول مسجد"
+        ],
+        "explanation": "أتى جبريل النبي ﷺ فقال: يا رسول الله، هذه خديجة قد أتيَتْ ومعها إناء فيه إدام.. فإذا هي أَتَتْكَ فاقرأ عليها السلام من ربها ومني.",
+        "ref": "صحيح البخاري"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What message did the angel Jibril (Gabriel) ask the Prophet ﷺ to convey to Khadija رضي الله عنها?",
+        "options": [
+          "That she would rule Medina",
+          "To convey greetings to her from Allah and from Jibril",
+          "That she would be buried in Jannat al-Baqi",
+          "That she would build the first mosque"
+        ],
+        "explanation": "Jibril came to the Prophet ﷺ and said: 'Give her greetings from her Lord and from me' (Sahih al-Bukhari).",
+        "ref": "Sahih al-Bukhari"
+      }
+    },
+    {
+      "id": "cp_PARADISE10_701469",
+      "difficulty": "difficile",
+      "arabic": "الْعَشَرَةُ الْمُبَشَّرُونَ بِالْجَنَّةِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Combien de compagnons sont connus sous le nom de 'Al-Ashara al-Mubashshirun bil-Jannah' (les dix promis au Paradis dans un même hadith) ?",
+        "options": [
+          "4 compagnons",
+          "7 compagnons",
+          "10 compagnons",
+          "12 compagnons"
+        ],
+        "explanation": "Ce groupe désigne dix compagnons éminents que le Prophète ﷺ a nommés dans un même hadith authentique comme étant promis au Paradis.",
+        "ref": "Sunan At-Tirmidhi"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "كم عدد الصحابة المعروفين بـ «العشرة المبشرين بالجنة» في حديث واحد؟",
+        "options": [
+          "4 صحابة",
+          "7 صحابة",
+          "10 صحابة",
+          "12 صحابيًا"
+        ],
+        "explanation": "هم عشرة من كبار الصحابة شهد لهم النبي ﷺ بالجنة في حديث واحد مشهور رواه الترمذي وغيره.",
+        "ref": "سنن الترمذي"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "How many companions are known as 'Al-Ashara al-Mubashshirun bil-Jannah' (the ten promised Paradise in a single hadith)?",
+        "options": [
+          "4 companions",
+          "7 companions",
+          "10 companions",
+          "12 companions"
+        ],
+        "explanation": "This refers to ten prominent companions whom the Prophet ﷺ named in a single authentic hadith as being promised Paradise.",
+        "ref": "Sunan At-Tirmidhi"
+      }
+    },
+    {
+      "id": "cp_AIHA_701470",
+      "difficulty": "moyen",
+      "arabic": "عَائِشَةُ أُمُّ الْمُؤْمِنِينَ رَضِيَ اللَّهُ عَنْهَا",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Compagnons & Califes",
+        "question": "Quel était le rôle majeur de 'Aïcha bint Abi Bakr رضي الله عنها dans la transmission de l'Islam après le Prophète ﷺ ?",
+        "options": [
+          "Elle commandait les armées en Espagne",
+          "Elle a rédigé le premier livre de droit",
+          "Elle fut la première calife de la communauté",
+          "Elle fut l'une des plus grandes transmettrices de hadiths et de science religieuse"
+        ],
+        "explanation": "Aïcha رضي الله عنها a rapporté un nombre immense de hadiths et les plus grands compagnons venaient la consulter pour les questions de jurisprudence.",
+        "ref": "Sahih al-Bukhari"
+      },
+      "ar": {
+        "category": "الصَّحَابَةُ وَالْخُلَفَاءُ",
+        "question": "ما هو الدور العلمي العظيم لعائشة بنت أبي بكر رضي الله عنها بعد وفاة النبي ﷺ؟",
+        "options": [
+          "قادة الجيوش في الأندلس",
+          "كتبت أول كتاب في الفقه",
+          "تولت الخلافة الكبرى",
+          "كانت من أكثر الصحابة روايةً للعلم والأحاديث"
+        ],
+        "explanation": "روت أم المؤمنين عائشة رضي الله عنها أحاديث كثيرة، وكانت مرجعاً لكبار الصحابة في الفقه والسنن.",
+        "ref": "صحيح البخاري"
+      },
+      "en": {
+        "category": "Companions & Caliphs",
+        "question": "What was the major role of 'Aisha bint Abi Bakr رضي الله عنها in transmitting Islam after the Prophet ﷺ?",
+        "options": [
+          "She commanded armies in Spain",
+          "She wrote the first book of law",
+          "She was the first female caliph",
+          "She was one of the greatest transmitters of Hadith and religious knowledge"
+        ],
+        "explanation": "Aisha رضي الله عنها narrated a vast number of hadiths, and senior companions would consult her regarding legal rulings.",
+        "ref": "Sahih al-Bukhari"
+      }
+    }
+  ],
+  "rejected": []
+}

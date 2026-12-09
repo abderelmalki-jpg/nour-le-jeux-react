@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "prophets",
+  "generatedAt": "2026-12-09T22:27:12.549Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "pp_MOUSSA_RENDEZ_VOUS_01",
+      "difficulty": "moyen",
+      "arabic": "وَإِذْ وَٰعَدْنَا مُوسَىٰٓ أَرْبَعِينَ لَيْلَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Combien de nuits le Prophète Moussa (Moïse) a-t-il reçu comme rendez-vous de la part d'Allah sur le monte Sinai avant que son peuple ne prenne le veau d'or ?",
+        "options": [
+          "Trente nuits",
+          "Quarante nuits",
+          "Cinquante nuits",
+          "Sept nuits"
+        ],
+        "explanation": "Allah a accordé un rendez-vous de quarante nuits à Moussa (que la paix soit sur lui), durant lequel le Livre lui a été donné.",
+        "ref": "Coran 2:51"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم ليلة واعد الله فيها موسى عليه السلام في تورات الميقات قبل أن يتخذ قومه العجل؟",
+        "options": [
+          "ثلاثين ليلة",
+          "أربعين ليلة",
+          "خمسين ليلة",
+          "سبع ليال"
+        ],
+        "explanation": "واعد الله موسى أربعين ليلة، وهي المدة التي أنزل فيها التوراة والكتاب هدى للناس.",
+        "ref": "القرآن 2:51"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "For how many nights did Allah appoint a meeting with Prophet Musa (Moses) before his people worshipped the calf?",
+        "options": [
+          "Thirty nights",
+          "Forty nights",
+          "Fifty nights",
+          "Seven nights"
+        ],
+        "explanation": "Allah appointed forty nights for Musa (peace be upon him), during which he received the Scripture for the guidance of his people.",
+        "ref": "Quran 2:51"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_LIVRE_02",
+      "difficulty": "facile",
+      "arabic": "وَءَاتَيْنَا مُوسَى ٱلْكِتَـٰبَ وَٱلْفُرْقَانَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quel livre majeur a été donné au Prophète Moussa (Moïse) afin que son peuple soit guidé ?",
+        "options": [
+          "La Thora (At-Tawrat)",
+          "L'Évangile (Al-Injiyl)",
+          "Les Psaumes (Az-Zabur)",
+          "Le Coran"
+        ],
+        "explanation": "Allah a révélé la Thora à Moussa (que la paix soit sur lui) comme livre et discernement pour guider les Enfants d'Israël.",
+        "ref": "Coran 2:53"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الكتاب العظيم الذي أنزله الله على موسى عليه السلام ليكون هدى لبني إسرائيل؟",
+        "options": [
+          "التوراة",
+          "الإنجيل",
+          "الزبور",
+          "القرآن"
+        ],
+        "explanation": "آتى الله موسى الكتاب والفرقان ليكون سبباً لهداية قومه.",
+        "ref": "القرآن 2:53"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Which major scripture was given to Prophet Musa (Moses) to guide his people?",
+        "options": [
+          "The Torah (At-Tawrat)",
+          "The Gospel (Al-Injeel)",
+          "The Psalms (Az-Zabur)",
+          "The Quran"
+        ],
+        "explanation": "Allah gave Musa the Book and the Criterion so that the Children of Israel might be guided.",
+        "ref": "Quran 2:53"
+      }
+    },
+    {
+      "id": "pp_MOUSSA_FOUDRE_03",
+      "difficulty": "difficile",
+      "arabic": "فَأَخَذَتْكُمُ ٱلصَّـٰعِقَةُ وَأَنتُمْ تَنظُرُونَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle exigence excessive de la part de certains Israélites a provoqué leur saisie par la foudre alors qu'ils regardaient ?",
+        "options": [
+          "Demander à voir le Paradis immédiatement",
+          "Demander l'apparition d'un autre prophète",
+          "Exiger de voir Allah clairement et ouvertement",
+          "Refuser de manger la manne et les cailles"
+        ],
+        "explanation": "Le Coran rappelle le moment où certains dirent à Moussa qu'ils ne croiraient qu'en voyant Allah de leurs propres yeux, ce qui leur valut d'être saisis par la foudre.",
+        "ref": "Coran 2:55"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الطلب المتعنت الذي قاله بعض بني إسرائيل لموسى فأخذتهم الصاعقة وهم ينظرون؟",
+        "options": [
+          "أن يروا الجنة في الدنيا",
+          "أن يأتيهم ملك بدلاً من موسى",
+          "أن يروا الله جهرة وعياناً",
+          "أن ينزل عليهم طعام من السماء من غير طلب"
+        ],
+        "explanation": "قالوا لن نؤمن لك حتى نرى الله جهرة، فأخذتهم الصاعقة بسبب تعنتهم وظلمهم.",
+        "ref": "القرآن 2:55"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What arrogant demand made by some of the Israelites led to a thunderbolt striking them while they looked on?",
+        "options": [
+          "Asking to see Paradise immediately",
+          "Demanding another prophet",
+          "Demanding to see Allah clearly and openly",
+          "Refusing the food sent from the heavens"
+        ],
+        "explanation": "They refused to believe until they saw Allah clearly, which resulted in the thunderbolt seizing them while they watched.",
+        "ref": "Quran 2:55"
+      }
+    },
+    {
+      "id": "pp_NOUH_PATIENCE_04",
+      "difficulty": "moyen",
+      "arabic": "رَبِّ إِنِّي دَعَوْتُ قَوْمِي لَيْلا وَنَهَارًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Combien d'années environ le Prophète Nouh (Noé) est-il resté à appeler son peuple à l'adoration d'Allah selon le Coran ?",
+        "options": [
+          "500 ans",
+          "950 ans",
+          "1000 ans",
+          "300 ans"
+        ],
+        "explanation": "Le Coran mentionne dans la sourate Al-Ankabut que Nouh a demeuré parmi son peuple pendant neuf cent cinquante ans à les inviter sur le droit chemin.",
+        "ref": "Coran 29:14"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كم سنة لبث نوح عليه السلام يدعو قومه إلى توحيد الله كما ذكر في القرآن الكريم؟",
+        "options": [
+          "خمسمائة سنة",
+          "ألف سنة إلا خمسين عاماً (950)",
+          "ألف سنة كاملة",
+          "ثلاثمائة سنة"
+        ],
+        "explanation": "لبث نوح في قومه ألف سنة إلا خمسين عاماً يدعوهم ليلا ونهارا بالحسنى والترهيب.",
+        "ref": "القرآن 29:14"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "For approximately how many years did Prophet Nuh (Noah) call his people to worship Allah alone, according to the Quran?",
+        "options": [
+          "500 years",
+          "950 years",
+          "1000 years",
+          "300 years"
+        ],
+        "explanation": "The Quran states in Surah Al-Ankabut that Nuh stayed among his people calling them for nine hundred and fifty years.",
+        "ref": "Quran 29:14"
+      }
+    },
+    {
+      "id": "pp_IBRAHIM_FEU_05",
+      "difficulty": "facile",
+      "arabic": "قُلْنَا يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Comment Allah a-t-il sauvé le Prophète Ibrahim (Abraham) lorsque son peuple a voulu le brûler dans un immense feu ?",
+        "options": [
+          "Il a ordonné au feu d'être fraîcheur et paix pour lui",
+          "Il a envoyé une pluie torrentielle pour éteindre le feu",
+          "Il a transporté Ibrahim au ciel avant qu'il ne touche les flammes",
+          "Il a transformé le feu en eau"
+        ],
+        "explanation": "Allah a miraculeusement commandé au feu de devenir froid et inoffensif (bardan wa salaman) pour Ibrahim.",
+        "ref": "Coran 21:69"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "كيف نجى الله إبراهيم عليه السلام عندما ألقوه قومه في النار العظيمة؟",
+        "options": [
+          "جعل الله النار برداً وسلاماً عليه",
+          "أرسل مطارداً كثيفاً فأطفأها",
+          "رفعه إلى السماء قبل وصوله",
+          "حول النار إلى ماء عذب"
+        ],
+        "explanation": "أمر الله النار أن تكون برداً وسلاماً على إبراهيم فلم تحرقه إلا قيوده.",
+        "ref": "القرآن 21:69"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "How did Allah save Prophet Ibrahim (Abraham) when his people threw him into a massive fire?",
+        "options": [
+          "He commanded the fire to be cool and peaceful for Ibrahim",
+          "He sent a heavy downpour to put out the flames",
+          "He raised Ibrahim to the heavens before he touched the fire",
+          "He turned the fire into water"
+        ],
+        "explanation": "Allah commanded the fire to be cool and safe for Ibrahim, miraculously protecting him from any harm.",
+        "ref": "Quran 21:69"
+      }
+    },
+    {
+      "id": "pp_YOUNOUS_BALEINE_06",
+      "difficulty": "moyen",
+      "arabic": "فَنَادَىٰ فِي الظُّلُمَاتِ أَن لَّا إِلَهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle invocation le Prophète Younous (Jonas) a-t-il prononcée depuis le ventre de la baleine (le poisson) dans les ténèbres ?",
+        "options": [
+          "Rabbana atina fid-dunya hasanah...",
+          "Hasbunallahu wa ni'mal wakil",
+          "La ilaha illa anta subhanaka inni kuntu minaz-zalimin",
+          "Al-hamdu lillahi rabbil 'alamin"
+        ],
+        "explanation": "Younous a invoqué Allah avec cette magnifique formule de repentir et de reconnaissance de Sa transcendance au fond des ténèbres de la mer et du ventre du poisson.",
+        "ref": "Coran 21:87"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هو الدعاء المبارك الذي دعا به يونس عليه السلام في بطن الحوت وسط الظلمات ثلاثاً؟",
+        "options": [
+          "ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة",
+          "حسبنا الله ونعم الوكيل",
+          "لا إله إلا أنت سبحانك إني كنت من الظالمين",
+          "الحمد لله رب العالمين"
+        ],
+        "explanation": "فنادى يونس في الظلمات بهذا الدعاء العظيم فاستجاب الله له ونجاه من الغم.",
+        "ref": "القرآن 21:87"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What special supplication did Prophet Yunus (Jonah) make from inside the belly of the whale in the depths of darkness?",
+        "options": [
+          "Our Lord, give us in this world that which is good...",
+          "Sufficient for us is Allah, and [He is] the best Disposer of affairs",
+          "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+          "All praise is due to Allah, Lord of the worlds"
+        ],
+        "explanation": "Yunus called out from the darkness inside the fish using this powerful expression of repentance and faith in Allah's oneness.",
+        "ref": "Quran 21:87"
+      }
+    },
+    {
+      "id": "pp_AYYOUB_PATIENCE_07",
+      "difficulty": "moyen",
+      "arabic": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Quelle épreuve majeure le Prophète Ayyoub (Job) a-t-il traversée avec une immense patience avant qu'Allah ne le guérisse ?",
+        "options": [
+          "Il a été jeté en prison pendant de longues années",
+          "Il a été touché dans sa santé, sa famille et ses biens",
+          "Il a dû fuir son pays à travers le désert sans provisions",
+          "Il a perdu sa vue subitement"
+        ],
+        "explanation": "Ayyoub a enduré une longue maladie touchant son corps ainsi que la perte de ses biens et de ses proches, tout en restant profondément endurant et reconnaissant envers Allah.",
+        "ref": "Coran 21:83"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "ما هي طبيعة البلاء الشديد الذي صبر عليه نبي الله أيوب عليه السلام حتى فرج الله عنه؟",
+        "options": [
+          "السجن لفترات طويلة مع الظلم",
+          "المرض الشديد في جسده وفقدان أهله وماله",
+          "التهجير القسري في الصحراء بلا ماء",
+          "فقدان بصره طوال حياته"
+        ],
+        "explanation": "ابتلي أيوب في جسده وماله وولده صابراً محتسباً، حتى دعا ربه فكشف عنه الضر.",
+        "ref": "القرآن 21:83"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "What major trial did Prophet Ayyoub (Job) patiently endure before Allah relieved him and restored his health?",
+        "options": [
+          "He was imprisoned for many years unjustly",
+          "He suffered severe illness in his body along with the loss of family and wealth",
+          "He had to wander the desert without food or water",
+          "He suddenly lost his eyesight"
+        ],
+        "explanation": "Ayyoub showed exemplary patience through a severe physical affliction and the loss of his loved ones and wealth, calling upon his Lord with utmost humility.",
+        "ref": "Quran 21:83"
+      }
+    },
+    {
+      "id": "pp_YOUSSOUF_FRERES_08",
+      "difficulty": "facile",
+      "arabic": "قَالُوا يَا أَبَانَا مَا لَكَ لَا تَأْمَنَّا عَلَى يُوسُفَ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Prophètes & Messagers",
+        "question": "Dans quel endroit les frères du Prophète Youssouf (Joseph) l'ont-ils jeté lorsqu'ils l'ont emmené enfants ?",
+        "options": [
+          "Dans une haute tour en ruine",
+          "Au sommet d'une montagne isolée",
+          "Dans une grotte sombre du désert",
+          "Au fond d'un puits"
+        ],
+        "explanation": "Les frères de Youssouf l'ont jeté au fond d'un puits, espérant qu'une caravane de voyageurs le récupère, comme le relate la sourate Youssouf.",
+        "ref": "Coran 12:10"
+      },
+      "ar": {
+        "category": "الْأَنْبِيَاءُ وَالرُّسُلُ",
+        "question": "أين ألقى إخوة يوسف عليه السلام أخاهم الصغير حين أخذوه معهم إلى البرية؟",
+        "options": [
+          "في قمة جبل شاهق",
+          "في مغارة مظلمة وبعيدة",
+          "في قصر مهجور وسط الصحراء",
+          "في غيابات الجب (البئر)"
+        ],
+        "explanation": "تآمر الإخوة على يوسف وألقوه في قعر البئر ليأخذه بعض السيارة كما ذكر الله في سورة يوسف.",
+        "ref": "القرآن 12:10"
+      },
+      "en": {
+        "category": "Prophets & Messengers",
+        "question": "Where did the brothers of Prophet Yusuf (Joseph) throw him when they took him away as a child?",
+        "options": [
+          "In a ruined ancient tower",
+          "At the top of a lonely mountain",
+          "Inside a dark desert cave",
+          "At the bottom of a well"
+        ],
+        "explanation": "Yusuf's brothers cast him into the depths of a well, intending that some passing caravan would take him away, as described in Surah Yusuf.",
+        "ref": "Quran 12:10"
+      }
+    }
+  ],
+  "rejected": []
+}

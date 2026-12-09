@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-55-57)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "qr_ZILZAL_101",
+  difficulty: "facile",
+  arabic: "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "De quelle sourate est tiré le verset décrivant le violent tremblement de la terre : « Quand la terre tremblera d’un violent tremblement » ?",
+    options: [
+      "Sourate Az-Zalzalah (99)",
+      "Sourate Al-Zumar (39)",
+      "Sourate Al-Waqi\’ah (56)",
+      "Sourate Al-Haqqah (69)"
+    ],
+    explanation: "Ce verset d\’ouverture de la sourate Az-Zalzalah (99:1) annonce les grands bouleversements du Jour de la Résurrection.",
+    ref: "Coran 99:1"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "من أي سورة أُخذت الآية الكريمة: ﴿إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا﴾؟",
+    options: [
+      "سورة الزلزلة (99)",
+      "سورة الزمر (39)",
+      "سورة الواقعة (56)",
+      "سورة الحاقة (69)"
+    ],
+    explanation: "هذه الآية الكريمة تفتح سورة الزلزلة (99:1)، وهي تصف أهوال يوم القيامة وما يقع في الأرض من زلزال عظيم.",
+    ref: "القرآن 99:1"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "Which Surah begins with the verse describing a violent earthquake: « When the earth is shaken with its [final] earthquake »?",
+    options: [
+      "Surah Az-Zalzalah (99)",
+      "Surah Al-Zumar (39)",
+      "Surah Al-Waqi\’ah (56)",
+      "Surah Al-Haqqah (69)"
+    ],
+    explanation: "This opening verse of Surah Az-Zalzalah (99:1) describes the momentous events and tremors of the Day of Judgment.",
+    ref: "Quran 99:1"
+  }
+},
+{
+  id: "qr_SUN_THRONE_7584",
+  difficulty: "moyen",
+  arabic: "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "D\’après un hadith authentique rapporté par Abou Dhar, quel est le lieu du « مستقر » (le lieu de repos) de l\’orbe du soleil sous le Trône d\’Allah ?",
+    options: [
+      "Il se cache derrière les nuages la nuit",
+      "Il s\’arrête au zénith au milieu du ciel",
+      "Il va se prosterner sous le Trône divin",
+      "Il se pose sur une montagne terrestre"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que le soleil poursuit sa course jusqu\’à arriver sous le Trône, s\’y prosterna et demander l\’autorisation de repartir (Sahih Muslim 7584).",
+    ref: "Sahih Muslim 7584"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "بناءً على ما جاء في صحيح مسلم من حديث أبي ذر رضي الله عنه في تفسير قوله تعالى ﴿وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا﴾، أين مستقرها؟",
+    options: [
+      "تختفي خلف السحاب ليلاً",
+      "تتوقف في وسط السماء",
+      "تسجد تحت العرش الإلهي",
+      "تستقر فوق جبل في الأرض"
+    ],
+    explanation: "سأل أبو ذر رضي الله عنه النبي صلى الله عليه وسلم عن مستقر الشمس فأجاب: «مستقرها تحت العرش» حيث تسجد وتستأذن بالرجوع (صحيح مسلم 7584).",
+    ref: "صحيح مسلم 7584"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to the authentic narration reported by Abu Dharr regarding the verse « And the sun runs its course toward a stopping place for it » (Quran 36:38), where does it go?",
+    options: [
+      "It hides behind the clouds at night",
+      "It pauses at the exact center of the sky",
+      "It falls prostrate under the Throne of Allah",
+      "It rests upon a mountain on earth"
+    ],
+    explanation: "The Prophet ﷺ explained that the sun glides until it reaches its resting place under the Throne, where it prostrates and asks permission to rise again (Sahih Muslim 7584).",
+    ref: "Sahih Muslim 7584"
+  }
+},
+{
+  id: "qr_REVELATION_7568",
+  difficulty: "difficile",
+  arabic: "وَإِنَّمَا كَانَ الَّذِي أُوتِيتُ وَحْيًا أَوْحَى اللَّهُ إِلَيَّ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le hadith d\’Abou Hourayrah dans Sahih Muslim, quelle est la distinction principale que le Prophète ﷺ a mentionnée entre lui et les prophètes précédents concernant les miracles (Ayat) ?",
+    options: [
+      "Il n\’a eu aucun miracle visible avant sa mort",
+      "Il a reçu principalement la Révélation (le Coran) révélée par Allah",
+      "Il a reçu uniquement des miracles liés aux animaux",
+      "Ses miracles étaient secrets et connus de lui seul"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que chaque prophète a reçu des miracles pour convaincre son peuple, mais que ce qui lui a été confondu en particulier est la Révélation divine (le Coran) (Sahih Muslim 7568).",
+    ref: "Sahih Muslim 7568"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "وفقاً لحديث أبي هريرة رضي الله عنه في صحيح مسلم، ما هو الأمر المميز الذي خُصّ به النبي صلى الله عليه وسلم مقارنة بالأنبياء قبله؟",
+    options: [
+      "لم يُعطَ أي معجزة حسية قط",
+      "أُعطي الوحي الذي أوحاه الله إليه (القرآن العظيم)",
+      "اقتصرت معجزاته على تسخير الجن",
+      "كانت معجزاته خاصة به ولا يشهدها أحد"
+    ],
+    explanation: "بيّن النبي صلى الله عليه وسلم أن كل نبي أُعطي من الآيات ما آمن عليه البشر، وأن الذي أُوتيه هو وحي أوحاه الله إليه، راجياً أن يكون أكثرهم تابعاً (صحيح مسلم 7568).",
+    ref: "صحيح مسلم 7568"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to Abu Hurayrah\’s narration in Sahih Muslim, what did the Prophet ﷺ emphasize as his primary bestowed sign compared to earlier prophets?",
+    options: [
+      "He was given no physical signs at all",
+      "He was specifically conferred upon the Divine Revelation (the Holy Quran)",
+      "His signs were exclusively hidden from the public",
+      "He performed miracles only during the night hours"
+    ],
+    explanation: "The Prophet ﷺ explained that every prophet was given signs that people believed in, but the primary sign he was given is the divine Revelation (the Quran) revealed by Allah (Sahih Muslim 7568).",
+    ref: "Sahih Muslim 7568"
+  }
+},
+{
+  id: "qr_NEIGHBOR_7356",
+  difficulty: "facile",
+  arabic: "لاَ يَدْخُلُ الْجَنَّةَ مَنْ لاَ يَأْمَنُ جَارُهُ بَوَائِقَهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quel est le sens de l\’avertissement prophétique rapporté par Abou Hourayrah : « Ne rentrera pas au Paradis celui dont le voisin n\’est pas à l\’abri de ses méfaits » ?",
+    options: [
+      "Il est interdit de saluer ses voisins non-musulmans",
+      "Il faut obligatoirement partager sa maison avec ses voisins",
+      "Le voisinage n\’a aucune importance en Islam",
+      "Il ne faut pas nuire à son voisin sous peine d\’un grand péché"
+    ],
+    explanation: "Ce hadith authentique (Sahih Muslim 7356) insiste sur l\’importance capitale de la bienveillance envers le voisinage et l\’interdiction absolue de lui porter préjudice.",
+    ref: "Sahih Muslim 7356"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما المعنى المستفاد من قول النبي صلى الله عليه وسلم في الحديث الصحيح: «لاَ يَدْخُلُ الْجَنَّةَ مَنْ لاَ يَأْمَنُ جَارُهُ بَوَائِقَهُ»؟",
+    options: [
+      "تحريم إلقاء التحية على الجار المخالف",
+      "وجوب مشاركة البيت مع الجار بالتساوي",
+      "عدم وجود أي حقوق للجوار في الإسلام",
+      "التحذير الشديد من إيذاء الجار والاعتداء عليه"
+    ],
+    explanation: "يبين هذا الحديث الشريف (صحيح مسلم 7356) عظم حق الجار، وأن إيذاءه بالأفعال أو الأقوال يعد ذنبًا خطيرًا ينافي كمال الإيمان.",
+    ref: "صحيح مسلم 7356"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "What is the key lesson taught in the prophetic warning reported by Abu Hurayrah: « He will not enter Paradise whose neighbour is not secure from his wrongful conduct »?",
+    options: [
+      "It is forbidden to greet neighbors of other faiths",
+      "One must share half of their property with a neighbor",
+      "Good treatment of neighbors carries no religious reward",
+      "Harmful behavior toward neighbors is a grave offense"
+    ],
+    explanation: "This authentic hadith (Sahih Muslim 7356) emphasizes the supreme importance of respecting and protecting neighbors from any form of harm or injustice.",
+    ref: "Sahih Muslim 7356"
+  }
+},
+{
+  id: "qr_MOURNING_7468",
+  difficulty: "moyen",
+  arabic: "لَيْسَ مِنَّا مَنْ ضَرَبَ الْخُدُودَ أَوْ شَقَّ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelles pratiques de deuil excessives le Prophète ﷺ a-t-il fermement réprouvées dans le hadith rapporté par Abdoullah (ibn Mas\’oud) ?",
+    options: [
+      "Se frapper les joues, déchirer ses vêtements et appeler aux cris de la Jahiliyyah",
+      "Visiter les tombes en pleurant discrètement",
+      "Ne pas porter de vêtements colorés pendant trois jours",
+      "Préparer un repas pour la famille endeuillée"
+    ],
+    explanation: "Le Prophète ﷺ s\’est désolidarisé de ceux qui manifestent leur chagrin par des actes d\’impatience excessive hérités de la période préislamique (Sahih Muslim 7468).",
+    ref: "Sahih Muslim 7468"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي الممارسات الجاهلية في المصائب التي نهى عنها النبي صلى الله عليه وسلم بشدة في حديث عبد الله بن مسعود رضي الله عنه؟",
+    options: [
+      "لطم الخدود، وشق الجيوب، والدعوى بدعوى الجاهلية",
+      "زيارة القبور والدعاء للميت بصوت خافت",
+      "الامتناع عن الطعام لمدة أسبوع كامل",
+      "توزيع الصدقات على الفقراء في الجنازة"
+    ],
+    explanation: "بين النبي صلى الله عليه وسلم أن من فعل هذه الأفعال المنافية للصبر عند المصيبة ليس منا (صحيح مسلم 7468)، وحذر من الاعتراض على القدر.",
+    ref: "صحيح مسلم 7468"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "Which expressions of extreme grief did the Prophet ﷺ condemn in the narration of Abdullah ibn Mas\’oud?",
+    options: [
+      "Beating the cheeks, tearing clothes, and invoking pre-Islamic slogans",
+      "Visiting graves while shedding tears silently",
+      "Abstaining from eating food for three consecutive days",
+      "Preparing meals for the mourning family members"
+    ],
+    explanation: "The Prophet ﷺ dissociated himself from those who resort to impatient, pre-Islamic rituals of wailing and self-harm during times of calamity (Sahih Muslim 7468).",
+    ref: "Sahih Muslim 7468"
+  }
+},
+{
+  id: "qr_FIGHTING_PEOPLE_7309",
+  difficulty: "difficile",
+  arabic: "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لاَ إِلهَ إِلاَّ اللَّهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Selon le contexte du hadith d\’Abou Hourayrah dans Sahih Muslim (n°7309) concernant la position d\’Abou Bakr face à ceux qui refusaient de s\’acquitter de l\’obligation après la mort du Prophète ﷺ, quelle condition protège le sang et les biens ?",
+    options: [
+      "Le simple fait de résider dans la ville de Médine",
+      "L\’attestation qu\’il n\’y a de divinité qu\’Allah et que Mohammed est Son messager, et l\’accomplissement des droits de l\’Islam",
+      "Le versement d\’une taxe annuelle sans condition religieuse",
+      "L\’appartenance exclusive à une tribu arabe reconnue"
+    ],
+    explanation: "Ce hadith pose les bases de la protection de la vie et des biens par la profession de foi et l\’observation des devoirs prescrits par la religion (Sahih Muslim 7309).",
+    ref: "Sahih Muslim 7309"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "في سياق موقف أبي بكر الصديق رضي الله عنه الذي رواه أبو هريرة في صحيح مسلم (رقم 7309)، ما هو الأساس الذي تحصن به دماء الناس وأموالهم؟",
+    options: [
+      "مجرد السكن في شبه الجزيرة العربية",
+      "شهادة أن لا إله إلا الله وأن محمداً رسول الله وإقام الصلاة وأداء حقوق الإسلام",
+      "دفع جزية مالية سنوية دون التزام ديني",
+      "الانتماء إلى قبيلة قريش حصراً"
+    ],
+    explanation: "يوضح الحديث الشريف القاعدة العظيمة في حفظ الأموال والنفوس بالعصمة المذكورة وما تقتضيه من إسلام ظاهر (صحيح مسلم 7309).",
+    ref: "صحيح مسلم 7309"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "According to the context of Abu Hurayrah\’s narration in Sahih Muslim regarding Abu Bakr\’s stance after the Prophet\’s passing, what protects a person\’s life and property?",
+    options: [
+      "Residing permanently within the borders of Madinah",
+      "Testifying that there is no god but Allah and establishing the duties and rights of Islam",
+      "Paying a yearly tribute without adhering to religious practices",
+      "Belonging to a specific historic Arab tribe"
+    ],
+    explanation: "This authentic hadith establishes the fundamental conditions for protecting life and wealth through the declaration of faith and adherence to its obligations (Sahih Muslim 7309).",
+    ref: "Sahih Muslim 7309"
+  }
+},
+{
+  id: "qr_QURAN_VERSES_COUNT",
+  difficulty: "moyen",
+  arabic: "كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِيَدَّبَّرُوا آيَاتِهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Combien de sourates compte le Noble Coran dans l\’ordre du Moshaf actuel ?",
+    options: [
+      "114 sourates",
+      "100 sourates",
+      "120 sourates",
+      "110 sourates"
+    ],
+    explanation: "Le Coran est composé de 114 sourates, allant de la sourate Al-Fatihah jusqu\’à la sourate An-Nas, ordonnées par prescription divine et consensus des compagnons.",
+    ref: "Tafsir as-Sa\’di / Tradition textuelle"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "كم عدد سور القرآن الكريم في المصحف الشريف؟",
+    options: [
+      "114 سورة",
+      "100 سورة",
+      "120 سورة",
+      "110 سورة"
+    ],
+    explanation: "يبلغ عدد سور القرآن الكريم مئة وأربع عشرة سورة (114)، تبدأ بسورة الفاتحة وتنتهي بسورة الناس.",
+    ref: "تفسير السعدي / الترتيب المتواتر"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "How many Surahs are contained in the Holy Quran in the standard Mushaf arrangement?",
+    options: [
+      "114 Surahs",
+      "100 Surahs",
+      "120 Surahs",
+      "110 Surahs"
+    ],
+    explanation: "The Noble Quran consists of 114 Surahs, starting with Surah Al-Fatihah and concluding with Surah An-Nas.",
+    ref: "Tafsir as-Sa\’di / Established Tradition"
+  }
+},
+{
+  id: "qr_QURAN_GUIDANCE_REF",
+  difficulty: "facile",
+  arabic: "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِلْمُتَّقِينَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Coran & Sourates",
+    question: "Quelle sourate s\’ouvre par les lettres disjointes « Alif, Lam, Mim » (الم) et contient le célèbre verset Ayat al-Kursi ?",
+    options: [
+      "Sourate Al-Imran (3)",
+      "Sourate Al-An\’am (6)",
+      "Sourate Al-Baqarah (2)",
+      "Sourate Al-A\’raf (7)"
+    ],
+    explanation: "Sourate Al-Baqarah (la Vache) est la plus longue sourate du Coran, s\’ouvrant sur \’Alif, Lam, Mim\’ et abritant Ayat al-Kursi (verset 255).",
+    ref: "Coran 2:1-255"
+  },
+  ar: {
+    category: "الْقُرْآنُ وَالسُّوَرُ",
+    question: "ما هي السورة التي تبدأ بالحروف المقطعة ﴿الم﴾ وتضم في ثناياها آية الكرسي العظيمة؟",
+    options: [
+      "سورة آل عمران (3)",
+      "سورة الأنعام (6)",
+      "سورة البقرة (2)",
+      "سورة الأعراف (7)"
+    ],
+    explanation: "سورة البقرة هي أطول سورة في القرآن الكريم، تبدأ بـ (الم) وتحتوي على آية الكرسي برقم 255.",
+    ref: "القرآن 2:1-255"
+  },
+  en: {
+    category: "Quran & Surahs",
+    question: "Which Surah begins with the disconnected letters « Alif, Lam, Meem » and contains the magnificent Ayat al-Kursi?",
+    options: [
+      "Surah Al-Imran (3)",
+      "Surah Al-An\’am (6)",
+      "Surah Al-Baqarah (2)",
+      "Surah Al-A\’raf (7)"
+    ],
+    explanation: "Surah Al-Baqarah is the longest Surah in the Quran, opening with \’Alif, Lam, Meem\’ and featuring Ayat al-Kursi in verse 255.",
+    ref: "Quran 2:1-255"
+  }
+},
