@@ -40,6 +40,7 @@ if (!theme) {
 // ── Configuration ───────────────────────────────────────────────────────
 const library = JSON.parse(readFileSync(path.join(HERE, 'qf', 'library.json'), 'utf8'));
 const themesCfg = JSON.parse(readFileSync(path.join(HERE, 'qf', 'themes.json'), 'utf8'));
+const { groundingBlock } = await import('./qf/grounding.mjs');
 const cfg = themesCfg.themes[theme];
 if (!cfg) {
   console.error(`Thème inconnu : ${theme}. Thèmes valides : ${Object.keys(themesCfg.themes).join(', ')}`);
@@ -111,6 +112,7 @@ const systemPrompt = [
 const userPrompt = [
   `Thème : ${cfg.label.fr} / ${cfg.label.ar} / ${cfg.label.en}`,
   `Orientation thématique : ${cfg.guidance}`,
+  groundingBlock(themesCfg, theme),
   'Ouvrages à citer en priorité :',
   booksForTheme,
   '',
@@ -120,7 +122,7 @@ const userPrompt = [
   '',
   'Schéma JSON exact pour chaque élément :',
   '{',
-  '  "id": "' + cfg.prefix + '_NOM_COURT",',
+  '  "id": "' + cfg.prefix + '_NOM_COURT' + (process.env.QF_LOT ? '_' + process.env.QF_LOT : '') + '",',
   '  "difficulty": "facile" | "moyen" | "difficile",',
   '  "arabic": "mot-clé ou citation arabe courte affichée en calligraphie",',
   '  "correctIndex": 0..3 (indice de la bonne option, identique pour les 3 langues, options dans le même ordre),',

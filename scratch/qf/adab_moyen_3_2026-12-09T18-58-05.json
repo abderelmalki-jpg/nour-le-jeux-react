@@ -1,0 +1,144 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T18:58:05.099Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 3,
+    "generated": 3,
+    "valid": 3,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "adab_meilleur_islam",
+      "difficulty": "moyen",
+      "arabic": "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le Prophète ﷺ, quel est le meilleur des musulmans ou la meilleure caractéristique de l'islam ?",
+        "options": [
+          "Celui qui prie toute la nuit sans s'arrêter",
+          "Celui dont les musulmans sont à l'abri de sa langue et de sa main",
+          "Celui qui voyage pour faire le commerce",
+          "Celui qui connaît tout le Coran par cœur en un an"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la préservation d'autrui face aux nuisances de la langue (mensonge, médisance) et de la main est au cœur de l'éthique musulmane.",
+        "ref": "Sahih al-Bukhari 11"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عَنِ النَّبِيِّ ﷺ، مَا هُوَ خَيْرُ الْإِسْلَامِ أَوْ صِفَةُ الْمُسْلِمِ الْأَفْضَلِ؟",
+        "options": [
+          "الَّذِي يُصَلِّي اللَّيْلَ كُلَّهُ بِلَا تَوَقُّفٍ",
+          "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+          "الَّذِي يُسَافِرُ كَثِيرًا لِلتِّجَارَةِ",
+          "الَّذِي يَحْفَظُ الْقُرْآنَ كُلَّهُ فِي عَامٍ وَاحِدٍ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ حِفْظَ النَّاسِ مِنْ أَذَى اللِّسَانِ وَالْيَدِ هُوَ مِنْ أَعْظَمِ خِصَالِ الْإِسْلَامِ.",
+        "ref": "صحيح البخاري ١١"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet ﷺ, what is a quality of the best Muslim or the best part of Islam?",
+        "options": [
+          "The one who prays all night without stopping",
+          "The one from whose tongue and hands the Muslims are safe",
+          "The one who travels constantly for business",
+          "The one who memorizes the entire Quran in one year"
+        ],
+        "explanation": "The Prophet ﷺ taught that a true believer is one who avoids harming others with their tongue and actions, showing the importance of good character.",
+        "ref": "Sahih al-Bukhari 11"
+      }
+    },
+    {
+      "id": "adab_nourrir_saluer",
+      "difficulty": "moyen",
+      "arabic": "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Lorsqu'un homme a interrogé le Prophète ﷺ sur les meilleures actions de l'islam, que lui a-t-il répondu parmi ces choix ?",
+        "options": [
+          "De jeûner tous les jours de l'année",
+          "De construire de grandes maisons",
+          "De nourrir les gens et de passer le salam à qui tu connais et à qui tu ne connais pas",
+          "De porter des vêtements luxueux"
+        ],
+        "explanation": "Le Prophète ﷺ a mis en avant la générosité (nourrir) et la diffusion de la paix (le salam) envers tous, qu'on les connaisse ou non.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عِنْدَمَا سُئِلَ النَّبِيُّ ﷺ عَنْ خَيْرِ الْإِسْلَامِ، مَاذَا قَالَ فِي إِجَابَتِهِ؟",
+        "options": [
+          "أَنْ تَصُومَ دَهْرَكَ كُلَّهُ",
+          "أَنْ تَبْنِيَ بُيُوتًا كَبِيرَةً",
+          "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+          "أَنْ تَلْبَسَ أَفْخَرَ الثِّيَابِ"
+        ],
+        "explanation": "أَرْشَدَ النَّبِيُّ ﷺ إِلَى إِطْعَامِ الطَّعَامِ وَإِفْشَاءِ السَّلَامِ لِلتَّعْبِيرِ عَنْ كَرَمِ الْأَخْلَاقِ وَالْمَحَبَّةِ بَيْنَ الْمُسْلِمِينَ.",
+        "ref": "صحيح البخاري ١٢"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "When a man asked the Prophet ﷺ about the best qualities of Islam, what did he mention among them?",
+        "options": [
+          "To fast every single day of the year",
+          "To build large and spacious houses",
+          "To feed people and spread the greeting of peace (Salam) to those you know and those you do not know",
+          "To wear expensive garments"
+        ],
+        "explanation": "The Prophet ﷺ highlighted feeding others and spreading the Salam to acquaintances and strangers alike as noble acts in Islam.",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "adab_pudeur_foi",
+      "difficulty": "moyen",
+      "arabic": "وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quelle est la place du Haya (la pudeur et la retenue morale) dans la religion selon le hadith sur les branches de la foi ?",
+        "options": [
+          "C'est une branche de la foi",
+          "C'est une obligation réservée aux savants",
+          "C'est une simple tradition culturelle",
+          "Ce n'est pas mentionné dans les hadiths"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la foi comporte de nombreuses branches, et que le Haya (pudeur, retenue, sens de l'honneur moral) en fait pleinement partie.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَا هِيَ مَكَانَةُ الْحَيَاءِ فِي الدِّينِ حَسَبَ حَدِيثِ شُعَبِ الْإِيمَانِ؟",
+        "options": [
+          "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+          "فَرِيضَةٌ خَاصَّةٌ بِالْعُلَمَاءِ فَقَطْ",
+          "عَادَةٌ ثَقَافِيَّةٌ بَحْتَةٌ",
+          "لَيْسَ مَذْكُورًا فِي الْأَحَادِيثِ"
+        ],
+        "explanation": "بَيَّنَ رَسُولُ اللهِ ﷺ أَنَّ الْإِيمَانَ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَأَنَّ الْحَيَاءَ خَصْلَةٌ أَسَاسِيَّةٌ مِنْهَا.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What is the status of Haya (modesty and self-respect) in Islam according to the hadith on the branches of faith?",
+        "options": [
+          "It is a branch of faith",
+          "It is only required for scholars",
+          "It is merely a cultural tradition",
+          "It is not mentioned in the hadiths"
+        ],
+        "explanation": "The Prophet ﷺ stated that faith consists of numerous branches, and Haya (modesty, bashfulness, and moral scruple) is explicitly one of them.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    }
+  ],
+  "rejected": []
+}
