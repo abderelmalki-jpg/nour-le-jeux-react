@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-48-35)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "adab_salam_11",
+  difficulty: "facile",
+  arabic: "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le Prophète ﷺ, quel est le meilleur des musulmans (ou de l\’islam) ?",
+    options: [
+      "Celui qui prie toute la nuit sans s\’arrêter",
+      "Celui dont les autres musulmans sont à l\’abri de la langue et de la main",
+      "Celui qui voyage le plus pour le commerce",
+      "Celui qui possède le plus de richesses"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la meilleure qualité en islam est de préserver autrui de tout mal causé par ses paroles (mensonge, médisance, insultes) et par ses actes.",
+    ref: "Sahih al-Bukhari 11"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَنْ خَيْرُ الْمُسْلِمِينَ أَوْ أَبْضَلُ الْإِسْلَامِ كَمَا قَالَ النَّبِيُّ ﷺ؟",
+    options: [
+      "الَّذِي يُصَلِّي اللَّيْلَ كُلَّهُ دُونَ تَوَقُّفٍ",
+      "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "الَّذِي يُسَافِرُ كَثِيرًا لِلتِّجَارَةِ",
+      "الَّذِي يَمْلِكُ أَكْثَرَ الْأَمْوَالِ"
+    ],
+    explanation: "أوضح النبي ﷺ أن أفضل خصال الإسلام هي كف الأذى عن الناس بالقول والعمل.",
+    ref: "صحيح البخاري ١١"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the Prophet ﷺ, whose Islam is the best?",
+    options: [
+      "The one who prays all night without stopping",
+      "The one from whose tongue and hands the Muslims are safe",
+      "The one who travels the most for trade",
+      "The one who possesses the most wealth"
+    ],
+    explanation: "The Prophet ﷺ taught that a truly good Muslim protects others from any harm caused by their speech or actions.",
+    ref: "Sahih al-Bukhari 11"
+  }
+},
+{
+  id: "adab_nourriture_12",
+  difficulty: "facile",
+  arabic: "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Parmi ces actions, laquelle fait partie des meilleures de l\’islam selon le hadith rapporté par Abdullah ibn Amr ?",
+    options: [
+      "Dormir toute la journée pendant le jeûne",
+      "Ne parler qu\’aux personnes que l\’on connaît",
+      "Nourrir les gens et passer le salam à ceux qu\’on connaît et qu\’on ne connaît pas",
+      "Construire de grandes maisons luxueuses"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que nourrir les nécessiteux et répandre la salutation (le salam) à tous, connus ou inconnus, est une excellente pratique.",
+    ref: "Sahih al-Bukhari 12"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مِنْ خَيْرِ خِصَالِ الْإِسْلَامِ كَمَا وَرَدَ في حَدِيثِ عَبْدِ اللَّهِ بْنِ عَمْرٍو؟",
+    options: [
+      "النَّوْمُ طِوَالَ النَّهَارِ أَثْنَاءَ الصِّيَامِ",
+      "عَدَمُ التَّحَدُّمِ إِلَّا مَعَ الْمَعْرُوفِينَ فَقَطْ",
+      "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+      "بِنَاءُ الْبُيُوتِ الْكَبِيرَةِ وَالْفَاخِرَةِ"
+    ],
+    explanation: "بَيَّنَ النبي ﷺ أَنَّ إِطْعَامَ الطَّعَامِ وَإِفْشَاءَ السَّلَامِ لِمَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ مِنْ خَيْرِ الْأَعْمَالِ.",
+    ref: "صحيح البخاري ١٢"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the hadith narrated by Abdullah ibn Amr, what is considered one of the best traits of Islam?",
+    options: [
+      "Sleeping all day while fasting",
+      "Speaking only to people you already know",
+      "To feed people and greet with salam both those you know and those you do not know",
+      "Building large and luxurious houses"
+    ],
+    explanation: "The Prophet ﷺ highlighted generosity through feeding others and spreading the Islamic greeting to everyone as noble deeds.",
+    ref: "Sahih al-Bukhari 12"
+  }
+},
+{
+  id: "adab_haya_9",
+  difficulty: "moyen",
+  arabic: "الْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelle place occupe la pudeur (al-Haya) dans la foi selon le hadith d\’Abû Hurayrah ?",
+    options: [
+      "C\’est une branche de la foi parmi de nombreuses autres",
+      "C\’est l\’unique pilier obligatoire de la foi",
+      "C\’est une qualité réservée uniquement aux prophètes",
+      "Elle n\’a aucun lien direct avec la foi"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la foi comporte de nombreuses branches (plus de soixante ou soixante-dix), et que la pudeur (qui inclut la retenue et le respect) en est une partie intégrante.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا مَكَانَةُ الْحَيَاءِ فِي الدِّينِ حَسَبَ حَدِيثِ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ؟",
+    options: [
+      "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+      "الْحَيَاءُ هُوَ الرُّكْنُ الوحيد لِلْإِيمَانِ",
+      "الْحَيَاءُ صِفَةٌ خَاصَّةٌ بِالْأَنْبِيَاءِ فَقَطْ",
+      "لَا صِلَةَ بَيْنَ الْحَيَاءِ وَالْإِيمَانِ أَبَدًا"
+    ],
+    explanation: "أَخْبَرَ النبي ﷺ أَنَّ الإِيمَانَ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَأَنَّ الْحَيَاءَ جُزْءٌ هَامٌّ مِنْ هَذِهِ الشُّعَبِ.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What place does modesty (Haya) hold in faith according to the narration of Abu Hurayrah?",
+    options: [
+      "Modesty is a branch of faith",
+      "Modesty is the only obligatory pillar of faith",
+      "Modesty is a trait exclusive only to prophets",
+      "It has no direct connection to faith"
+    ],
+    explanation: "The Prophet ﷺ explained that faith has numerous branches, and modesty (which encompasses self-respect and noble shyness) is one of those branches.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "adab_sabr_parents_17",
+  difficulty: "moyen",
+  arabic: "فَلَا تَقُلْ لَهُمَا أُفٍّ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Dans la sourate Al-Isra (verset 23), quelle parole minimale le Coran interdit-il explicitement envers ses parents lorsqu\’ils vieillissent ?",
+    options: [
+      "De ne jamais leur parler du tout",
+      "De leur dire \’ouf\’ ou de marquer de l\’agacement",
+      "De leur demander de l\’argent de poche",
+      "De refuser de manger avec eux"
+    ],
+    explanation: "Par respect absolu envers les parents, Allah interdit même de manifester la moindre marque d\’agacement ou de lassitude à travers un simple soupir ou le mot \’ouf\’.",
+    ref: "Coran 17:23"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا الكَلِمَةُ البَسِيطَةُ الَّتِي نَهَى القُرْآنُ الكَرِيمُ عَنْ قَوْلِهَا لِلْوَالِدَيْنِ فِي سُورَةِ الإِسْرَاءِ (الآية ٢٣)؟",
+    options: [
+      "أَنْ لَا نَتَكَلَّمَ مَعَهُمَا نِهَائِيًّا",
+      "أَلَّا نَقُولَ لَهُمَا أُفٍّ وَلَا نَنْهَرْهُمَا",
+      "أَلَّا نَطْلُبَ مِنْهُمَا طَعَامًا",
+      "أَلَّا نُسَافِرَ مَعَهُمَا أَبَدًا"
+    ],
+    explanation: "تَأْدِيبًا لِلْمُسْلِمِ وَبِرًّا بِالْوَالِدَيْنِ، حَرَّمَ اللَّهُ تَعَالَى حَتَّى تَبَرُّمَ الْإِنْسَانِ أَوْ تَضَجُّرَهُ بِقَوْلِ \’أُفٍّ\’.",
+    ref: "القرآن الكريم، سورة الإسراء ١٧:٢٣"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "In Surah Al-Isra (verse 23), what minor expression of annoyance does the Quran explicitly forbid saying to one\’s parents?",
+    options: [
+      "Never speaking to them at all",
+      "Saying \’uff\’ (an expression of irritation or disrespect)",
+      "Asking them for gifts",
+      "Refusing to help them clean"
+    ],
+    explanation: "Out of profound respect and duty towards parents, Allah forbids even the slightest sigh of irritation or saying \’uff\’ to them.",
+    ref: "Quran 17:23"
+  }
+},
+{
+  id: "adab_voisin_bukhari",
+  difficulty: "moyen",
+  arabic: "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon les hadiths authentiques, l\’ange Jibril (Gabriel) a si souvent recommandé au Prophète ﷺ de bien se comporter avec qui, au point qu\’il a cru qu\’il allait en faire un héritier ?",
+    options: [
+      "Avec les marchands du marché",
+      "Avec les invités de passage",
+      "Avec le voisin",
+      "Avec les voyageurs égarés"
+    ],
+    explanation: "Le Prophète ﷺ a insisté à de nombreuses reprises sur l\’importance majeure de la bienveillance envers le voisinage, transmise par l\’ange Jibril.",
+    ref: "Sahih al-Bukhari 6014"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "عَمَّنْ كَانَ جِبْرِيلُ عَلَيْهِ السَّلَامُ يُوصِي النَّبِيَّ ﷺ بِاسْتِمْرَارٍ حَتَّى ظَنَّ النَّبِيُّ أَنَّهُ سَيُوَرِّثُهُ؟",
+    options: [
+      "تُجَّارَ السُّوقِ",
+      "الضَّيْفَ العَابِرَ",
+      "الْجَارَ",
+      "الْمُسَافِرَ التَّائِهَ"
+    ],
+    explanation: "أَخْبَرَ النبي ﷺ أَنَّ جِبْرِيلَ لَمْ يَزَلْ يُوصِيهِ بِالْجَارِ حَتَّى ظَنَّ أَنَّهُ سَيَجْعَلُهُ مِمَّنْ يَرِثُهُ.",
+    ref: "صحيح البخاري ٦٠١٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to authentic hadiths, the angel Jibril (Gabriel) kept advising the Prophet ﷺ regarding whom, to the point that the Prophet thought he would make them heirs?",
+    options: [
+      "The merchants in the marketplace",
+      "Passing guests",
+      "The neighbor",
+      "Lost travelers"
+    ],
+    explanation: "The Prophet ﷺ emphasized the immense rights of neighbors, noting that Jibril continually stressed good treatment toward them.",
+    ref: "Sahih al-Bukhari 6014"
+  }
+},
+{
+  id: "adab_veracite_sidq",
+  difficulty: "difficile",
+  arabic: "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Où mène la véracité (as-Sidq) selon l\’enseignement prophétique rapporté par Abdullah ibn Mas\’ud ?",
+    options: [
+      "Elle mène à la piété (al-Birr), et la piété mène au Paradis",
+      "Elle mène uniquement à la réussite financière",
+      "Elle n\’a aucun impact sur le comportement",
+      "Elle mène à la solitude et aux difficultés"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que la véracité conduit à la piété, laquelle mène au Paradis, tandis que le mensonge mène à la perversité et à l\’Enfer.",
+    ref: "Sahih al-Bukhari 6094"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "إِلَى أَمْ يَهْدِي الصِّدْقُ حَسَبَ الْحَدِيثِ الشَّرِيفِ الَّذِي رَوَاهُ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ؟",
+    options: [
+      "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+      "يَهْدِي فَقَطْ إِلَى النَّجَاحِ المَالِيِّ فِي الدُّنْيَا",
+      "لَيْسَ لَهُ أَيُّ تَأْثِيرٍ عَلَى سُلُوكِ الإِنْسَانِ",
+      "يَهْدِي إِلَى الوَحْدَةِ وَالصُّعُوبَاتِ"
+    ],
+    explanation: "بَيَّنَ النبي ﷺ أَنَّ الصِّدْقَ سَبَبٌ لِلْبِرِّ وَالْخَيْرِ المُوصِلِ إِلَى الْجَنَّةِ، وَحَذَّرَ مِنَ الكَذِبِ.",
+    ref: "صحيح البخاري ٦٠٩٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "Where does truthfulness (as-Sidq) lead, according to the prophetic teaching narrated by Abdullah ibn Mas\’ud?",
+    options: [
+      "It leads to righteousness (al-Birr), and righteousness leads to Paradise",
+      "It leads exclusively to financial success",
+      "It has no impact on a person\’s character",
+      "It leads to isolation and hardship"
+    ],
+    explanation: "The Prophet ﷺ taught that truthfulness guides a person to virtuous deeds (righteousness), which ultimately leads to Paradise.",
+    ref: "Sahih al-Bukhari 6094"
+  }
+},
+{
+  id: "adab_douceur_rifq",
+  difficulty: "difficile",
+  arabic: "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que provoque la douceur (ar-Rifq) lorsqu\’elle est présente dans une chose, selon le hadith rapporté par Aïcha (qu\’Allah l\’agrée) dans Sahih Muslim ?",
+    options: [
+      "Elle la rend fragile et inutile",
+      "Elle n\’a aucun effet particulier",
+      "Elle la détruit peu à peu",
+      "Elle l\’embellit et son absence l\’enlaidit (ou la gâche)"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la douceur embellit tout ce qu\’elle touche et que son retrait ou son absence ne fait qu\’enlaidir ou gâcher les situations.",
+    ref: "Sahih Muslim 2594"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا يَفْعَلُ الرِّفْقُ بِالشَّيْءِ حَسَبَ مَا رَوَتْهُ عَائِشَةُ رَضِيَ اللَّهُ عَنْهَا فِي صَحِيحِ مُسْلِمٍ؟",
+    options: [
+      "يَجْعَلُهُ ضَعِيفًا وَغَيْرَ نَافِعٍ",
+      "لَا يَكُونُ لَهُ أَيُّ تَأْثِيرٍ يُذْكَرُ",
+      "يُؤَدِّي إِلَى إِتْلَافِهِ تَدْرِيجِيًّا",
+      "مَا كَانَ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا نُزِعَ مِنْ شَيْءٍ إِلَّا شَانَهُ"
+    ],
+    explanation: "أَخْبَرَ النبي ﷺ أَنَّ الرِّفْقَ وَاللِّينَ زِينَةٌ لِكُلِّ أَمْرٍ، وَأَنَّ خُرُوجَهُ يُفْسِدُ الْأُمُورَ.",
+    ref: "صحيح مسلم ٢٥٩٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What effect does gentleness (ar-Rifq) have when it is applied to something, according to Aishah (may Allah be pleased with her) in Sahih Muslim?",
+    options: [
+      "It makes it fragile and useless",
+      "It has no special effect",
+      "It gradually ruins it",
+      "It beautifies it, and its absence blemishes it"
+    ],
+    explanation: "The Prophet ﷺ stated that gentleness adorns and improves everything it is a part of, while its absence makes things harsh and flawed.",
+    ref: "Sahih Muslim 2594"
+  }
+},
+{
+  id: "adab_colere_hilm",
+  difficulty: "difficile",
+  arabic: "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le Prophète ﷺ dans Sahih al-Bukhari, qui est véritablement fort et courageux ?",
+    options: [
+      "Celui qui gagne tous ses combats physiques",
+      "Celui qui maîtrise sa colère au moment de l\’emportement",
+      "Celui qui crie le plus fort pour se faire respecter",
+      "Celui qui ne ressent jamais aucune émotion"
+    ],
+    explanation: "La véritable force en islam n\’est pas la force physique brute ou la capacité à terrasser les gens, mais la maîtrise de soi et du caractère lorsque la colère surgit.",
+    ref: "Sahih al-Bukhari 6114"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَنْ هُوَ الشَّدِيدُ (القَوِيُّ) حَقًّا عِنْدَ رَسُولِ اللَّهِ ﷺ فِي صَحِيحِ الْبُخَارِيِّ؟",
+    options: [
+      "الَّذِي يَغْلِبُ النَّاسَ فِي الْمُصَارَعَةِ وَالْقِتَالِ",
+      "الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+      "الَّذِي يَرْفَعُ صَوْتَهُ لِيَهَابَهُ الْجَمِيعُ",
+      "الَّذِي لَا يَغْضَبُ أَوْ يَنْفَعِلُ أَبَدًا فِي حَيَاتِهِ"
+    ],
+    explanation: "بَيَّنَ النبي ﷺ أَنَّ القُوَّةَ الحَقِيقِيَّةَ هِيَ قُوَّةُ الأَخْلَاقِ وضَبْطِ النَّفْسِ عِنْدَ ثَوَرَانِ الغَضَبِ.",
+    ref: "صحيح البخاري ٦١١٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the Prophet ﷺ in Sahih al-Bukhari, who is truly strong and powerful?",
+    options: [
+      "The one who wins every physical wrestling match",
+      "The one who controls himself when overcome with anger",
+      "The one who shouts the loudest to command respect",
+      "The one who never feels any emotion"
+    ],
+    explanation: "True strength in Islam is not measured by physical dominance, but by emotional self-control and patience when provoked by anger.",
+    ref: "Sahih al-Bukhari 6114"
+  }
+},

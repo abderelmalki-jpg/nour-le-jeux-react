@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-47-04)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "aq_BUNIFUL_805484",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Selon le hadith du Prophète ﷺ, sur combien de piliers majeurs l\’Islam est-il bâti ?",
+    options: [
+      "Cinq piliers",
+      "Quatre piliers",
+      "Six piliers",
+      "Dix piliers"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’Islam repose sur cinq fondements essentiels : l\’attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "على كم ركنٍ أساسي بُني الإسلام بحسب حديث النبي ﷺ؟",
+    options: [
+      "خمسة أركان",
+      "أربعة أركان",
+      "ستة أركان",
+      "عشرة أركان"
+    ],
+    explanation: "أخبر النبي ﷺ أن الإسلام بُني على خمسة أركان: الشهادتين، وإقام الصلاة، وإتاء الزكاة، وصيام رمضان، وحج البيت.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the hadith of the Prophet ﷺ, upon how many fundamental pillars is Islam built?",
+    options: [
+      "Five pillars",
+      "Four pillars",
+      "Six pillars",
+      "Ten pillars"
+    ],
+    explanation: "The Prophet ﷺ stated that Islam is built upon five essential foundations: the testimony of faith, prayer, Zakat, fasting Ramadan, and pilgrimage.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "aq_HAYA_805484",
+  difficulty: "facile",
+  arabic: "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quelle belle qualité le Prophète ﷺ a-t-il explicitement rattachée à une branche de la foi ?",
+    options: [
+      "La générosité",
+      "La pudeur (al-haya)",
+      "Le courage",
+      "L\’éloquence"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte de nombreuses branches, et que la pudeur (al-haya) en fait partie intégrante.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هي الصفة العظيمة التي عدّها النبي ﷺ شعبةً من شعب الإيمان؟",
+    options: [
+      "الكرم",
+      "الحياء",
+      "الشجاعة",
+      "الفصاحة"
+    ],
+    explanation: "بيّن النبي ﷺ أن الإيمان بضع وستون شعبة، وأن الحياء شعبة عظيمة من شعب الإيمان.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "Which noble quality did the Prophet ﷺ explicitly link to being a branch of faith?",
+    options: [
+      "Generosity",
+      "Modesty (Haya)",
+      "Courage",
+      "Eloquence"
+    ],
+    explanation: "The Prophet ﷺ explained that faith consists of numerous branches, and modesty (Haya) is one of those branches.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "aq_FRAT_805484",
+  difficulty: "moyen",
+  arabic: "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Que doit souhaiter le croyant pour son frère ou sa sœur en Islam, selon ce hadith authentique ?",
+    options: [
+      "Moins de biens que pour lui-même",
+      "Exactement ce qu\’il veut pour les autres",
+      "Ce qu\’il aime pour sa propre personne",
+      "Uniquement la réussite matérielle"
+    ],
+    explanation: "La perfection de la foi fraternelle réside dans le fait de désirer pour autrui le bien, le bonheur et les bonnes choses que l\’on souhaite pour soi-même.",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ماذا ينبغي للمسلم أن يحب لأخيه بحسب هذا الحديث الشريف؟",
+    options: [
+      "أقل مما يحب لنفسه",
+      "ما يحب للناس عامة",
+      "ما يحب لنفسه من الخير",
+      "النجاح المادي فقط"
+    ],
+    explanation: "كمال الإيمان يظهر عندما يتمنى المرء لأخيه المسلم من الخير ما يتمناه لنفسه من طاعة وسعادة.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What should a believer wish for their Muslim brother or sister, according to this authentic hadith?",
+    options: [
+      "Less than what they want for themselves",
+      "Whatever they wish for anyone else",
+      "What they love for themselves",
+      "Only worldly success"
+    ],
+    explanation: "True faith is reflected when a person desires for their brother the goodness, blessings, and success that they want for themselves.",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "aq_LOVE_805484",
+  difficulty: "moyen",
+  arabic: "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Selon le serment du Prophète ﷺ, à quel niveau doit se situer l\’amour pour lui dans le cœur du croyant ?",
+    options: [
+      "Égal à l\’amour des amis",
+      "Inférieur à l\’amour des parents",
+      "Similaire à l\’amour des biens",
+      "Supérieur à l\’amour des parents et des enfants"
+    ],
+    explanation: "L\’amour voué au Messager d\’Allah ﷺ doit surpasser l\’attachement porté à toute autre créature, y compris ses propres parents et ses enfants.",
+    ref: "Sahih al-Bukhari 14"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "إلى أي مدى يجب أن يبلغ حب النبي ﷺ في قلب المؤمن بحسب قسمه صلى الله عليه وسلم؟",
+    options: [
+      "مساوياً لحب الأصدقاء",
+      "أقل من حب الوالدين",
+      "مشابهاً لحب المال",
+      "أعظم من حب الوالد والولد"
+    ],
+    explanation: "أقسم النبي ﷺ أن كمال الإيمان لا يتحقق حتى يكون حب الرسول ﷺ مقدماً على حب الناس أجمعين، بمن فيهم الأهل والأولاد.",
+    ref: "صحيح البخاري ١٤"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the oath of the Prophet ﷺ, where should love for him rank in the heart of a believer?",
+    options: [
+      "Equal to the love of friends",
+      "Less than the love of parents",
+      "Similar to the love of possessions",
+      "Greater than the love of parents and children"
+    ],
+    explanation: "True faith requires that our love for the Messenger of Allah ﷺ surpasses our attachment to anyone else, including our own parents and children.",
+    ref: "Sahih al-Bukhari 14"
+  }
+},
+{
+  id: "aq_TAWH_805484",
+  difficulty: "facile",
+  arabic: "شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quel est le tout premier fondement sur lequel l\’Islam est établi ?",
+    options: [
+      "L\’attestation qu\’il n\’y a de divinité qu\’Allah et que Muhammad est Son Messager",
+      "L\’obligation d\’accomplir le pèlerinage",
+      "Le jeûne du mois de Ramadan",
+      "Le versement de la zakat"
+    ],
+    explanation: "Le premier pilier de l\’Islam est la profession de foi (Shahada), qui fonde le Tawhîd et la soumission exclusive à Allah ainsi que la reconnaissance de Son Prophète ﷺ.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هو الركن الأول والأعظم الذي بُني عليه الإسلام؟",
+    options: [
+      "شهادة أن لا إله إلا الله وأن محمداً رسول الله",
+      "وجوب أداء فريضة الحج",
+      "صيام شهر رمضان المبارك",
+      "إخراج الزكاة المستحقة"
+    ],
+    explanation: "ركن الإسلام الأول هو التوحيد الخالص لله والإقرار برسالته لنبيه محمد ﷺ.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What is the very first foundation upon which Islam is built?",
+    options: [
+      "The testimony that none has the right to be worshipped except Allah and Muhammad is His Messenger",
+      "The obligation of performing pilgrimage",
+      "Fasting the month of Ramadan",
+      "Paying the obligatory Zakat"
+    ],
+    explanation: "The first pillar of Islam is the declaration of faith (Shahada), establishing pure Tawhidd and obedience to Allah along with following His Messenger ﷺ.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "aq_WAKHI_805484",
+  difficulty: "difficile",
+  arabic: "أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Comment le Prophète ﷺ a-t-il décrit la forme de révélation (wahay) qu\’il a qualifiée de plus difficile pour lui ?",
+    options: [
+      "Comme une lumière aveuglante dans le ciel",
+      "Comme le tintement d\’une cloche",
+      "Comme un murmure discret dans le cœur",
+      "Comme un son de vent violent"
+    ],
+    explanation: "Le Prophète ﷺ a expliqué que la révélation lui venait parfois sous la forme du tintement d\’une cloche, ce qui était la manière la plus ardue à supporter pour lui.",
+    ref: "Sahih al-Bukhari 2"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "كيف وصف النبي ﷺ أشد أنواع الوحي نزولاً عليه بحسب حديث الحارث بن هشام؟",
+    options: [
+      "كنور ساطع يملأ الأفق",
+      "مثل صلصة الجرس",
+      "كهمس خفي في القلب",
+      "كصوت ريح شديدة"
+    ],
+    explanation: "أوضح النبي ﷺ أن الوحي كان يأتيه أحياناً مثل صلصة الجرس، وهو أشد أشكال الوحي عليه صلى الله عليه وسلم.",
+    ref: "صحيح البخاري ٢"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "How did the Prophet ﷺ describe the form of divine revelation (wahay) that he found the hardest to bear?",
+    options: [
+      "Like a blinding light in the sky",
+      "Like the ringing of a bell",
+      "Like a gentle whisper in the heart",
+      "Like the sound of a strong wind"
+    ],
+    explanation: "The Prophet ﷺ explained that sometimes revelation came to him like the ringing of a bell, which was the hardest form for him to receive.",
+    ref: "Sahih al-Bukhari 2"
+  }
+},
+{
+  id: "aq_USUL_805484",
+  difficulty: "moyen",
+  arabic: "مَعْرِفَةُ الْعَبْدِ رَبَّهُ وَدِينَهُ وَنَبِيَّهُ مُحَمَّدًا",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quels sont traditionnellement les trois fondements (Al-Usul ath-Thalatha) que tout musulman doit apprendre à connaître ?",
+    options: [
+      "Les trois prières nocturnes, le jeûne et la zakat",
+      "Les trois livres sacrés mentionnés dans le Coran",
+      "La connaissance de ton Seigneur, de ta religion et de ton Prophète Muhammad ﷺ",
+      "Les trois califes bien guidés après Abou Bakr"
+    ],
+    explanation: "Dans l\’ouvrage de référence de l\’Imam Muhammad ibn Abd al-Wahhab, les trois fondements fondamentaux que l\’on est interrogé dans la tombe sont la connaissance d\’Allah, de l\’Islam et du Prophète Muhammad ﷺ.",
+    ref: "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هي الأصول الثلاثة العظيمة التي يجب على كل مسلم معرفتها بحسب المتون العلمية؟",
+    options: [
+      "الصلوات الثلاث، الصيام، والزكاة",
+      "الكتب السماوية الثلاثة الكبرى",
+      "معرفة العبد رَبَّهُ، ودينه، ونبيه محمداً ﷺ",
+      "الخلفاء الراشدون الأوائل"
+    ],
+    explanation: "الأصول الثلاثة التي يُسأل عنها العبد في قبره هي: معرفة الله بالربوبية والألوهية، ومعرفة دين الإسلام بالأدلة، ومعرفة النبي محمد ﷺ.",
+    ref: "الأصول الثلاثة (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What are traditionally the three fundamental principles (Al-Usul ath-Thalatha) every Muslim should learn?",
+    options: [
+      "The three night prayers, fasting, and Zakat",
+      "The three major scriptures mentioned in the Quran",
+      "Knowing your Lord, your religion, and your Prophet Muhammad ﷺ",
+      "The first three Rightly-Guided Caliphs"
+    ],
+    explanation: "In the foundational text by Imam Muhammad ibn Abd al-Wahhab, the three questions of the grave and basic principles are knowing Allah, Islam, and the Prophet Muhammad ﷺ.",
+    ref: "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+  }
+},
+{
+  id: "aq_WASIT_805484",
+  difficulty: "difficile",
+  arabic: "عَقِيدَةُ الْفِرْقَةِ النَّاجِيَةِ الْمَنْصُورَةِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quel grand ouvrage de référence en aqida, écrit par Shaykh al-Islam Ibn Taymiyya, expose la voie médiane d\’Ahl as-Sunnah wa-l-Jamâ\’ah ?",
+    options: [
+      "Kitab at-Tawhid",
+      "Al-Qawa\’id al-Arba\’",
+      "Al-Arba\’in an-Nawawiyya",
+      "Al-Aqida al-Wasitiyya"
+    ],
+    explanation: "Al-Aqida al-Wasitiyya est un traité concis et complet rédigé par Ibn Taymiyya pour résumer les croyances fondamentales de la voie prophétique sans excès ni négligence.",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هو الكتاب الجامع لعقيدة أهل السنة والجماعة الذي ألفه شيخ الإسلام ابن تيمية وسطاً بين الفِرَق؟",
+    options: [
+      "كتاب التوحيد",
+      "القواعد الأربع",
+      "الأربعون النووية",
+      "العقيدة الواسطية"
+    ],
+    explanation: "العقيدة الواسطية هي رسالة نافعة ألفها ابن تيمية لبيان عقيدة أهل السنة والجماعة في أسماء الله وصفاته والإيمان بالملائكة والكتب والرسل والقدر.",
+    ref: "العقيدة الواسطية (ابن تيمية)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What major classical creed text, authored by Shaykh al-Islam Ibn Taymiyya, outlines the balanced path of Ahl as-Sunnah wa-l-Jamâ\’ah?",
+    options: [
+      "Kitab at-Tawhid",
+      "Al-Qawa\’id al-Arba\’",
+      "Al-Arba\’in an-Nawawiyya",
+      "Al-Aqida al-Wasitiyya"
+    ],
+    explanation: "Al-Aqida al-Wasitiyya is a concise and comprehensive treatise written by Ibn Taymiyya to summarize the core beliefs of the prophetic path without extremism or deficiency.",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  }
+},

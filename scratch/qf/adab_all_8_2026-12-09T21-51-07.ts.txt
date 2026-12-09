@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-51-07)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "adab_SALAM_NOUR_110012",
+  difficulty: "facile",
+  arabic: "وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "D\’après un hadith rapporté par Al-Bukhari, parmi les meilleures actions de l\’Islam, que doit-on faire à l\’égard des personnes que l\’on connaît et de celles que l\’on ne connaît pas ?",
+    options: [
+      "Leur offrir un cadeau de valeur",
+      "Leur passer le salam (les saluer)",
+      "Leur rendre service uniquement contre de l\’argent",
+      "Leur demander leur avis sur la religion"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné d\’honorer la fraternité musulmane en répandant le salam à la fois aux personnes que l\’on connaît et à celles que l\’on ne connaît pas.",
+    ref: "Sahih al-Bukhari 12"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "وفقاً لحديث البخاري، من أفضل أعمال الإسلام: هل هو إطعام الطعام، أم ماذا تجاه من عرفت ومن لم تعرف؟",
+    options: [
+      "إهداؤهم هدايا ثمينة",
+      "إفشاء السلام على من عرفت ومن لم تعرف",
+      "مساعدتهم مقابل أجر مادي",
+      "سؤالهم عن أمور الدين"
+    ],
+    explanation: "أرشدنا النبي ﷺ إلى إفشاء السلام على المعروف وغير المعروف كخصلة عظيمة من خصال الإسلام.",
+    ref: "صحيح البخاري ١٢"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the hadith in Sahih al-Bukhari, among the best deeds in Islam regarding people you know and those you do not know is to:",
+    options: [
+      "Give them expensive gifts",
+      "Spread the greeting of peace (Salam)",
+      "Help them only for a fee",
+      "Ask them about religious matters"
+    ],
+    explanation: "The Prophet ﷺ encouraged feeding others and greeting everyone with Salam, whether known or unknown.",
+    ref: "Sahih al-Bukhari 12"
+  }
+},
+{
+  id: "adab_HALM_LANGUE_090011",
+  difficulty: "moyen",
+  arabic: "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Comment le Prophète ﷺ a-t-il défini le meilleur des musulmans (ou dont l\’Islam est le meilleur) dans un hadith de Sahih al-Bukhari ?",
+    options: [
+      "Celui qui jeûne toute l\’année",
+      "Celui qui connaît tout le Coran par cœur",
+      "Celui dont les autres musulmans sont à l\’abri de sa langue et de sa main",
+      "Celui qui voyage le plus pour la science"
+    ],
+    explanation: "Le bon comportement englobe la préservation de la langue (pas de mensonge, médisance) et de la main (pas de violence ni de tort envers autrui).",
+    ref: "Sahih al-Bukhari 11"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "كيف عَرَّف النبي ﷺ المسلم الأفضل في حديث صحيح البخاري؟",
+    options: [
+      "الذي يصوم الدهر كله",
+      "الذي يحفظ القرآن كاملاً عن ظهر قلب",
+      "الذي سلم المسلمون من لسانه ويده",
+      "الذي يكثر السفر لطلب العلم"
+    ],
+    explanation: "الأدب الحقيقي يظهر في كف الأذى عن الناس بالقول (اللسان) والفعل (اليد).",
+    ref: "صحيح البخاري ١١"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "How did the Prophet ﷺ define the one whose Islam is best in a narration from Sahih al-Bukhari?",
+    options: [
+      "The one who fasts all year round",
+      "The one who memorizes the entire Quran",
+      "The one from whose tongue and hand other Muslims are safe",
+      "The one who travels the most for knowledge"
+    ],
+    explanation: "A true Muslim demonstrates good character by ensuring that no one suffers from verbal or physical harm caused by them.",
+    ref: "Sahih al-Bukhari 11"
+  }
+},
+{
+  id: "adab_HAYA_IMAN_090009",
+  difficulty: "facile",
+  arabic: "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "D\’après un hadith rapporté par Al-Bukhari, quelle place occupe la pudeur (al-haya) par rapport à la foi ?",
+    options: [
+      "C\’est une branche de la foi",
+      "C\’est la totalité de la foi",
+      "C\’est une obligation réservée aux savants",
+      "C\’est un détail culturel sans lien avec la religion"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte de nombreuses branches et que la pudeur (al-haya) en est l\’une des composantes essentielles.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "ما هي مكانة الحياء بالنسبة للإيمان كما ورد في صحيح البخاري؟",
+    options: [
+      "الحياء شعبة من الإيمان",
+      "الحياء هو الإيمان كله",
+      "الحياء صفة خاصة بالعلماء فقط",
+      "الحياء عادة اجتماعية لا علاقة لها بالدين"
+    ],
+    explanation: "بين النبي ﷺ أن الإيمان بضع وستون أو بضع وسبعون شعبة، وأن الحياء خلق عظيم يعد جزءاً لا يتجزأ منه.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to a hadith in Sahih al-Bukhari, what is the status of modesty (haya) in relation to faith?",
+    options: [
+      "Modesty is a branch of faith",
+      "Modesty is the entirety of faith",
+      "Modesty is only required for scholars",
+      "Modesty is merely a cultural tradition"
+    ],
+    explanation: "The Prophet ﷺ explained that faith has numerous branches, and noble modesty (haya) is one of its essential parts.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "adab_NOUR_SADAQA_022022",
+  difficulty: "facile",
+  arabic: "قَوْلُ مَعْرُوفٍ وَمَغْفِرَةٌ خَيْرٌ مِنْ صَدَقَةٍ يَتْبَعُهَا أَذًى",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le Coran (Sourate Al-Baqarah), qu\’est-ce qui est préférable à une aumône suivie d\’un tort ou d\’un reproche ?",
+    options: [
+      "Donner encore plus d\’argent pour compenser",
+      "Garder le silence et ne rien dire",
+      "Une bonne parole et le pardon",
+      "Demander pardon aux voisins"
+    ],
+    explanation: "L\’honorable adab enseigné par le Coran montre qu\’une parole bienveillante et le pardon valent mieux qu\’un don gâché par la dureté ou l\’humiliation.",
+    ref: "Coran 2:263"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "ماذا أشار القرآن الكريم (سورة البقرة) أنه خير من صدقة يتبعها أذى؟",
+    options: [
+      "مضاعفة المال للتعويض",
+      "السكوت وعدم التحدث نهائياً",
+      "قول معروف ومغفرة",
+      "الاعتذار للجيران فقط"
+    ],
+    explanation: "يبين الله تعالى أن الأدب الكريم في التعامل مع الناس، بالكلمة الطيبة والعفو، أفضل بكثير من الصدقة التي يصاحبها الأذى والمن.",
+    ref: "سورة البقرة ٢:٢٦٣"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the Quran (Surah Al-Baqarah), what is better than charity followed by injury or harsh words?",
+    options: [
+      "Giving even more money to make up for it",
+      "Remaining completely silent",
+      "A kind word and forgiveness",
+      "Apologizing to the neighbors"
+    ],
+    explanation: "The Quran teaches that speaking kindly and forgiving is far better than giving charity accompanied by harm or reminder of favors.",
+    ref: "Quran 2:263"
+  }
+},
+{
+  id: "adab_PATIENCE_SABR_055001",
+  difficulty: "moyen",
+  arabic: "إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُمْ بِغَيْرِ حِسَابٍ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que nous apprend le verset de la Sourate Az-Zumar (39:10) concernant la récompense de ceux qui font preuve de patience (as-sabr) ?",
+    options: [
+      "Leur récompense leur sera comptée précisément jour par jour",
+      "Leur récompense leur sera accordée sans compter (sans mesure)",
+      "Ils recevront leur récompense uniquement dans la vie d\’ici-bas",
+      "Leur récompense dépend de l\’avis des gens"
+    ],
+    explanation: "La patience face aux difficultés et dans l\’obéissance d\’Allah possède une immense valeur, sa rétribution divine étant infinie.",
+    ref: "Coran 39:10"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "ماذا يخبرنا الله تعالى في سورة الزمر (الآية ١٠) عن أجزية الصابرين؟",
+    options: [
+      "يُحسابون بدقة على كل ثانية",
+      "يُوفى الصابرون أجرهم بغير حساب",
+      "ينالون أجرهم في الدنيا فقط",
+      "يُحدد أجرهم بحسب رضا الناس"
+    ],
+    explanation: "الصبر خلق عظيم وقيمة أخلاقية رفيعة، وعد الله أهله بالأجر الجزيل الذي لا يحصر ولا يقدر بقدر.",
+    ref: "سورة الزمر ٣٩:١٠"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What does Surah Az-Zumar (39:10) state regarding the reward of those who practice patience (sabr)?",
+    options: [
+      "Their reward is calculated precisely day by day",
+      "Their reward will be given to them without limit (without measure)",
+      "They will receive their reward only in this worldly life",
+      "Their reward depends on the opinion of others"
+    ],
+    explanation: "Patience through trials and in obeying Allah is a virtue whose divine reward is vast and unbounded.",
+    ref: "Quran 39:10"
+  }
+},
+{
+  id: "adab_PAROLE_VERITE_044005",
+  difficulty: "difficile",
+  arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Dans la Sourate Al-Ahzab (33:70), que demande Allah aux croyants après leur avoir rappelé la piété ?",
+    options: [
+      "De tenir des propos justes et droits (qawlan sadida)",
+      "De jeûner tous les lundis et jeudis",
+      "De quitter leur foyer pour voyager",
+      "De ne plus parler à personne"
+    ],
+    explanation: "La droiture dans la parole (parler avec vérité, justice et sagesse) est directement associée à la piété envers Allah.",
+    ref: "Coran 33:70"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "ماذا طلب الله سبحانه وتعالى من المؤمنين في سورة الأحزاب (الآية ٧٠) بعد تقواه؟",
+    options: [
+      "أن يقولوا قولاً سديداً",
+      "أن يصوموا كل اثنين وخميس",
+      "أن يهاجروا من ديارهم",
+      "أن يلتزموا الصمت التام"
+    ],
+    explanation: "الأمر بالقول السديد يوضح أهمية الصدق واستقامة اللسان في حياة المؤمن وحسن أدبه.",
+    ref: "سورة الأحزاب ٣٣:٧٠"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "In Surah Al-Ahzab (33:70), what does Allah command the believers to do immediately after enjoining Taqwa (piety)?",
+    options: [
+      "To speak words that are straight, just, and right (qawlan sadida)",
+      "To fast every Monday and Thursday",
+      "To leave their homes for travel",
+      "To stop speaking to anyone"
+    ],
+    explanation: "Speaking truthfully and with uprightness is highlighted alongside God-consciousness as a fundamental Islamic standard.",
+    ref: "Quran 33:70"
+  }
+},
+{
+  id: "adab_VOISIN_HADIQ_066001",
+  difficulty: "moyen",
+  arabic: "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le célèbre hadith rapporté par Al-Bukhari et Muslim, l\’ange Jibril (Gabriel) a insisté auprès du Prophète ﷺ au sujet de qui, au point qu\’il a cru qu\’il allait l\’inclure dans les héritiers ?",
+    options: [
+      "Le voyageur égaré",
+      "L\’orphelin dans le besoin",
+      "L\’enseignant du Coran",
+      "Le voisin"
+    ],
+    explanation: "Ce hadith illustre la place immense accordée au bon voisinage et aux égards que l\’on doit porter à son voisin en Islam.",
+    ref: "Sahih al-Bukhari 6015 & Sahih Muslim 2625"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "وفقاً للحديث المتفق عليه، ظل جبريل عليه السلام يوصي النبي ﷺ بمن حتى ظن أنه سيورثه؟",
+    options: [
+      "ابن السبيل المسافر",
+      "اليتيم الفقير",
+      "معلم القرآن",
+      "الجار"
+    ],
+    explanation: "يبين هذا الحديث عظم حق الجار ومكانته العالية في منظومة الآداب الإسلامية.",
+    ref: "صحيح البخاري ٦٠١٥ وصحيح مسلم ٢٦٢٥"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the agreed-upon hadith (Bukhari and Muslim), the angel Jibril kept advising the Prophet ﷺ regarding whom, to the point that he thought he would make him an heir?",
+    options: [
+      "The stranded traveler",
+      "The needy orphan",
+      "The teacher of the Quran",
+      "The neighbor"
+    ],
+    explanation: "This narration emphasizes the tremendous rights and noble manners we must observe toward our neighbors.",
+    ref: "Sahih al-Bukhari 6015 & Sahih Muslim 2625"
+  }
+},
+{
+  id: "adab_DOUCEUR_RIFQ_088002",
+  difficulty: "moyen",
+  arabic: "إِنَّ الرِّفْقَ لاَ يَكُونُ فِي شَيْءٍ إِلاَّ زَانَهُ، وَلاَ يُنْزَعُ مِنْ شَيْءٍ إِلاَّ شَانَهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que nous enseigne le Prophète ﷺ dans ce hadith rapporté par Muslim concernant la douceur (ar-rifq) ?",
+    options: [
+      "Qu\’elle est utile uniquement avec les animaux",
+      "Qu\’elle n\’embellit rien sans l\’enlaidir si elle en est retirée (elle embellit tout et son absence enlaidit)",
+      "Qu\’elle est un signe de faiblesse à éviter en public",
+      "Qu\’elle ne concerne que les relations familiales proches"
+    ],
+    explanation: "La douceur est une qualité précieuse qui illumine chaque acte et chaque situation, tandis que la rudesse gâche tout ce qu\’elle touche.",
+    ref: "Sahih Muslim 2594"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "ماذا علمنا النبي ﷺ في حديث مسلم الشريف عن الرفق؟",
+    options: [
+      "أنه مفيد فقط عند التعامل مع الحيوانات",
+      "أنه ما كان في شيء إلا زانه، ولا نُزع من شيء إلا شانه",
+      "أنه علامة ضعف يجب تجنبها أمام الناس",
+      "أنه يقتصر على دائرة العائلة المقربة فقط"
+    ],
+    explanation: "الرفق خلق نبيل يضفي جمالاً وحكمة على الأفعال، وغيابه يؤدي إلى الخشونة والفساد.",
+    ref: "صحيح مسلم ٢٥٩٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What does the Prophet ﷺ teach us in this hadith narrated by Muslim regarding gentleness (rifq)?",
+    options: [
+      "That it is useful only when dealing with animals",
+      "That gentleness is not found in anything except that it adorns it, nor is it removed from anything except that it disgraces it",
+      "That it is a sign of weakness to be avoided in public",
+      "That it applies only to close family members"
+    ],
+    explanation: "Gentleness beautifies every situation it is applied to, whereas harshness ruins and disfigures whatever it touches.",
+    ref: "Sahih Muslim 2594"
+  }
+},

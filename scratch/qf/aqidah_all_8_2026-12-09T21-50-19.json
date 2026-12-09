@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "aqidah",
+  "generatedAt": "2026-12-09T21:50:19.994Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "aq_BUNYA_ISLAM_001",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Sur combien de piliers majeurs l'Islam est-il bâti, selon le hadith du Prophète ﷺ ?",
+        "options": [
+          "Cinq piliers",
+          "Quatre piliers",
+          "Six piliers",
+          "Dix piliers"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que l'Islam repose sur cinq piliers fondamentaux : l'attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "على كم أركان بني الإسلام، كما ورد في حديث النبي ﷺ؟",
+        "options": [
+          "خمسة أركان",
+          "أربعة أركان",
+          "ستة أركان",
+          "عشرة أركان"
+        ],
+        "explanation": "بين النبي ﷺ أن الإسلام بني على خمسة أركان أساسية: شهادة أن لا إله إلا الله وأن محمداً رسول الله، إقام الصلاة، إيتاء الزكاة، صوم رمضان، وحج البيت.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "On how many foundational principles is Islam built, according to the tradition of the Prophet ﷺ?",
+        "options": [
+          "Five pillars",
+          "Four pillars",
+          "Six pillars",
+          "Ten pillars"
+        ],
+        "explanation": "The Prophet ﷺ stated that Islam is based on five essential pillars: the testimony of faith, establishing prayer, giving Zakat, fasting Ramadan, and pilgrimage.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "aq_IMAN_BRANCHES_002",
+      "difficulty": "moyen",
+      "arabic": "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "D'après le hadith sur les branches de la foi rapporté par Abu Hurayra رضي الله عنه, quelle qualité morale noble est explicitement mentionnée comme faisant partie de la foi ?",
+        "options": [
+          "L'éloquence (Al-Balagha)",
+          "La pudeur (Al-Haya)",
+          "La richesse (Al-Ghinà)",
+          "La force physique (Al-Quwwa)"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante branches, et que la pudeur (Al-Haya) en est une part essentielle.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "وفقاً لحديث شعب الإيمان عن أبي هريرة رضي الله عنه، ما هي الخصلة الحميدة التي ذُكرت صراحةً أنها شعبة من الإيمان؟",
+        "options": [
+          "البلاغة",
+          "الحياء",
+          "الغنى",
+          "القوة البدنية"
+        ],
+        "explanation": "أخبر النبي ﷺ أن الإيمان بضع وستين شعبة، وأن الحياء شعبة من الإيمان.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the hadith on the branches of faith narrated by Abu Hurayra رضي الله عنه, which noble quality is explicitly mentioned as a branch of faith?",
+        "options": [
+          "Eloquence (Al-Balagha)",
+          "Modesty / Bashfulness (Al-Haya)",
+          "Wealth (Al-Ghinà)",
+          "Physical strength (Al-Quwwa)"
+        ],
+        "explanation": "The Prophet ﷺ stated that faith consists of over sixty branches, and that modesty (Haya) is a part of faith.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "aq_LOVE_BROTHER_003",
+      "difficulty": "facile",
+      "arabic": "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Que doit souhaiter le croyant pour son frère musulman afin d'atteindre la plénitude de la foi, selon ce hadith rapporté par Anas رضي الله عنه ?",
+        "options": [
+          "D'avoir plus de biens matériels que lui",
+          "De réussir uniquement dans ses études",
+          "De lui souhaiter ce qu'il aime pour lui-même",
+          "De vivre dans un autre pays"
+        ],
+        "explanation": "La fraternité en Islam implique la bienveillance : le croyant désire pour autrui le bien qu'il agrée pour sa propre personne.",
+        "ref": "Sahih al-Bukhari 13"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ماذا ينبغي للمسلم أن يتمنى لأخيه ليتحقق له كمال الإيمان، بحسب حديث أنس رضي الله عنه؟",
+        "options": [
+          "أن يمتلك أموالاً أكثر منه",
+          "أن ينجح في دراسته فقط",
+          "أن يحب له ما يحب لنفسه",
+          "أن يسكن في بلاد أخرى"
+        ],
+        "explanation": "يوجهنا النبي ﷺ إلى حب الخير للآخرين وأن يرتضي المسلم لأخيه ما يرضاه لنفسه.",
+        "ref": "صحيح البخاري ١٣"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What should a believer wish for their brother in faith to attain complete faith, according to the narration of Anas رضي الله عنه?",
+        "options": [
+          "To possess more wealth than them",
+          "To succeed only in their studies",
+          "To wish for him what he likes for himself",
+          "To live in a foreign country"
+        ],
+        "explanation": "True brotherhood is manifested when a person desires for their fellow Muslim the same goodness they want for themselves.",
+        "ref": "Sahih al-Bukhari 13"
+      }
+    },
+    {
+      "id": "aq_LOVE_PROPHET_004",
+      "difficulty": "moyen",
+      "arabic": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Selon le serment du Prophète ﷺ rapporté par Abu Hurayra رضي الله عنه, l'amour du Messager d'Allah ﷺ doit surpasser l'amour de quoi pour parfaire sa foi ?",
+        "options": [
+          "Des biens et des richesses terrestres",
+          "De la patrie et de la maison",
+          "Des amis et des collègues",
+          "Des parents et des enfants"
+        ],
+        "explanation": "Le Prophète ﷺ jure par Celui qui détient son âme qu'aucun d'entre nous n'a la foi complète tant qu'il ne l'aime pas plus que ses propres parents et ses enfants.",
+        "ref": "Sahih al-Bukhari 14"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "وفقاً لقسم النبي ﷺ عن أبي هريرة رضي الله عنه، حب النبي ﷺ يجب أن يتفوق على حب ماذا لتحقيق كمال الإيمان؟",
+        "options": [
+          "الأموال والثروات الدنيوية",
+          "الوطن والمنزل",
+          "الأصدقاء والزملاء",
+          "الوالد والولد"
+        ],
+        "explanation": "أقسَم النبي ﷺ أن الإيمان لا يكمل حتى يكون حب الرسول ﷺ أعظم في قلب المؤمن من حب والده وولده والناس أجمعين.",
+        "ref": "صحيح البخاري ١٤"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the oath of the Prophet ﷺ narrated by Abu Hurayra رضي الله عنه, love for the Messenger of Allah ﷺ must surpass love for what to perfect one's faith?",
+        "options": [
+          "Earthly wealth and possessions",
+          "One's homeland and house",
+          "Friends and colleagues",
+          "One's parents and children"
+        ],
+        "explanation": "The Prophet ﷺ swore by the One in Whose Hand is his soul that none of us truly believes until he loves the Prophet more than his parents and children.",
+        "ref": "Sahih al-Bukhari 14"
+      }
+    },
+    {
+      "id": "aq_USUL_THALATHA_005",
+      "difficulty": "difficile",
+      "arabic": "مَعْرِفَةُ الْعَبْدِ رَبَّهُ وَدِينَهُ وَنَبِيَّهُ مُحَمَّدًا",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quelles sont les trois fondements (Al-Usul ath-Thalatha) sur lesquels tout musulman doit être interrogé dans sa tombe, enseignés par les savants de la Sunna ?",
+        "options": [
+          "La connaissance de son Seigneur, de sa religion et de son Prophète Muhammad ﷺ",
+          "La connaissance des quatre écoles juridiques, du Coran et de la Sira",
+          "La connaissance des cinq piliers, de la zakat et du pèlerinage",
+          "La connaissance des anges, des livres révélés et du destin"
+        ],
+        "explanation": "Les trois fondements fondamentaux que l'on enseigne dès le plus jeune âge et sur lesquels reposent l'interrogation de la tombe sont : Connaître son Seigneur (Allah), sa religion (l'Islam) et son Prophète (Muhammad ﷺ).",
+        "ref": "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هي الأصول الثلاثة التي يجب على كل مسلم معرفتها ويُسأل عنها في قبره، كما بيّن علماء السنة؟",
+        "options": [
+          "معرفة العبد ربه ودينه ونبيه محمداً ﷺ",
+          "معرفة المذاهب الأربع والقرآن والسيرة",
+          "معرفة أركان الإسلام والزكاة والحج",
+          "معرفة الملائكة والكتب السماوية والقدر"
+        ],
+        "explanation": "الأصول الثلاثة الواجب معرفتها هي: معرفة العبد ربه (الله)، ومعرفته دينه (الإسلام)، ومعرفته نبيه (محمداً صلى الله عليه وسلم)، وهي أساس المساءلة في القبر.",
+        "ref": "الأصول الثلاثة (محمد بن عبد الوهاب)"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What are the three fundamental principles (Al-Usul ath-Thalatha) every Muslim must know and about which they will be questioned in the grave?",
+        "options": [
+          "Knowing one's Lord, one's religion, and one's Prophet Muhammad ﷺ",
+          "Knowing the four schools of jurisprudence, the Quran, and Sira",
+          "Knowing the five pillars, Zakat, and pilgrimage",
+          "Knowing the angels, revealed books, and divine decree"
+        ],
+        "explanation": "The three fundamental principles taught in creed works and tested in the grave are: Knowing your Lord (Allah), your religion (Islam), and your Prophet (Muhammad ﷺ).",
+        "ref": "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+      }
+    },
+    {
+      "id": "aq_KITAB_TAWHID_006",
+      "difficulty": "moyen",
+      "arabic": "وَمَا خَلَقْتُ الْجِنَّ وَالإِنسَ إِلاَّ لِيَعْبُدُونِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quel est le but suprême de la création des djinns et des hommes, rappelé dans le Coran et mis en avant dans les ouvrages de Tawhid comme Kitab at-Tawhid ?",
+        "options": [
+          "Bâtir de grandes civilisations terrestres",
+          "L'unicité d'adoration vouée exclusivement à Allah (Le Tawhid)",
+          "Explorer les planètes et l'univers",
+          "Accumuler des richesses matérielles"
+        ],
+        "explanation": "Le verset 56 de la sourate Ad-Dhariyat indique clairement : 'Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent', ce qui fonde le Tawhid al-Uluhiyya.",
+        "ref": "Coran 51:56 (Kitab at-Tawhid)"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هي الغاية العظمى من خلق الجن والإنس، كما ورد في القرآن الكريم وصدرت بها كتب التوحيد ككتاب التوحيد؟",
+        "options": [
+          "بناء الحضارات الكبرى على الأرض",
+          "إفراد الله وحده بالعبادة (التوحيد)",
+          "استكشاف الكواكب والكون",
+          "جمع الأموال والمقتنيات"
+        ],
+        "explanation": "قال تعالى في سورة الذاريات (٥٦): {وما خلقت الجن والإنس إلا ليعبدون}، وهو أساس توحيد الألوهية الذي تُبنى عليه العقيدة.",
+        "ref": "القرآن ٥١:٥٦ (كتاب التوحيد)"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What is the ultimate purpose of the creation of jinn and men, highlighted in books of Tawhid such as Kitab at-Tawhid?",
+        "options": [
+          "To build great civilizations on Earth",
+          "To single out Allah alone for worship (Tawhid)",
+          "To explore planets and the universe",
+          "To accumulate material wealth"
+        ],
+        "explanation": "Allah states in Surah Ad-Dhariyat (51:56): 'And I did not create the jinn and mankind except to worship Me,' which establishes Tawhid al-Uluhiyya.",
+        "ref": "Quran 51:56 (Kitab at-Tawhid)"
+      }
+    },
+    {
+      "id": "aq_QAWAID_ARBA_007",
+      "difficulty": "difficile",
+      "arabic": "الْقَوَاعِدُ الأَرْبَعُ فِي التَّوْحِيدِ وَالشِّرْكِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Dans le traité 'Al-Qawa'id al-Arba' (Les Quatre Règles), que reconnaissaient les païens (mushrikun) du temps du Prophète ﷺ concernant Allah lorsqu'on les interrogeait ?",
+        "options": [
+          "Qu'ils ne croyaient en aucune divinité",
+          "Qu'ils niaient totalement l'existence d'Allah",
+          "Qu'Allah était le Créateur, le Pourvoyeur et Celui qui administre l'univers",
+          "Qu'ils adoraient les anges uniquement"
+        ],
+        "explanation": "L'une des règles fondamentales expliquées dans 'Al-Qawa'id al-Arba' est que les mécréants d'autrefois confessaient le Tawhid ar-Rububiyya (Allah est le Créateur), mais c'est le Tawhid al-Uluhiyya (l'adoration exclusive) qu'ils refusaient.",
+        "ref": "Al-Qawa'id al-Arba' (Muhammad ibn Abd al-Wahhab)"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "في رسالة 'القواعد الأربع'، بماذا كان يقر مشركو قريش زمن النبي ﷺ إذا سُئلوا عن الخالق المدبر؟",
+        "options": [
+          "بأنهم لا يؤمنون بأي إله مطلقاً",
+          "بأنهم ينكرون وجود الله تماماً",
+          "بأن الله هو الخالق الرازق المدبر لأمور الكون",
+          "بأنهم يعبدون الملائكة حصراً"
+        ],
+        "explanation": "من القواعد الأربع المقررة أن الكفار الأقدمين كانوا يقرون بتوحيد الربوبية (أن الله خالق كل شيء)، ولكنهم أشركوا في توحيد الألوهية بصرف العبادة لغيره.",
+        "ref": "القواعد الأربع (محمد بن عبد الوهاب)"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "In the treatise 'Al-Qawa'id al-Arba' (The Four Rules), what did the polytheists of the Prophet's time acknowledge about Allah when questioned?",
+        "options": [
+          "That they believed in no deity whatsoever",
+          "That they completely denied the existence of Allah",
+          "That Allah is the Creator, Provider, and Master of the universe",
+          "That they worshipped only angels"
+        ],
+        "explanation": "One of the foundational rules in Al-Qawa'id al-Arba' is that the disbelievers of old affirmed Tawhid ar-Rububiyya (Allah is the Creator), but they fell into shirk regarding Tawhid al-Uluhiyya (worship).",
+        "ref": "Al-Qawa'id al-Arba' (Muhammad ibn Abd al-Wahhab)"
+      }
+    },
+    {
+      "id": "aq_WASITIYYA_008",
+      "difficulty": "difficile",
+      "arabic": "الْإِيمَانُ قَوْلٌ وَعَمَلٌ، يَزِيدُ وَيَنْقُصُ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Selon la Aqida de Ahl as-Sunnah wa-l-Jamâ'ah (telle qu'exposée dans Al-Aqida al-Wasitiyya par Ibn Taymiyya), quelle est la définition exacte de la foi (Al-Iman) ?",
+        "options": [
+          "Une simple conviction intérieure sans lien avec les actes",
+          "Uniquement des actes physiques sans croyance du cœur",
+          "Une parole prononcée par la langue sans la foi intérieure",
+          "Une parole du cœur et de la langue, et des actes du cœur et des membres ; elle augmente avec l'obéissance et diminue avec la désobéissance"
+        ],
+        "explanation": "Chez Ahl as-Sunnah wa-l-Jamâ'ah, la foi se compose de la parole et de l'acte, du cœur et des membres : elle croît par l'obéissance pieuse et décroît par les péchés.",
+        "ref": "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "وفقاً لعقيدة أهل السنة والجماعة (كما لُخصت في العقيدة الواسطية لشيخ الإسلام ابن تيمية)، ما هي حقيقة الإيمان؟",
+        "options": [
+          "مجرد معرفة قلبية لا علاقة لها بالأعمال",
+          "أعمال ظاهرية فقط بلا اعتقاد باطني",
+          "قول باللسان من غير تصديق بالجنان",
+          "قول القلب واللسان، وعمل القلب واللسان والجوارح، يزيد بالطاعة وينقص المعصية"
+        ],
+        "explanation": "مذهب أهل السنة والجماعة أن الإيمان قول وعمل، اعتقاد بالقلب، وقول باللسان، وعمل بالجوارح؛ يزيد بالطاعات وينقص بالمعاصي.",
+        "ref": "العقيدة الواسطية (ابن تيمية)"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the creed of Ahl as-Sunnah wa-l-Jamâ'ah (as outlined in Al-Aqida al-Wasitiyya by Ibn Taymiyya), what is the correct definition of faith (Al-Iman)?",
+        "options": [
+          "A mere internal conviction with no connection to deeds",
+          "Purely physical actions without inner belief",
+          "A verbal declaration without inner conviction",
+          "Speech of the heart and tongue, and actions of the heart and limbs; it increases with obedience and decreases with disobedience"
+        ],
+        "explanation": "According to Ahl as-Sunnah, faith comprises belief in the heart, speech of the tongue, and actions of the limbs; it increases through righteous obedience and decreases through sins.",
+        "ref": "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+      }
+    }
+  ],
+  "rejected": []
+}

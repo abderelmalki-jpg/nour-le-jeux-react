@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-49-33)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "adab_lisan_953037",
+  difficulty: "facile",
+  arabic: "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le Prophète ﷺ, quel est le meilleur des musulmans ?",
+    options: [
+      "Celui qui prie toute la nuit sans s\’arrêter",
+      "Celui dont les musulmans sont à l\’abri de sa langue et de sa main",
+      "Celui qui voyage le plus pour le commerce",
+      "Celui qui possède le plus de richesses"
+    ],
+    explanation: "Le Prophète ﷺ a défini le meilleur musulman comme étant celui qui préserve autrui de la nuisance de sa langue et de sa main.",
+    ref: "Sahih al-Bukhari 11"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَنْ هُوَ أَفْضَلُ الْمُسْلِمِينَ حَسَبَ مَا وَرَدَ فِي الحَدِيثِ الشَّرِيفِ؟",
+    options: [
+      "الَّذِي يَصُومُ الدَّهْرَ كُلَّهُ",
+      "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "الَّذِي يَتَصَدَّقُ بِكُلِّ مَالِهِ",
+      "الَّذِي يُسَافِرُ كَثِيرًا"
+    ],
+    explanation: "بَيَّنَ النَّبِيُّ ﷺ أَنَّ المسْلِمَ الحَقِيقِيَّ هُوَ مَنْ يَأْمَنُ النَّاسُ شَرَّ لِسَانِهِ وَيَدِهِ.",
+    ref: "صحيح البخاري 11"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the Prophet ﷺ, whose Islam is the best?",
+    options: [
+      "The one who fasts every single day",
+      "The one from whose tongue and hands the Muslims are safe",
+      "The one who travels the furthest for trade",
+      "The one who builds the largest house"
+    ],
+    explanation: "The Prophet ﷺ taught that a true good Muslim is one who avoids harming others with his words and actions.",
+    ref: "Sahih al-Bukhari 11"
+  }
+},
+{
+  id: "adab_haya_953038",
+  difficulty: "moyen",
+  arabic: "الْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelle place occupe la pudeur (al-Haya) par rapport à la foi selon le hadith ?",
+    options: [
+      "Elle est l\’unique fondement de la foi",
+      "Elle n\’a pas de lien direct avec la foi",
+      "C\’est une branche parmi les nombreuses branches de la foi",
+      "Elle vient après la foi mais ne fait pas partie d\’elle"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante ou soixante-dix branches, et que la pudeur (al-Haya) en est une branche.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا مَكَانَةُ الْحَيَاءِ بِالنِّسْبَةِ لِلْإِيمَانِ كَمَا وَرَدَ فِي الحَدِيثِ؟",
+    options: [
+      "هُوَ الإِيمَانُ كُلُّهُ",
+      "لَيْسَ لَهُ عَلاَقَةٌ بِالإِيمَانِ",
+      "هُوَ شُعْبَةٌ مِنَ الإِيمَانِ",
+      "هُوَ نَفْسُ الصَّدَقَةِ"
+    ],
+    explanation: "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ الإِيمَانَ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَأَنَّ الحَيَاءَ شُعْبَةٌ مِنْ هَذِهِ الشُّعَبِ.",
+    ref: "صحيح البخاري 9"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What is the status of modesty (Haya) in relation to faith according to the hadith?",
+    options: [
+      "It is the entirety of faith",
+      "It has no relation to faith",
+      "It is a branch of faith",
+      "It is separate from faith"
+    ],
+    explanation: "The Prophet ﷺ stated that faith consists of numerous branches, and modesty (Haya) is one of those branches.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "adab_taam_salam_953039",
+  difficulty: "facile",
+  arabic: "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Parmi les actions suivantes, laquelle fait partie des meilleures caractéristiques de l\’Islam ?",
+    options: [
+      "Nourrir les gens et passer le salam à ceux qu\’on connaît et qu\’on ne connaît pas",
+      "Rester enfermé chez soi sans parler à personne",
+      "Ne saluer que les personnes riches",
+      "Manger uniquement de la viande"
+    ],
+    explanation: "Interrogé sur le meilleur aspect de l\’Islam, le Prophète ﷺ a mentionné le fait de nourrir les gens et de propager le salam.",
+    ref: "Sahih al-Bukhari 12"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مِنْ خَيْرِ خِصَالِ الْإِسْلَامِ الَّتِي ذَكَرَهَا النَّبِيُّ ﷺ فِي الحَدِيثِ:",
+    options: [
+      "تُطْعِمُ الطَّعَامَ وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+      "تَمْنَعُ طَعَامَكَ عَنِ الْجِيرَانِ",
+      "تُسَلِّمُ فَقَطْ عَلَى مَنْ تَعْرِفُهُمْ",
+      "تَجْتَنِبُ النَّاسَ كُلَّهُمْ"
+    ],
+    explanation: "سُئِلَ النَّبِيُّ ﷺ عَنْ أَيِّ الإِسْلَامِ خَيْرٌ، فَقَالَ: تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ...",
+    ref: "صحيح البخاري 12"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the Prophet ﷺ, which of the following is among the best traits in Islam?",
+    options: [
+      "Feeding people and greeting those you know and those you do not know",
+      "Keeping all food strictly for your own family",
+      "Only greeting people who are older than you",
+      "Staying in absolute silence all day"
+    ],
+    explanation: "When asked which part of Islam is best, the Prophet ﷺ replied to feed people and to spread the greeting of peace (Salam) to acquaintances and strangers alike.",
+    ref: "Sahih al-Bukhari 12"
+  }
+},
+{
+  id: "adab_sabr_953040",
+  difficulty: "moyen",
+  arabic: "الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Où le véritable et grand patience (sabr) doit-il idéalement s\’exprimer lors d\’une épreuve ?",
+    options: [
+      "Après avoir crié et pleuré pendant des jours",
+      "Au tout début de l\’épreuve (lors du premier choc)",
+      "Seulement après que les gens nous aient consolés",
+      "Des années après l\’événement"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la vraie patience se manifeste au moment du choc initial de l\’épreuve.",
+    ref: "Sahih al-Bukhari 1302"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "أَيْنَ يَكُونُ الصَّبْرُ الحَقِيقِيُّ عِنْدَ نُزُولِ الْمَصِيبَةِ؟",
+    options: [
+      "بَعْدَ أَنْ يَمُرَّ شَهْرٌ كَامِلٌ",
+      "عِنْدَ الصَّدْمَةِ الْأُولَى",
+      "بَعْدَ أَنْ يُعَزِّيَكَ النَّاسُ جَمِيعًا",
+      "عِنْدَمَا يَنْتَهِي التَّعَبُ تَمَامًا"
+    ],
+    explanation: "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ الصَّبْرَ الْمَحْمُودَ حَقًّا هُوَ الَّذِي يَكُونُ فِي بَدَايَةِ الْمَصِيبَةِ وَحِينَ صَدْمَتِهَا الْأُولَى.",
+    ref: "صحيح البخاري 1302"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "When is true patience (sabr) most commendable during a trial?",
+    options: [
+      "After complaining for a long time",
+      "At the very beginning of the trial (at the first blow)",
+      "Only after speaking with friends",
+      "After everyone else has calmed down"
+    ],
+    explanation: "The Prophet ﷺ taught that true patience is demonstrated at the initial shock of a calamity.",
+    ref: "Sahih al-Bukhari 1302"
+  }
+},
+{
+  id: "adab_salam_fash_953041",
+  difficulty: "facile",
+  arabic: "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que nous recommande le Prophète ﷺ de faire concernant le Salam (la salutation) ?",
+    options: [
+      "De ne le dire qu\’à nos frères et sœurs",
+      "De le dire tout bas pour ne déranger personne",
+      "De le propager et le diffuser largement entre nous",
+      "De l\’écrire uniquement sur des lettres"
+    ],
+    explanation: "Le Prophète ﷺ nous a incités à propager la salutation (afshu as-salam) afin de répandre l\’amour et la paix dans la communauté.",
+    ref: "Sahih Muslim 54"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا طَلَبَ مِنَّا النَّبِيُّ ﷺ فِيمَا يَخُصُّ السَّلَامَ؟",
+    options: [
+      "أَنْ نَقُولَهُ سِرًّا وَبِخُفْيَةٍ",
+      "أَنْ نَقْتَصِرَ عَلَى إِرْسَالِهِ بِالرَّسَائِلِ فَقَطْ",
+      "أَنْ نَفْشِيَهُ (نَنْشُرَهُ) بَيْنَنَا",
+      "أَنْ نُسَلِّمَ عَلَى مَنْ نَعْرِفُهُمْ فَقَطْ"
+    ],
+    explanation: "أَمَرَنَا رَسُولُ اللَّهِ ﷺ بِإِفْشَاءِ السَّلَامِ بَيْنَ النَّاسِ لِأَنَّهُ يُثْبِتُ الْمَحَبَّةَ وَالْمَوَدَّةَ.",
+    ref: "صحيح مسلم 54"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What did the Prophet ﷺ encourage us to do regarding the greeting of Salam?",
+    options: [
+      "To keep it strictly to family members",
+      "To whisper it so no one hears",
+      "To spread and broadcast it widely amongst ourselves",
+      "To write it down instead of speaking it"
+    ],
+    explanation: "The Prophet ﷺ encouraged spreading the greeting of Salam widely to foster love and peace in society.",
+    ref: "Sahih Muslim 54"
+  }
+},
+{
+  id: "adab_parents_953042",
+  difficulty: "moyen",
+  arabic: "رِضَى الرَّبِّ فِي رِضَى الْوَالِدَيْنِ",
+  correctIndex: 0,
+  needsVerification: true,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelle est la relation entre l\’agrément d\’Allah et celui des parents en Islam ?",
+    options: [
+      "L\’agrément du Seigneur réside dans l\’agrément des parents",
+      "Ils n\’ont aucun rapport entre eux",
+      "L\’agrément d\’Allah prime et annule le besoin de plaire aux parents",
+      "Il faut d\’abord plaire aux amis avant les parents"
+    ],
+    explanation: "Ce principe fondamental enseigne que respecter et satisfaire ses parents est un moyen direct d\’obtenir l\’agrément d\’Allah.",
+    ref: "Sunan al-Tirmidhi 1899"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا هِيَ العَلَاقَةُ بَيْنَ رِضَى اللَّهِ وَرِضَى الْوَالِدَيْنِ؟",
+    options: [
+      "رِضَى الرَّبِّ فِي رِضَى الْوَالِدَيْنِ وَسَخَطُهُ فِي سَخَطِهِمْ",
+      "لَا عَلاقَةَ بَيْنَهُمَا إِطْلَاقًا",
+      "رِضَى اللَّهِ يَتَحَقَّقُ بِدُونِ رِضَى الْوَالِدَيْنِ",
+      "إِرْضَاءُ الأَصْدِقَاءِ أَهَمُّ"
+    ],
+    explanation: "هَدَى النَّبِيُّ ﷺ أُمَّتَهُ إِلَى أَنَّ بِرَّ الْوَالِدَيْنِ وَإِرْضَاءَهُمَا سَبَبٌ عَظِيمٌ لِنَيْلِ رِضَى اللَّهِ عَزَّ وَجَلَّ.",
+    ref: "سنن الترمذي 1899"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What is the relationship between Allah\’s pleasure and the pleasure of one\’s parents in Islam?",
+    options: [
+      "The pleasure of the Lord is in the pleasure of the parents",
+      "They are completely unrelated matters",
+      "Seeking parents\’ pleasure is optional",
+      "One should prioritize friends over parents"
+    ],
+    explanation: "This teaching highlights that honoring and satisfying one\’s parents is closely tied to earning Allah\’s pleasure.",
+    ref: "Sunan al-Tirmidhi 1899"
+  }
+},
+{
+  id: "adab_douceur_953043",
+  difficulty: "moyen",
+  arabic: "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quel est l\’effet de la douceur (ar-rifq) lorsqu\’elle s\’applique à une chose selon le Prophète ﷺ ?",
+    options: [
+      "Elle l\’affaiblit et la rend fragile",
+      "Elle l\’embellit et l\’enjolive",
+      "Elle la détruit à petit feu",
+      "Elle n\’a aucun effet particulier"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la douceur n\’est jamais introduite dans une chose sans l\’embellir, et n\’en est jamais retirée sans l\’enlaidir.",
+    ref: "Sahih Muslim 2594"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَاذَا يَفْعَلُ الرِّفْقُ (اللُّطْفُ) بِالشَّيْءِ إِذَا دَخَلَ فِيهِ؟",
+    options: [
+      "يُضْعِفُهُ وَيَجْعَلُهُ سَيِّئًا",
+      "لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ (أَحْسَنَهُ)",
+      "يُخَرِّبُهُ سَرِيعًا",
+      "لَا يُؤَثِّرُ فِيهِ أَبَدًا"
+    ],
+    explanation: "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ الرِّفْقَ يُزَيِّنُ كُلَّ شَيْءٍ يَدْخُلُ فِيهِ، وَيَنْزِعُ الْقَبَاحَةَ عَمَّا يُخَالِطُهُ.",
+    ref: "صحيح مسلم 2594"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What effect does gentleness (ar-rifq) have when it is applied to something, according to the Prophet ﷺ?",
+    options: [
+      "It makes it weak and fragile",
+      "It beautifies and adorns it",
+      "It ruins it gradually",
+      "It has no impact at all"
+    ],
+    explanation: "The Prophet ﷺ taught that gentleness is never added to something except that it adorns and improves it.",
+    ref: "Sahih Muslim 2594"
+  }
+},
+{
+  id: "adab_veracite_953044",
+  difficulty: "facile",
+  arabic: "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Vers quoi mène la véracité (as-sidq) selon l\’enseignement prophétique ?",
+    options: [
+      "Vers le mensonge et la ruse",
+      "Vers la solitude et la tristesse",
+      "Vers des ennuis sans fin",
+      "Vers la piété (al-birr) et le Paradis"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la véracité mène à la piété, et que la piété mène au Paradis.",
+    ref: "Sahih al-Bukhari 6094"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "إِلَى أَاذَا يَقُودُنَا الصِّدْقُ فِي أَقْوَالِنَا وَأَفْعَالِنَا؟",
+    options: [
+      "إِلَى الْكَذِبِ وَالْخِدَاعِ",
+      "إِلَى الْعُزْلَةِ التَّامَّةِ",
+      "إِلَى الْمَشَاكِلِ الصَّعْبَةِ",
+      "إِلَى الْبِرِّ (الصَّلَاحِ) وَالْجَنَّةِ"
+    ],
+    explanation: "بَيَّنَ النَّبِيُّ ﷺ أَنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَأَنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ.",
+    ref: "صحيح البخاري 6094"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "Where does truthfulness (as-sidq) lead a person, according to the prophetic guidance?",
+    options: [
+      "To deceit and cunning",
+      "To sadness and isolation",
+      "To endless trouble",
+      "To righteousness (al-birr) and Paradise"
+    ],
+    explanation: "The Prophet ﷺ taught that truthfulness leads to righteousness, and righteousness leads to Paradise.",
+    ref: "Sahih al-Bukhari 6094"
+  }
+},

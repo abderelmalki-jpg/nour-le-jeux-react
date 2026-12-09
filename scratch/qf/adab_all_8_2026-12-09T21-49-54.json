@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T21:49:54.196Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "adab_salam_11_973738",
+      "difficulty": "facile",
+      "arabic": "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le Prophète ﷺ, quel musulman a le meilleur Islam ?",
+        "options": [
+          "Celui dont les musulmans sont préservés de sa langue et de sa main",
+          "Celui qui prie toute la nuit sans jamais dormir",
+          "Celui qui voyage le plus pour le commerce",
+          "Celui qui apprend le plus de poèmes"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le meilleur comportement islamique consiste à ne nuire à personne, ni par la parole (médisance, mensonge) ni par les actes.",
+        "ref": "Sahih al-Bukhari 11"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَنْ أَفْضَلُ الْمُسْلِمِينَ عِنْدَ النَّبِيِّ ﷺ؟",
+        "options": [
+          "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+          "مَنْ صَامَ الدَّهْرَ كُلَّهُ بِلَا إِفْطَارٍ",
+          "مَنْ سَافَرَ كَثِيرًا فِي التِّجَارَةِ",
+          "مَنْ حَفِظَ أَكْثَرَ الأشْعَارِ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ حُسْنَ الْإِسْلَامِ يَظْهَرُ فِي كَفِّ الأَذَى عَنِ النَّاسِ بِاللِّسَانِ وَالْيَدِ.",
+        "ref": "صحيح البخاري ١١"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet ﷺ, whose Islam is the best?",
+        "options": [
+          "The one from whose tongue and hands the Muslims are safe",
+          "The one who prays all night without sleeping",
+          "The one who travels the most for trade",
+          "The one who memorizes the most poetry"
+        ],
+        "explanation": "The Prophet ﷺ taught that a truly excellent Muslim is one who avoids harming others with his words and actions.",
+        "ref": "Sahih al-Bukhari 11"
+      }
+    },
+    {
+      "id": "adab_nourriture_12_973738",
+      "difficulty": "facile",
+      "arabic": "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Parmi les actes de l'Islam les plus vertueux, le Prophète ﷺ a mentionné de nourrir les gens et de...",
+        "options": [
+          "Dormir tôt chaque soir",
+          "Passer le salam à ceux que l'on connaît et à ceux que l'on ne connaît pas",
+          "Courir très vite dans la rue",
+          "Porter des vêtements neufs tous les jours"
+        ],
+        "explanation": "Saluer les autres, qu'on les connaisse ou non, est un moyen magnifique de répandre l'amour et la paix dans la communauté.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مِمَّا سُئِلَ عَنْهُ النَّبِيُّ ﷺ مِنْ خَيْرِ الْإِسْلَامِ: إِطْعَامُ الطَّعَامِ وَ...",
+        "options": [
+          "النَّوْمُ مُبَكِّرًا كُلَّ لَيْلَةٍ",
+          "إِفْشَاءُ السَّلَامِ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+          "الْجَرْيُ بِسُرْعَةٍ فِي الشَّارِعِ",
+          "لُبْسُ الثِّيَابِ الْجَدِيدَةِ يَوْمِيًّا"
+        ],
+        "explanation": "إِقْرَاءُ السَّلَامِ عَلَى الْمَعْرُوفِ وَالْغَرِيبِ يُقَوِّي أُوَاصِرَ الْمَحَبَّةِ وَالتَّوَادُّ بَيْنَ الْمُسْلِمِينَ.",
+        "ref": "صحيح البخاري ١٢"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Among the best traits of Islam mentioned by the Prophet ﷺ are feeding people and...",
+        "options": [
+          "Sleeping early every night",
+          "Giving the greeting of peace to those you know and those you do not know",
+          "Running very fast in the street",
+          "Wearing new clothes every day"
+        ],
+        "explanation": "Spreading the greeting of salam to acquaintances and strangers alike fosters love and unity in the community.",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "adab_haya_9_973738",
+      "difficulty": "moyen",
+      "arabic": "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quelle grande qualité morale le Prophète ﷺ a-t-il qualifiée de « branche de la foi » ?",
+        "options": [
+          "La richesse matérielle",
+          "L'éloquence poétique",
+          "La pudeur et la retenue (al-Haya)",
+          "La vitesse de course"
+        ],
+        "explanation": "Al-Haya (la pudeur, la retenue et le respect de soi) est une composante essentielle qui pousse le croyant vers le bien et le détourne du blâmable.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَا هis الصِّفَةُ الْعَظِيمَةُ الَّتِي وَصَفَهَا النَّبِيُّ ﷺ بِأَنَّهَا «شُعْبَةٌ مِنَ الْإِيمَانِ»؟",
+        "options": [
+          "الثَّرْوَةُ الْمَالِيَّةُ",
+          "الْبَرَاعَةُ فِي الشِّعْرِ",
+          "الْحَيَاءُ",
+          "السُّرْعَةُ فِي الْحَرَكَةِ"
+        ],
+        "explanation": "الْحَيَاءُ خُلُقٌ كَرِيمٌ يَبْعَثُ عَلَى فِعْلِ الْجَمِيلِ وَتَرْكِ القَبِيحِ، وَهُوَ جُزْءٌ أَسَاسِيٌّ مِنَ الْإِيمَانِ.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Which noble character trait did the Prophet ﷺ describe as a \"branch of faith\"?",
+        "options": [
+          "Material wealth",
+          "Poetic eloquence",
+          "Modesty and bashfulness (Haya)",
+          "Running speed"
+        ],
+        "explanation": "Haya (modesty, self-respect, and scruple) inspires the believer toward noble behavior and restrains them from wrongdoing.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "adab_parents_riyad_973738",
+      "difficulty": "facile",
+      "arabic": "رِضَى الرَّبِّ فِي رِضَى الْوَالِدِ",
+      "correctIndex": 0,
+      "needsVerification": true,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Comment le musulman doit-il se comporter envers ses parents selon l'enseignement prophétique ?",
+        "options": [
+          "En leur témoignant un grand respect, de la douceur et en cherchant leur satisfaction",
+          "En les oubliant dès qu'il grandit",
+          "En leur parlant uniquement pour commander des choses",
+          "En refusant de les écouter pour être indépendant"
+        ],
+        "explanation": "La bienfaisance envers les parents (Birr al-Walidayn) est l'un des actes les plus aimés d'Allah après la prière à son heure.",
+        "ref": "Riyad as-Salihin (basé sur les ahadiths authentiques du Coran et de la Sunna)"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "كَيْفَ يَجِبُ أَنْ يَكُونَ تَعَامُلُ الْمُسْلِمِ مَعَ وَالِدَيْهِ؟",
+        "options": [
+          "بِالْبِرِّ وَالتَّوَاضُعِ وَالإِحْسَانِ إِلَيْهِمَا دَائِمًا",
+          "بِتَجَاهُلِهِمَا عِنْدَ الْكِبَرِ",
+          "بِالْكَلاَمِ مَعَهُمَا فَقَطْ عِنْدَ الْحَاجَةِ الشَّدِيدَةِ",
+          "بِعَدَمِ طَاعَتِهِمَا مُطْلَقًا"
+        ],
+        "explanation": "بِرُّ الْوَالِدَيْنِ مِنَ الطَّاعَاتِ الْعَظِيمَةِ التَّي تُرْضِي اللَّهَ عَزَّ وَجَلَّ.",
+        "ref": "رِيَاضُ الصَّالِحِينَ (معتمد من الأحاديث الصحيحة)"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "How should a Muslim behave toward their parents according to prophetic teachings?",
+        "options": [
+          "By treating them with utmost respect, kindness, and seeking to please them",
+          "By ignoring them once they grow up",
+          "By only speaking to them when giving orders",
+          "By refusing to listen to them in order to be independent"
+        ],
+        "explanation": "Filial piety (Birr al-Walidayn) is among the most beloved deeds to Allah after establishing regular prayer.",
+        "ref": "Riyad as-Salihin (based on authentic narrations)"
+      }
+    },
+    {
+      "id": "adab_voisin_riyad_973738",
+      "difficulty": "moyen",
+      "arabic": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quelle insistance le Prophète ﷺ a-t-il transmise concernant le voisin ?",
+        "options": [
+          "Il faut l'ignorer complètement pour garder son intimité",
+          "L'ange Jibril n'a cessé de recommander le voisin au point qu'il a cru qu'il allait l'hériter",
+          "Il ne faut lui dire bonjour que s'il est de la même famille",
+          "Il faut lui réclamer un loyer"
+        ],
+        "explanation": "Le Prophète ﷺ a souligné l'importance cruciale de la bienveillance envers le voisinage dans de nombreux hadiths authentiques.",
+        "ref": "Sahih al-Bukhari 6014 & Sahih Muslim 2625"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا قَالَ النَّبِيُّ ﷺ فِي حَقِّ الْجَارِ لِكَثْرَةِ مَا أَوْصَاهُ بِهِ جِبْرِيلُ عَلَيْهِ السَّلَامُ؟",
+        "options": [
+          "أَمَرَنَا بِتَجَاهُلِهِ تَمَامًا",
+          "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ",
+          "طَلَبَ مِنَّا أَنْ لَا نُسَلِّمَ عَلَيْهِ",
+          "أَشَارَ بِأَنْ نَبْتَعِدَ عَنْ سُكْنَى الْقُرْبِ"
+        ],
+        "explanation": "عَانَى النَّبِيُّ ﷺ بَيَانَ عِظَمِ حَقِّ الْجَارِ حَتَّى كَادَ يُورِثُهُ مِنْ كَثْرَةِ الْوَصَايَا.",
+        "ref": "صحيح البخاري ٦٠١٤ وصحيح مسلم ٢٦٢٥"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What did the Prophet ﷺ emphasize regarding one's neighbor based on the frequent reminders from Angel Jibril?",
+        "options": [
+          "To completely ignore them to protect one's privacy",
+          "Jibril kept enjoining kindness to the neighbor to the point that he thought he would make him an heir",
+          "To never greet them unless they are family",
+          "To ask them for rent"
+        ],
+        "explanation": "The Prophet ﷺ highlighted the supreme importance of neighborly kindness in numerous authentic narrations.",
+        "ref": "Sahih al-Bukhari 6014 & Sahih Muslim 2625"
+      }
+    },
+    {
+      "id": "adab_parole_verite_973738",
+      "difficulty": "moyen",
+      "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Où mène la véracité (as-Sidq) selon un hadith bien connu rapporté par Ibn Mas'ud ?",
+        "options": [
+          "Elle mène vers l'hypocrisie",
+          "Elle n'a aucun impact sur le comportement",
+          "Elle mène vers la piété (al-Birr), et la piété mène au Paradis",
+          "Elle mène vers la pauvreté"
+        ],
+        "explanation": "La sincérité et la vérité dans la parole et les actes sont la marque du croyant et ouvrent la porte de toutes les bonnes actions.",
+        "ref": "Sahih al-Bukhari 6094 & Sahih Muslim 2607"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "إِلَى أَيْنَ يَقْدَحُ الصِّدْقُ وَيَهْدِي صَاحِبَهُ حَسَبَ الْحَدِيثِ الشَّرِيفِ؟",
+        "options": [
+          "يَهْدِي إِلَى النِّفَاقِ",
+          "لَا تَأْثِيرَ لَهُ فِي الأَخْلَاقِ",
+          "يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ",
+          "يَهْدِي إِلَى الْخَسَارَةِ الْمَالِيَّةِ"
+        ],
+        "explanation": "الصِّدْقُ خُلُقٌ عَظِيمٌ يَهْدِي صَاحِبَهُ إِلَى طَرِيقِ الخَيْرِ وَالْجَنَّةِ.",
+        "ref": "صحيح البخاري ٦٠٩٤ وصحيح مسلم ٢٦٠٧"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Where does truthfulness (as-Sidq) lead a person, according to a well-known hadith?",
+        "options": [
+          "It leads to hypocrisy",
+          "It has no impact on behavior",
+          "It leads to righteousness (al-Birr), and righteousness leads to Paradise",
+          "It leads to financial ruin"
+        ],
+        "explanation": "Sincerity and truth in speech and action are hallmarks of the believer that pave the way to all righteous deeds.",
+        "ref": "Sahih al-Bukhari 6094 & Sahih Muslim 2607"
+      }
+    },
+    {
+      "id": "adab_douceur_rifq_973738",
+      "difficulty": "difficile",
+      "arabic": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quel effet la douceur (ar-Rifq) a-t-elle sur les choses, selon l'enseignement de Muslim ?",
+        "options": [
+          "Elle n'embellit rien et ne retire rien",
+          "Elle gâche tout ce qu'elle touche",
+          "Elle n'est utile qu'en voyage",
+          "Elle ne s'applique qu'aux animaux"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « La douceur n'est dans quelque chose que cela l'embellit, et elle n'en est pas retirée sans que cela l'enlaidisance ».",
+        "ref": "Sahih Muslim 2594"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا يَصْنَعُ الرِّفْقُ بِالْأَشْيَاءِ حَسَبَ مَا وَرَدَ فِي صَحِيحِ مُسْلِمٍ؟",
+        "options": [
+          "لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ",
+          "يَجْعَلُ الْأُمُورَ أَكْثَرَ صُعُوبَةً",
+          "لَا فَائِدَةَ مِنْهُ فِي الْحَيَاةِ الْيَوْمِيَّةِ",
+          "يُسْتَخْدَمُ فَقَطْ مَعَ الكِبَارِ"
+        ],
+        "explanation": "الرِّفْقُ وَاللِّينُ فِي المعَامَلَةِ صِفَةٌ جَمِيلَةٌ يُحِبُّهَا اللَّهُ وَتُزَيِّنُ أَفْعَالَ الْإِنْسَانِ.",
+        "ref": "صحيح مسلم ٢٥٩٤"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What effect does gentleness (ar-Rifq) have on things, according to Sahih Muslim?",
+        "options": [
+          "It is not present in anything except that it adorns it, and it is not removed from anything except that it disgraces it",
+          "It makes matters more difficult",
+          "It is only useful when traveling",
+          "It only applies to animals"
+        ],
+        "explanation": "The Prophet ﷺ taught that gentleness beautifies whatever it is applied to and its absence mars it.",
+        "ref": "Sahih Muslim 2594"
+      }
+    },
+    {
+      "id": "adab_sourire_tirmidhi_973738",
+      "difficulty": "moyen",
+      "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que qualifie-t-on de « aumône » (Sadaqah) dans un célèbre hadith rapporté par At-Tirmidhi ?",
+        "options": [
+          "Offrir de l'or tous les jours",
+          "Construire une grande mosquée",
+          "Rester silencieux toute la journée",
+          "Ton sourire adressé à ton frère"
+        ],
+        "explanation": "L'Islam valorise les gestes simples du quotidien : un visage souriant, enlever une gêne du chemin ou guider quelqu'un sont des actes récompensés comme des aumônes.",
+        "ref": "Sunan at-Tirmidhi 1956"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا اعْتَبَرَ النَّبِيُّ ﷺ صَدَقَةً فِي حَدِيثِ التِّرْمِذِيِّ؟",
+        "options": [
+          "بِنَاءَ قَصْرٍ عَظِيمٍ",
+          "إِعْطَاءَ كَمِّيَّةٍ كَبِيرَةٍ مِنَ الذَّهَبِ",
+          "السُّكُوتَ طُولَ الْيَوْمِ",
+          "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ"
+        ],
+        "explanation": "الأَعْمَالُ البَسِيطَةُ كَالابْتِسَامَةِ فِي وُجُوهِ الآخَرِينَ تُعْتَبَرُ صَدَقَةً يُؤْجَرُ عَلَيْهَا المسْلِمُ.",
+        "ref": "سنن الترمذي ١٩٥٦"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What is described as an act of charity (Sadaqah) in a well-known narration recorded by At-Tirmidhi?",
+        "options": [
+          "Giving gold every day",
+          "Building a grand mosque",
+          "Remaining silent all day",
+          "Your smile in the face of your brother"
+        ],
+        "explanation": "Islam places great value on everyday kindnesses: smiling at others, removing obstacles from the path, or offering a greeting are all rewarded as charity.",
+        "ref": "Sunan at-Tirmidhi 1956"
+      }
+    }
+  ],
+  "rejected": []
+}

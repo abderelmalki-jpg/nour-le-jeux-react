@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-46-25)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "aq_BASES_ISLAM_101010",
+  difficulty: "facile",
+  arabic: "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Sur combien de piliers essentiels l\’Islam est-il bâti, selon le hadith rapporté par Ibn Umar ?",
+    options: [
+      "Cinq piliers",
+      "Quatre piliers",
+      "Six piliers",
+      "Sept piliers"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’Islam repose sur cinq fondements principaux : l\’attestation de foi, la prière, la zakat, le pèlerinage et le jeûne de Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "على كم أركان بني الإسلام، بحسب الحديث المروي عن ابن عمر رضي الله عنهما؟",
+    options: [
+      "خمسة أركان",
+      "أربعة أركان",
+      "ستة أركان",
+      "سبعة أركان"
+    ],
+    explanation: "أخبر النبي ﷺ أن الإسلام بني على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإتاء الزكاة، والحج، وصوم رمضان.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "On how many foundational pillars is Islam built, according to the hadith narrated by Ibn Umar?",
+    options: [
+      "Five pillars",
+      "Four pillars",
+      "Six pillars",
+      "Seven pillars"
+    ],
+    explanation: "The Prophet ﷺ taught that Islam is built upon five fundamental principles: testifying to faith, establishing prayer, giving zakat, pilgrimage, and fasting Ramadan.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "aq_BRANCHES_FOI_202020",
+  difficulty: "moyen",
+  arabic: "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "D\’après le hadith d\’Abû Hurayra, de combien de branches (ou parties) se compose approximativement la foi (al-îmân) ?",
+    options: [
+      "Moins de dix branches",
+      "Plus de soixante branches",
+      "Exactement douze branches",
+      "Exactement cent branches"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante (ou soixante-dix) branches, la plus haute étant la parole du Tawhîd et la plus modeste étant de retirer un obstacle du chemin.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "بحسب حديث أبي هريرة رضي الله عنه، من كم شعبة يتكون الإيمان تقريباً؟",
+    options: [
+      "أقل من عشر شعب",
+      "بضع وستون شعبة",
+      "اثنتا عشرة شعبة בדיוק",
+      "مائة شعبة تماماً"
+    ],
+    explanation: "بيّن النبي ﷺ أن الإيمان بضع وستون (أو بضع وسبعون) شعبة، أعلاها قول لا إله إلا الله وأدناها إماطة الأذى عن الطريق.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the hadith of Abu Hurayrah, faith (al-īmān) consists of approximately how many branches?",
+    options: [
+      "Less than ten branches",
+      "More than sixty branches",
+      "Exactly twelve branches",
+      "Exactly one hundred branches"
+    ],
+    explanation: "The Prophet ﷺ stated that faith consists of more than sixty branches, the highest of which is the declaration of Tawhid and the least is removing a harmful object from the road.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "aq_FRATERNITE_FOI_303030",
+  difficulty: "moyen",
+  arabic: "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quelle condition essentielle de la foi le Prophète ﷺ mentionne-t-il dans le hadith rapporté par Anas ibn Malik ?",
+    options: [
+      "Savoir réciter tout le Coran par cœur avant l\’âge de dix ans",
+      "Ne jamais voyager en dehors de sa ville natale",
+      "Aimer pour son frère ce que l\’on aime pour soi-même",
+      "Posséder de grands biens matériels"
+    ],
+    explanation: "La perfection de la foi fraternelle réside dans le fait de souhaiter aux autres le bien que l\’on désire pour sa propre personne.",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هو الشرط الأساسي للإيمان الذي ذكره النبي ﷺ في الحديث المروي عن أنس بن مالك رضي الله عنه؟",
+    options: [
+      "حفظ القرآن كاملاً قبل سن العاشرة",
+      "عدم السفر خارج المدينة أبداً",
+      "أن يحب لأخيه ما يحب لنفسه",
+      "امتلاك ثروة طائلة"
+    ],
+    explanation: "من كمال الإيمان أن يتمنى المسلم لأخيه الخير الذي يتناهه لنفسه من أمور الدين والدنيا.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What essential condition of faith does the Prophet ﷺ mention in the hadith narrated by Anas ibn Malik?",
+    options: [
+      "Memorizing the entire Quran before age ten",
+      "Never traveling outside one\’s hometown",
+      "Wishing for one\’s brother what one loves for oneself",
+      "Possessing great material wealth"
+    ],
+    explanation: "The perfection of faith requires a believer to desire for their fellow brother the good they wish for themselves.",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "aq_AMOUR_PROPHETE_404040",
+  difficulty: "difficile",
+  arabic: "حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Selon le serment du Prophète ﷺ rapporté par Abû Hurayra, à quel niveau doit se situer l\’amour voué au Messager d\’Allah ﷺ pour parfaire sa foi ?",
+    options: [
+      "Un amour égal à celui que l\’on a pour ses amis",
+      "Un amour inférieur à celui porté pour ses biens",
+      "Un amour égal à l\’amour des parents seulement",
+      "Un amour supérieur à celui porté à ses parents et à ses enfants"
+    ],
+    explanation: "L\’amour du Prophète ﷺ doit primer sur tout attachement terrestre, y compris envers ses propres parents et ses enfants, par dévotion et reconnaissance envers celui qui nous a guidés.",
+    ref: "Sahih al-Bukhari 14"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "بحسب قسم النبي ﷺ في حديث أبي هريرة، إلى أي مدى يجب أن يبلغ حب النبي ﷺ ليتحقق كمال الإيمان؟",
+    options: [
+      "أن يساوي حب الأصدقاء",
+      "أن يكون أقل من حب الأموال",
+      "أن يساوى حب الوالدين فقط",
+      "أن يكون أحب إلى العبد من والده وولده والناس أجمعين"
+    ],
+    explanation: "محبة النبي ﷺ تتقدم على جميع المحاب الدنيوية، بما في ذلك الأهل والأولاد، طاعةً ومحبةً لمن هدى الله به العباد.",
+    ref: "صحيح البخاري ١٤"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the oath of the Prophet ﷺ narrated by Abu Hurayrah, how great must one\’s love for the Messenger of Allah ﷺ be to complete one\’s faith?",
+    options: [
+      "Equal to the love one has for friends",
+      "Less than the love for material wealth",
+      "Equal to the love for parents only",
+      "Greater than the love for one\’s parents and children"
+    ],
+    explanation: "Love for the Prophet ﷺ must supersede all worldly attachments, including parents and children, out of profound gratitude and devotion to our guide.",
+    ref: "Sahih al-Bukhari 14"
+  }
+},
+{
+  id: "aq_TROIS_FONDEMENTS_505050",
+  difficulty: "moyen",
+  arabic: "مَعْرِفَةُ الْعَبْدِ رَبَّهُ وَدِينَهُ وَنَبِيَّهُ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quels sont les trois fondements (al-usûl ath-thalâtha) essentiels que tout musulman doit connaître concernant sa tombe et son interrogation ?",
+    options: [
+      "La connaissance de ton Seigneur, de ta religion et de ton Prophète",
+      "La connaissance des quatre imams, du Coran et de la Sunna",
+      "La connaissance des anges, des livres et du Jour dernier",
+      "La connaissance de la Mecque, de Médine et de Jérusalem"
+    ],
+    explanation: "Les fondements enseignés dans les traités de aqîda comme Al-Usûl ath-Thalâtha sont la connaissance par l\’homme de son Seigneur (Allah), de sa religion (l\’Islam) et de son Prophète (Muhammad ﷺ).",
+    ref: "Al-Usûl ath-Thalâtha (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هي الأصول الثلاثة العظيمة التي يجب على كل مسلم معرفتها والسؤال عنها في القبر؟",
+    options: [
+      "معرفة العبد رَبَّهُ، ودينَهُ، ونبيَّه محمداً ﷺ",
+      "معرفة الأئمة الأربعة والكتب السماوية",
+      "معرفة الملائكة والكتب واليوم الآخر",
+      "معرفة مكة والمدينة والقدس"
+    ],
+    explanation: "الأصول الثلاثة التي تدور حولها العقيدة في كتاب الأصول الثلاثة هي معرفة العبد ربه ودينه ونبيه.",
+    ref: "الأصول الثلاثة (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What are the three fundamental principles (al-usūl ath-thalātha) every Muslim must know regarding their grave and questioning?",
+    options: [
+      "Knowing your Lord, your religion, and your Prophet",
+      "Knowing the four imams, the Quran, and the Sunnah",
+      "Knowing the angels, the scriptures, and the Last Day",
+      "Knowing Makkah, Madinah, and Jerusalem"
+    ],
+    explanation: "The three foundations taught in foundational creed texts are knowing one\’s Lord (Allah), one\’s religion (Islam), and one\’s Prophet (Muhammad ﷺ).",
+    ref: "Al-Usūl ath-Thalātha (Muhammad ibn Abd al-Wahhab)"
+  }
+},
+{
+  id: "aq_TAWHID_CATEGORIES_606060",
+  difficulty: "difficile",
+  arabic: "تَوْحِيدُ الرُّبُوبِيَّةِ وَالْأُلُوهِيَّةِ وَالْأَسْمَاءِ وَالصِّفَاتِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "En combien de grandes catégories les savants d\’Ahl as-Sunnah divisent-ils généralement le Tawhîd pour l\’étude et la compréhension ?",
+    options: [
+      "Deux catégories",
+      "Trois catégories",
+      "Quatre catégories",
+      "Cinq catégories"
+    ],
+    explanation: "Le Tawhîd est classé traditionnellement en trois branches : la seigneurie (rubûbiyya), l\’adoration exclusive (ulûhiyya) et les noms et attributs divins (asmâ wa sifât).",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "إلى كم قسم رئيسي يبرز علماء أهل السنة تقسيم التوحيد لغرض الدراسة والفهم؟",
+    options: [
+      "قسمين",
+      "ثلاثة أقسام",
+      "أربعة أقسام",
+      "خمسة أقسام"
+    ],
+    explanation: "يُقسّم أهل السنة التوحيد استقرائياً إلى ثلاثة أقسام: توحيد الربوبية، وتوحيد الألوحية، وتوحيد الأسماء والصفات.",
+    ref: "كتاب التوحيد (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "Into how many main categories do scholars of Ahl as-Sunnah generally divide Tawhid for study and clarity?",
+    options: [
+      "Two categories",
+      "Three categories",
+      "Four categories",
+      "Five categories"
+    ],
+    explanation: "Tawhid is traditionally categorized into three branches: Lordship (rububiyya), exclusive worship (uluhiyya), and divine names and attributes (asma wa sifat).",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  }
+},
+{
+  id: "aq_WASITIYYA_MANHAJ_707070",
+  difficulty: "difficile",
+  arabic: "مَنْهَجُ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ فِي الْأَسْمَاءِ وَالصِّفَاتِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quel est le principe d\’Ahl as-Sunnah wa-l-Jamâ\’ah concernant les Noms et Attributs d\’Allah, tel qu\’exposé dans Al-Aqîda al-Wasitiyya ?",
+    options: [
+      "Leur total reniement métaphorique",
+      "Leur assimilation aux attributs des créatures",
+      "Les affirmer sans altération ni comparaison, selon Sa Majesté",
+      "Prétendre qu\’ils n\’ont aucun sens compréhensible"
+    ],
+    explanation: "La voie médiane consiste à affirmer ce qu\’Allah et Son Messager ont affirmé, sans altérer (tahrif), sans nier (ta\’til), sans chercher le \’comment\’ (takyif) et sans assimilation (tamthil).",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هو منهج أهل السنة والجماعة في أسماء الله وصفاته، كما ورد في العقيدة الواسطية؟",
+    options: [
+      "إنكارها بالكامل وتأويلها المجازي",
+      "تشبيهها بصفات المخلوقين",
+      "إثباتها بلا تحريف ولا تعطيل ولا تكييف ولا تمثيل",
+      "القول بأنها بلا معنى مفهوم"
+    ],
+    explanation: "منهج السلف هو إثبات ما أثبته الله لنفسه وما أثبته له رسوله ﷺ مع تنزيهه عن مشابهة المخلوقات.",
+    ref: "العقيدة الواسطية (ابن تيمية)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What is the principle of Ahl as-Sunnah wa-l-Jamâ\’ah regarding Allah\’s Names and Attributes, as outlined in Al-Aqida al-Wasitiyya?",
+    options: [
+      "Their complete metaphorical negation",
+      "Comparing them to the attributes of creation",
+      "Affirming them without distortion or resemblance to creation",
+      "Claiming they have no understandable meaning"
+    ],
+    explanation: "The middle path is to affirm what Allah and His Messenger affirmed, without distortion (tahrif), negation (ta\’til), asking how (takyif), or similitude (tamthil).",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  }
+},
+{
+  id: "aq_SHAHADA_CONDITIONS_808080",
+  difficulty: "moyen",
+  arabic: "شُرُوطُ لَا إِلَهَ إِلَّا اللَّهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Parmi les conditions de la attestation \’Lâ ilâha illâ Allâh\’ souvent enseignées dans les livres de référence, laquelle est correcte ?",
+    options: [
+      "La prononcer uniquement en dormant",
+      "Ne croire en aucun prophète",
+      "La prononcer sans comprendre le sens",
+      "La science de son sens qui annule l\’ignorance"
+    ],
+    explanation: "Les savants ont recensé plusieurs conditions indispensables pour que la Shahada soit valide et profitable, parmi lesquelles la science (al-\’ilm) qui s\’oppose à l\’ignorance, la certitude et la sincérité.",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "من شروط كلمة الإخلاص (لا إله إلا الله) المذكورة في كتب العقيدة الصحيحة، ما يلي:",
+    options: [
+      "قولها عند النوم فقط",
+      "عدم الإيمان بأي نبي",
+      "قولها دون فهم لمعناها",
+      "العلم بمعناها المنافي للجهل"
+    ],
+    explanation: "اشترط العلماء شروطاً لتحقق الانتفاع بلا إله إلا الله، منها العلم المنافي للجهل، واليقين، والانقياد، والقبول.",
+    ref: "كتاب التوحيد (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "Among the conditions of \’La ilaha illa Allah\’ frequently taught in authentic reference books, which one is correct?",
+    options: [
+      "Saying it only while sleeping",
+      "Believing in no prophets at all",
+      "Saying it without understanding its meaning",
+      "Knowledge of its meaning, negating ignorance"
+    ],
+    explanation: "Scholars outline several conditions for the Shahada to be valid and beneficial, notably knowledge (al-\’ilm) opposing ignorance, certainty, and sincerity.",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  }
+},

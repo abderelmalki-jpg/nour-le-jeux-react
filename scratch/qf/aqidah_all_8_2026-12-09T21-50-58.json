@@ -1,0 +1,360 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "aqidah",
+  "generatedAt": "2026-12-09T21:50:58.058Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "aq_ARKAN_ISLAM_040021",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Sur combien de piliers majeurs l'Islam est-il bâti, selon le hadith du Prophète ﷺ ?",
+        "options": [
+          "Cinq",
+          "Quatre",
+          "Six",
+          "Sept"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué que l'Islam repose sur cinq piliers : l'attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "على كم أركان أساسية بني الإسلام كما ورد في حديث النبي صلى الله عليه وسلم؟",
+        "options": [
+          "خمسة",
+          "أربعة",
+          "ستة",
+          "سبعة"
+        ],
+        "explanation": "بيّن النبي صلى الله عليه وسلم أن الإسلام بني على خمسة أركان: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإتاء الزكاة، والحج، وصوم رمضان.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "Upon how many fundamental pillars is Islam built, according to the tradition of the Prophet ﷺ?",
+        "options": [
+          "Five",
+          "Four",
+          "Six",
+          "Seven"
+        ],
+        "explanation": "The Prophet ﷺ explained that Islam is built upon five pillars: testifying that none has the right to be worshipped except Allah and Muhammad is His Messenger, establishing prayer, giving zakat, fasting Ramadan, and pilgrimage.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "aq_BRANCHES_FOI_040022",
+      "difficulty": "moyen",
+      "arabic": "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "D'après le hadith rapporté par Abou Houreira (qu'Allah l'agrée), quelle qualité éminente fait partie des branches de la foi ?",
+        "options": [
+          "La vitesse",
+          "La richesse",
+          "La pudeur (Al-Haya)",
+          "L'éloquence"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante branches, et que la pudeur (Al-Haya) en est une branche essentielle.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "بحسب الحديث الذي رواه أبو هريرة رضي الله عنه، ما هي الصفة العظيمة التي تعد شعبة من شعب الإيمان؟",
+        "options": [
+          "السرعة",
+          "الثروة",
+          "الحياء",
+          "الطلاقة في الكلام"
+        ],
+        "explanation": "أخبر النبي صلى الله عليه وسلم أن الإيمان بضع وستون شعبة، وأن الحياء شعبة من الإيمان.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the narration of Abu Hurairah (may Allah be pleased with him), which noble quality is a branch of faith?",
+        "options": [
+          "Speed",
+          "Wealth",
+          "Modesty (Al-Haya)",
+          "Eloquence"
+        ],
+        "explanation": "The Prophet ﷺ stated that faith consists of more than sixty branches, and modesty (Al-Haya) is a branch of faith.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "aq_FRATERNITE_FOI_040023",
+      "difficulty": "moyen",
+      "arabic": "لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Complétez la condition de foi enseignée par le Prophète ﷺ : « N'est véritablement croyant l'un de vous que lorsqu'il aime pour son frère... »",
+        "options": [
+          "Ce qu'il déteste pour lui-même",
+          "Ce qu'il aime pour lui-même",
+          "Plus que ce qu'il a pour lui-même",
+          "Seulement ce qui lui rapporte de l'argent"
+        ],
+        "explanation": "Le Prophète ﷺ lie la perfection de la foi fraternelle au fait de désirer pour son prochain le bien que l'on souhaite pour sa propre personne.",
+        "ref": "Sahih al-Bukhari 13"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "أكمل الحديث الشريف: «لا يؤمن أحدكم حتى يحب لأخيه...»",
+        "options": [
+          "ما يكره لنفسه",
+          "ما يححب لنفسه",
+          "أكثر مما يحب لنفسه",
+          "ما يأتيه بالمال فقط"
+        ],
+        "explanation": "يوجهنا النبي صلى الله عليه وسلم إلى أن كمال الإيمان يظهر عندما يتمنى المسلم لأخيه الخير الذي يتناه لنفسه.",
+        "ref": "صحيح البخاري ١٣"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "Complete the prophetic teaching regarding faith: \"None of you will have true faith until he wishes for his brother...\"",
+        "options": [
+          "What he dislikes for himself",
+          "What he loves for himself",
+          "More than what he has",
+          "Only what brings him wealth"
+        ],
+        "explanation": "The Prophet ﷺ teaches that a believer's faith is perfected when they genuinely desire for their fellow believer the same good they want for themselves.",
+        "ref": "Sahih al-Bukhari 13"
+      }
+    },
+    {
+      "id": "aq_AMOUR_PROPHETE_040024",
+      "difficulty": "difficile",
+      "arabic": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Selon le serment du Prophète ﷺ rapporté par Abou Houreira, à quel niveau doit se situer l'amour voué au Messager d'Allah ﷺ dans le cœur du croyant ?",
+        "options": [
+          "Au même niveau que les amis",
+          "Moins que les biens matériels",
+          "Après l'amour des parents",
+          "Plus que ses parents, ses enfants et tous les gens"
+        ],
+        "explanation": "Le Prophète ﷺ jure par Celui qui détient son âme qu'aucun d'entre nous n'atteint la plénitude de la foi tant qu'Il ne lui est pas plus cher que ses parents, ses enfants et l'ensemble de l'humanité.",
+        "ref": "Sahih al-Bukhari 14"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "بحسب قسم النبي صلى الله عليه وسلم الذي رواه أبو هريرة، ما هي مكانة محبة الرسول صلى الله عليه وسلم في قلب المؤمن؟",
+        "question_ar": "بحسب قسم النبي صلى الله عليه وسلم، ما هي مرتبة محبته في قلب المؤمن؟",
+        "options": [
+          "كمحبة الأصدقاء تماماً",
+          "أقل من محبة المال",
+          "بعد محبة الوالدين",
+          "أكثر من والده وولده والناس أجمعين"
+        ],
+        "explanation": "أقسم النبي صلى الله عليه وسلم أنه لا يؤمن أحد الإيمان الكامل حتى يكون أحب إليه من والده وولده والناس أجمعين.",
+        "ref": "صحيح البخاري ١٤"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the oath of the Prophet ﷺ narrated by Abu Hurairah, how deep must the love for the Messenger of Allah ﷺ be in a believer's heart?",
+        "options": [
+          "Equal to the love for friends",
+          "Less than material wealth",
+          "Second to one's parents",
+          "More than his parents, his children, and all people"
+        ],
+        "explanation": "The Prophet ﷺ swore by the One in Whose Hands is his soul that none of us truly completes their faith until he is dearer to them than their father, children, and all of mankind.",
+        "ref": "Sahih al-Bukhari 14"
+      }
+    },
+    {
+      "id": "aq_TAWHID_BASE_040025",
+      "difficulty": "facile",
+      "arabic": "لاَ إِلَهَ إِلاَّ اللَّهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quelle est la signification fondamentale de la première attestation de l'Islam (La ilaha illa Allah) ?",
+        "options": [
+          "Nulle divinité n'est digne d'adoration en dehors d'Allah",
+          "Il n'y a pas de créateur dans l'univers",
+          "Allah est semblable à Ses créatures",
+          "Il faut adorer les anges et les prophètes"
+        ],
+        "explanation": "Le sens authentique du Tawhid enseigné par tous les prophètes est d'affirmer qu'aucun être ne mérite d'être adoré si ce n'est Allah Seul.",
+        "ref": "Kitab at-Tawhid"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هو المعنى الأساسي لكلمة التوحيد (لا إله إلا الله)؟",
+        "options": [
+          "لا معبود بحق إلا الله وحده",
+          "لا يوجد خالق في هذا الكون",
+          "الله يشبه خلقه تماماً",
+          "يجب عبادة الملائكة والأنبياء"
+        ],
+        "explanation": "المعنى الصحيح للتوحيد الذي جاءت به الرسل هو إفرد الله وحده بالعبادة والبراءة مما يُعبد سواه.",
+        "ref": "كتاب التوحيد"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What is the fundamental meaning of the first testimony of Islam (La ilaha illa Allah)?",
+        "options": [
+          "None has the right to be worshipped except Allah alone",
+          "There is no creator in the universe",
+          "Allah resembles His creation",
+          "We must worship angels and prophets"
+        ],
+        "explanation": "The authentic meaning of Tawhid taught by all prophets is to affirm that no one deserves worship except Allah Alone.",
+        "ref": "Kitab at-Tawhid"
+      }
+    },
+    {
+      "id": "aq_TROIS_QUESTIONS_040026",
+      "difficulty": "moyen",
+      "arabic": "مَعْرِفَةُ الْعَبْدِ رَبَّهُ وَدِينَهُ وَنَبِيَّهُ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quelles sont les trois questions fondamentales sur lesquelles chaque personne sera interrogée dans sa tombe, enseignées dans 'Al-Usul ath-Thalatha' ?",
+        "options": [
+          "Ton nom, ton pays, ton métier",
+          "Ton âge, ta famille, tes richesses",
+          "Qui est ton Seigneur ? Quelle est ta religion ? Qui est ton Prophète ?",
+          "Quels livres as-tu lus ? Quelle langue parles-tu ?"
+        ],
+        "explanation": "L'apprentissage des trois fondements (le Seigneur, la religion, et le Prophète Mohammed ﷺ) est un pilier de la croyance enseigné dès le plus jeune âge.",
+        "ref": "Al-Usul ath-Thalatha"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هي الأصول الثلاثة العظيمة التي يسأل عنها العبد في قبره، كما ورد في متن الأصول الثلاثة؟",
+        "options": [
+          "ما اسمك؟ من أي بلد أنت؟ ما مهنتك؟",
+          "كم عمرك؟ من عائلتك؟ ما ثروتك؟",
+          "من ربك؟ ما دينك؟ من نبيك؟",
+          "ما الكتب التي قرأتها؟ ما لغتك؟"
+        ],
+        "explanation": "معرفة العبد رَبّه ودينه ونبيه محمد صلى الله عليه وسلم هي المسائل الثلاث الأساسية التي يُسأل عنها الإنسان في قبره.",
+        "ref": "الأصول الثلاثة"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What are the three fundamental questions every person will be asked in the grave, as outlined in 'Al-Usul ath-Thalatha'?",
+        "options": [
+          "What is your name, country, and profession?",
+          "What is your age, family, and wealth?",
+          "Who is your Lord? What is your religion? Who is your Prophet?",
+          "Which books did you read? What language do you speak?"
+        ],
+        "explanation": "Knowing one's Lord, religion, and Prophet Muhammad ﷺ constitutes the three fundamental principles taught in Islamic creed.",
+        "ref": "Al-Usul ath-Thalatha"
+      }
+    },
+    {
+      "id": "aq_QUATRE_REGLES_040027",
+      "difficulty": "difficile",
+      "arabic": "الْقَوَاعِدُ الأَرْبَعُ فِي التَّوْحِيدِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quel est l'objectif principal de l'étude des « Quatre Règles » (Al-Qawa'id al-Arba') écrites par Shaykh Muhammad ibn Abd al-Wahhab ?",
+        "options": [
+          "Apprendre les règles du commerce licite",
+          "Comprendre le Tawhid et se prémunir contre le Shirk",
+          "Calculer les parts d'héritage familial",
+          "Détailler les invocations de voyage"
+        ],
+        "explanation": "Ce livret concis expose les règles fondamentales permettant de distinguer le monothéisme pur de l'associationnisme (Shirk) pratiqué par les anciens païens.",
+        "ref": "Al-Qawa'id al-Arba'"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هو الهدف الأساسي من دراسة رسالة «القواعد الأربع» للشيخ محمد بن عبد الوهاب؟",
+        "options": [
+          "تعلم أحكام التجارة الحلال",
+          "معرفة التوحيد وحقيقة الشرك للوقاية منه",
+          "حساب الأنصبة والمواريث",
+          "حفظ أدعية السفر والركوب"
+        ],
+        "explanation": "تهدف القواعد الأربع إلى إيضاح المعنى الحقيقي للتوحيد والشرك من خلال أدلة القرآن الكريم.",
+        "ref": "القواعد الأربع"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What is the primary objective of studying 'Al-Qawa'id al-Arba'' (The Four Rules) by Shaykh Muhammad ibn Abd al-Wahhab?",
+        "options": [
+          "Learning the rulings of lawful trade",
+          "Understanding Tawhid and protecting oneself against Shirk",
+          "Calculating family inheritance shares",
+          "Detailing travel supplications"
+        ],
+        "explanation": "This concise treatise outlines essential rules to distinguish pure monotheism from the polytheism practiced by past nations.",
+        "ref": "Al-Qawa'id al-Arba'"
+      }
+    },
+    {
+      "id": "aq_WASITIYYA_MANHAJ_040028",
+      "difficulty": "difficile",
+      "arabic": "عَقِيدَةُ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Selon la voie d'Ahl as-Sunnah wa-l-Jamâ'ah, telle qu'exposée dans 'Al-Aqida al-Wasitiyya', comment le croyant aborde-t-il les Noms et Attributs divins mentionnés dans le Coran et la Sunna ?",
+        "options": [
+          "En les affirmant tels qu'ils conviennent à Sa majesté, sans altération ni comparaison",
+          "En leur donnant un sens purement allégorique et symbolique",
+          "En les niant totalement par raisonnement philosophique",
+          "En les comparant aux attributs des créatures"
+        ],
+        "explanation": "La voie médiane et authentique consiste à affirmer ce qu'Allah et Son Messager ﷺ ont affirmé pour Lui, sans tahrif (altération), ta'til (rejet), takyif (modalité) ni tashbih (ressemblance).",
+        "ref": "Al-Aqida al-Wasitiyya"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "وفق منهج أهل السنة والجماعة في «العقيدة الواسطية»، كيف يتعامل المسلم مع أسماء الله وصفاته الواردة في الكتاب والسنة؟",
+        "options": [
+          "إثباتها كما يليق بالله بلا تحريف ولا تمثيل",
+          "تأويلها كلها بمعانٍ مجازية بحتة",
+          "نفيها تماماً بالعقل والفلسفة",
+          "تشبيهها بصفات المخلوقين"
+        ],
+        "explanation": "منهج أهل السنة هو الإيمان بما أثبته الله لنفسه أو أثبته له رسوله صلى الله عليه وسلم من غير تحريف ولا تعطيل، ومن غير تككيف ولا تمثيل.",
+        "ref": "العقيدة الواسطية"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the methodology of Ahl as-Sunnah wa-l-Jamâ'ah in 'Al-Aqida al-Wasitiyya', how does a believer approach the divine Names and Attributes mentioned in the Quran and Sunnah?",
+        "options": [
+          "Affirming them in a manner befitting His majesty, without distortion or comparison",
+          "Giving them a purely metaphorical and symbolic meaning",
+          "Denying them entirely through philosophy",
+          "Comparing them to the attributes of creation"
+        ],
+        "explanation": "The balanced and authentic approach is to affirm what Allah and His Messenger ﷺ affirmed for Him, without distortion (tahrif), denial (ta'til), asking 'how' (takyif), or likening to creation (tashbih).",
+        "ref": "Al-Aqida al-Wasitiyya"
+      }
+    }
+  ],
+  "rejected": []
+}

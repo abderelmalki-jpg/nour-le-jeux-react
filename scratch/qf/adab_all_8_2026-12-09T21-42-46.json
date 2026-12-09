@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T21:42:46.248Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "adab_langue_main_544835",
+      "difficulty": "facile",
+      "arabic": "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le Prophète ﷺ, quel musulman a le meilleur Islam ?",
+        "options": [
+          "Celui qui prie toute la nuit sans s'arrêter",
+          "Celui dont les musulmans sont à l'abri de sa langue et de sa main",
+          "Celui qui voyage le plus pour chercher la science",
+          "Celui qui possède le plus de richesses qu'il partage"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le meilleur des musulmans est celui qui préserve autrui de la nuisance de sa langue (paroles blessantes, mensonge) et de ses mains.",
+        "ref": "Sahih al-Bukhari 11"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَنْ أَفْضَلُ الْمُسْلِمِينَ عِنْدَ النَّبِيِّ صلى الله عليه وسلم؟",
+        "options": [
+          "الَّذِي يُصَلِّي اللَّيْلَ كُلَّهُ بِلَا انْقِطَاعٍ",
+          "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+          "الَّذِي يُسَافِرُ كَثِيرًا لِطَلَبِ الْعِلْمِ",
+          "الَّذِي يَمْلِكُ أَكْثَرَ الْأَمْوَالِ وَيُوَزِّعُهَا"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ صلى الله عليه وسلم أَنَّ أَفْضَلَ الإِسْلَامِ هُوَ سَلَامَةُ النَّاسِ مِنْ أَذَى اللِّسَانِ وَالْيَدِ.",
+        "ref": "صحيح البخاري ١١"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet ﷺ, whose Islam is the best?",
+        "options": [
+          "The one who prays all night without stopping",
+          "The one from whose tongue and hands the Muslims are safe",
+          "The one who travels the most to seek knowledge",
+          "The one who possesses the most wealth and shares it"
+        ],
+        "explanation": "The Prophet ﷺ taught that the best Muslim is the one who avoids harming others with his tongue (hurtful words, lies) and his hands.",
+        "ref": "Sahih al-Bukhari 11"
+      }
+    },
+    {
+      "id": "adab_repas_salut_544836",
+      "difficulty": "moyen",
+      "arabic": "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Parmi les actes de l'Islam considérés comme les meilleurs, qu'a mentionné le Prophète ﷺ à un homme qui l'interrogeait ?",
+        "options": [
+          "Jeûner tous les jours de l'année et veiller les nuits",
+          "Construire une mosquée et creuser un puits",
+          "Nourrir les gens et passer le salam à ceux que l'on connaît et que l'on ne connaît pas",
+          "Donner toute sa fortune en aumône et quitter sa ville"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que nourrir les indigents et propager le salut (dire salam) aux personnes connues comme inconnues fait partie des meilleures actions en Islam.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا ذَكَرَ النَّبِيُّ صلى الله عليه وسلم عَنْ خَيْرِ الإِسْلَامِ لِمَنْ سَأَلَهُ؟",
+        "options": [
+          "صِيَامُ الدَّهْرِ وَقِيَامُ اللَّيْلِ كُلِّهِ",
+          "بِنَاءُ مَسْجِدٍ وَحَفْرُ بِئْرٍ",
+          "تُطْعِمُ الطَّعَامَ وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+          "التَّصَدُّقُ بِالْمَالِ كُلِّهِ وَتَرْكُ البَلَدِ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ صلى الله عليه وسلم أَنَّ إِطْعَامَ الطَّعَامِ وَإِفْشَاءَ السَّلَامِ لِلْمَعْرُوفِ وَالْغَرِيبِ هُوَ مِنْ خِصَالِ الخَيْرِ العَظِيمَةِ.",
+        "ref": "صحيح البخاري ١٢"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Among the deeds of Islam considered best, what did the Prophet ﷺ mention when asked by a man?",
+        "options": [
+          "Fasting every day of the year and staying awake at night",
+          "Building a mosque and digging a well",
+          "Feeding people and spreading the greeting of peace (salam) to those you know and those you do not know",
+          "Giving all wealth in charity and leaving your city"
+        ],
+        "explanation": "The Prophet ﷺ stated that feeding people and greeting everyone—whether known or unknown—are among the best qualities of Islam.",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "adab_haya_iman_544837",
+      "difficulty": "facile",
+      "arabic": "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quelle est la place de la pudeur (al-Haya) par rapport à la foi selon le hadith du Prophète ﷺ ?",
+        "options": [
+          "La pudeur est une branche de la foi",
+          "La pudeur remplace complètement la prière",
+          "La pudeur ne concerne que les enfants",
+          "La pudeur est extérieure à la foi"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la foi comporte plus de soixante branches, et que la pudeur (qui englobe la retenue, la modestie et le respect) en est une part essentielle.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَا مَكَانَةُ الْحَيَاءِ مِنَ الإِيمَانِ حَسَبَ حَدِيثِ النَّبِيِّ صلى الله عليه وسلم؟",
+        "options": [
+          "الْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+          "الْحَيَاءُ يَعُوضُ الصَّلَاةَ تَمَامًا",
+          "الْحَيَاءُ خَاصٌّ بِالْأِطْفَالِ فَقَطْ",
+          "الْحَيَاءُ لَيْسَ لَهُ عَلَاقَةٌ بِالإِيمَانِ"
+        ],
+        "explanation": "أَخْبَرَ النَّبِيُّ صلى الله عليه وسلم أَنَّ الإِيمَانَ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَأَنَّ الحَيَاءَ جُزْءٌ عَظِيمٌ مِنْهُ.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What is the status of modesty (al-Haya) in relation to faith according to the Prophet's ﷺ hadith?",
+        "options": [
+          "Modesty is a branch of faith",
+          "Modesty completely replaces prayer",
+          "Modesty only concerns children",
+          "Modesty is separate from faith"
+        ],
+        "explanation": "The Prophet ﷺ taught that faith consists of numerous branches, and modesty (covering self-respect, shyness, and noble scruples) is a part of it.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "adab_salam_famille_544838",
+      "difficulty": "moyen",
+      "arabic": "فَإِذَا دَخَلْتُمْ بُيُوتًا فَسَلِّمُوا عَلَى أَنْفُسِكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que nous recommande le Coran lorsque nous entrons dans des maisons ou chez nous ?",
+        "options": [
+          "D'entrer en silence pour ne pas réveiller les gens",
+          "De se saluer les uns les autres par une salutation bénie et agréable venant d'Allah",
+          "De frapper trois fois très fort à la porte",
+          "D'attendre que quelqu'un vienne nous ouvrir sans parler"
+        ],
+        "explanation": "Le Coran enseigne dans la sourate An-Nur (24:61) : « Et lorsque vous entrez dans des maisons, saluez-vous les uns les autres d'une salutation bénie et agréable venant d'Allah. »",
+        "ref": "Coran 24:61"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا يُرْشِدُنَا إِلَيْهِ الْقُرْآنُ عِنْدَ دُخُولِ الْبُيُوتِ؟",
+        "options": [
+          "الدُّخُولُ بِصَمْتٍ تَامٍّ لِئَلَّا يُوقَظَ أَحَدٌ",
+          "فَسَلِّمُوا عَلَى أَنْفُسِكُمْ تَحِيَّةً مِنْ عِنْدِ اللَّهِ مُبَارَكَةً طَيِّبَةً",
+          "الطَّرْقُ عَلَى الْبَابِ ثَلَاثَ مَرَّاتٍ بِقُوَّةٍ",
+          "الانْتِظَارُ حَتَّى يَفْتَحَ لَكَ أَحَدٌ بِلَا كَلَامٍ"
+        ],
+        "explanation": "يَقُولُ الله تعالى في سورة النور (٢٤:٦١): ﴿فَإِذَا دَخَلْتُمْ بُيُوتًا فَسَلِّمُوا عَلَى أَنْفُسِكُمْ تَحِيَّةً مِنْ عِنْدِ اللَّهِ مُبَارَكَةً طَيِّبَةً﴾.",
+        "ref": "القرآن الكريم، سورة النور 24:61"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What does the Quran recommend when entering houses or coming home?",
+        "options": [
+          "Entering in absolute silence so as not to wake anyone",
+          "To greet one another with a blessed and good greeting from Allah",
+          "To knock on the door very loudly three times",
+          "To wait for someone to open without speaking"
+        ],
+        "explanation": "The Quran teaches in Surah An-Nur (24:61): 'But when you enter houses, greet one another with a greeting from Allah , blessed and good.'",
+        "ref": "Quran 24:61"
+      }
+    },
+    {
+      "id": "adab_voisin_bukhari_544839",
+      "difficulty": "moyen",
+      "arabic": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "D'après les hadiths authentiques, que faisait l'ange Jibril (Gabriel) sans cesse auprès du Prophète ﷺ concernant le voisin ?",
+        "options": [
+          "Il lui demandait de lui donner la moitié de ses biens",
+          "Il lui conseillait de construire un mur de séparation",
+          "Il n'arrêtait pas de lui recommander le voisin au point qu'il pensa qu'il allait l'hériter",
+          "Il lui interdisait de lui parler sans permission"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « L'ange Jibril n'a cessé de me recommander le voisin, au point que j'ai cru qu'il allait l'inclure dans les héritiers. » (Rapporté par al-Bukhari et Muslim).",
+        "ref": "Sahih al-Bukhari 6014"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا كَانَ يَفْعَلُ جِبْرِيلُ عَلَيْهِ السَّلَامُ مَعَ النَّبِيِّ صلى الله عليه وسلم فِي شَأْنِ الْجَارِ؟",
+        "options": [
+          "كَانَ يَطْلُبُ مِنْهُ إِعْطَاءَهُ نِصْفَ مَالِهِ",
+          "كَانَ يُنْصِحُهُ بِبِنَاءِ سُورٍ فَاصِلٍ بَيْنَهُمَا",
+          "مَا زَالَ يُوصِيهِ بِالْجَارِ حَتَّى ظَنَّ أَنَّهُ سَيُوَرِّثُهُ",
+          "كَانَ يَمْنَعُهُ مِنَ التَّحَدُّثِ إِلَيْهِ بِدُونِ إِذْنٍ"
+        ],
+        "explanation": "قَالَ النَّبِيُّ صلى الله عليه وسلم: «مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ» (رواه البخاري ومسلم).",
+        "ref": "صحيح البخاري ٦٠١٤"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to authentic hadiths, what did the angel Jibril (Gabriel) constantly advise the Prophet ﷺ regarding one's neighbor?",
+        "options": [
+          "He asked him to give half of his wealth to him",
+          "He advised him to build a partition wall",
+          "He kept urging him regarding the neighbor so much that he thought he would make him an heir",
+          "He forbade him from speaking to him without permission"
+        ],
+        "explanation": "The Prophet ﷺ said: 'Jibril kept enjoining me to treat neighbors well until I thought he would make them heirs.' (Agreed upon).",
+        "ref": "Sahih al-Bukhari 6014"
+      }
+    },
+    {
+      "id": "adab_parole_bien_544840",
+      "difficulty": "facile",
+      "arabic": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que doit faire une personne qui croit en Allah et au Jour dernier lorsqu'elle veut s'exprimer, selon un conseil célèbre du Prophète ﷺ ?",
+        "options": [
+          "Parler le plus longtemps possible pour convaincre",
+          "Ne parler qu'en public et jamais en privé",
+          "Critiquer les défauts des autres avec politesse",
+          "Qu'elle dise du bien ou qu'elle se taise"
+        ],
+        "explanation": "Le Prophète ﷺ a dit : « Que celui qui croit en Allah et au Jour dernier dise du bien ou qu'il se taise. » (Rapporté par al-Bukhari et Muslim).",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا يَفْعَلُ مَنْ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ إِذَا أَرَادَ الْكَلَامَ، حَسَبَ تَوْجِيهِ النَّبِيِّ صلى الله عليه وسلم؟",
+        "options": [
+          "أَنْ يَتَكَلَّمَ طَوِيلًا لِيُقْنِعَ غَيْرَهُ",
+          "أَنْ يَتَكَلَّمَ أَمَامَ النَّاسِ فَقَطْ وَلَيْسَ سِرًّا",
+          "أَنْ يَنْقُدَ عُيُوبَ الْآخَرِينَ بِلُطْفٍ",
+          "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ"
+        ],
+        "explanation": "قَالَ النَّبِيُّ صلى الله عليه وسلم: «مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ» (رواه البخاري ومسلم).",
+        "ref": "صحيح البخاري ٦٠١٨"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What should a person who believes in Allah and the Last Day do when they want to speak, according to a famous advice from the Prophet ﷺ?",
+        "options": [
+          "Speak for as long as possible to convince others",
+          "Speak only in public and never in private",
+          "Criticize others' flaws politely",
+          "Let him speak good or remain silent"
+        ],
+        "explanation": "The Prophet ﷺ said: 'Whoever believes in Allah and the Last Day should either speak good or remain silent.' (Bukhari and Muslim).",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    },
+    {
+      "id": "adab_douceur_rifq_544841",
+      "difficulty": "difficile",
+      "arabic": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quel est l'effet de la douceur (al-Rifq) dans toute chose, d'après l'enseignement du Prophète ﷺ à Aïcha ?",
+        "options": [
+          "Elle ne fait que l'embellir et elle n'en est retirée que pour l'enlaidir (ou le gâcher)",
+          "Elle fait perdre du temps et retarde l'efficacité",
+          "Elle est utile uniquement avec les jeunes enfants",
+          "Elle montre de la faiblesse face aux difficultés"
+        ],
+        "explanation": "Le Prophète ﷺ a dit à Aïcha : « Certes, la douceur n'est pas dans une chose sans l'embellir, et elle n'en est pas retirée sans l'enlaidir (ou le gâcher). » (Sahih Muslim).",
+        "ref": "Sahih Muslim 2594"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَا أَثَرُ الرِّفْقِ فِي كُلِّ شَيْءٍ، حَسَبَ تَوْجِيهِ النَّبِيِّ صلى الله عليه وسلم لِعَائِشَةَ رضي الله عنها؟",
+        "options": [
+          "لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ",
+          "هُوَ يُسَبِّبُ تَضْيِيعَ الْوَقْتِ وَبُطْءَ الإِنْجَازِ",
+          "هُوَ مُفِيدٌ فَقَطْ مَعَ الصِّغَارِ وَالأَطْفَالِ",
+          "هُوَ يَدُلُّ عَلَى الضَّعْفِ فِي مُوَاجَهَةِ الأُمُورِ"
+        ],
+        "explanation": "قَالَ النَّبِيُّ صلى الله عليه وسلم لِعَائِشَةَ: «إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ» (صحيح مسلم).",
+        "ref": "صحيح مسلم ٢٥٩٤"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What is the effect of gentleness (al-Rifq) in any matter, according to the Prophet's ﷺ teaching to Aisha?",
+        "options": [
+          "It is never present in something without adorning it, and it is never removed from something without disgracing it",
+          "It wastes time and slows down efficiency",
+          "It is only useful when dealing with young children",
+          "It shows weakness in facing difficulties"
+        ],
+        "explanation": "The Prophet ﷺ told Aisha: 'Verily, gentleness is not in anything except that it adorns it, and it is not removed from anything except that it disgraces it.' (Sahih Muslim).",
+        "ref": "Sahih Muslim 2594"
+      }
+    },
+    {
+      "id": "adab_parents_bienfaisance_544842",
+      "difficulty": "moyen",
+      "arabic": "وَبِالْوَالِدَيْنِ إِحْسَانًا",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Dans le Coran, l'obligation d'adorer Allah Unique est très souvent associée immédiatement à quel autre noble comportement ?",
+        "options": [
+          "La générosité envers les voyageurs égarés",
+          "La bienfaisance envers les père et mère",
+          "Le jeûne assidu du mois de Ramadan",
+          "La fréquentation assidue des mosquées"
+        ],
+        "explanation": "Le Coran associe directement l'unicité d'Allah à la bienfaisance envers les parents, comme dans la sourate Al-Isra (17:23) : « Et ton Seigneur a décrété : N'adorez que Lui ; et (marquez) de la bienfaisance envers les père et mère... »",
+        "ref": "Coran 17:23"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "فِي الْقُرْآنِ الْكَرِيمِ، أَيُّ خُلُقٍ عَظِيمٍ يُقْرَنُ دَائِمًا بِعِبَادَةِ اللَّهِ وَحْدَهُ؟",
+        "options": [
+          "الْكَرَمُ وَإِكْرَامُ الضَّيْفِ وَابْنِ السَّبِيلِ",
+          "الإِحْسَانُ إِلَى الْوَالِدَيْنِ بِرًّا وَتَوْقِيرًا",
+          "صِيَامُ شَهْرِ رَمَضَانَ مُبَاشَرَةً",
+          "الْمُظَاوَرَةُ عَلَى الصَّلَوَاتِ فِي المَسَاجِدِ"
+        ],
+        "explanation": "يَقْرِنُ القُرْآنُ العَظِيمُ تَوْحِيدَ اللهِ بِبِرِّ الوَالِدَيْنِ، كَمَا في سورة الإسراء (١٧:٢٣): ﴿وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا﴾.",
+        "ref": "القرآن الكريم، سورة الإسراء 17:23"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "In the Quran, the command to worship Allah alone is very frequently linked directly to which noble behavior?",
+        "options": [
+          "Generosity toward travelers in need",
+          "Good treatment (Ihsan) towards parents",
+          "Fasting regularly during Ramadan",
+          "Frequent attendance at the mosques"
+        ],
+        "explanation": "The Quran directly links the worship of Allah alone with dutifulness and kindness to parents, as in Surah Al-Isra (17:23): 'And your Lord has decreed that you not worship except Him, and to parents, good treatment...'",
+        "ref": "Quran 17:23"
+      }
+    }
+  ],
+  "rejected": []
+}

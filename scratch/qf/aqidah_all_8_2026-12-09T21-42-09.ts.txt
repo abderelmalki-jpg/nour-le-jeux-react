@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-42-09)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "aq_PILLAR_ISLAM_515540",
+  difficulty: "facile",
+  arabic: "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Sur combien de piliers majeurs l\’Islam est-il bâti, selon le hadith du Prophète ﷺ ?",
+    options: [
+      "Cinq piliers",
+      "Quatre piliers",
+      "Six piliers",
+      "Sept piliers"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que l\’Islam repose sur cinq fondements essentiels : l\’attestation de foi, la prière, la zakat, le jeûne de Ramadan et le pèlerinage.",
+    ref: "Sahih al-Bukhari 8"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "على كم ركن بني الإسلام كما جاء في حديث النبي ﷺ؟",
+    options: [
+      "خمسة أركان",
+      "أربعة أركان",
+      "ستة أركان",
+      "سبعة أركان"
+    ],
+    explanation: "بين النبي ﷺ أن الإسلام بني على خمسة أساسات: الشهادتين، إقام الصلاة، إتاء الزكاة، صيام رمضان، وحج البيت.",
+    ref: "صحيح البخاري ٨"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "On how many foundational pillars is Islam built, according to the Prophet\’s ﷺ hadith?",
+    options: [
+      "Five pillars",
+      "Four pillars",
+      "Six pillars",
+      "Seven pillars"
+    ],
+    explanation: "The Prophet ﷺ explained that Islam is based on five core principles: the testimony of faith, establishing prayer, giving Zakat, fasting Ramadan, and Hajj.",
+    ref: "Sahih al-Bukhari 8"
+  }
+},
+{
+  id: "aq_IMAN_BRANCHES_515540",
+  difficulty: "moyen",
+  arabic: "الْإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Selon le hadith rapporté par Abou Houreira ﷺ, de combien de branches environ se compose la foi (al-îmân) ?",
+    options: [
+      "Une dizaine de branches",
+      "Une trentaine de branches",
+      "Plus de soixante branches",
+      "Exactement cent branches"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante ou soixante-dix branches, dont la plus haute est la parole \’La ilaha illa Allah\’ et la plus modeste est d\’écarter un obstacle du chemin.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "كم عدد شعب الإيمان تقريباً كما ورد في حديث أبي هريرة رضي الله عنه؟",
+    options: [
+      "عشر شعب",
+      "ثلاثون شعبة",
+      "بضع وستون شعبة",
+      "مائة شعبة تماماً"
+    ],
+    explanation: "أوضح النبي ﷺ أن الإيمان يتكون من بضع وستين أو بضع وسبعين شعبة، أعلاها قول لا إله إلا الله وأدناها إماطة الأذى عن الطريق.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the hadith narrated by Abu Hurairah ﷺ, faith consists of approximately how many branches?",
+    options: [
+      "Around ten branches",
+      "Around thirty branches",
+      "More than sixty branches",
+      "Exactly one hundred branches"
+    ],
+    explanation: "The Prophet ﷺ stated that faith has over sixty or seventy branches, the highest of which is the declaration of Tawhid and the lowest is removing a harmful object from the road.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "aq_LOVE_PROPHET_515540",
+  difficulty: "moyen",
+  arabic: "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Le Prophète ﷺ a juré par Celui qui détient son âme qu\’un croyant n\’atteint la foi complète qu\’en aimant le Prophète ﷺ plus que qui parmi ses proches ?",
+    options: [
+      "Ses amis et ses voisins",
+      "Son père et ses enfants",
+      "Ses frères et sœurs uniquement",
+      "Ses enseignants et ses chefs"
+    ],
+    explanation: "L\’amour du Prophète ﷺ plus que sa propre famille et toute l\’humanité est une condition de la plénitude de la foi, car il nous a transmis la guidance divine.",
+    ref: "Sahih al-Bukhari 14"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "حلف النبي ﷺ بأن العبد لا يكمل إيمانه حتى يكون أحب إليه ممن من أقاربه؟",
+    options: [
+      "أصدقاؤه وجيرانه",
+      "والده وولده",
+      "إخوانه وأخواته فقط",
+      "معلموه وقادته"
+    ],
+    explanation: "محبة النبي ﷺ أكثر من النفس والوالد والولد هي من كمال الإيمان الواجب، لأنه سبب لهدايتنا إلى النور.",
+    ref: "صحيح البخاري ١٤"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "The Prophet ﷺ swore by the One in Whose Hand is his soul that a person\’s faith is not complete until he loves the Prophet ﷺ more than whom among his family?",
+    options: [
+      "His friends and neighbors",
+      "His father and his children",
+      "His brothers and sisters only",
+      "His teachers and leaders"
+    ],
+    explanation: "Loving the Prophet ﷺ more than one\’s own parents, children, and all people is a vital aspect of true faith.",
+    ref: "Sahih al-Bukhari 14"
+  }
+},
+{
+  id: "aq_BROTHER_LOVE_515540",
+  difficulty: "facile",
+  arabic: "حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Complète la parole du Prophète ﷺ : « N\’est pas vraiment croyant l\’un de vous jusqu\’à ce qu\’il aime pour son frère... »",
+    options: [
+      "ce qu\’il possède de plus cher. »",
+      "la richesse et la santé. »",
+      "toutes ses qualités. »",
+      "ce qu\’il aime pour lui-même. »"
+    ],
+    explanation: "Ce hadith enseigne la fraternité sincère et la générosité du cœur en souhaitant aux autres le bien que l\’on désire pour soi-même.",
+    ref: "Sahih al-Bukhari 13"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "أكمل قول النبي ﷺ: «لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ...»",
+    options: [
+      "ما يملكه من مال.»",
+      "المال والعافية.»",
+      "كل صفاته الحسنة.»",
+      "مَا يُحِبُّ لِنَفْسِهِ.»"
+    ],
+    explanation: "يحث هذا الحديث على صفاء النية والمحبة الصادقة بين المؤمنين بأن يتمنى المسلم لأخيه الخير كما يتمنى لنفسه.",
+    ref: "صحيح البخاري ١٣"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "Complete the saying of the Prophet ﷺ: \’None of you will have faith until he loves for his brother...\’",
+    options: [
+      "what he holds most dear.\’",
+      "wealth and good health.\’",
+      "all of his good traits.\’",
+      "what he loves for himself.\’"
+    ],
+    explanation: "This teaches sincere brotherhood, wishing for fellow believers the goodness and blessings one wants for oneself.",
+    ref: "Sahih al-Bukhari 13"
+  }
+},
+{
+  id: "aq_WUDH_REVELATION_515540",
+  difficulty: "difficile",
+  arabic: "أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Selon le témoignage de Aïcha رضي الله عنها, comment le Prophète ﷺ décrivait-il la forme de révélation la plus difficile pour lui ?",
+    options: [
+      "Comme le tintement d\’une cloche",
+      "Comme le bruit du vent violent",
+      "Comme un murmure discret",
+      "Comme un éclair lumineux"
+    ],
+    explanation: "Le Harith ibn Hisham ayant interrogé le Prophète ﷺ sur la venue de la révélation, il répondit qu\’elle lui venait parfois comme le tintement d\’une cloche, et c\’était la plus dure pour lui.",
+    ref: "Sahih al-Bukhari 2"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "حسب رواية عائشة رضي الله عنها، كيف وصف النبي ﷺ أشد أنواع الوحي عليه؟",
+    options: [
+      "مثل صلصلة الجرس",
+      "مثل صوت الريح الشديدة",
+      "مثل الهامس الخفي",
+      "مثل البرق الساطع"
+    ],
+    explanation: "سأل الحارث بن هشام النبي ﷺ عن كيفية إتيان الوحي فقال: «أحياناً يأتينا مثل صلصلة الجرس وهو أشده علي»",
+    ref: "صحيح البخاري ٢"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the report of Aishah رضي الله عنها, how did the Prophet ﷺ describe the hardest form of divine revelation coming to him?",
+    options: [
+      "Like the ringing of a bell",
+      "Like the sound of a violent wind",
+      "Like a quiet whisper",
+      "Like a flashing lightning bolt"
+    ],
+    explanation: "When asked how revelation came, the Prophet ﷺ explained that sometimes it came like the ringing of a bell, which was the hardest for him to bear.",
+    ref: "Sahih al-Bukhari 2"
+  }
+},
+{
+  id: "aq_THREE_PRINCIPLES_515540",
+  difficulty: "moyen",
+  arabic: "مَعْرِفَةُ الْعَبْدِ رَبَّهُ وَدِينَهُ وَنَبِيَّهُ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "D\’après les fondements de l\’ouvrage « Al-Usul ath-Thalatha » (Les Trois Fondements), quelles sont les trois questions fondamentales sur lesquelles toute personne sera interrogée dans sa tombe ?",
+    options: [
+      "Ton nom, ton pays et ton métier",
+      "Qui est ton Seigneur, quelle est ta religion et qui est ton prophète",
+      "Combien de fois as-tu prié, jeûné et donné la charité",
+      "Quels livres as-tu lus et quels savants as-tu suivis"
+    ],
+    explanation: "L\’apprentissage des trois fondements (la connaissance d\’Allah, de l\’Islam et de Mouhammad ﷺ) est un pilier essentiel de l\’enseignement de la \’aqida pour guider le croyant.",
+    ref: "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "بحسب كتاب «الأصول الثلاثة»، ما هي المسائل الأساسية الثلاث التي يُسأل عنها الإنسان في قبره؟",
+    options: [
+      "ما اسمك، ومن أي بلد أنت، وما عملك؟",
+      "من ربك، وما دينك، ومن نبيك؟",
+      "كم صليت وصمت وتصدقت في حياتك؟",
+      "ما هي الكتب التي قرأتها ومن العلماء اتبعت؟"
+    ],
+    explanation: "معرفة الأصول الثلاثة (معرفة العبد ربه، ودينه، ونبيّه محمداً ﷺ) هي أساس المساءلة في القبر ولباب التوحيد.",
+    ref: "الأصول الثلاثة (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "According to the principles in \’Al-Usul ath-Thalatha\’ (The Three Fundamental Principles), what are the three core questions every person will be asked in their grave?",
+    options: [
+      "What is your name, country, and profession?",
+      "Who is your Lord, what is your religion, and who is your Prophet?",
+      "How many times did you pray, fast, and give charity?",
+      "Which books did you read and which scholars did you follow?"
+    ],
+    explanation: "Knowing one\’s Lord, religion, and Prophet Muhammad ﷺ forms the foundational creed regarding the questioning in the grave.",
+    ref: "Al-Usul ath-Thalatha (Muhammad ibn Abd al-Wahhab)"
+  }
+},
+{
+  id: "aq_KITAB_TAWHID_515540",
+  difficulty: "difficile",
+  arabic: "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Quel est le thème principal abordé de manière centrale dans le célèbre ouvrage « Kitab at-Tawhid » de l\’Imam Muhammad ibn Abd al-Wahhab ?",
+    options: [
+      "Les règles de la jurisprudence du commerce",
+      "L\’histoire des prophètes et des messagers",
+      "L\’unicité d\’Allah dans Son adoration (Tawhid al-Uluhiyya) et la préservation de la foi",
+      "La description détaillée du Jour de la Résurrection"
+    ],
+    explanation: "Kitab at-Tawhid expose l\’unicité qu\’Allah a exigée de Ses serviteurs à travers les versets coraniques et les hadiths authentiques du Prophète ﷺ.",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما هو الموضوع الأساسي الذي يدور حوله كتاب «كتاب التوحيد» للإمام محمد بن عبد الوهاب؟",
+    options: [
+      "أحكام المعاملات المالية والتجارة",
+      "قصص الأنبياء والمرسلين السابقين",
+      "توحيد الألوحية وإفراد الله بالعبادة والتحذير مما ينافيه",
+      "تفاصيل أهوال يوم القيامة والجزاء"
+    ],
+    explanation: "يُعنى كتاب التوحيد ببيان حق الله على العبادة وتوضيح ما يكمل التوحيد أو يخل به من الشرك والألفاظ المحرمة بالأدلة.",
+    ref: "كتاب التوحيد (محمد بن عبد الوهاب)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What is the primary theme focused on in the renowned book \’Kitab at-Tawhid\’ by Imam Muhammad ibn Abd al-Wahhab?",
+    options: [
+      "The rules of business transactions and trade",
+      "The historical stories of the prophets and messengers",
+      "The uniqueness of Allah in His worship (Tawhid al-Uluhiyya) and safeguarding faith",
+      "The detailed description of the Day of Resurrection"
+    ],
+    explanation: "Kitab at-Tawhid highlights the core right of Allah over His servants, supported by verses and authentic prophetic hadiths.",
+    ref: "Kitab at-Tawhid (Muhammad ibn Abd al-Wahhab)"
+  }
+},
+{
+  id: "aq_WASITIYYA_CREED_515540",
+  difficulty: "difficile",
+  arabic: "مِنْ نَهْجِ أَهْلِ السُّنَّةِ وَالْجَمَاعَةِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Croyance & Tawhîd",
+    question: "Que résume principalement le célèbre ouvrage « Al-Aqida al-Wasitiyya » rédigé par l\’Imam Ibn Taymiyya ?",
+    options: [
+      "La croyance authentique d\’Ahl as-Sunnah wa-l-Jamâ\’ah concernant les noms, attributs et fondements de la foi",
+      "Uniquement les règles pratiques du pèlerinage et de la zakat",
+      "La poétisation des récits de la vie des califes bien guidés",
+      "Les divergences juridiques entre les quatre grands madhhabs"
+    ],
+    explanation: "Al-Aqida al-Wasitiyya est un abrégé précieux qui expose la foi du juste milieu concernant les Noms et Attributs d\’Allah, la prédestination et la définition de la foi.",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  },
+  ar: {
+    category: "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+    question: "ما الذي يلخصه كتاب «العقيدة الواسطية» لشيخ الإسلام ابن تيمية بشكل رئيسي؟",
+    options: [
+      "اعتقاد أهل السنة والجماعة في أسماء الله وصفاته وأصول الإيمان",
+      "أحكام الفقه العملية المتعلقة بالحج والزكاة فقط",
+      "قصص تاريخية وأشعار في مدح الخلفاء الراشدين",
+      "الخلافات الفقهية التفصيلية بين المذاهب الأربعة"
+    ],
+    explanation: "العقيدة الواسطية كتاب جامع يبين عقيدة الفرقة الناجية أهل السنة والجماعة بوسطية واضحة من الكتاب والسنة.",
+    ref: "العقيدة الواسطية (ابن تيمية)"
+  },
+  en: {
+    category: "Creed & Tawhīd",
+    question: "What does the famous treatise \’Al-Aqida al-Wasitiyya\’ by Imam Ibn Taymiyya primarily summarize?",
+    options: [
+      "The authentic creed of Ahl as-Sunnah wa-l-Jamâ\’ah regarding Allah\’s names, attributes, and pillars of faith",
+      "Only the practical rulings of pilgrimage and charity",
+      "Poetic narratives about the lives of the Rightly Guided Caliphs",
+      "Legal disagreements between the four major schools of jurisprudence"
+    ],
+    explanation: "Al-Aqida al-Wasitiyya is a concise masterpiece outlining the moderate creed regarding Allah\’s attributes, divine decree, and faith.",
+    ref: "Al-Aqida al-Wasitiyya (Ibn Taymiyya)"
+  }
+},

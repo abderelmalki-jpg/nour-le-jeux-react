@@ -1,0 +1,323 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T21:50:11.933Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 7,
+    "rejected": 1
+  },
+  "entries": [
+    {
+      "id": "adab_langue_main_1194232",
+      "difficulty": "facile",
+      "arabic": "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le Prophète ﷺ, quel musulman a l'Islam le meilleur ?",
+        "options": [
+          "Celui qui jeûne toute l'année",
+          "Celui dont les musulmans sont à l'abri de la langue et de la main",
+          "Celui qui possède de grandes richesses",
+          "Celui qui voyage beaucoup pour le commerce"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le meilleur comportement islamique réside dans le fait de préserver autrui de tout mal causé par sa langue (médisance, mensonge) et ses mains.",
+        "ref": "Sahih al-Bukhari 11"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَنْ أَفْضَلُ الْمُسْلِمِينَ كَمَا بَيَّنَ النَّبِيُّ ﷺ؟",
+        "options": [
+          "الَّذِي يَصُومُ الدَّهْرَ كُلَّهُ",
+          "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+          "الَّذِي يَمْلِكُ أَمْوَالًا كَثِيرَةً",
+          "الَّذِي يُسَافِرُ كَثِيرًا لِلتِّجَارَةِ"
+        ],
+        "explanation": "أوضح النبي ﷺ أن المسلم الأفضل هو الذي يأمن الناس شر لسانه ويده.",
+        "ref": "صحيح البخاري ١١"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet ﷺ, whose Islam is the best?",
+        "options": [
+          "The one who fasts all year round",
+          "The one from whose tongue and hands the Muslims are safe",
+          "The one who possesses great wealth",
+          "The one who travels frequently for trade"
+        ],
+        "explanation": "The Prophet ﷺ taught that the best quality of Islam is avoiding harm to others through one's tongue and hands.",
+        "ref": "Sahih al-Bukhari 11"
+      }
+    },
+    {
+      "id": "adab_nourriture_salut_1294232",
+      "difficulty": "moyen",
+      "arabic": "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Parmi les actes d'Islam excellents rapportés par Abdallah ibn Amr (qu'Allah l'agrée), que faut-il faire ?",
+        "options": [
+          "Dormir toute la journée et veiller la nuit",
+          "Construire de grandes mosquées",
+          "Nourrir les gens et passer le salam à qui l'on connaît et à qui l'on ne connaît pas",
+          "Rester isolé des autres en permanence"
+        ],
+        "explanation": "Le Prophète ﷺ a recommandé de nourrir les gens et de propager le salut (le salam) qu'on connaisse les personnes ou non, favorisant ainsi l'affection fraternelle.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مِنْ خَيْرِ خِصَالِ الْإِسْلَامِ كَمَا سُئِلَ النَّبِيُّ ﷺ:",
+        "options": [
+          "النَّوْمُ طَوِيلًا وَالسَّهَرُ لَيْلًا",
+          "بِنَاءُ الْمَسَاجِدِ الْكَبِيرَةِ",
+          "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+          "الِانْعِزَالُ التَّامُ عَنِ النَّاسِ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ مِنْ خَيْرِ الْإِسْلَامِ إِطْعَامَ الطَّعَامِ وَإفْشَاءَ السَّلَامِ.",
+        "ref": "صحيح البخاري ١٢"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Among the excellent deeds of Islam reported by Abdullah bin Amr (may Allah be pleased with them), what was mentioned?",
+        "options": [
+          "Sleeping all day and staying awake all night",
+          "Building large mosques",
+          "Feeding people and greeting those you know and those you do not know",
+          "Remaining permanently isolated from others"
+        ],
+        "explanation": "The Prophet ﷺ recommended feeding the poor and spreading greetings of peace to everyone, whether known or unknown, to foster brotherhood.",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "adab_haya_foi_0994232",
+      "difficulty": "moyen",
+      "arabic": "وَالْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le hadith d'Abou Houraira (qu'Allah l'agrée), quelle place occupe la pudeur (al-Haya) par rapport à la foi ?",
+        "options": [
+          "C'est une branche de la foi",
+          "C'est toute la foi",
+          "C'est une obligation réservée uniquement aux savants",
+          "C'est une simple coutume culturelle"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que la foi comporte plus de soixante ou soixante-dix branches, et que la pudeur (haya) en est une partie essentielle.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "حَبَسَ أَبُو هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَوْلَهُ فِي الْحَيَاءِ:",
+        "options": [
+          "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+          "الْحَيَاءُ هُوَ الْإِيمَانُ كُلُّهُ",
+          "الْحَيَاءُ خُلُقٌ ثَانَوِيٌّ",
+          "الْحَيَاءُ خَاصٌّ بِالرِّجَالِ فَقَطْ"
+        ],
+        "explanation": "أَخْبَرَ النَّبِيُّ ﷺ أَنَّ الْإِيمَانَ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَأَنَّ الْحَيَاءَ شُعْبَةٌ عَظِيمَةٌ مِنْهُ.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the hadith narrated by Abu Hurairah (may Allah be pleased with him), what is the status of modesty (Haya) regarding faith?",
+        "options": [
+          "It is a branch of faith",
+          "It is the entirety of faith",
+          "It is an obligation reserved only for scholars",
+          "It is merely a cultural custom"
+        ],
+        "explanation": "The Prophet ﷺ stated that faith consists of numerous branches, and Haya (modesty, self-respect, bashfulness) is one of them.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "adab_voisin_bukhari_1394232",
+      "difficulty": "difficile",
+      "arabic": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quel ange recommandait si instamment le voisin au Prophète ﷺ qu'il crut qu'il allait l'hériter ?",
+        "options": [
+          "Mikail (Michel)",
+          "Jibril (Gabriel)",
+          "Israfil",
+          "Malik"
+        ],
+        "explanation": "Le Prophète ﷺ a souligné l'importance capitale du bon comportement envers le voisin, car l'ange Jibril n'a cessé de lui recommander d'en prendre soin au point qu'il a pensé qu'il le nommerait héritier.",
+        "ref": "Sahih al-Bukhari 6014"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مِنْ كَثْرَةِ وَصَايَا مَنْ كَانَ جِبْرِيلُ عَلَيْهِ السَّلَامُ يُوصِي النَّبِيَّ ﷺ بِالْجَارِ حَتَّى ظَنَّ أَنَّهُ سَيُوَرِّثُهُ؟",
+        "options": [
+          "مِيكَائِيلُ",
+          "جِبْرِيلُ",
+          "إِسْرَافِيلُ",
+          "مَالِكٌ"
+        ],
+        "explanation": "كَانَ جِبْرِيلُ يُوصِي النَّبِيَّ ﷺ بِالْجَارِ حَتَّى ظَنَّ النَّبِيُّ ﷺ أَنَّهُ سَيَجْعَلُ لَهُ نَصِيبًا مِنَ الْمِيرَاثِ لِعِظَمِ حَقِّهِ.",
+        "ref": "صحيح البخاري ٦٠١٤"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Which angel kept urging the Prophet ﷺ regarding the neighbor to the extent that he thought he would make him an heir?",
+        "options": [
+          "Mikail (Michael)",
+          "Jibril (Gabriel)",
+          "Israfil",
+          "Malik"
+        ],
+        "explanation": "The Prophet ﷺ emphasized the rights of neighbors, noting that Jibril continually enjoined good treatment of neighbors until he thought he might make them heirs.",
+        "ref": "Sahih al-Bukhari 6014"
+      }
+    },
+    {
+      "id": "adab_sourire_sadaqa_1494232",
+      "difficulty": "facile",
+      "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que dit le Prophète ﷺ concernant le simple fait de sourire à son frère (proche ou croyant) ?",
+        "options": [
+          "C'est une perte de temps",
+          "C'est interdit",
+          "C'est une aumône (sadaqa)",
+          "C'est réservé aux enfants"
+        ],
+        "explanation": "Le Prophète ﷺ nous enseigne la beauté des bonnes manières en faisant de chaque sourire fraternel un acte récompensé, comparable à une aumône.",
+        "ref": "Sunan at-Tirmidhi 1956 (Jugé Hasan par Al-Albani)"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنْ تَبَسُّمِ الْمَرْءِ فِي وَجْهِ أَخِيهِ؟",
+        "options": [
+          "هُوَ ضِيَاعٌ لِلْوَقْتِ",
+          "هُوَ أَمْرٌ مَكْرُوهٌ",
+          "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+          "هُوَ خَاصٌّ بِالْأَطْفَالِ فَقَطْ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ حُسْنَ الخُلُقِ وَالبَسْمَةَ فِي وُجُوهِ النَّاسِ يُحْتَسَبُ صَدَقَةً عند الله.",
+        "ref": "سنن الترمذي ١٩٥٦"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What does the Prophet ﷺ say regarding smiling in the face of your brother?",
+        "options": [
+          "It is a waste of time",
+          "It is forbidden",
+          "Your smile in the face of your brother is charity (sadaqah)",
+          "It is reserved only for children"
+        ],
+        "explanation": "The Prophet ﷺ teaches the beauty of good manners by making even a cheerful smile toward others a rewarded act of charity.",
+        "ref": "Sunan at-Tirmidhi 1956"
+      }
+    },
+    {
+      "id": "adab_colere_maitrise_1694232",
+      "difficulty": "moyen",
+      "arabic": "لَا تَغْضَبْ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Un homme a demandé au Prophète ﷺ de lui donner un conseil concis. Que lui a-t-il répété à plusieurs reprises ?",
+        "options": [
+          "Ne dors jamais",
+          "Ne mange pas de viande",
+          "Ne ris jamais",
+          "Ne te mets pas en colère"
+        ],
+        "explanation": "Face à une demande de conseil, le Prophète ﷺ a répondu : 'Ne te mets pas en colère', soulignant l'importance de maîtriser ses émotions et son caractère.",
+        "ref": "Sahih al-Bukhari 6116"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "رَجُلٌ قَالَ لِلنَّبِيِّ ﷺ: أَوْصِنِي. فَمَاذَا رَدَّدَ عَلَيْهِ النَّبِيُّ ﷺ؟",
+        "options": [
+          "لَا تَنَمْ أَبَدًا",
+          "لَا تَأْكُلِ اللَّحْمَ",
+          "لَا تَضْحَكْ",
+          "لَا تَغْضَبْ"
+        ],
+        "explanation": "طَلَبَ رَجُلٌ الوَصِيَّةَ فَأَجَابَهُ النَّبِيُّ ﷺ مُخْتَصِرًا: «لَا تَغْضَبْ»، وَرَدَّدَهَا مِرَارًا لِأَهَمِّيَّتِهَا.",
+        "ref": "صحيح البخاري ٦١١٦"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "A man asked the Prophet ﷺ for brief advice. What did the Prophet ﷺ repeat to him several times?",
+        "options": [
+          "Never sleep",
+          "Do not eat meat",
+          "Never laugh",
+          "Do not become angry"
+        ],
+        "explanation": "When asked for advice, the Prophet ﷺ repeatedly told him, 'Do not become angry,' emphasizing emotional control and patience.",
+        "ref": "Sahih al-Bukhari 6116"
+      }
+    },
+    {
+      "id": "adab_douceur_rifq_1794232",
+      "difficulty": "difficile",
+      "arabic": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon l'enseignement de Sahih Muslim rapporté d'Aïcha (qu'Allah l'agrée), que produit la douceur (ar-rifq) lorsqu'elle se trouve dans une chose ?",
+        "options": [
+          "Elle l'alourdit",
+          "Elle l'embellit et l'enjolive",
+          "Elle la détruit",
+          "Elle la rend compliquée"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la douceur n'est présente dans rien sans l'embellir, et qu'elle n'est retirée de rien sans l'enlaidir.",
+        "ref": "Sahih Muslim 2594"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا يَحْدُثُ لِلشَّيْءِ إِذَا دَخَلَهُ الرِّفْقُ، كَمَا أخْبَرَتْ عَائِشَةُ رَضِيَ اللَّهُ عَنْهَا عَنِ النَّبِيِّ ﷺ؟",
+        "options": [
+          "يُصْبِحُ ثَقِيلًا",
+          "زَانَهُ وَرَفَعَ شَأْنَهُ",
+          "يَفْسُدُ مَبَاشَرَةً",
+          "يُصْبِحُ صَعْبَ الْمَنَالِ"
+        ],
+        "explanation": "بَيَّنَ النَّبِيُّ ﷺ أَنَّ الرِّفْقَ مَا كَانَ فِي شَيْءٍ إِلَّا زَانَهُ، وَلَا نُزِعَ مِنْ شَيْءٍ إِلَّا شَانَهُ.",
+        "ref": "صحيح مسلم ٢٥٩٤"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the teaching in Sahih Muslim narrated by Aisha (may Allah be pleased with her), what does gentleness (rifq) do when it is in something?",
+        "options": [
+          "It makes it heavy",
+          "It adorns and beautifies it",
+          "It ruins it",
+          "It complicates it"
+        ],
+        "explanation": "The Prophet ﷺ taught that gentleness is not present in anything without adorning it, nor is it removed from anything without disfiguring it.",
+        "ref": "Sahih Muslim 2594"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "adab_parole_bien_1594232",
+      "errors": [
+        "doublon probable (85%) avec : Selon le Prophète ﷺ, que doit faire celui qui croit en Allah et au Jou"
+      ]
+    }
+  ]
+}

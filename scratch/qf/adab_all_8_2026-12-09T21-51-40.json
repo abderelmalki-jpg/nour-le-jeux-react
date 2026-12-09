@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T21:51:40.303Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "adab_salam_nour_085816",
+      "difficulty": "facile",
+      "arabic": "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le Prophète ﷺ, quel acte fait partie des meilleures actions de l'Islam ?",
+        "options": [
+          "Parler très fort en public",
+          "Nourrir les gens et saluer ceux qu'on connaît et qu'on ne connaît pas",
+          "Ne jamais voyager",
+          "Rester seul toute la journée"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que nourrir les gens et propager le salut (dire salam) à ceux qu'on connaît et qu'on ne connaît pas fait partie des meilleures qualités en Islam.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَا هُوَ مِنْ خَيْرِ الْإِسْلَامِ كَمَا بَيَّنَ النَّبِيُّ ﷺ؟",
+        "options": [
+          "الصِّيَاحُ فِي الشَّوَارِعِ",
+          "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلَامَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+          "عَدَمُ التَّكَلُّمِ أَبَداً",
+          "السَّفَرُ الدَّائِمُ"
+        ],
+        "explanation": "أوضح النبي ﷺ أن إطعام الطعام وإفشاء السلام على من عرفت ومن لم تعرف هو من خير خصال الإسلام.",
+        "ref": "صحيح البخاري 12"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet ﷺ, what is considered among the best qualities in Islam?",
+        "options": [
+          "Shouting in public spaces",
+          "To feed people and give the greeting of salam to those you know and those you do not know",
+          "Never traveling",
+          "Staying isolated all day"
+        ],
+        "explanation": "The Prophet ﷺ explained that feeding people and spreading the greeting of peace (salam) to acquaintances and strangers alike is among the best traits in Islam.",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "adab_lisan_yad_085816",
+      "difficulty": "moyen",
+      "arabic": "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Comment le Prophète ﷺ a-t-il défini le meilleur des musulmans dans un hadith rapporté par Abou Moussa رضي الله عنه ?",
+        "options": [
+          "Celui qui possède le plus de biens",
+          "Celui qui voyage le plus loin",
+          "Celui dont les musulmans sont à l'abri de la langue et de la main",
+          "Celui qui ne dort jamais"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que le meilleur musulman est celui qui préserve autrui de tout mal causé par sa parole (langue) ou ses actes (main).",
+        "ref": "Sahih al-Bukhari 11"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "كَيْفَ وَصَفَ النَّبِيُّ ﷺ الْمُسْلِمَ الْأَفْضَلَ فِي حَدِيثِ أَبِي مُوسَى رَضِيَ اللَّهُ عَنْهُ؟",
+        "options": [
+          "مَنْ كَثُرَ مَالُهُ",
+          "مَنْ سَفَرَ كَثِيراً",
+          "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+          "مَنْ صَامَ الدَّهْرَ"
+        ],
+        "explanation": "بين النبي ﷺ أن المسلم الحق هو الذي يأتمنه الناس على أنفسهم فلا يؤذيهم بلسانه ولا بيده.",
+        "ref": "صحيح البخاري 11"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "How did the Prophet ﷺ define the best Muslim in a narration by Abu Musa رضي الله عنه?",
+        "options": [
+          "The one with the most wealth",
+          "The one who travels the furthest",
+          "The one from whose tongue and hands other Muslims are safe",
+          "The one who never sleeps"
+        ],
+        "explanation": "The Prophet ﷺ taught that the best Muslim is one whose words and actions do not harm others.",
+        "ref": "Sahih al-Bukhari 11"
+      }
+    },
+    {
+      "id": "adab_haya_iman_085816",
+      "difficulty": "moyen",
+      "arabic": "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quelle noble qualité le Prophète ﷺ a-t-il qualifiée de « branche de la foi » (shu'bah min al-iman) ?",
+        "options": [
+          "La pudeur et la retenue (al-haya)",
+          "La vitesse à la course",
+          "L'art de cuisiner",
+          "La force physique"
+        ],
+        "explanation": "Dans un célèbre hadith, le Prophète ﷺ mentionne que la foi comporte de nombreuses branches, et que la pudeur (al-haya) en fait partie.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَا هي الصِّفَةُ النَّبِيلَةُ التَّي وَصَفَهَا النَّبِيُّ ﷺ بِأَنَّهَا «شُعْبَةٌ مِنَ الْإِيمَانِ»؟",
+        "options": [
+          "الْحَيَاءُ",
+          "السُّرْعَةُ فِي الرَّكْضِ",
+          "بِنَاءُ الْبُيُوتِ",
+          "الْقُوَّةُ الْبَدَنِيَّةُ"
+        ],
+        "explanation": "بين النبي ﷺ أن الإيمان بضع وستين شعبة، وأن الحياء خلق عظيم يعد شعبة من شعب الإيمان.",
+        "ref": "صحيح البخاري 9"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Which noble quality did the Prophet ﷺ describe as a 'branch of faith' (shu'bah min al-iman)?",
+        "options": [
+          "Modesty and bashfulness (al-haya)",
+          "Running very fast",
+          "Building houses",
+          "Physical strength"
+        ],
+        "explanation": "The Prophet ﷺ stated that faith consists of numerous branches, and modesty (haya) is one of those branches.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "adab_sabr_musibah_085816",
+      "difficulty": "facile",
+      "arabic": "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon l'enseignement du Prophète ﷺ, à quel moment la véritable patience (sabr) face à une épreuve prend-elle tout son sens ?",
+        "options": [
+          "Après plusieurs semaines de tristesse",
+          "Dès le tout premier choc de l'épreuve",
+          "Une fois que tout le monde est au courant",
+          "Seulement à la fin de l'année"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la patience méritoire est celle manifestée au moment même où survient le choc de la mauvaise nouvelle ou de l'épreuve.",
+        "ref": "Sahih al-Bukhari 1283"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَتَى تَكُونُ ثَمَرَةُ الصَّبْرِ الْحَقِيقِيَّةِ عِنْدَ وُقُوعِ الْمَصِيبَةِ كَمَا بَيَّنَ النَّبِيُّ ﷺ؟",
+        "options": [
+          "بَعْدَ مُرُورِ شُهُورٍ",
+          "عِنْدَ الصَّدْمَةِ الْأُولَى",
+          "عِنْدَمَا يَعْلَمُ الجَمِيعُ",
+          "فِي آخِرِ الْعُمُرِ"
+        ],
+        "explanation": "علمنا النبي ﷺ أن الصبر الجميل والمطلوب هو الذي يكون في بداية المصيبة وعند الصدمة الأولى.",
+        "ref": "صحيح البخاري 1283"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet's ﷺ teaching, when does true patience (sabr) during a trial show its highest value?",
+        "options": [
+          "After weeks of complaining",
+          "At the very first moment of the shock",
+          "Once everyone knows about it",
+          "Only at the end of the year"
+        ],
+        "explanation": "The Prophet ﷺ taught that true and rewarding patience is shown right at the onset of the trial, during the very first shock.",
+        "ref": "Sahih al-Bukhari 1283"
+      }
+    },
+    {
+      "id": "adab_salam_famille_085816",
+      "difficulty": "facile",
+      "arabic": "فَإِذَا دَخَلْتُمُ بُيُوتًا فَسَلِّمُوا عَلَى أَنْفُسِكُمْ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que nous recommande le Coran de faire lorsque nous entrons dans une maison ?",
+        "options": [
+          "Entrer en courant sans bruit",
+          "Allumer toutes les lumières",
+          "Saluer les membres de la maison par une salutation bénie de la part d'Allah",
+          "Crier pour annoncer sa présence"
+        ],
+        "explanation": "Le Coran nous invite à saluer notre propre foyer (les personnes présentes) en disant une formule de paix bénie et agréable auprès d'Allah.",
+        "ref": "Coran 24:61"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا يُرْشِدُنَا الْقُرْآنُ الْكَرِيمُ أَنْ نَفْعَلَ عِنْدَ دُخُولِ البُيُوتِ؟",
+        "options": [
+          "الدُّخُولُ بِصُمْتٍ تَامٍّ",
+          "فَتْحُ جَمِيعِ النَّوَافِذِ",
+          "التَّسْلِيمُ عَلَى أَهْلِ البَيْتِ تَحِيَّةً مِنْ عِنْدِ اللَّهِ مُبَارَكَةً طَيِّبَةً",
+          "الصِّيَاحُ لِإِعْلَانِ الْوُصُولِ"
+        ],
+        "explanation": "يأمرنا الله سبحانه وتعالى في سورة النور أن نسلم على بعضنا أو على أهل البيوت بتحية الإسلام المباركة عند دخولها.",
+        "ref": "القرآن الكريم، سورة النور 24:61"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What does the Quran recommend us to do when we enter a home?",
+        "options": [
+          "Enter quietly running",
+          "Turn on all the lights",
+          "Greet the household with a blessed and good greeting from Allah",
+          "Shout to announce your arrival"
+        ],
+        "explanation": "The Quran instructs us to greet the occupants of a home with the blessed and pure greeting of peace.",
+        "ref": "Quran 24:61"
+      }
+    },
+    {
+      "id": "adab_parole_bien_085816",
+      "difficulty": "moyen",
+      "arabic": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le hadith d'Abou Hourayra رضي الله عنه, que doit faire celui qui croit en Allah et au Jour Dernier lorsqu'il veut s'exprimer ?",
+        "options": [
+          "Dire une bonne parole ou garder le silence",
+          "Parler le plus longtemps possible",
+          "Dire tout ce qui lui passe par la tête",
+          "Attendre que quelqu'un d'autre parle à sa place"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la maîtrise de la langue est un signe de foi : si on a une parole utile et bienveillante, on la prononce, sinon on se tait.",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا يَنْبَغِي لِمَنْ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ أَنْ يَفْعَلَ إِذَا أَرَادَ الْكَلَامَ، كَمَا في حَدِيثِ أَبِي هُرَيْرَةَ؟",
+        "options": [
+          "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+          "أَنْ يَتَكَلَّمَ بِكُلِّ مَا يَخْطُرُ عَلَى بَالِهِ",
+          "أَنْ يَرْفَعَ صَوْتَهُ",
+          "أَنْ يَمْتَنِعَ عَنِ الْكَلَامِ نِهَائِيّاً طوال الأسبوع"
+        ],
+        "explanation": "أرشدنا النبي ﷺ إلى حفظ اللسان، فلا ينطق المؤمن إلا بخير، وإلا فالسُّكوت أسلامة.",
+        "ref": "صحيح البخاري 6018"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the hadith narrated by Abu Hurayrah رضي الله عنه, what should a person who believes in Allah and the Last Day do when they want to speak?",
+        "options": [
+          "Speak a good word or remain silent",
+          "Speak for as long as possible",
+          "Say whatever comes to their mind",
+          "Wait for someone else to speak instead"
+        ],
+        "explanation": "The Prophet ﷺ taught proper etiquette of speech: one should either speak words of goodness and benefit, or keep silent.",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    },
+    {
+      "id": "adab_sourire_sadaqah_085816",
+      "difficulty": "facile",
+      "arabic": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+      "correctIndex": 3,
+      "needsVerification": true,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Comment le Prophète ﷺ qualifie-t-il le simple sourire que l'on adresse à son frère ou sa sœur ?",
+        "options": [
+          "Une perte de temps",
+          "Une politesse sans valeur",
+          "Une obligation difficile",
+          "Une aumône (sadaqah)"
+        ],
+        "explanation": "Le Prophète ﷺ a rappelé que les gestes simples de bienveillance, comme un sourire chaleureux envers autrui, sont comptés comme une aumône.",
+        "ref": "Jami' at-Tirmidhi 1956"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "كَيْفَ وَصَفَ النَّبِيُّ ﷺ الِابْتِسَامَةَ فِي وَجْهِ الْآخَرِينَ؟",
+        "options": [
+          "إِضَاعَةٌ لِلْوَقْتِ",
+          "عَمَلٌ غَيْرُ مُهِمٍّ",
+          "وَاجِبٌ شَاقٌّ",
+          "صَدَقَةٌ"
+        ],
+        "explanation": "أخبرنا النبي ﷺ أن تبسم الإنسان في وجه أخيه يعتبر صدقة يُؤْجَرُ عليها المسلم.",
+        "ref": "سنن الترمذي 1956"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "How did the Prophet ﷺ describe smiling in the face of your brother or sister?",
+        "options": [
+          "A waste of time",
+          "A meaningless gesture",
+          "A difficult obligation",
+          "A form of charity (sadaqah)"
+        ],
+        "explanation": "The Prophet ﷺ taught that even small acts of kindness, such as a cheerful smile towards others, are rewarded as charity.",
+        "ref": "Jami' at-Tirmidhi 1956"
+      }
+    },
+    {
+      "id": "adab_manger_droite_085816",
+      "difficulty": "facile",
+      "arabic": "يَا غُلَامُ، سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que dit le Prophète ﷺ à Omar ibn Abi Salamah lorsqu'il l'éduquait à table : « Ô jeune garçon, mentionne lenom d'Allah... » ?",
+        "options": [
+          "« ...et mange avec ta main gauche »",
+          "« ...et mange de ce qui est près de toi avec ta main droite »",
+          "« ...et mange le plus vite possible »",
+          "« ...et ne mange qu'un seul plat »"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné trois règles d'or pour le repas : dire Bismillah, manger de la main droite, et manger ce qui se trouve juste devant soi.",
+        "ref": "Sahih al-Bukhari 5376"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا قَالَ النَّبِيُّ ﷺ لِعُمَرَ بْنِ أَبِي سَلَمَةَ وَهُوَ يُعَلِّمُهُ آدَابَ الطَّعَامِ: «يَا غُلَامُ، سَمِّ اللَّهَ...»؟",
+        "options": [
+          "«...وَكُلْ بِيَسَارِكَ»",
+          "«...وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ»",
+          "«...وَكُلْ بِسُرْعَةٍ»",
+          "«...وَلَا تَشْرَبْ مَعَ الطَّعَامِ»"
+        ],
+        "explanation": "علمنا رسول الله ﷺ آداب الطعام بتسمية الله، والأكل باليد اليمنى، والأكل مما يليه مباشرة.",
+        "ref": "صحيح البخاري 5376"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What did the Prophet ﷺ say to Umar ibn Abi Salamah while teaching him table manners: 'O young boy, mention Allah's name...'?",
+        "options": [
+          "...and eat with your left hand",
+          "...and eat with your right hand, and eat from what is directly in front of you",
+          "...and eat as fast as you can",
+          "...and do not drink any water"
+        ],
+        "explanation": "The Prophet ﷺ taught three essential dining manners: saying Bismillah, eating with the right hand, and eating from what is closest to you.",
+        "ref": "Sahih al-Bukhari 5376"
+      }
+    }
+  ],
+  "rejected": []
+}

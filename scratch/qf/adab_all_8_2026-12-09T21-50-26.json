@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T21:50:26.017Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "adab_SALAM_011965",
+      "difficulty": "facile",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Parmi ces actes, quel est l'un des meilleurs comportements en Islam selon le hadith rapporté par Abdallah ibn Amr ?",
+        "options": [
+          "Ne parler qu'aux personnes que l'on connaît",
+          "Nourrir les gens et saluer ceux qu'on connaît et qu'on ne connaît pas",
+          "Ne saluer que sa propre famille",
+          "Attendre que les autres viennent nous parler"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que le meilleur de l'Islam consiste notamment à nourrir les gens et à donner le salam à toute personne, qu'on la connaisse ou non.",
+        "ref": "Sahih al-Bukhari 12"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مما ورد في الحديث الشريف، أيًّا من الأعمال الآتية يُعد من خَيْرِ الْإِسْلَامِ؟",
+        "options": [
+          "الكلام فقط مع من نعرفهم",
+          "إطعام الطعام وإفشَاءُ السَّلَامِ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+          "عدم إلقاء التحية إلا على الأقارب",
+          "انتظار الآخرين ليبدؤوا بالسلام"
+        ],
+        "explanation": "سُئل النبي ﷺ أي الإسلام خير؟ فقال: «تطعم الطعام، وتقرأ السلام على من عرفت ومن لم تعرف».",
+        "ref": "صحيح البخاري 12"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the hadith narrated by Abdullah bin Amr, what is considered one of the best traits in Islam?",
+        "options": [
+          "Only speaking to people you already know",
+          "Feeding people and greeting those you know and those you do not know",
+          "Greeting only your own family members",
+          "Waiting for others to speak to you first"
+        ],
+        "explanation": "The Prophet ﷺ was asked what sort of deeds in Islam are good, and he replied: 'To feed (the poor) and greet those whom you know and those whom you do not know.'",
+        "ref": "Sahih al-Bukhari 12"
+      }
+    },
+    {
+      "id": "adab_MUSLIM_BEST_011966",
+      "difficulty": "moyen",
+      "arabic": "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Comment le Prophète ﷺ a-t-il défini le meilleur des musulmans (ou le meilleur de l'Islam) dans un célèbre hadith rapporté par Abu Musa ?",
+        "options": [
+          "Celui qui prie toute la nuit sans s'arrêter",
+          "Celui qui voyage le plus pour la science",
+          "Celui dont les musulmans sont à l'abri de sa langue et de sa main",
+          "Celui qui possède la plus grande fortune"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que le bon musulman veille à ne jamais nuire autrui, ni par ses paroles (langue) ni par ses actes (main).",
+        "ref": "Sahih al-Bukhari 11"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "كيف عَرَّف النبي ﷺ أفضل المسلمين في الحديث الذي رواه أبو موسى الأشعري رضي الله عنه؟",
+        "options": [
+          "الذي يصلي الليل كله دون انقطاع",
+          "الذي يسافر كثيراً في طلب العلم",
+          "الذي سَلِمَ المُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+          "الذي يملك أكبر قدر من المال"
+        ],
+        "explanation": "سُئل النبي ﷺ: أي الإسلام أفضل؟ فقال: «من سلم المسلمون من لسانه ويده».",
+        "ref": "صحيح البخاري 11"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "How did the Prophet ﷺ define the best Muslim in a well-known hadith narrated by Abu Musa?",
+        "options": [
+          "The one who prays all night without stopping",
+          "The one who travels the most for knowledge",
+          "The one from whose tongue and hands the other Muslims are safe",
+          "The one who has the greatest wealth"
+        ],
+        "explanation": "The Prophet ﷺ replied that the best Muslim (or best of Islam) is 'One who avoids harming the Muslims with his tongue and hands.'",
+        "ref": "Sahih al-Bukhari 11"
+      }
+    },
+    {
+      "id": "adab_HAYA_011967",
+      "difficulty": "moyen",
+      "arabic": "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le hadith d'Abu Hurayrah sur les branches de la foi, quelle place occupe la pudeur (al-Haya) ?",
+        "options": [
+          "C'est une branche de la foi",
+          "C'est l'unique fondement de la religion",
+          "C'est une qualité réservée uniquement aux enfants",
+          "Elle n'a aucun lien avec la croyance"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la foi comporte plus de soixante ou soixante-dix branches, et que la pudeur (al-Haya) en est l'une d'elles.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "بحسب حديث أبي هريرة رضي الله عنه عن شعب الإيمان، ماذا يُعد الحياء؟",
+        "options": [
+          "شُعْبَةٌ مِنَ الْإِيمَانِ",
+          "هو الأساس الوحيد للدين بأكمله",
+          "صفة خاصة بالأطفال فقط",
+          "ليس له أي ارتباط بالعقيدة"
+        ],
+        "explanation": "قال النبي ﷺ: «الإيمان بضع وستون شعبة، والحياء شعبة من الإيمان».",
+        "ref": "صحيح البخاري 9"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the hadith of Abu Hurayrah regarding the branches of faith, what is the status of modesty (al-Haya)?",
+        "options": [
+          "It is a branch of faith",
+          "It is the sole foundation of the religion",
+          "It is a trait reserved exclusively for children",
+          "It has no connection to belief"
+        ],
+        "explanation": "The Prophet ﷺ said, 'Faith (Belief) consists of more than sixty branches... And Haya is a part of faith.'",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "adab_NEIGHBOR_011968",
+      "difficulty": "facile",
+      "arabic": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quelle est l'importance du voisin en Islam d'après les recommandations répétées de l'ange Jibril (Gabriel) au Prophète ﷺ ?",
+        "options": [
+          "On ne doit lui parler qu'en cas de grand besoin",
+          "Jibril a recommencé si souvent à recommander le voisin que le Prophète a cru qu'il allait en faire un héritier",
+          "Il faut l'ignorer s'il n'est pas musulman",
+          "Le voisin n'a aucun droit particulier"
+        ],
+        "explanation": "Le Prophète ﷺ a souligné l'insistance de l'ange Jibril concernant les égards et la bienveillance dus au voisin, au point de penser qu'il allait lui donner une part d'héritage.",
+        "ref": "Sahih al-Bukhari 6014"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "ما مدى أهمية الجار في الإسلام بناءً على وصايا الملك جبريل عليه السلام المتكررة للنبي ﷺ؟",
+        "options": [
+          "لا يجب التحدث إليه إلا عند الضرورة القصوى",
+          "ما زال جبريل يوصي بالجار حتى ظن النبي ﷺ أنه سيورثه",
+          "يجب تجاهله تماماً إذا لم يكن مسلماً",
+          "ليس للجار أي حقوق خاصة في الشريعة"
+        ],
+        "explanation": "عن ابن عمر وعائشة رضي الله عنهما قال رسول الله ﷺ: «ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورثه».",
+        "ref": "صحيح البخاري 6014"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What is the importance of a neighbor in Islam, based on the repeated recommendations of the angel Jibril to the Prophet ﷺ?",
+        "options": [
+          "One should only speak to them in case of an extreme emergency",
+          "Jibril kept recommending the neighbor so much that the Prophet thought he would make him an heir",
+          "One should ignore them if they are not Muslim",
+          "A neighbor has no special rights in Islam"
+        ],
+        "explanation": "The Prophet ﷺ stated that Jibril kept advising him to treat neighbors well to such an extent that he thought he would make them heirs.",
+        "ref": "Sahih al-Bukhari 6014"
+      }
+    },
+    {
+      "id": "adab_TRUTH_011969",
+      "difficulty": "moyen",
+      "arabic": "إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Où mène la véracité (le Sidq) selon l'enseignement du Prophète ﷺ dans le hadith rapporté par Abdallah ibn Mas'ud ?",
+        "options": [
+          "Elle mène vers l'isolement et la difficulté",
+          "Elle mène vers le mensonge progressif",
+          "Elle mène vers la piété (al-Birr), et la piété mène au Paradis",
+          "Elle n'a pas d'impact particulier sur les actions"
+        ],
+        "explanation": "Le Prophète ﷺ a expliqué que la véracité conduit à la piété (al-Birr) et que la piété conduit au Paradis, tandis que le mensonge mène à la perversité et à l'Enfer.",
+        "ref": "Sahih al-Bukhari 6094"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "إلى أين يقود الصدق بحسب هدي النبي ﷺ في الحديث الذي رواه عبد الله بن مسعود رضي الله عنه؟",
+        "options": [
+          "يقود إلى العزلة والمشقة في الحياة",
+          "يقود تدريجياً إلى الكذب",
+          "يقود إلى البر، والبر يقود إلى الجنة",
+          "ليس له تأثير مباشر على أعمال العبد"
+        ],
+        "explanation": "قال رسول الله ﷺ: «إن الصدق يهدي إلى البر، وإن البر يهدي إلى الجنة...».",
+        "ref": "صحيح البخاري 6094"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "Where does truthfulness (Sidq) lead, according to the teaching of the Prophet ﷺ narrated by Abdullah ibn Mas'ud?",
+        "options": [
+          "It leads to isolation and difficulty",
+          "It gradually leads to lying",
+          "It leads to righteousness (al-Birr), and righteousness leads to Paradise",
+          "It has no particular impact on one's actions"
+        ],
+        "explanation": "The Prophet ﷺ explained that truthfulness leads to righteousness, and righteousness leads to Paradise.",
+        "ref": "Sahih al-Bukhari 6094"
+      }
+    },
+    {
+      "id": "adab_PARENT_011970",
+      "difficulty": "facile",
+      "arabic": "رِضَى الرَّبِّ فِي رِضَى الْوَالِدِ",
+      "correctIndex": 0,
+      "needsVerification": true,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quelle est la place de la bienfaisance envers les parents en Islam concernant l'agrément d'Allah ?",
+        "options": [
+          "L'agrément du Seigneur réside dans l'agrément des parents, et Sa colère dans leur colère",
+          "Elle est facultative si l'on prie beaucoup",
+          "Elle ne concerne que les mères",
+          "Elle n'a de valeur qu'après l'âge adulte"
+        ],
+        "explanation": "Ce principe fondamental de la piété filiale est rapporté dans plusieurs hadiths authentiques, soulignant que honorer ses parents est l'une des voies majeures vers la satisfaction d'Allah.",
+        "ref": "Al-Adab al-Mufrad 2"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "ما مكانة بر الوالدين في الإسلام فيما يتعلق برضا الله سبحانه وتعالى؟",
+        "options": [
+          "رِضَى الرَّبِّ فِي رِضَى الْوَالِدِ، وَسَخَطُ الرَّبِّ فِي سَخَطِ الْوَالِدِ",
+          "هو أمر اختياري لمن يكثر من الصلاة فقط",
+          "يخص الأمهات دون الآباء",
+          "لا تظهر أهميته إلا بعد بلوغ سن الرشد"
+        ],
+        "explanation": "هذا المعنى ثابت في الأحاديث الصحيحة التي تبين عظم حق الوالدين وأن طاعتهما وبرهما من أعظم قربات الإسلام.",
+        "ref": "الأدب المفرد 2"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What is the status of dutifulness to parents (Birr al-Walidayn) regarding the pleasure of Allah?",
+        "options": [
+          "The pleasure of the Lord is in the pleasure of the parent, and His displeasure is in their displeasure",
+          "It is optional if someone prays a lot",
+          "It only applies to mothers",
+          "It only matters after reaching adulthood"
+        ],
+        "explanation": "This principle highlights that honoring and pleasing one's parents is closely tied to earning the pleasure of Allah.",
+        "ref": "Al-Adab al-Mufrad 2"
+      }
+    },
+    {
+      "id": "adab_GENTLENESS_011971",
+      "difficulty": "moyen",
+      "arabic": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que dit le Prophète ﷺ à propos de la douceur (ar-Rifq) dans le hadith rapporté par Muslim ?",
+        "options": [
+          "La douceur fait perdre du temps et affaiblit l'homme",
+          "La douceur n'embellit rien et ne fait qu'alourdir les situations",
+          "La douceur ne se trouve dans aucune situation sans l'embellir, et ne se retire d'aucune chose sans l'enlaidir",
+          "La douceur est réservée aux moments de fête"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la bienveillance et la douceur embellissent tout ce qu'elles touchent et que leur absence nuit à toute situation.",
+        "ref": "Sahih Muslim 2594"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "ماذا قال النبي ﷺ عن الرفق واللين في الحديث الذي رواه الإمام مسلم؟",
+        "options": [
+          "الرفق يضيع الوقت ويضعف موقف الإنسان",
+          "ما كان الرفق في شيء إلا زانه، ولا نُزع من شيء إلا شانه",
+          "الرفق صفة غير مرغوبة في التعامل اليومي",
+          "الرفق خاص بأوقات الاحتفالات فقط"
+        ],
+        "explanation": "عن عائشة رضي الله عنها أن النبي ﷺ قال: «إن الرفق لا يكون في شيء إلا زانه، ولا ينزع من شيء إلا شانه».",
+        "ref": "صحيح مسلم 2594"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What did the Prophet ﷺ say about gentleness (ar-Rifq) in the hadith narrated by Muslim?",
+        "options": [
+          "Gentleness wastes time and weakens a person",
+          "Gentleness does not embellish anything",
+          "Gentleness is not found in anything without adorning it, and it is not removed from anything without disgracing it",
+          "Gentleness is reserved only for festive occasions"
+        ],
+        "explanation": "The Prophet ﷺ taught that gentleness adorns everything it is a part of, and its absence mars or deforms situations.",
+        "ref": "Sahih Muslim 2594"
+      }
+    },
+    {
+      "id": "adab_GUEST_011972",
+      "difficulty": "difficile",
+      "arabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Quel comportement envers l'hôte (le visiteur/invité) est associé à la foi en Allah et au Jour Dernier dans le hadith d'Abu Hurayrah ?",
+        "options": [
+          "Lui demander de régler ses propres dépenses",
+          "L'inviter uniquement si c'est un membre de la famille proche",
+          "L'ignorer pour le laisser se reposer tranquillement",
+          "Honorer son hôte (générosité et hospitalité)"
+        ],
+        "explanation": "Le Prophète ﷺ a lié l'hospitalité et l'honneur accordé aux invités à la plénitude de la foi en Allah et au Jour dernier.",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "ما الخلق المرتبط بالإيمان بالله واليوم الآخر تجاه الضيف في حديث أبي هريرة رضي الله عنه؟",
+        "options": [
+          "أن يطلب منه تغطية تكاليف ضيافته بنفسه",
+          "ألا يُستضاف إلا الأقارب المقربون جداً",
+          "تجاهله تماماً لكي يأخذ راحته في المنزل",
+          "فَلْيُكْرِمْ ضَيْفَهُ"
+        ],
+        "explanation": "قال رسول الله ﷺ: «من كان يؤمن بالله واليوم الآخر فليكرم ضيفه».",
+        "ref": "صحيح البخاري 6018"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What behavior toward a guest is linked to belief in Allah and the Last Day, according to the hadith of Abu Hurayrah?",
+        "options": [
+          "Asking them to pay for their own stay",
+          "Inviting them only if they are close family",
+          "Ignoring them so they can rest in silence",
+          "Honoring one's guest through hospitality and generosity"
+        ],
+        "explanation": "The Prophet ﷺ connected the noble treatment and honoring of guests directly to having true faith in Allah and the Last Day.",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    }
+  ],
+  "rejected": []
+}

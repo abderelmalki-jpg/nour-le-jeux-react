@@ -1,0 +1,359 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "aqidah",
+  "generatedAt": "2026-12-09T21:43:15.322Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 8,
+    "generated": 8,
+    "valid": 8,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "aq_ISLAM_CINQ_782910",
+      "difficulty": "facile",
+      "arabic": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Sur combien de piliers fondamentaux l'Islam est-il bâti, selon le hadith rapporté par Ibn Umar ?",
+        "options": [
+          "Cinq piliers",
+          "Quatre piliers",
+          "Six piliers",
+          "Dix piliers"
+        ],
+        "explanation": "Le Prophète ﷺ a indiqué que l'Islam repose sur cinq fondements majeurs : l'attestation de foi, la prière, la zakat, le pèlerinage et le jeûne de Ramadan.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "على كم أركان بني الإسلام، كما جاء في حديث ابن عمر رضي الله عنهما؟",
+        "options": [
+          "خمسة أركان",
+          "أربعة أركان",
+          "ستة أركان",
+          "عشرة أركان"
+        ],
+        "explanation": "بين النبي ﷺ أن الإسلام بني على خمس: شهادة أن لا إله إلا الله وأن محمداً رسول الله، وإقام الصلاة، وإتاء الزكاة، والحج، وصوم رمضان.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "On how many fundamental pillars is Islam built, according to the hadith reported by Ibn Umar?",
+        "options": [
+          "Five pillars",
+          "Four pillars",
+          "Six pillars",
+          "Ten pillars"
+        ],
+        "explanation": "The Prophet ﷺ stated that Islam is based on five principles: testifying to the Oneness of Allah and the message of Muhammad, establishing prayer, giving zakat, pilgrimage, and fasting Ramadan.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "aq_BRANCHES_FOI_492019",
+      "difficulty": "moyen",
+      "arabic": "الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Selon le hadith d'Abû Hurayra, combien de branches environ compte la foi (al-îmân) ?",
+        "options": [
+          "Plus de vingt branches",
+          "Plus de soixante branches",
+          "Exactement dix branches",
+          "Exactement cent branches"
+        ],
+        "explanation": "Le Prophète ﷺ a enseigné que la foi comporte plus de soixante ou soixante-dix branches, dont la plus haute est le Tawhîd et la plus modeste est d'écarter un obstacle du chemin.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "كم عدد شعب الإيمان تقريباً، كما ورد في حديث أبي هريرة رضي الله عنه؟",
+        "options": [
+          "أكثر من عشرين شعبة",
+          "أكثر من ستين شعبة",
+          "عشر شعب بالضبط",
+          "مائة شعبة بالضبط"
+        ],
+        "explanation": "أخبر النبي ﷺ أن الإيمان بضع وستون شعبة، وأعلاها لا إله إلا الله وأدناها إماطة الأذى عن الطريق.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the hadith of Abu Hurayrah, approximately how many branches does faith (al-īmān) have?",
+        "options": [
+          "More than twenty branches",
+          "More than sixty branches",
+          "Exactly ten branches",
+          "Exactly one hundred branches"
+        ],
+        "explanation": "The Prophet ﷺ taught that faith consists of more than sixty branches, the highest of which is the declaration of Tawhid and the lowest is removing something harmful from the road.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "aq_FRATERNITE_FOI_382015",
+      "difficulty": "moyen",
+      "arabic": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quelle condition essentielle de la foi le Prophète ﷺ mentionne-t-il dans le hadith rapporté par Anas ibn Malik ?",
+        "options": [
+          "Visiter tous les pays musulmans",
+          "Connaître tout le Coran par cœur",
+          "Aimer pour son frère ce que l'on aime pour soi-même",
+          "Jeûner toute l'année sans interruption"
+        ],
+        "explanation": "La perfection de la foi fraternelle réside dans le fait de souhaiter le bien et le succès pour son prochain autant que pour sa propre personne.",
+        "ref": "Sahih al-Bukhari 13"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هي الشرط الأساسي للإيمان الكامل الذي ذكره النبي ﷺ في حديث أنس بن مالك؟",
+        "options": [
+          "زيارة جميع بلدان المسلمين",
+          "حفظ القرآن الكريم كاملاً",
+          "أن يحب لأخيه ما يحب لنفسه",
+          "صيام السنة كلها دون انقطاع"
+        ],
+        "explanation": "كمال الإيمان يظهر عندما يتمنى المسلم لأخيه الخير والهدى كما يتمنى لنفسه تماماً.",
+        "ref": "صحيح البخاري ١٣"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What essential condition of faith does the Prophet ﷺ mention in the hadith reported by Anas ibn Malik?",
+        "options": [
+          "Visiting all Muslim countries",
+          "Memorizing the entire Quran",
+          "To wish for one's brother what one loves for oneself",
+          "Fasting the entire year without interruption"
+        ],
+        "explanation": "True faith is reflected when a person desires goodness and success for their fellow Muslim just as they do for themselves.",
+        "ref": "Sahih al-Bukhari 13"
+      }
+    },
+    {
+      "id": "aq_AMOUR_PROPHETE_192834",
+      "difficulty": "difficile",
+      "arabic": "حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ",
+      "correctIndex": 3,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Selon le serment du Prophète ﷺ rapporté par Abû Hurayra, la foi d'une personne est-elle complète sans un amour particulier pour lui ?",
+        "options": [
+          "Oui, l'amour du Prophète n'est pas lié à la foi",
+          "Oui, seul l'amour d'Allah est obligatoire",
+          "Non, il suffit d'aimer ses parents par-dessus tout",
+          "Non, il doit être aimé plus que ses parents et ses enfants"
+        ],
+        "explanation": "Le Prophète ﷺ jure que nul ne parfait sa foi tant qu'il ne chérit pas le Messager d'Allah plus que sa propre famille et l'ensemble des êtres humains.",
+        "ref": "Sahih al-Bukhari 14"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "حسب قسم النبي ﷺ في حديث أبي هريرة، هل يكمل إيمان العبد دون محبة خاصة له عليه الصلاة والسلام؟",
+        "options": [
+          "نعم، محبة النبي ليست شرطاً للإيمان",
+          "نعم، محبة الله وحدها تكفي",
+          "لا، يكفي حب الوالدين فوق كل شيء",
+          "لا، حتى يكون أحب إليه من والده وولده والناس أجمعين"
+        ],
+        "explanation": "أقسم النبي ﷺ أنه لا يؤمن أحد الإيمان الكامل حتى يكون النبي أحب إليه من ولده ووالده والناس أجمعين.",
+        "ref": "صحيح البخاري ١٤"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "According to the oath of the Prophet ﷺ reported by Abu Hurayrah, is a person's faith complete without a supreme love for the Prophet?",
+        "options": [
+          "Yes, love for the Prophet is unrelated to faith",
+          "Yes, only love for Allah is obligatory",
+          "No, loving one's parents above all is sufficient",
+          "No, he must be loved more than one's parents and children"
+        ],
+        "explanation": "The Prophet ﷺ swore that none truly attains complete faith until the Messenger of Allah is dearer to them than their own family and all of mankind.",
+        "ref": "Sahih al-Bukhari 14"
+      }
+    },
+    {
+      "id": "aq_BASES_ISLAM_671029",
+      "difficulty": "facile",
+      "arabic": "شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quel est le tout premier pilier de l'Islam mentionné dans le célèbre hadith d'Ibn Umar sur les bases de la religion ?",
+        "options": [
+          "L'attestation qu'il n'y a de divinité qu'Allah et que Muhammad est Son Messager",
+          "L'obligation d'accomplir le pèlerinage une fois dans sa vie",
+          "Le don obligatoire de la zakat aux pauvres",
+          "Le jeûne du mois béni de Ramadan"
+        ],
+        "explanation": "La base absolue de toute croyance et le fondement sur lequel repose l'Islam est le Tawhîd, résumé par la Shahada.",
+        "ref": "Sahih al-Bukhari 8"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هو أول ركن من أركان الإسلام تم ذكره في حديث ابن عمر رضي الله عنهما؟",
+        "options": [
+          "شهادة أن لا إله إلا الله وأن محمداً رسول الله",
+          "أداء فريضة الحج لمن استطاع إليه سبيلاً",
+          "إيتاء الزكاة المستحقة للفقراء",
+          "صيام شهر رمضان المبارك"
+        ],
+        "explanation": "أساس الدين وأعظم أركانه هو التوحيد، وأوله الشهادتان اللتان بها يدخل المرء في الإسلام.",
+        "ref": "صحيح البخاري ٨"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What is the very first pillar of Islam mentioned in Ibn Umar's hadith regarding the foundations of religion?",
+        "options": [
+          "Testifying that none has the right to be worshipped but Allah and Muhammad is His Messenger",
+          "The obligation to perform pilgrimage once in a lifetime",
+          "Giving the obligatory zakat to the poor",
+          "Fasting the blessed month of Ramadan"
+        ],
+        "explanation": "The absolute foundation of all belief and the base upon which Islam rests is Tawhid, summarized by the Shahadah.",
+        "ref": "Sahih al-Bukhari 8"
+      }
+    },
+    {
+      "id": "aq_MODESTIE_FOI_998123",
+      "difficulty": "moyen",
+      "arabic": "وَالْحَيَاءُ شُعْبَةً مِنَ الإِيمَانِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Dans le hadith sur les branches de la foi, quelle qualité morale particulière le Prophète ﷺ associe-t-il directement à la foi ?",
+        "options": [
+          "La richesse matérielle",
+          "L'éloquence dans la parole",
+          "La pudeur (al-hayâ')",
+          "Le courage physique au combat"
+        ],
+        "explanation": "Le Prophète ﷺ a mis en avant la pudeur (al-hayâ') comme étant une composante essentielle et noble de la foi du croyant.",
+        "ref": "Sahih al-Bukhari 9"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "في حديث شعب الإيمان، ما هي الصفة الخلقية التي قرنها النبي ﷺ بالإيمان مباشرة؟",
+        "options": [
+          "الثروة المادية",
+          "فصاحة اللسان",
+          "الحياء",
+          "الشجاعة البدنية في القتال"
+        ],
+        "explanation": "عد النبي ﷺ الحياء شعبة عظيمة من شعب الإيمان، لما يحمله من دفع للمرء نحو مكارم الأخلاق.",
+        "ref": "صحيح البخاري ٩"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "In the hadith about the branches of faith, which specific moral quality does the Prophet ﷺ directly link to faith?",
+        "options": [
+          "Material wealth",
+          "Eloquence in speech",
+          "Modesty and bashfulness (al-haya')",
+          "Physical bravery in combat"
+        ],
+        "explanation": "The Prophet ﷺ highlighted modesty (al-haya') as an essential and noble component of a believer's faith.",
+        "ref": "Sahih al-Bukhari 9"
+      }
+    },
+    {
+      "id": "aq_TAWHID_BASE_445566",
+      "difficulty": "facile",
+      "arabic": "لاَ إِلَهَ إِلاَّ اللَّهُ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Que signifie fondamentalement la première partie de la Shahada : 'Lâ ilâha illallâh' ?",
+        "options": [
+          "Il n'y a pas de créateur dans l'univers sauf l'homme",
+          "Il n'y a de divinité digne d'adoration qu'Allah",
+          "Il n'y a de prophète qu'Allah",
+          "Il n'y a de roi sur terre qu'Allah"
+        ],
+        "explanation": "C'est la définition même du Tawhîd al-Ulûhiyya : affirmer qu'aucun être ne mérite d'être adoré en dehors d'Allah Unique.",
+        "ref": "Kitab at-Tawhid"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما المعنى الأساسي للكلمة الطيبة 'لا إله إلا الله'؟",
+        "options": [
+          "لا خالق في الكون إلا الإنسان",
+          "لا معبود بحق إلا الله",
+          "لا نبي إلا الله",
+          "لا ملك في الأرض إلا الله"
+        ],
+        "explanation": "هذا هو معنى توحيد الألوهية: إفراد الله وحده بالعبادة، وأنه لا يستحق أحد العبادة سواه.",
+        "ref": "كتاب التوحيد"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What is the fundamental meaning of the first part of the Shahadah: 'La ilaha illallah'?",
+        "options": [
+          "There is no creator in the universe except man",
+          "There is no deity worthy of worship except Allah",
+          "There is no prophet except Allah",
+          "There is no king on earth except Allah"
+        ],
+        "explanation": "This is the very definition of Tawhid al-Uluhiyyah: affirming that no being deserves to be worshipped except Allah Alone.",
+        "ref": "Kitab at-Tawhid"
+      }
+    },
+    {
+      "id": "aq_TROIS_QUESTIONS_778899",
+      "difficulty": "difficile",
+      "arabic": "مَنْ رَبُّكَ وَمَا دِينُكَ وَمَنْ نَبِيُّكَ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Croyance & Tawhîd",
+        "question": "Quelles sont les trois questions fondamentales sur lesquelles tout être humain sera interrogé dans sa tombe, enseignées dans les fondements de la aqida ?",
+        "options": [
+          "Qui est ton Seigneur, quelle est ta religion, et qui est ton prophète ?",
+          "Quel est ton nom, quel est ton métier, et où habites-tu ?",
+          "Combien de fois as-tu prié, as-tu donné la zakat, et as-tu fait le hajj ?",
+          "Quel livre as-tu lu, quelle langue parlais-tu, et qui étaient tes amis ?"
+        ],
+        "explanation": "L'apprentissage des Trois Fondements (Al-Usûl ath-Thalâtha) prépare le croyant à répondre avec fermeté dans sa tombe à ces questions capitales.",
+        "ref": "Al-Usul ath-Thalatha"
+      },
+      "ar": {
+        "category": "الْعَقِيدَةُ وَالتَّوْحِيدُ",
+        "question": "ما هي الأصول الثلاثة العظيمة التي يسأل عنها العبد في قبره، كما تقرره عقيدة أهل السنة؟",
+        "options": [
+          "من ربك؟ وما دينك؟ ومن نبيك؟",
+          "ما اسمك؟ وما عملك؟ وأين تسكن؟",
+          "كم صليت؟ وهل أعطيت الزكاة وحججت؟",
+          "ما الكتاب الذي قرأته؟ وما لغتك؟ ومن أصدقاؤك؟"
+        ],
+        "explanation": "دراسة كتاب الأصول الثلاثة للإمام محمد بن عبد الوهاب تبين للمسلم الإجابات الثابتة لهذه الأسئلة الكبرى في البرزخ.",
+        "ref": "الأصول الثلاثة"
+      },
+      "en": {
+        "category": "Creed & Tawhīd",
+        "question": "What are the three fundamental questions every human being will be asked in their grave, as taught in foundational creed texts?",
+        "options": [
+          "Who is your Lord, what is your religion, and who is your prophet?",
+          "What is your name, what is your profession, and where do you live?",
+          "How many times did you pray, did you give zakat, and did you perform hajj?",
+          "What book did you read, what language did you speak, and who were your friends?"
+        ],
+        "explanation": "Learning the Three Fundamental Principles (Al-Usul ath-Thalatha) prepares the believer to answer these crucial questions in the grave with steadfastness.",
+        "ref": "Al-Usul ath-Thalatha"
+      }
+    }
+  ],
+  "rejected": []
+}

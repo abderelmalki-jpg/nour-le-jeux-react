@@ -1,0 +1,347 @@
+// À VALIDER religieusement avant fusion — généré par NOUR Question Factory (2026-12-09T21-51-25)
+// Copier les entrées validées dans src/data/quizBank/<banque>.ts
+
+{
+  id: "adab_langue_main_067666",
+  difficulty: "facile",
+  arabic: "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Selon le Prophète ﷺ, quel musulman a le meilleur islam ?",
+    options: [
+      "Celui dont les musulmans sont à l\’abri de sa langue et de sa main",
+      "Celui qui jeûne tous les jours de l\’année",
+      "Celui qui voyage le plus pour le commerce",
+      "Celui qui possède le plus de richesses"
+    ],
+    explanation: "Le Prophète ﷺ a enseigné que la préservation d\’autrui face aux nuisances de la langue et des mains est au cœur de l\’excellence du comportement en Islam.",
+    ref: "Sahih al-Bukhari 11"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَنْ أَفْضَلُ الْمُسْلِمِينَ عِنْدَ النَّبِيِّ ﷺ؟",
+    options: [
+      "مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ",
+      "مَنْ صَامَ الدَّهْرَ كُلَّهُ",
+      "مَنْ أَكَثَرَ السَّفَرَ لِلتِّجَارَةِ",
+      "مَنْ جَمَعَ كَثِيرًا مِنَ الْأَمْوَالِ"
+    ],
+    explanation: "أوضح النبي ﷺ أن المسلم الحق هو الذي يَأْمَنُ النَّاسُ أذَاهُ في لِسَانِهِ وَيَدِهِ.",
+    ref: "صحيح البخاري ١١"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "According to the Prophet ﷺ, whose Islam is the best?",
+    options: [
+      "The one from whose tongue and hands the Muslims are safe",
+      "The one who fasts every single day of the year",
+      "The one who travels the most for trade",
+      "The one who possesses the greatest wealth"
+    ],
+    explanation: "The Prophet ﷺ taught that a truly good Muslim is one who refrains from harming others with their speech and actions.",
+    ref: "Sahih al-Bukhari 11"
+  }
+},
+{
+  id: "adab_nourriture_salut_067667",
+  difficulty: "facile",
+  arabic: "تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Parmi les actions de l\’islam jugées excellentes, lesquelles sont citées par le Prophète ﷺ ?",
+    options: [
+      "Dormir tôt et se réveiller tard",
+      "Nourrir les gens et passer le salam à ceux qu\’on connaît et qu\’on ne connaît pas",
+      "Construire de grandes maisons et planter des arbres",
+      "Porter uniquement des vêtements de couleur blanche"
+    ],
+    explanation: "Le Prophète ﷺ a mis en avant la générosité envers autrui à travers le partage de la nourriture et la diffusion de la paix par le salut.",
+    ref: "Sahih al-Bukhari 12"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مِنْ خَيْرِ خِصَالِ الْإِسْلَامِ الَّتِي ذَكَرَهَا النَّبِيُّ ﷺ:",
+    options: [
+      "النَّوْمُ مُبَكِّرًا وَالِاسْتِيقَاظُ مُتَأَخِّرًا",
+      "إِطْعَامُ الطَّعَامِ وَقِرَاءَةُ السَّلَامِ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ",
+      "بِنَاءُ الْبُيُوتِ الْكَبِيرَةِ وَغَرْسُ الْأَشْجَارِ",
+      "لُبْسُ الثِّيَابِ البَيْضَاءِ فَقَطْ"
+    ],
+    explanation: "أرشدنا النبي ﷺ إلى إطعام الطعام وإفشاء السلام لكونهما من أعظم أسباب نشر المودة.",
+    ref: "صحيح البخاري ١٢"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "Among the best traits in Islam mentioned by the Prophet ﷺ is:",
+    options: [
+      "Sleeping early and waking up late",
+      "Feeding people and spreading the greeting of peace to those you know and those you do not know",
+      "Building large houses and planting trees",
+      "Wearing only white clothing"
+    ],
+    explanation: "The Prophet ﷺ highlighted generosity through feeding others and spreading peace through greetings.",
+    ref: "Sahih al-Bukhari 12"
+  }
+},
+{
+  id: "adab_haya_foi_067668",
+  difficulty: "moyen",
+  arabic: "وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que représente la pudeur (al-Haya) par rapport à la foi selon le hadith rapporté par Abou Hourayra ?",
+    options: [
+      "Elle est facultative et propre à chaque culture",
+      "Elle est l\’unique composante de la foi",
+      "Elle est une branche (une partie) de la foi",
+      "Elle concerne uniquement les enfants"
+    ],
+    explanation: "Le Prophète ﷺ a indiqué que la foi comporte de nombreuses branches et que la pudeur en est l\’une d\’elles.",
+    ref: "Sahih al-Bukhari 9"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا مَكَانَةُ الْحَيَاءِ مِنَ الْإِيمَانِ كَمَا وَرَدَ فِي حَدِيثِ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ؟",
+    options: [
+      "أَمْرٌ تَكْلِيفِيٌّ يَخْتَلِفُ بِاحْتِلَافِ الثَّقَافَاتِ",
+      "هُوَ الرُّكْنُ الْوَحِيدُ لِلْإِيمَانِ",
+      "هُوَ شُعْبَةٌ مِنْ شُعَبِ الْإِيمَانِ",
+      "يَخُصُّ الْأَطْفَالَ دُونَ الْكِبَارِ"
+    ],
+    explanation: "أَخْبَرَ النبي ﷺ أَنَّ الإِيمَانَ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَأَنَّ الحَيَاءَ شُعْبَةٌ مِنْ ذَلِكَ الإِيمَانِ.",
+    ref: "صحيح البخاري ٩"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What is the status of modesty (Haya) regarding faith, according to the narration of Abu Hurayrah?",
+    options: [
+      "It is optional and purely cultural",
+      "It is the sole component of faith",
+      "It is a branch (part) of faith",
+      "It applies only to children"
+    ],
+    explanation: "The Prophet ﷺ stated that faith consists of numerous branches, and modesty is one of those essential parts.",
+    ref: "Sahih al-Bukhari 9"
+  }
+},
+{
+  id: "adab_sourire_sadaqa_067669",
+  difficulty: "facile",
+  arabic: "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ صَدَقَةٌ",
+  correctIndex: 3,
+  needsVerification: true,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Comment le Prophète ﷺ qualifie-t-il le fait de sourire à son frère ou sa sœur en islam ?",
+    options: [
+      "Une simple habitude culturelle",
+      "Une perte de temps",
+      "Une politesse sans valeur spirituelle",
+      "Une aumône (sadaqa)"
+    ],
+    explanation: "L\’islam encourage les gestes simples de bienveillance, comme un sourire, qui sont comptés comme une aumône auprès d\’Allah.",
+    ref: "Jami\’ at-Tirmidhi 1956"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "كَيْفَ وَصَفَ النَّبِيُّ ﷺ الِابْتِسَامَةَ فِي وَجْهِ الْأَخِ أَوْ الْأُخْتِ؟",
+    options: [
+      "عَادَةٌ بَشَرِيَّةٌ فَقَطْ",
+      "أَمْرٌ لَا فَائِدَةَ مِنْهُ",
+      "سُلُوكٌ لَيْسَ لَهُ أَجْرٌ",
+      "صَدَقَةٌ يُؤْجَرُ عَلَيْهَا المُسْلِمُ"
+    ],
+    explanation: "يُحَفِّزُ الإِسْلَامُ عَلَى نَشْرِ المَحَبَّةِ بِأَبْسَطِ الأَعْمَالِ، حَتَّى إِنَّ ابْتِسَامَةَ الْمَرْءِ فِي وَجْهِ أَخِيهِ تُعْتَبَرُ صَدَقَةً.",
+    ref: "سنن الترمذي ١٩٥٦"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "How does the Prophet ﷺ describe smiling at one\’s brother or sister in Islam?",
+    options: [
+      "A mere cultural habit",
+      "A waste of time",
+      "A politeness with no spiritual value",
+      "A form of charity (Sadaqa)"
+    ],
+    explanation: "Islam encourages simple acts of kindness, such as a warm smile, which are rewarded by Allah as charity.",
+    ref: "Jami\’ at-Tirmidhi 1956"
+  }
+},
+{
+  id: "adab_parole_bien_067670",
+  difficulty: "moyen",
+  arabic: "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+  correctIndex: 0,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que nous conseille le Prophète ﷺ concernant notre usage de la parole ?",
+    options: [
+      "De dire du bien ou de garder le silence",
+      "De parler le plus possible pour ne pas s\’ennuyer",
+      "De critiquer les erreurs des autres en public",
+      "De ne jamais exprimer nos opinions"
+    ],
+    explanation: "La préservation de la langue est un pilier de l\’adab musulman : la parole doit être utile et bienveillante, sinon le silence est préférable.",
+    ref: "Sahih al-Bukhari 6018"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا التَّوجِيهُ النَّبَوِيُّ لِمَنْ يُرِيدُ التَّكَلُّمَ؟",
+    options: [
+      "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "فَلْيَتَكَلَّمْ كَثِيرًا حَتَّى لَا يَشْعُرَ بِالْمَلَلِ",
+      "فَلْيَنْتَقِدْ أَخْطَاءَ النَّاسِ عَلَنًا",
+      "فَلْيَمْتَنِعْ عَنِ الْكَلَامِ نِهَائِيًّا"
+    ],
+    explanation: "حِفْظُ اللِّسَانِ أَصْلٌ عَظِيمٌ مِنَ الْأَدَبِ؛ إِمَّا كَلَامٌ نَافِعٌ وَإِمَّا صَمْتٌ سَالِمٌ.",
+    ref: "صحيح البخاري ٦٠١٨"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What does the Prophet ﷺ advise us regarding speech?",
+    options: [
+      "Speak good or remain silent",
+      "Talk as much as possible to avoid boredom",
+      "Publicly criticize the mistakes of others",
+      "Never express your opinions"
+    ],
+    explanation: "Guarding the tongue is a pillar of Islamic manners: speech should be beneficial and kind, otherwise silence is better.",
+    ref: "Sahih al-Bukhari 6018"
+  }
+},
+{
+  id: "adab_voisin_bien_067671",
+  difficulty: "moyen",
+  arabic: "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+  correctIndex: 1,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelle insistance le Prophète ﷺ a-t-il transmise au sujet du voisin ?",
+    options: [
+      "Il faut l\’ignorer pour préserver son quant-à-soi",
+      "L\’ange Jibril (Gabriel) n\’a cessé de lui recommander le voisin au point qu\’il a pensé qu\’il allait l\’hériter",
+      "Il ne faut lui parler qu\’en cas d\’urgence",
+      "Le voisin n\’a aucun droit particulier en islam"
+    ],
+    explanation: "L\’importance accordée au voisin dans la Sunna est immense, illustrée par cette insistance répétée de l\’ange Jibril auprès du Messager d\’Allah ﷺ.",
+    ref: "Sahih al-Bukhari 6014"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا بَدْءُ اهْتِمَامِ النَّبِيِّ ﷺ بِالْجَارِ كَمَا وَرَدَ فِي حَدِيثِهِ؟",
+    options: [
+      "تَجَنُّبُ الْجِيرَانِ لِتَفَادِي الْمَشَاكِلِ",
+      "مَا زَالَ جِبْرِيلُ يُوصِيهِ بِالْجَارِ حَتَّى ظَنَّ أَنَّهُ سَيُوَرِّثُهُ",
+      "عَدَمُ التَّوَاصُلِ مَعَهُمْ إِلَّا فِي الْأَعْرَاسِ",
+      "الْجَارُ لَيْسَ لَهُ حَقٌّ خَاصٌّ"
+    ],
+    explanation: "تُؤَكِّدُ هَذِهِ الوَصِيَّةُ النَّبَوِيَّةُ العَظِيمَةُ مَكَانَةَ الجَارِ وَعِظَمَ حَقِّهِ فِي الإِسْلَامِ.",
+    ref: "صحيح البخاري ٦٠١٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What emphasis did the Prophet ﷺ convey regarding the neighbor?",
+    options: [
+      "One should ignore neighbors to maintain privacy",
+      "The angel Jibril (Gabriel) kept advising him about the neighbor so much that he thought he would make him an heir",
+      "One should only speak to them in emergencies",
+      "Neighbors have no special rights in Islam"
+    ],
+    explanation: "The immense importance given to neighbors in the Sunnah is highlighted by the repeated recommendations of the angel Jibril.",
+    ref: "Sahih al-Bukhari 6014"
+  }
+},
+{
+  id: "adab_salam_famille_067672",
+  difficulty: "moyen",
+  arabic: "اقْرَأْ عَلَيْهِمُ السَّلَامَ",
+  correctIndex: 2,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Quelle belle habitude le Prophète ﷺ enseignait-il lorsqu\’on entre chez soi ?",
+    options: [
+      "Entrer en silence sans dire un mot",
+      "Frapper bruyamment jusqu\’à ce qu\’on vienne ouvrir",
+      "Passer le salam aux membres de sa famille",
+      "Allumer toutes les lumières immédiatement"
+    ],
+    explanation: "Saluer sa famille en entrant chez soi est une source de baraka et d\’affection mutuelle selon la guidance prophétique.",
+    ref: "Sahih Muslim 2157"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا هِيَ السُّنَّةُ النَّبَوِيَّةُ عِنْدَ الدُّخُولِ إِلَى البَيْتِ؟",
+    options: [
+      "الدُّخُولُ فِي صَمْتٍ تَامٍّ",
+      "الطَّرْقُ بِقُوَّةٍ حَتَّى يَفْتَحَ أَهْلُ البَيْتِ",
+      "إلقَاءُ السَّلَامِ عَلَى أَهْلِ البَيْتِ",
+      "إِشْعَالُ الأَنْوَارِ فَوْرًا"
+    ],
+    explanation: "مِنْ آدَابِ الدُّخُولِ المَأْثُورَةِ إِلقَاءُ السَّلَامِ، وَهُوَ سَبَبٌ لِنُزُولِ البَرَكَةِ وَالسَّكِينَةِ.",
+    ref: "صحيح مسلم ٢١٥٧"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What beautiful habit did the Prophet ﷺ teach regarding entering one\’s home?",
+    options: [
+      "Entering silently without saying a word",
+      "Knocking loudly until someone opens",
+      "Greeting the members of one\’s family with Salam",
+      "Turning on all the lights immediately"
+    ],
+    explanation: "Greeting one\’s family upon entering the home brings blessings and mutual affection according to prophetic guidance.",
+    ref: "Sahih Muslim 2157"
+  }
+},
+{
+  id: "adab_douceur_rahmah_067673",
+  difficulty: "facile",
+  arabic: "إِنَّ الرُّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ",
+  correctIndex: 3,
+  needsVerification: false,
+  fr: {
+    category: "Adab & Bonnes Manières",
+    question: "Que provoque la douceur (ar-rifq) lorsqu\’elle accompagne une chose, selon l\’enseignement prophétique ?",
+    options: [
+      "Elle la détériore",
+      "Elle la rend compliquée",
+      "Elle n\’a aucun effet particulier",
+      "Elle l\’embellit et l\’améliore"
+    ],
+    explanation: "Le Prophète ﷺ aimait la douceur et expliquait qu\’elle embellit tout ce qu\’elle touche et que son absence ne fait qu\’enlaidir les situations.",
+    ref: "Sahih Muslim 2594"
+  },
+  ar: {
+    category: "الْأَدَبُ وَالْحِلْمُ",
+    question: "مَا أَثَرُ الرِّفْقِ وَاللُّطْفِ فِي الأُمُورِ كَمَا أَخْبَرَ النَّبِيُّ ﷺ؟",
+    options: [
+      "يُفْسِدُهَا",
+      "يَجْعَلُهَا مُعَقَّدَةً",
+      "لَيْسَ لَهُ أَيُّ تَأْثِيرٍ",
+      "يُزَيِّنُهَا وَيُحَسِّنُهَا"
+    ],
+    explanation: "كَانَ النَّبِيُّ ﷺ يُحِبُّ الرِّفْقَ وَيُبَيِّنُ أَنَّهُ مَا كَانَ فِي شَيْءٍ إِلَّا زَانَهُ وَلا نُزِعَ مِنْ شَيْءٍ إِلَّا شَانَهُ.",
+    ref: "صحيح مسلم ٢٥٩٤"
+  },
+  en: {
+    category: "Adab & Good Manners",
+    question: "What effect does gentleness (Ar-Rifq) have when it is present in a situation, according to prophetic teachings?",
+    options: [
+      "It spoils it",
+      "It complicates it",
+      "It has no special effect",
+      "It beautifies and improves it"
+    ],
+    explanation: "The Prophet ﷺ loved gentleness and explained that it beautifies everything it is part of, and its absence detracts from it.",
+    ref: "Sahih Muslim 2594"
+  }
+},

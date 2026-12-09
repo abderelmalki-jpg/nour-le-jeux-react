@@ -140,7 +140,7 @@ const userPrompt = [
 console.log(`📚 Thème : ${cfg.label.fr} — ${count} question(s), niveau ${level}`);
 console.log('🤖 Génération via Gemini…');
 
-const TEXT_MODELS = process.env.QF_MODEL ? [process.env.QF_MODEL] : ['gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+const TEXT_MODELS = process.env.QF_MODEL ? [process.env.QF_MODEL] : ['gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-3.5-flash'];
 let result = null;
 let usedModel = '';
 const BACKSLASH_N_SEP = String.fromCharCode(10) + String.fromCharCode(10) + String.fromCharCode(45,45,45) + String.fromCharCode(10) + String.fromCharCode(10);
@@ -228,3 +228,6 @@ console.log('   1. Vérification religieuse humaine (sources, authenticité, sen
 console.log('   2. Correction si besoin dans le JSON');
 console.log('   3. Copie manuelle des entrées validées dans src/data/quizBank/<banque>.ts');
 console.log('   4. npm run lint && npm run build, puis déploiement');
+
+// Sortie explicite : évite le crash libuv (UV_HANDLE_CLOSING) sur Windows après fetch/undici.
+process.exit(0);
