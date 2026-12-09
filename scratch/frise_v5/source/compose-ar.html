@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Frise Google Play v1.3.0 — AR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;700;800;900&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { scrollbar-width:none; background:#03111a; }
+  html::-webkit-scrollbar,body::-webkit-scrollbar { display:none; }
+  .slide { position:relative; width:1080px; height:1920px; overflow:hidden; display:flex; flex-direction:column;
+    align-items:center; font-family:'Cairo','Amiri',sans-serif; direction:rtl; }
+  .slide + .slide { margin-top:40px; }
+  .decor { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:var(--pos,50% 40%); }
+  .veil { position:absolute; inset:0; background:linear-gradient(180deg, rgba(4,26,42,0.82) 0%, rgba(4,26,42,0.35) 26%, rgba(4,26,42,0.14) 55%, rgba(3,18,30,0.88) 100%); }
+  .pattern { position:absolute; inset:0; opacity:0.085;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23f4d06f' stroke-width='1.2'%3E%3Cpath d='M48 8 L58 38 L88 48 L58 58 L48 88 L38 58 L8 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3C/g%3E%3C/svg%3E");
+    background-size:96px 96px; }
+  .glow { position:absolute; left:50%; top:-240px; transform:translateX(-50%); width:1100px; height:600px; border-radius:50%;
+    background:radial-gradient(ellipse at center, rgba(244,208,111,0.30), transparent 62%); }
+  .col { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; padding:96px 60px 0; }
+
+  .chip { display:inline-flex; align-items:center; gap:12px; padding:12px 34px; border-radius:999px;
+    background:rgba(8,52,72,0.85); border:3px solid rgba(244,208,111,0.75); color:#ffe9a8;
+    font-weight:900; font-size:30px; }
+  .chip.gold { background:linear-gradient(180deg,#ffd75e,#f5aa1c); border-color:#fff0b8; color:#3d2606; }
+  h1 { margin-top:26px; font-family:'Amiri',serif; font-weight:700; font-size:96px; line-height:1.12; color:#f4d06f;
+    text-shadow:0 5px 24px rgba(0,0,0,0.6); text-align:center; max-width:960px; }
+  .sub { margin-top:18px; font-weight:800; font-size:38px; line-height:1.5; text-align:center; color:#fff4d6;
+    max-width:880px; text-shadow:0 2px 12px rgba(0,0,0,0.55); }
+  .sub b { color:#ffd75e; }
+
+  .phone { position:relative; margin-top:44px; width:660px; padding:18px; background:#0c2130; border-radius:60px;
+    box-shadow:0 40px 90px rgba(0,0,0,0.6), 0 0 0 4px rgba(244,208,111,0.4); }
+  .phone .screen { width:624px; height:1276px; border-radius:44px; overflow:hidden; background:#000; display:flex; flex-direction:column; }
+  .phone .statusbar { height:52px; flex:none; display:flex; align-items:center; justify-content:space-between; padding:0 34px;
+    background:#0a3d56; color:#fff; font-weight:700; font-size:26px; direction:ltr; }
+  .phone .screen img { width:100%; flex:1; min-height:0; object-fit:cover; object-position:top; display:block; }
+  .phone .notch { position:absolute; top:18px; left:50%; transform:translateX(-50%); width:168px; height:30px;
+    background:#0c2130; border-radius:0 0 20px 20px; z-index:2; }
+  .bottom-line { position:absolute; bottom:34px; left:50%; transform:translateX(-50%); padding:12px 34px; border-radius:999px;
+    background:rgba(3,20,32,0.72); border:2px solid rgba(244,208,111,0.5); color:#ffe9a8; font-weight:800; font-size:27px;
+    white-space:nowrap; }
+  .free-pill { position:absolute; bottom:30px; left:50%; transform:translateX(-50%); padding:16px 40px; border-radius:999px;
+    background:rgba(16,185,129,0.16); border:3px solid rgba(74,222,128,0.65); color:#86efac; font-weight:900; font-size:30px;
+    white-space:nowrap; }
+  .logo-mini { position:absolute; top:40px; left:48px; width:110px; height:110px; border-radius:24px; border:3px solid rgba(244,208,111,0.8);
+    box-shadow:0 6px 18px rgba(0,0,0,0.4); background:#fdf7ea; }
+</style>
+</head>
+<body>
+
+<section class="slide" id="s1">
+  <img class="decor" src="terrasse-croissant.webp" alt="" style="--pos:50% 30%">
+  <div class="veil"></div><div class="pattern"></div><div class="glow"></div>
+  <img class="logo-mini" src="logo.png" alt="">
+  <div class="col">
+    <div class="chip">✦ نُور — لُعْبَةُ الْأَدَبِ ✦</div>
+    <h1>اللَّعِبُ فِي الْعَائِلَةِ&nbsp;!</h1>
+    <p class="sub">مِنْ <b>لَاعِبَيْنِ إِلَى 10</b> فِي غُرْفَةٍ خُصُوصِيَّةٍ بِرَمْزِ دَعْوَةٍ</p>
+    <div class="phone"><div class="notch"></div><div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="mp-ar.png" alt=""></div></div>
+  </div>
+  <p class="bottom-line">كُلُّ لَاعِبٍ بِلُغَتِهِ : الْعَرَبِيَّةُ · français · english</p>
+</section>
+
+<section class="slide" id="s2">
+  <img class="decor" src="salle-lecture.webp" alt="" style="--pos:50% 60%;opacity:0.55">
+  <div class="veil"></div><div class="pattern"></div><div class="glow"></div>
+  <img class="logo-mini" src="logo.png" alt="">
+  <div class="col">
+    <div class="chip gold">قَلْبُ اللُّعْبَةِ</div>
+    <h1>تَعَلَّمِ الْأَدَبَ</h1>
+    <p class="sub">حُسْنُ الْمُعَاشَرَةِ وَقِيَمُ الْإِسْلَامِ <b>مَعَ الشَّرْحِ وَذِكْرِ الْمَصَادِرِ</b></p>
+    <div class="phone"><div class="notch"></div><div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="question-ar.png" alt=""></div></div>
+  </div>
+  <p class="bottom-line">الْقُرْآنُ وَالْأَحَادِيثُ الصَّحِيحَةُ · الْمَصْدَرُ بَعْدَ كُلِّ إِجَابَةٍ</p>
+</section>
+
+<section class="slide" id="s3">
+  <img class="decor" src="chemin-mosquee.webp" alt="" style="--pos:50% 42%">
+  <div class="veil"></div><div class="pattern"></div><div class="glow"></div>
+  <img class="logo-mini" src="logo.png" alt="">
+  <div class="col">
+    <div class="chip gold">جَدِيدٌ — نَمَطُ الرِّحْلَةِ</div>
+    <h1>تَقَدَّمْ مِنْ مَوْضُوعٍ إِلَى مَوْضُوعٍ</h1>
+    <p class="sub">اِخْتَرْ رِحْلَةً وَ<b>اِكْسِبِ النُّجُومَ</b> مَرْحَلَةً بَعْدَ مَرْحَلَةٍ</p>
+    <div class="phone"><div class="notch"></div><div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="adventure-ar.png" alt=""></div></div>
+  </div>
+  <p class="bottom-line">9 رِحْلَاتٍ · 5 مَرَاحِلَ · إِلَى 15 نَجْمَةٍ لِكُلِّ رِحْلَةٍ</p>
+</section>
+
+<section class="slide" id="s4">
+  <img class="decor" src="terrasse-croissant.webp" alt="" style="--pos:50% 60%">
+  <div class="veil"></div><div class="pattern"></div><div class="glow"></div>
+  <img class="logo-mini" src="logo.png" alt="">
+  <div class="col">
+    <div class="chip">نَمَطُ التَّحَدِّي · 2:00</div>
+    <h1>دَقِيقَتَانِ لِلتَّفَوُّقِ</h1>
+    <p class="sub">اِخْتَبِرْ مَعَارِفَكَ وَ<b>اِخْطِمْ رَقْمَكَ الْقِيَاسِيَّ</b> — تَقَدُّمُكَ عَلَى جِهَازِكَ</p>
+    <div class="phone"><div class="notch"></div><div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="defi-ar.png" alt=""></div></div>
+  </div>
+  <p class="bottom-line">مِنْ 200 إِلَى 1000 نُقْطَةٍ حَسَبَ السُّرْعَةِ · سِلْسِلَةُ الْإِجَابَاتِ</p>
+</section>
+
+<section class="slide" id="s5">
+  <img class="decor" src="arche-tapis.webp" alt="" style="--pos:50% 50%">
+  <div class="veil"></div><div class="pattern"></div><div class="glow"></div>
+  <img class="logo-mini" src="logo.png" alt="">
+  <div class="col">
+    <div class="chip">اِخْتِبَارٌ مَوْضُوعِيٌّ</div>
+    <h1>أَكْثَرُ مِنْ 150 سُؤَالًا</h1>
+    <p class="sub"><b>9 مَوَاضِيعَ كُبْرَى</b> لِتَعَلَّمِ الْإِسْلَامِ : الْأَدَبُ، الْعَقِيدَةُ، الْقُرْآنُ، الصَّلَاةُ، الصِّيَامُ، السِّيرَةُ، الْأَنْبِيَاءُ، الصَّحَابَةُ، الْأَخْلَاقُ</p>
+    <div class="phone"><div class="notch"></div><div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="themes-ar.png" alt=""></div></div>
+  </div>
+  <p class="bottom-line">ثَلَاثَةُ مُسْتَوَيَاتٍ : مُبْتَدِئٌ · مُتَوَسِّطٌ · طَالِبُ عِلْمٍ</p>
+</section>
+
+<section class="slide" id="s6">
+  <img class="decor" src="mosquee-nuit.webp" alt="" style="--pos:50% 40%">
+  <div class="veil"></div><div class="pattern"></div><div class="glow"></div>
+  <div class="col">
+    <div class="chip">✦ نُور — لُعْبَةُ الْأَدَبِ ✦</div>
+    <h1>نُجُومٌ وَمُسْتَوَيَاتٌ وَنَجَاحَاتٌ</h1>
+    <p class="sub">مِنْ <b>مُبْتَدِئٍ</b> إِلَى <b>حَافِظِ الْعِلْمِ</b> : تَقَدُّمُكَ فِي اللَّعِبِ الْفَرْدِيِّ أَوْ مَعَ الْعَائِلَةِ</p>
+    <div class="phone"><div class="notch"></div><div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="home-ar.png" alt=""></div></div>
+  </div>
+  <p class="free-pill">مَجَّانِيّ · بِلَا إِعْلَانَاتٍ · بِلَا شِرَاءٍ دَاخِلِيٍّ · بِلَا حِسَابٍ</p>
+</section>
+
+</body>
+</html>
