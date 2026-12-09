@@ -1,32 +1,33 @@
-# NOUR : La Voie de la Sagesse (نور - طريق الحكمة)
+# NOUR : Le Quiz sur l'Adab (نور - لعبة الأدب)
 
-> Livre interactif et quiz islamique illustrés, à lire ou à écouter en français, arabe et anglais. Jeu sans violence, jouable gratuitement en 1 clic dans le navigateur et sur Android (iOS en préparation).
+> Quiz islamique éducatif et familial, multijoueur. 2 à 10 joueurs dans un salon privé avec un code de partie. Plus de 150 questions trilingues (français, arabe, anglais) sur l'adab et les connaissances islamiques, avec les références du Coran et de la Sunnah citées à chaque réponse. Gratuit, sans publicité, sans achat intégré, sans inscription.
 
 ## Fiche d'Identité & Entités Clés
-- **Nom officiel** : NOUR : La Voie de la Sagesse (نور - طريق الحكمة)
+- **Nom officiel** : NOUR — Le Quiz sur l'Adab (نور — لعبة الأدب)
 - **URL officielle** : https://playnour.online/
 - **Développeur & Concepteur** : Abderrahmane El Malki (Nour Studios)
-- **Genre** : Livre interactif, Quiz islamique, Jeu éducatif islamique (ce n'est pas un jeu de rôle)
-- **Modèle économique** : Gratuit (les 5 chapitres, sans publicité, sans inscription, sans carte bancaire)
-- **Plateformes** : Web (Navigateurs mobiles iOS / Safari, Android / Chrome, PC Windows, Mac, Linux) et Application Android APK autonome
-- **Âge** : recommandé dès 8 ans (aucune classification officielle PEGI n'a été demandée)
-- **Langues** : Français, Arabe et Anglais (textes et quiz ; de nombreuses répliques peuvent être écoutées dans les trois langues)
+- **Genre** : Quiz islamique, jeu éducatif familial multijoueur (le mode histoire en 5 chapitres a été abandonné)
+- **Modèle économique** : Gratuit (sans publicité, sans achat intégré, sans compte)
+- **Plateformes** : Web (navigateurs mobiles et de bureau) et Application Android (APK)
+- **Âge** : recommandé dès 7 ans, en famille
+- **Langues** : Français, Arabe et Anglais (interface et questions)
+- **Identité visuelle** : calligraphie arabe نُور, lanterne dorée, étoile à 8 branches, bleu pétrole / or / beige. Aucune représentation d'êtres vivants (choix assumé après consultation religieuse) : pas de personnages, pas d'animaux, pas d'images illustrées ni de vidéos.
 
-## Comment fonctionne le livre
-1. **Choix du Livre & Dilemmes Moraux** : Choix narratifs apprenant le respect des parents (Birr al-Walidayn), la douceur (Hilm), la patience (Sabr) et la véracité (Sidq).
-2. **Quiz** : Plus de 150 questions avec explications et sources, seul ou en famille. Aucune épée ni magie ; le Waswâs (les murmures du doute) est un élément du récit parmi d'autres.
-3. **Le Livre du Savoir** : Recueil interactif regroupant des sagesses, invocations (douas) et enseignements s'appuyant sur le Coran et des hadiths (notamment Sahîh al-Bukhâri et Sahîh Muslim), avec référence citée. Les auteurs ne sont pas savants ; une relecture par une personne de science est recommandée.
-4. **Dialogue en famille** : Chaque choix donne une occasion de parler ensemble entre parent et enfant.
+## Modes de jeu
+1. **Multijoueur familial (mode principal)** : un joueur crée un salon privé et reçoit un code à 5 caractères ; jusqu'à 10 joueurs rejoignent via le code ou un lien d'invitation. 10 questions tirées au sort, 20 secondes par question, points de rapidité, podium et revanche instantanée. Aucun chat, aucun inconnu.
+2. **Entraînement** : révision par thème et par niveau (Débutant / Intermédiaire / Étudiant) avec explications et sources citées.
+3. **Défi chronométré** : 2 minutes pour répondre à un maximum de questions ; les bonnes réponses rapportent de 200 à 1000 points selon la rapidité, les erreurs coûtent 400 points.
+4. **Classement personnel** : records et progression conservés uniquement sur l'appareil.
 
-## Personnages Principaux
-- **Othmân** : Jeune garçon en quête de sagesse et de discernement moral.
-- **Noura** : Mère bienveillante et guide éducative.
-- **Le Sage du Village** : Mentor spirituel transmettant la profondeur du savoir.
-- **Le Waswâs** : L'ombre intérieure qui tente d'instiller le repli sur soi et le doute.
+## Les thèmes de questions
+- **Adab & Bonnes Manières** (thème central, 30 questions) : véracité, maîtrise de la colère, douceur, pardon, bonté envers les parents, invocations du quotidien, adab du repas et du voisinage.
+- **8 grands thèmes** : Croyance & Tawhîd, Coran & Sourates, Prière & Purification, Jeûne/Zakât/Hajj, Vie du Prophète ﷺ, Prophètes & Messagers, Compagnons & Califes Bien Guidés, Éthique & Invocations.
+
+## Sources
+- Les explications s'appuient sur le Noble Coran et des hadiths authentiques (notamment Sahîh al-Bukhârî, Sahîh Muslim, Sunan Abî Dâwûd, Jâmi' at-Tirmidhî), avec référence citée à chaque réponse. Les auteurs ne sont pas savants ; une relecture par une personne de science est recommandée.
 
 ## Liens d'Accès Direct
 - Jouer en ligne : https://playnour.online/
-- Bande-annonce vidéo : https://playnour.online/#gameplay-video
-- Téléchargement APK Android : https://playnour.online/NOUR-LaVoieDeLaSagesse-final.apk
+- Rejoindre une partie : https://playnour.online/play?salle=CODE
 - Politique de confidentialité : https://playnour.online/privacy.html
 - Plan du site XML : https://playnour.online/sitemap.xml

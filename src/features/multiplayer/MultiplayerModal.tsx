@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, Copy, Crown, LogOut, Play, RotateCcw, Share2, Trophy, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
@@ -6,6 +6,7 @@ import { isNativeApp } from '../../utils/platform';
 import { loadSavedPseudo, savePseudo } from '../../utils/quizLeaderboard';
 import { AVATARS, MIN_PLAYERS, NATIVE_NAMES, PSEUDO_MAX_LENGTH, QUESTIONS_PER_GAME, REVEAL_SECONDS, ROOM_CODE_LENGTH, STORAGE_KEYS } from './constants';
 import { isPlayerActive, rankPlayers, useCountdown, useGameEngine, useNow, useRoomSession, type RoomSession } from './hooks';
+import { recordMpGame } from '../../utils/gamification';
 import { MP_TEXTS, type MpTexts } from './i18n';
 import { QUESTION_BY_ID, pickQuestionIds, toQuizLang } from './questions';
 import { createRoom, joinRoom, leaveRoom, normalizeCode, rematch, sanitizePseudo, setReady, startGame, submitAnswer } from './roomService';
@@ -281,6 +282,15 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
 
   const me = players.find((p) => p.uid === uid);
   const isHost = !!room && !!uid && room.hostUid === uid;
+
+  // Compteur local de parties terminées (pour les succès « en famille »)
+  const mpCountedRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (room?.status === 'finished' && mpCountedRef.current !== code) {
+      mpCountedRef.current = code;
+      recordMpGame();
+    }
+  }, [room?.status, code]);
 
   // La salle a disparu, ou on n'en fait plus partie.
   const gone = room === null || (room && players.length > 0 && !!uid && !me);

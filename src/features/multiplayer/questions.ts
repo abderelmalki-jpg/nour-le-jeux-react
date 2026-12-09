@@ -1,9 +1,10 @@
 import { QUIZ_BANK_PART_1, TrilingualQuizEntry } from '../../data/quizBank/bankPart1';
 import { QUIZ_BANK_PART_2 } from '../../data/quizBank/bankPart2';
+import { QUIZ_BANK_ADAB } from '../../data/quizBank/adabBank';
 import { ANSWER_GRACE_MS, POINTS_CORRECT, POINTS_SPEED_BONUS_MAX, QUESTIONS_PER_GAME, QUESTION_SECONDS } from './constants';
 
-/** Banque de questions sourcées de Nour (120 questions en français, arabe et anglais). */
-export const ALL_QUESTIONS: TrilingualQuizEntry[] = [...QUIZ_BANK_PART_1, ...QUIZ_BANK_PART_2];
+/** Banque de questions sourcées de Nour (150 questions en français, arabe et anglais ; l'Adab en tête). */
+export const ALL_QUESTIONS: TrilingualQuizEntry[] = [...QUIZ_BANK_ADAB, ...QUIZ_BANK_PART_1, ...QUIZ_BANK_PART_2];
 export const QUESTION_BY_ID = new Map<string, TrilingualQuizEntry>(ALL_QUESTIONS.map((q) => [q.id, q]));
 
 export type QuizLang = 'fr' | 'en' | 'ar';

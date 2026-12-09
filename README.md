@@ -1,37 +1,27 @@
-# 🌟 NOUR : RETROUVE TA LUMIÈRE (نُور)
-### RPG Initiatique Éthique & Éducatif — La Trilogie Complète (v2.0)
+# 🌟 NOUR — Le Quiz sur l'Adab (نُور)
+### Quiz islamique familial multijoueur (v1.2.0)
 
-> **« Ce jeu n'a de valeur que s'il transforme la vie réelle du joueur. »**  
-> Une aventure spirituelle, poétique et humaine inspirée des contes orientaux et de la sensibilité du studio Ghibli, mariant pixel-art rétro, développement personnel, Adab prophétique et actions concrètes dans le monde réel (*Life-RPG*).
+> **« Les bonnes manières de l'islam, en question. »**
+> Un quiz familial : 2 à 10 joueurs dans un salon privé avec un code de partie, plus de 150 questions trilingues (français, arabe, anglais) sur l'adab et les connaissances islamiques, avec les références du Coran et de la Sunnah citées à chaque réponse.
 
----
-
-## 🎮 Où et Comment Jouer ?
-
-### 1. 📱 Version Mobile Android (APK Autonome)
-Le fichier APK Release officiel signé est disponible à la racine du projet :
-- **Fichier** : `NOUR-LaVoieDeLaSagesse-final.apk` (108.7 Mo)
-- **Installation** : Transférez le fichier sur votre smartphone/tablette Android, autorisez l'installation d'applications de sources inconnues et profitez de l'expérience hors-ligne complète.
-
-### 1 bis. 🍎 Version iOS (TestFlight)
-Build et envoi automatiques via GitHub Actions — voir [`docs/IOS_TESTFLIGHT.md`](./docs/IOS_TESTFLIGHT.md).
-
-### 2. 🌐 Version Web Progressive (PWA)
-Jouez directement depuis n'importe quel navigateur (PC, Mac, iPhone, iPad, Android) :
-- **Lien officiel** : [https://nour-le-jeux.web.app](https://nour-le-jeux.web.app)
+Le mode histoire en cinq chapitres a été définitivement abandonné (voir le mot du concepteur sur [playnour.online](https://playnour.online)). L'identité visuelle ne comporte **aucune représentation d'êtres vivants** : uniquement la calligraphie نُور, la lanterne dorée, l'étoile à 8 branches et des motifs géométriques.
 
 ---
 
-## 📖 Vous ne pouvez pas jouer sur écran ? (Livre Interactif & Dossier Pédagogique)
+## 🎮 Les modes de jeu
 
-Pour les parents, éducateurs, personnes malvoyantes (synthèse vocale) ou lecteurs qui ne peuvent pas jouer sur écran, **l'intégralité du jeu a été retranscrite mot à mot** dans le dossier :
+1. **Multijoueur familial** (mode principal) : salons privés de 2 à 10 joueurs, code à 5 caractères, 10 questions tirées au sort (20 s chacune), points de rapidité, podium et revanche instantanée. Aucun chat, aucun inconnu.
+2. **Entraînement** : révision par thème et par niveau (Débutant / Intermédiaire / Étudiant).
+3. **Défi chrono** : 2 minutes pour battre son record.
+4. **Classement personnel** : conservé uniquement sur l'appareil.
 
-👉 **[`RAPPORT_INTEGRAL_NOUR.md`](./RAPPORT_INTEGRAL_NOUR.md)** (1900+ lignes de dialogues, choix et sagesse) :
-- **Chapitre 1 : Le Premier Pas vers l'Autre** (L'éveil, la timidité, le Salām, le refus, le don secret et le jardin réhabilité).
-- **Chapitre 2 : Le Chemin du Hilm** (La colère, l'accusation au marché des grenades, l'eau des ablutions, la bifurcation entre le geste de douceur *Ar-Rifq* et la *Duʿāʾ secrète*, le duel du Hilm).
-- **Chapitre 3 : La Montagne Intérieure** (La maladie, l'apothicaire, l'enfant à l'attelle, la Talbîna et le miel, la cueillette sous les amandiers ou le manuscrit d'Ayyūb, le bouillon chaud du voisin, la graine sous terre, le duel contre l'abandon).
-- **Toutes les micro-actions dans la vraie vie** (*ranger son lit, boire avec Adab, pardonner, visiter les malades*).
-- **Synthèse théologique intégrale** avec tous les Hadiths (Bukhari, Muslim, Tirmidhi, Abu Dawud) et versets coraniques en arabe et français.
+---
+
+## 📱 Où et Comment Jouer ?
+
+- **🌐 Web** : [https://playnour.online](https://playnour.online) (par défaut) — le jeu se joue sur `/play`
+- **📱 Android (APK)** : construit via `android/build_apk.bat` (voir ci-dessous)
+- **🍎 iOS** : build et envoi TestFlight automatiques via GitHub Actions — voir [`docs/IOS_TESTFLIGHT.md`](./docs/IOS_TESTFLIGHT.md)
 
 ---
 
@@ -44,15 +34,31 @@ npm install
 # 2. Lancer le serveur de développement local
 npm run dev
 
-# 3. Compiler la version Web de production
+# 3. Vérifier les types
+npm run lint
+
+# 4. Compiler la version Web de production
 npm run build
 
-# 4. Synchroniser avec Capacitor Android
-npx cap sync android
+# 5. Synchroniser avec Capacitor (Android + iOS)
+npx cap sync android && npx cap sync ios
 
-# 5. Compiler l'APK Android
+# 6. Compiler l'APK Android
 cmd.exe /c android\build_apk.bat
+
+# 7. Régénérer les icônes natifs depuis le logo (après modification du médaillon)
+node scripts/generate_store_icons.mjs
 ```
 
+### Multijoueur (Firebase)
+Le temps réel repose sur Firestore (`rooms/{code}` + `players` + `answers`), avec un modèle « le créateur arbitre ». Voir [`docs/MULTIJOUEUR.md`](./docs/MULTIJOUEUR.md) pour les règles Firestore et le test via émulateurs.
+
+### Structure
+- `src/components/QuizHomeScreen.tsx` — écran d'accueil du jeu
+- `src/components/IslamicQuizModal.tsx` — entraînement / défi / classement
+- `src/features/multiplayer/` — salons privés (code, lobby, partie, podium)
+- `src/data/quizBank/` — banques de questions trilingues (`adabBank.ts` en tête)
+- `src/components/landing/` — site vitrine
+
 ---
-*Projet développé avec passion pour allier technologie moderne, art poétique et transmission des valeurs universelles de sagesse.*
+*Projet développé avec sobriété pour les familles : sans publicité, sans achat intégré, sans compte.*

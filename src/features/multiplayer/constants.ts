@@ -27,8 +27,8 @@ export const HOST_STALE_MS = 45_000;
 /** Les salles et leurs données sont supprimées automatiquement (politique TTL sur `expireAt`). */
 export const ROOM_TTL_HOURS = 6;
 
-/** Avatars sans visage (même principe que les personnages du jeu). */
-export const AVATARS = ['🌙', '⭐', '🌴', '🦁', '🐪', '🦅', '🐑', '🌹', '📖', '🏺'];
+/** Avatars strictement inanimés (objets, symboles, végétaux) : aucun être vivant, aucun visage. */
+export const AVATARS = ['🌙', '⭐', '🌴', '🕌', '📖', '🏺', '🌹', '🏮', '💠', '☪️'];
 
 /**
  * Applications iOS / Android : pas de texte libre (public jeune, règles des stores sur les contenus d'utilisateurs).

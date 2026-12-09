@@ -31,3 +31,13 @@ _media_archive/
 *.ipa
 ios/App/Pods/
 ios/DerivedData/
+
+# ZCode / outils locaux
+.claude/
+.zcode/
+
+# Contenu local non versionné
+scratch/nour-zip-inspect/
+scratch/frise_v4_raw/
+scratch/patch-*.cjs
+scratch/nature_raw/

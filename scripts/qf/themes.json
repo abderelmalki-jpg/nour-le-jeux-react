@@ -1,0 +1,59 @@
+{
+  "$doc": "Thèmes de la banque NOUR (mêmes libellés que les banques existantes) + orientation thématique par thème.",
+  "themes": {
+    "adab": {
+      "label": { "fr": "Adab & Bonnes Manières", "ar": "الْأَدَبُ وَالْحِلْمُ", "en": "Adab & Good Manners" },
+      "prefix": "adab",
+      "guidance": "Adab envers les parents (Birr al-Walidayn), voisins, sincérité et intention (Niyyah/Ikhlas), véracité (Sidq), patience (Sabr), maîtrise de la colère (Hilm), douceur (Rifq), pardon (Afw), humilité, entraide et fraternité, préservation de la langue (médisance, mensonge), respect des aînés et des enfants, adab du repas, du boire, de la salutation, du voyage.",
+      "primaryBooks": ["bukhari", "muslim", "riyad-salihin", "adab-mufrad", "nawawi40"]
+    },
+    "aqidah": {
+      "label": { "fr": "Croyance & Tawhîd", "ar": "الْعَقِيدَةُ وَالتَّوْحِيدُ", "en": "Creed & Tawhīd" },
+      "prefix": "aq",
+      "guidance": "Tawhid (rububiyya, uluhiyya, asma wa sifat), les piliers de la foi, shirk et ses portes, s'appuyer sur Kitab at-Tawhid, Al-Usul ath-Thalatha, Al-Qawa'id al-Arba', Al-Aqida al-Wasitiyya. Formulations simples et sûres pour un public familial ; éviter les questions de takfir et les subtiles divergences d'attributs.",
+      "primaryBooks": ["kitab-tawhid", "usul-thalatha", "qawaid-arba", "wasitiyya", "bukhari", "muslim"]
+    },
+    "quran": {
+      "label": { "fr": "Coran & Sourates", "ar": "الْقُرْآنُ وَالسُّوَرُ", "en": "Quran & Surahs" },
+      "prefix": "qr",
+      "guidance": "Nombres de sourates/versets, sourates célèbres, versets majeurs (Ayat al-Kursi, derniers versets d'Al-Baqarah, 94:5-6, 49:13, 17:23-24, 31:14, 14:7, 16:98, 2:153, 2:286, 94:5-6), vertus de la récitation, sens appuyés sur Tafsir as-Sa'di. Toujours citer sourate:verset précis.",
+      "primaryBooks": ["tafsir-sadi", "muslim", "bukhari"]
+    },
+    "prayer": {
+      "label": { "fr": "Prière & Purification", "ar": "الصَّلَاةُ وَالطَّهَارَةُ", "en": "Prayer & Purification" },
+      "prefix": "pr",
+      "guidance": "Ablutions (wudu), ghusl, tayammum, conditions et piliers de la prière, adab de la mosquée, prière du vendredi, jama'a, prosternations. Sources : hadiths des deux Sahih et Umdat al-Ahkam. Ne pas trancher les divergences d'écoles : privilégier ce qui est rapporté textuellement du Prophète ﷺ.",
+      "primaryBooks": ["bukhari", "muslim", "umdat-ahkam"]
+    },
+    "pillars": {
+      "label": { "fr": "Jeûne, Zakât & Hajj", "ar": "الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ", "en": "Fasting, Zakāt & Hajj" },
+      "prefix": "pl",
+      "guidance": "Jeûne de Ramadan (Laylat al-Qadr, nuit du doute, rupture du jeûne), Zakat (nissab, bénéficiaires 9:60), Hajj et Umra (talbiya, Tawaf, Arafat). Sources : deux Sahih, Umdat al-Ahkam. Les règles chiffrées : citer la source ; éviter les cas d'école.",
+      "primaryBooks": ["bukhari", "muslim", "umdat-ahkam"]
+    },
+    "sirah": {
+      "label": { "fr": "Vie du Prophète ﷺ", "ar": "سِيرَةُ النَّبِيِّ ﷺ", "en": "Life of the Prophet ﷺ" },
+      "prefix": "sr",
+      "guidance": "Événements établis et adab du Prophète ﷺ : naissance à La Mecque, révélation, Hijra, batailles majeures (Badr, Uhud, Khandaq), Hudaybiyya, Fath al-Makkah, adab du foyer, du vêtement, du sommeil. Sources : hadiths authentiques ; ne pas présenter les détails sira controversés comme certains.",
+      "primaryBooks": ["bukhari", "muslim", "riyad-salihin"]
+    },
+    "prophets": {
+      "label": { "fr": "Prophètes & Messagers", "ar": "الْأَنْبِيَاءُ وَالرُّسُلُ", "en": "Prophets & Messengers" },
+      "prefix": "pp",
+      "guidance": "Récits établis par le Coran et les hadiths authentiques : Nouh, Ibrahim, Moussa, 'Issa, Youssouf, Ayyoub, Younouss, Dawoud, Soulayman… Coran en premier, Qasas al-Anbiya d'Ibn Kathir en appui avec prudence. Jamais de Isra'iliyyat présenté comme un fait certain.",
+      "primaryBooks": ["tafsir-sadi", "qasas-anbiya", "bukhari", "muslim"]
+    },
+    "companions": {
+      "label": { "fr": "Compagnons & Califes", "ar": "الصَّحَابَةُ وَالْخُلَفَاءُ", "en": "Companions & Caliphs" },
+      "prefix": "cp",
+      "guidance": "Les Dix promus au Paradis, les califes bien guidés (Abu Bakr, 'Umar, 'Uthman, 'Ali), Umm Salama, 'Aïcha, Bilal, Khadija… Faits établis par hadith ou athar célèbre ; citer la source ; ton respectueux ; jamais de controverse entre compagnons.",
+      "primaryBooks": ["bukhari", "muslim", "riyad-salihin"]
+    },
+    "manners": {
+      "label": { "fr": "Éthique & Invocations", "ar": "الْأَخْلَاقُ وَالْأَذْكَارُ", "en": "Ethics & Supplications" },
+      "prefix": "mn",
+      "guidance": "Adhkar du quotidien (matin/soir, sommeil, repas, sortie de maison, visite du malade, pluie), Hisn al-Muslim comme pratique courante, invocations prophétiques sourcées, éthique du commerce et de la parole. Toujours citer le recueil et le numéro.",
+      "primaryBooks": ["muslim", "bukhari", "riyad-salihin", "nawawi40"]
+    }
+  }
+}

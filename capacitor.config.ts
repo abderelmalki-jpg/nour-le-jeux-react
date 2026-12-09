@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.lavoie.sagesse',
-  appName: 'Nour : Jeu Islamique & Adab',
+  appName: 'Nour : Le Quiz sur l\u2019Adab',
   webDir: 'dist',
   backgroundColor: '#0e0b14',
   ios: {

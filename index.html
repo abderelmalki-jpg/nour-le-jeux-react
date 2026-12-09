@@ -4,15 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="color-scheme" content="only light" />
-    <title>Le jeu où votre enfant apprend l'Adab en jouant | NOUR</title>
-    <meta name="description" content="Livre interactif gratuit en français, arabe et anglais, sans violence. Quiz de sagesse, références citées, aucune inscription. Jouez directement dans le navigateur en famille." />
-    <meta name="keywords" content="jeu islamique, quiz islamique, livre interactif, jeu video islamique, jeu educatif musulman, adab islam, vaincre waswas, histoire othman, jeu halal gratuit, jeu mobile islamique, jeu musulman francais" />
+    <title>NOUR — Le Quiz sur l'Adab, en famille | Quiz islamique multijoueur</title>
+    <meta name="description" content="Quiz islamique familial multijoueur : 2 à 10 joueurs dans un salon privé, plus de 150 questions sur l'adab et les connaissances islamiques, en français, arabe et anglais. Gratuit, sans publicité, sans inscription." />
+    <meta name="keywords" content="quiz islamique, quiz adab, quiz musulman multijoueur, jeu islamique famille, quiz coran enfants, quiz islamique arabe francais, jeu educatif musulman, quiz halal gratuit" />
     <meta name="author" content="Abderrahmane El Malki" />
     <meta name="creator" content="Nour Studios" />
     <meta name="publisher" content="Nour Studios" />
     <meta name="application-name" content="NOUR" />
     <meta name="theme-color" content="#0e0b14" />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="https://playnour.online/" />
     <link rel="alternate" hreflang="fr" href="https://playnour.online/" />
     <link rel="alternate" hreflang="ar" href="https://playnour.online/?lang=ar" />
@@ -20,34 +20,32 @@
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="NOUR : La Voie de la Sagesse" />
-    <meta property="og:title" content="Le jeu où votre enfant apprend l'Adab en jouant | NOUR" />
-    <meta property="og:description" content="Livre interactif gratuit en français, arabe et anglais, sans violence. Quiz de sagesse, références citées, aucune inscription. Testez gratuitement le Chapitre 1 en 1 clic !" />
+    <meta property="og:site_name" content="NOUR — Le Quiz sur l'Adab" />
+    <meta property="og:title" content="NOUR — Le Quiz sur l'Adab, en famille | Quiz islamique multijoueur" />
+    <meta property="og:description" content="2 à 10 joueurs dans un salon privé, plus de 150 questions trilingues sur l'adab et l'islam. Gratuit, sans publicité, sans inscription." />
     <meta property="og:url" content="https://playnour.online/" />
-    <meta property="og:image" content="https://playnour.online/affiche_nour_whatsapp.jpg" />
-    <meta property="og:image:alt" content="Affiche officielle de NOUR : La Voie de la Sagesse, livre interactif et quiz islamique" />
-    <meta property="og:image:width" content="1024" />
-    <meta property="og:image:height" content="1024" />
+    <meta property="og:image" content="https://playnour.online/logo.png" />
+    <meta property="og:image:alt" content="Médaillon calligraphique de NOUR : Le Quiz sur l'Adab" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:locale:alternate" content="ar_AR" />
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Nour : Le jeu où votre enfant apprend l'Adab en jouant" />
-    <meta name="twitter:description" content="Livre interactif gratuit en français, arabe et anglais, sans violence. Quiz de sagesse, références citées, aucune inscription." />
-    <meta name="twitter:image" content="https://playnour.online/affiche_nour_whatsapp.jpg" />
-    <meta name="twitter:image:alt" content="Affiche officielle de NOUR : La Voie de la Sagesse, livre interactif et quiz islamique" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="NOUR — Le Quiz sur l'Adab, en famille" />
+    <meta name="twitter:description" content="Quiz islamique familial multijoueur : 2 à 10 joueurs, 150+ questions trilingues, références citées. Gratuit, sans publicité." />
+    <meta name="twitter:image" content="https://playnour.online/logo.png" />
 
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
-    
-    <!-- Core Web Vitals: Preload LCP Hero Background & Preconnect Fonts -->
-    <link rel="preload" as="image" href="/game-assets/title_screen_bg.jpg" fetchpriority="high" />
+
+    <!-- Preconnect Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
 
-    <!-- PostHog Analytics & Session Replay (Option 1 Recommended Snippet) -->
+    <!-- PostHog Analytics & Session Replay (consent-gated) -->
     <script>
       (function() {
         var ua = (navigator.userAgent || '').toLowerCase();
@@ -59,7 +57,7 @@
         // Web : aucun envoi avant l'accord de l'utilisateur (bandeau de consentement)
         try { if (localStorage.getItem('nour_analytics_consent_v1') !== 'granted') return; } catch (e) { return; }
 
-        !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+        !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagResult isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep addSurveysListener".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
         posthog.init('phc_pw9ZdTT5P52wN3jSPQBtxEwqtuyU8yHpag9Kybwrgb9A', {
           api_host: 'https://eu.i.posthog.com',
           person_profiles: 'identified_only',
@@ -71,7 +69,7 @@
       })();
     </script>
 
-    <!-- JSON-LD Schema.org Graph for Google Rich Results & 2026 AI Search (GEO / AEO) -->
+    <!-- JSON-LD Schema.org : NOUR — Le Quiz sur l'Adab (multijoueur familial) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -80,9 +78,9 @@
           "@type": "WebSite",
           "@id": "https://playnour.online/#website",
           "url": "https://playnour.online/",
-          "name": "NOUR",
-          "alternateName": "نور - طريق الحكمة",
-          "description": "Site officiel de NOUR : livre interactif et quiz islamique illustrés, pour les enfants et la famille.",
+          "name": "NOUR — Le Quiz sur l'Adab",
+          "alternateName": "نور — لعبة الأدب",
+          "description": "Site officiel de NOUR : quiz islamique familial multijoueur sur l'adab et les connaissances islamiques.",
           "inLanguage": ["fr", "ar", "en"],
           "publisher": {
             "@id": "https://playnour.online/#organization"
@@ -98,36 +96,33 @@
             "@type": "Person",
             "name": "Abderrahmane El Malki",
             "jobTitle": "Concepteur & Développeur",
-            "description": "Père de 7 enfants, développeur web indépendant et créateur du jeu vidéo éducatif éthique NOUR."
+            "description": "Père de 7 enfants, développeur web indépendant et créateur du quiz islamique familial NOUR."
           }
         },
         {
           "@type": ["VideoGame", "SoftwareApplication"],
           "@id": "https://playnour.online/#game",
-          "name": "NOUR : La Voie de la Sagesse",
-          "alternateName": "نور - طريق الحكمة",
+          "name": "NOUR — Le Quiz sur l'Adab",
+          "alternateName": "نور — لعبة الأدب",
           "applicationCategory": "GameApplication",
-          "operatingSystem": "Web Browser, Android, iOS, Windows, macOS",
+          "operatingSystem": "Web Browser, Android, iOS",
           "genre": [
-            "Interactive fiction",
+            "Jeu de quiz",
             "Jeu éducatif islamique",
-            "Interactive narrative",
-            "Aventure illustrée"
+            "Jeu familial multijoueur"
           ],
-          "gamePlatform": ["Web Browser", "Android"],
-          "playMode": "SinglePlayer",
+          "gamePlatform": ["Web Browser", "Android", "iOS"],
+          "playMode": ["MultiPlayer", "SinglePlayer"],
+          "numberOfPlayers": {
+            "@type": "StructuredValue",
+            "minValue": 1,
+            "maxValue": 10
+          },
           "url": "https://playnour.online/",
-          "image": "https://playnour.online/affiche_nour_whatsapp.jpg",
-          "screenshot": [
-            "https://playnour.online/affiche_nour_whatsapp.jpg",
-            "https://playnour.online/game-assets/chambre.jpg",
-            "https://playnour.online/game-assets/verger.jpg",
-            "https://playnour.online/game-assets/marche.jpg",
-            "https://playnour.online/game-assets/village_accueillant.jpg"
-          ],
-          "description": "Livre interactif et quiz islamique illustrés, à lire ou à écouter en français, arabe et anglais. L'enfant choisit comment le héros réagit et apprend l'Adab ; des quiz permettent de revoir ce qu'il a appris.",
+          "image": "https://playnour.online/logo.png",
+          "description": "Quiz islamique familial multijoueur : 2 à 10 joueurs dans un salon privé avec un code de partie, plus de 150 questions trilingues (français, arabe, anglais) sur l'adab et les connaissances islamiques, entraînement par thème, défi chronométré de 2 minutes et classement personnel. Chaque réponse cite sa source : verset du Coran ou hadith authentique.",
           "inLanguage": ["fr", "ar", "en"],
-          "contentRating": "Recommandé dès 8 ans",
+          "contentRating": "Recommandé dès 7 ans",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -137,23 +132,7 @@
           },
           "publisher": {
             "@id": "https://playnour.online/#organization"
-          },
-          "trailer": {
-            "@id": "https://playnour.online/#trailer"
           }
-        },
-        {
-          "@type": "VideoObject",
-          "@id": "https://playnour.online/#trailer",
-          "name": "Bande-Annonce Officielle de NOUR : L'Aventure Narrative Islamique",
-          "description": "Découvrez le teaser officiel de NOUR : choix à faire, quiz, décors illustrés et apprentissage de l'Adab.",
-          "thumbnailUrl": "https://playnour.online/start_frame_nour_teaser_fr.jpg",
-          "uploadDate": "2026-03-01T00:00:00Z",
-          "contentUrl": "https://playnour.online/nour_promo_teaser_fr.mp4",
-          "embedUrl": "https://playnour.online/#gameplay-video",
-          "duration": "PT40S",
-          "inLanguage": "fr",
-          "isFamilyFriendly": true
         },
         {
           "@type": "FAQPage",
@@ -161,66 +140,66 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Le jeu NOUR est-il gratuit ? Faut-il payer pour jouer ?",
+              "name": "NOUR est-il toujours un jeu d'histoire ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Les 5 chapitres sont 100% gratuits et accessibles immédiatement sans carte bancaire ni inscription."
+                "text": "Non. Le mode histoire en cinq chapitres a été définitivement abandonné. NOUR est désormais un quiz islamique éducatif et familial : multijoueur en salons privés, entraînement par thème, défi chronométré et classement personnel."
               }
             },
             {
               "@type": "Question",
-              "name": "Faut-il créer un compte ou installer une application ?",
+              "name": "Pourquoi n'y a-t-il plus de personnages ni d'images dans le jeu ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Non, aucune inscription ni mot de passe n'est exigé ! Le jeu se lance en 1 clic directement dans votre navigateur web habituel (sur mobile comme sur ordinateur). Votre progression est sauvegardée automatiquement sur votre appareil."
+                "text": "Suite à l'avis d'un savant sur la représentation, toutes les images de personnages, d'animaux et les illustrations narratives ont été retirées, ainsi que les vidéos. Le jeu utilise désormais uniquement la calligraphie, des motifs géométriques et des objets (lanterne, livre, croissant)."
               }
             },
             {
               "@type": "Question",
-              "name": "Sur quels appareils fonctionne NOUR ?",
+              "name": "Comment jouer en famille à NOUR ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "NOUR est compatible avec tous les smartphones (iPhone via Safari, Android via Chrome), tablettes (iPad, tablettes Android) et ordinateurs (PC Windows, Mac, Linux). Une version application Android (fichier APK autonome) est également disponible pour jouer hors-ligne."
+                "text": "Un joueur crée la partie et obtient un code à 5 caractères. Les autres rejoignent avec ce code ou via le lien d'invitation : jusqu'à 10 joueurs, chacun sur son appareil. Ensuite, 10 questions tirées au sort, 20 secondes par question, points de rapidité, podium et revanche instantanée."
               }
             },
             {
               "@type": "Question",
-              "name": "Y a-t-il des publicités ou des pièges pour les enfants ?",
+              "name": "Combien de questions contient le jeu NOUR ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Absolument aucune. Le jeu est garanti 100% sans publicité, sans bannières distrayantes, sans pop-up et sans micro-transactions. C'est un espace de jeu éthique, sain et protecteur pour l'attention des jeunes joueurs."
+                "text": "Plus de 150 questions trilingues (français, arabe, anglais) : le thème Adab & Bonnes Manières avec 30 questions dédiées, puis 8 grands thèmes (Croyance, Coran, Prière, Piliers, Vie du Prophète, Prophètes, Compagnons, Éthique)."
               }
             },
             {
               "@type": "Question",
-              "name": "À partir de quel âge le jeu est-il recommandé ?",
+              "name": "Le jeu NOUR est-il gratuit ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "NOUR est particulièrement recommandé à partir de 8 ans (lecture autonome ou accompagnée). Le jeu ne contient aucune violence ; aucune classification d'âge officielle n'a encore été demandée."
+                "text": "Oui : sans publicité, sans achat intégré, sans inscription. La version navigateur est jouable directement sur playnour.online, et une application Android (APK) est téléchargeable."
               }
             },
             {
               "@type": "Question",
-              "name": "Comment se déroule le livre ?",
+              "name": "Que deviennent les données de nos parties ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On lit ou on écoute une scène, puis on choisit comment Othmân réagit. Le choix change les répliques qui suivent. Des quiz permettent de revoir ce qu'on a appris. Il n'y a ni épée ni magie."
+                "text": "Les scores et records personnels restent sur l'appareil. En multijoueur, le pseudo, l'avatar et les réponses transitent par Firebase le temps de la partie, puis sont supprimés automatiquement au bout de 6 heures maximum. Aucun compte, aucun e-mail."
               }
             },
             {
               "@type": "Question",
-              "name": "Quelles sont les sources religieuses utilisées ?",
+              "name": "Les réponses du quiz sont-elles fiables ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Les récits, rappels et quiz s'appuient sur le Noble Coran et sur des hadiths tirés des recueils prophétiques (notamment Sahîh al-Bukhâri et Sahîh Muslim). Chaque référence est citée dans le Livre du Savoir ; nous ne sommes pas savants et invitons les familles à vérifier auprès d'une personne de science."
+                "text": "Chaque explication cite sa source : verset du Coran ou hadith avec sa référence (Al-Bukhârî, Muslim, Abû Dâwûd, At-Tirmidhî…). Le jeu ne remplace pas l'apprentissage auprès d'un enseignant : il sert de support de révision en famille."
               }
             },
             {
               "@type": "Question",
-              "name": "Y a-t-il des voix françaises dans le jeu ?",
+              "name": "À partir de quel âge NOUR est-il recommandé ?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Oui, les dialogues principaux disposent de voix françaises intégrées (Le Sage, Noura, Othmân…). Des voix en arabe sont en cours d'ajout ; l'anglais est actuellement proposé en texte seul."
+                "text": "Le jeu est conçu pour les enfants à partir de 7 ans accompagnés de leurs parents. Les niveaux Débutant, Intermédiaire et Étudiant permettent à chacun de progresser à son rythme."
               }
             }
           ]
@@ -238,7 +217,7 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "NOUR : Livre Interactif & Quiz Islamique",
+              "name": "NOUR : Le Quiz sur l'Adab",
               "item": "https://playnour.online/#hero"
             }
           ]
@@ -252,4 +231,3 @@
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

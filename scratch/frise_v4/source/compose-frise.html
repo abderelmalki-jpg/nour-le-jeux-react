@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Composition frise Google Play — NOUR v1.2.0</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #222; }
+
+  /* Chaque diapositive fait exactement 1080 × 1920 */
+  .slide {
+    position: relative;
+    width: 1080px;
+    height: 1920px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  .slide + .slide { margin-top: 40px; }
+
+  /* Motif géométrique commun */
+  .pattern {
+    position: absolute; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23f4d06f' stroke-width='1.2'%3E%3Cpath d='M48 8 L58 38 L88 48 L58 58 L48 88 L38 58 L8 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 96px 96px;
+    pointer-events: none;
+  }
+  .glow-top {
+    position: absolute; left: 50%; top: -260px; transform: translateX(-50%);
+    width: 1200px; height: 620px; border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(244,208,111,0.30), transparent 62%);
+    pointer-events: none;
+  }
+  .crescent {
+    position: absolute; top: -150px; right: -170px; width: 640px; height: 640px;
+    transform: rotate(18deg); opacity: 0.13; pointer-events: none;
+  }
+  .lantern {
+    position: absolute; bottom: -60px; left: -40px; height: 560px; width: auto;
+    opacity: 0.11; pointer-events: none;
+  }
+
+  .chip {
+    margin-top: 76px;
+    display: inline-flex; align-items: center; gap: 14px;
+    padding: 14px 34px;
+    border-radius: 999px;
+    font-weight: 800; font-size: 30px; letter-spacing: 2.5px;
+    text-transform: uppercase;
+  }
+  .chip .ar { font-family: 'Amiri', serif; font-size: 34px; letter-spacing: 0; }
+
+  h1 {
+    white-space: balance;
+    margin-top: 30px;
+    font-family: 'Cinzel', serif;
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 1.04;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    max-width: 960px;
+  }
+  .sub {
+    margin-top: 22px;
+    font-size: 42px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.3;
+    max-width: 880px;
+  }
+
+  /* Téléphone */
+  .s1 .phone { --sb: #1a0f07; }
+  .s2 .phone, .s3 .phone, .s4 .phone, .s5 .phone { --sb: #3a2312; }
+  .s6 .phone { --sb: #0d2b33; }
+
+  .phone {
+    position: relative;
+    margin-top: 34px;
+    width: 664px;
+    padding: 17px;
+    background: #131c22;
+    border-radius: 60px;
+    box-shadow: 0 40px 90px rgba(0,0,0,0.55), 0 0 0 3px rgba(244,208,111,0.35);
+  }
+  .phone .screen {
+    width: 630px; height: 1280px;
+    border-radius: 44px;
+    overflow: hidden;
+    background: #000;
+    display: flex; flex-direction: column;
+  }
+  .phone .statusbar {
+    height: 52px; flex: none;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 34px;
+    background: var(--sb, #1a0f07);
+    color: #fff; font-weight: 700; font-size: 26px; letter-spacing: 1px;
+  }
+  .phone .screen img {
+    width: 100%; flex: 1; min-height: 0;
+    object-fit: cover; object-position: top;
+    display: block;
+  }
+  .phone .notch {
+    position: absolute; top: 17px; left: 50%; transform: translateX(-50%);
+    width: 168px; height: 30px;
+    background: #131c22;
+    border-radius: 0 0 20px 20px;
+    z-index: 2;
+  }
+
+  .bottom-line {
+    position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%);
+    display: inline-flex; align-items: center;
+    padding: 12px 34px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.34);
+    font-weight: 700; font-size: 30px; letter-spacing: 1.2px;
+    white-space: nowrap;
+  }
+  .bottom-line .lantern-sm { height: 34px; vertical-align: -8px; margin-right: 12px; }
+
+  /* Variantes de couleurs */
+  .s1 { background: linear-gradient(180deg, #10333d 0%, #0d2b33 55%, #081d24 100%); }
+  .s1 .chip { background: rgba(244,208,111,0.14); border: 2.5px solid rgba(244,208,111,0.65); color: #f4d06f; }
+  .s1 h1 { color: #f4d06f; text-shadow: 0 6px 30px rgba(0,0,0,0.4); }
+  .s1 .sub { color: #e7dcc3; }
+  .s1 .bottom-line { color: rgba(231,220,195,0.85); }
+  .s1 .pattern { opacity: 0.09; }
+
+  .s2 { background: linear-gradient(180deg, #eaa93f 0%, #e0902a 55%, #c97f1d 100%); }
+  .s2 h1 { max-width: 1040px; }
+  .s2 .chip { background: rgba(13,43,51,0.16); border: 2.5px solid rgba(13,43,51,0.55); color: #12333d; }
+  .s2 h1 { color: #0d2b33; text-shadow: 0 4px 22px rgba(255,255,255,0.25); }
+  .s2 .sub { color: #3d2410; }
+  .s2 .bottom-line { color: rgba(61,36,16,0.85); }
+  .s2 .pattern { opacity: 0.10; }
+  .s2 .glow-top { background: radial-gradient(ellipse at center, rgba(255,244,214,0.55), transparent 62%); }
+  .s2 .phone { background: #1c2a31; box-shadow: 0 40px 90px rgba(90,50,10,0.45), 0 0 0 3px rgba(13,43,51,0.45); }
+
+  .s3 { background: linear-gradient(180deg, #11453a 0%, #0d372f 55%, #082421 100%); }
+  .s3 .chip { background: rgba(244,208,111,0.14); border: 2.5px solid rgba(244,208,111,0.65); color: #f4d06f; }
+  .s3 h1 { color: #ffd978; text-shadow: 0 6px 30px rgba(0,0,0,0.4); }
+  .s3 .sub { color: #dcecdf; }
+  .s3 .bottom-line { color: rgba(220,236,223,0.85); }
+  .s3 .pattern { opacity: 0.09; }
+
+  .s4 { background: linear-gradient(180deg, #0c1d2b 0%, #0a1622 55%, #060f18 100%); }
+  .s4 .chip { background: rgba(244,208,111,0.14); border: 2.5px solid rgba(244,208,111,0.65); color: #f4d06f; }
+  .s4 h1 { color: #ffd978; text-shadow: 0 6px 30px rgba(0,0,0,0.55); }
+  .s4 .sub { color: #cfe0ea; }
+  .s4 .bottom-line { color: rgba(207,224,234,0.85); }
+  .s4 .pattern { opacity: 0.08; }
+
+  .s5 { background: linear-gradient(180deg, #faf3e4 0%, #f6ebd7 55%, #efe0c6 100%); }
+  .s5 .chip { background: rgba(13,43,51,0.08); border: 2.5px solid rgba(13,43,51,0.5); color: #0d2b33; }
+  .s5 h1 { color: #0d2b33; }
+  .s5 .sub { color: #7a4603; }
+  .s5 .bottom-line { color: rgba(90,64,29,0.9); }
+  .s5 .pattern { opacity: 0.07; }
+  .s5 .glow-top { background: radial-gradient(ellipse at center, rgba(224,168,58,0.35), transparent 62%); }
+  .s5 .phone { box-shadow: 0 40px 90px rgba(90,64,29,0.35), 0 0 0 3px rgba(13,43,51,0.35); }
+
+  .s6 { background: linear-gradient(180deg, #10333d 0%, #0d2b33 55%, #081d24 100%); }
+  .s6 .chip { background: rgba(244,208,111,0.14); border: 2.5px solid rgba(244,208,111,0.65); color: #f4d06f; }
+  .s6 h1 { color: #f4d06f; text-shadow: 0 6px 30px rgba(0,0,0,0.4); }
+  .s6 .sub { color: #e7dcc3; }
+  .s6 .bottom-line { color: rgba(231,220,195,0.85); }
+  .s6 .pattern { opacity: 0.09; }
+
+  .flags { display: flex; gap: 22px; margin-top: 30px; }
+  .flags .flag-pill {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 12px 26px; border-radius: 999px;
+    background: rgba(244,208,111,0.14); border: 2.5px solid rgba(244,208,111,0.55);
+    color: #fce8a6; font-weight: 800; font-size: 32px;
+  }
+  .free-pill {
+    margin-top: 30px;
+    padding: 16px 40px; border-radius: 999px;
+    background: rgba(16,185,129,0.16); border: 2.5px solid rgba(16,185,129,0.6);
+    color: #6ee7b7; font-weight: 800; font-size: 33px; letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════ VISUEL 1 — LE MULTIJOUEUR ═══════════ -->
+<section class="slide s1" id="s1">
+  <div class="pattern"></div>
+  <div class="glow-top"></div>
+  <svg class="crescent" viewBox="0 0 100 100"><path d="M66 6 a44 44 0 1 0 0 88 a36 36 0 1 1 0 -88 Z" fill="none" stroke="#f4d06f" stroke-width="1.4"/></svg>
+  <svg class="lantern" viewBox="0 0 48 64"><g fill="none" stroke="#f4d06f" stroke-width="1.2" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="#f4d06f" opacity="0.5"/></svg>
+
+  <div class="chip"><span class="ar">نُور</span> NOUR — Le Quiz sur l'Adab</div>
+  <h1>Joue en famille&nbsp;!</h1>
+  <p class="sub">De 2 à 10 joueurs dans un salon privé</p>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="/frise_raw/mp-identity.png" alt=""></div></div>
+  </div>
+
+  <p class="bottom-line"><svg class="lantern-sm" viewBox="0 0 48 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="currentColor"/></svg>playnour.online</p>
+</section>
+
+<!-- ═══════════ VISUEL 2 — LE QUIZ ADAB ═══════════ -->
+<section class="slide s2" id="s2">
+  <div class="pattern"></div>
+  <div class="glow-top"></div>
+  <svg class="crescent" viewBox="0 0 100 100"><path d="M66 6 a44 44 0 1 0 0 88 a36 36 0 1 1 0 -88 Z" fill="none" stroke="#0d2b33" stroke-width="1.4"/></svg>
+  <svg class="lantern" viewBox="0 0 48 64"><g fill="none" stroke="#0d2b33" stroke-width="1.2" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="#0d2b33" opacity="0.5"/></svg>
+
+  <div class="chip">Le cœur du jeu</div>
+  <h1>Apprends l'adab</h1>
+  <p class="sub">Les bonnes manières et les valeurs de l'islam, avec les sources citées</p>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="/frise_raw/train-question.png" alt=""></div></div>
+  </div>
+
+  <p class="bottom-line"><svg class="lantern-sm" viewBox="0 0 48 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="currentColor"/></svg>Coran &amp; Sunnah · références citées</p>
+</section>
+
+<!-- ═══════════ VISUEL 3 — L'ENTRAÎNEMENT ═══════════ -->
+<section class="slide s3" id="s3">
+  <div class="pattern"></div>
+  <div class="glow-top"></div>
+  <svg class="crescent" viewBox="0 0 100 100"><path d="M66 6 a44 44 0 1 0 0 88 a36 36 0 1 1 0 -88 Z" fill="none" stroke="#f4d06f" stroke-width="1.4"/></svg>
+  <svg class="lantern" viewBox="0 0 48 64"><g fill="none" stroke="#f4d06f" stroke-width="1.2" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="#f4d06f" opacity="0.5"/></svg>
+
+  <div class="chip">Mode entraînement</div>
+  <h1>Apprends à ton rythme</h1>
+  <p class="sub">Choisis ton thème, ton niveau, et découvre les explications</p>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="/frise_raw/train-levels.png" alt=""></div></div>
+  </div>
+
+  <p class="bottom-line"><svg class="lantern-sm" viewBox="0 0 48 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="currentColor"/></svg>Débutant · Intermédiaire · Étudiant</p>
+</section>
+
+<!-- ═══════════ VISUEL 4 — LE DÉFI CHRONO ═══════════ -->
+<section class="slide s4" id="s4">
+  <div class="pattern"></div>
+  <div class="glow-top"></div>
+  <svg class="crescent" viewBox="0 0 100 100"><path d="M66 6 a44 44 0 1 0 0 88 a36 36 0 1 1 0 -88 Z" fill="none" stroke="#f4d06f" stroke-width="1.4"/></svg>
+  <svg class="lantern" viewBox="0 0 48 64"><g fill="none" stroke="#f4d06f" stroke-width="1.2" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="#f4d06f" opacity="0.5"/></svg>
+
+  <div class="chip">Mode défi · 2:00</div>
+  <h1>2 minutes pour<br>te surpasser</h1>
+  <p class="sub">Teste tes connaissances et bats tes records</p>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="/frise_raw/comp-play.png" alt=""></div></div>
+  </div>
+
+  <p class="bottom-line"><svg class="lantern-sm" viewBox="0 0 48 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="currentColor"/></svg>+200 à +1000 pts selon ta rapidité</p>
+</section>
+
+<!-- ═══════════ VISUEL 5 — LES CONNAISSANCES ISLAMIQUES ═══════════ -->
+<section class="slide s5" id="s5">
+  <div class="pattern"></div>
+  <div class="glow-top"></div>
+  <svg class="crescent" viewBox="0 0 100 100"><path d="M66 6 a44 44 0 1 0 0 88 a36 36 0 1 1 0 -88 Z" fill="none" stroke="#c59b27" stroke-width="1.4"/></svg>
+  <svg class="lantern" viewBox="0 0 48 64"><g fill="none" stroke="#c59b27" stroke-width="1.2" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="#c59b27" opacity="0.5"/></svg>
+
+  <div class="chip">Adab en première position</div>
+  <h1>Plus de 150 questions</h1>
+  <p class="sub">9 grands thèmes pour découvrir l'islam, en français, en arabe et en anglais</p>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="/frise_raw/train-themes.png" alt=""></div></div>
+  </div>
+
+</section>
+
+<!-- ═══════════ VISUEL 6 — POUR TOUTE LA FAMILLE ═══════════ -->
+<section class="slide s6" id="s6">
+  <div class="pattern"></div>
+  <div class="glow-top"></div>
+  <svg class="crescent" viewBox="0 0 100 100"><path d="M66 6 a44 44 0 1 0 0 88 a36 36 0 1 1 0 -88 Z" fill="none" stroke="#f4d06f" stroke-width="1.4"/></svg>
+  <svg class="lantern" viewBox="0 0 48 64"><g fill="none" stroke="#f4d06f" stroke-width="1.2" stroke-linecap="round"><path d="M24 2 v5"/><circle cx="24" cy="9" r="2.2"/><path d="M14 20 C14 14 34 14 34 20 L34 42 C34 48 14 48 14 42 Z"/><path d="M11 20 h26 M11 44 h26"/><path d="M24 50 v5"/><path d="M18 59 h12"/></g><circle cx="24" cy="32" r="5" fill="#f4d06f" opacity="0.5"/></svg>
+
+  <div class="chip"><span class="ar">نُور</span> NOUR — Le Quiz sur l'Adab</div>
+  <h1>Seul ou à plusieurs</h1>
+  <p class="sub">En français, en arabe et en anglais</p>
+
+  <div class="phone">
+    <div class="notch"></div>
+    <div class="screen"><div class="statusbar"><span>9:41</span><span>▮▮ ⚡</span></div><img src="/frise_raw/home-fr.png" alt=""></div></div>
+  </div>
+
+  <div class="free-pill" style="position:absolute; bottom: 34px; left: 50%; transform: translateX(-50%);">Gratuit • Sans publicité • Sans achat intégré</div>
+</section>
+
+</body>
+</html>

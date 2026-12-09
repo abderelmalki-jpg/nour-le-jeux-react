@@ -562,9 +562,15 @@ html.theme-parchment .landing-page-root svg.text-amber-400,
 html.theme-parchment .landing-page-root .text-emerald-400,
 html.theme-parchment .landing-page-root .text-emerald-300,
 html.theme-parchment .landing-page-root .text-emerald-200,
+html.theme-parchment .landing-page-root .text-emerald-100,
+html.theme-parchment .landing-page-root .text-emerald-100\/85,
+html.theme-parchment .landing-page-root .text-emerald-100\/90,
 [data-theme="parchment"] .landing-page-root .text-emerald-400,
 [data-theme="parchment"] .landing-page-root .text-emerald-300,
-[data-theme="parchment"] .landing-page-root .text-emerald-200 {
+[data-theme="parchment"] .landing-page-root .text-emerald-200,
+[data-theme="parchment"] .landing-page-root .text-emerald-100,
+[data-theme="parchment"] .landing-page-root .text-emerald-100\/85,
+[data-theme="parchment"] .landing-page-root .text-emerald-100\/90 {
   color: #0b6b43 !important;
   font-weight: 600 !important;
 }

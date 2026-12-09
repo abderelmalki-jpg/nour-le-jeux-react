@@ -107,20 +107,17 @@ export function getAnalyticsLanguage(): string {
 }
 
 /**
- * Enregistre le changement d'écran ou d'onglet et met à jour le document.title.
- * `screenName` doit être STABLE entre langues (ex. "Scene 1") : la langue est
- * envoyée dans le paramètre `language`, et `extraParams.displayTitle` permet
- * de conserver un titre localisé pour l'onglet du navigateur.
+ * Enregistre le changement d'écran ou d'onglet.
+ * `screenName` doit être STABLE entre langues (ex. "Quiz Islamique") : la langue est
+ * envoyée dans le paramètre `language`. Le titre de l'onglet est géré par
+ * DOCUMENT_TITLES (App.tsx) et ne doit plus être écrasé ici.
  */
 export function trackScreenView(
   screenName: string,
   screenClass: string = 'GameApp',
   extraParams: Record<string, any> = {}
 ) {
-  const { displayTitle, ...params } = extraParams;
-  if (typeof document !== 'undefined') {
-    document.title = `NOUR — ${displayTitle || screenName}`;
-  }
+  const { displayTitle: _displayTitle, ...params } = extraParams;
   trackEvent('screen_view', {
     firebase_screen: screenName,
     firebase_screen_class: screenClass,

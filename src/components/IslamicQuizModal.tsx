@@ -6,6 +6,7 @@ import {
   Home,
   BookOpen,
   Trophy,
+  House,
   Users,
   BarChart3,
   SlidersHorizontal,
@@ -22,12 +23,12 @@ import {
   Send,
   Lock
 } from 'lucide-react';
+import bgTraining from '../assets/bg-training.svg';
+import bgCompetition from '../assets/bg-competition.svg';
 import { soundManager } from '../utils/audio';
-import { speechManager } from '../utils/speech';
+import { consumeJoker, loadJokers, recordAnswer, type JokerStock } from '../utils/gamification';
 import { useLanguage } from '../context/LanguageContext';
 import { WEB_ONLY_FEATURES_ENABLED } from '../utils/platform';
-import { Quiz } from '../types';
-import { getLocalizedQuiz } from '../utils/narrativeI18n';
 import {
   fetchLeaderboard,
   submitLeaderboardScore,
@@ -45,15 +46,10 @@ import {
 } from '../utils/quizLeaderboard';
 
 interface IslamicQuizModalProps {
-  completedQuizIds?: string[];
-  onCompleteQuiz?: (quizId: string, xpReward: number) => void;
-  onWaswasMistake?: (amount: number, reason: string) => void;
   onClose: () => void;
-  currentXp?: number;
-  initialCategory?: string;
-  storyQuizzes?: Record<string, Quiz>;
-  standalone?: boolean;
-  /** Ouvre le quiz à plusieurs (site web uniquement) : ajoute une tuile « Multijoueur » à l'accueil du quiz. */
+  /** Onglet affiché à l'ouverture (par défaut : accueil). */
+  initialTab?: 'home' | 'training' | 'competition' | 'leaderboard' | 'info';
+  /** Ouvre le quiz à plusieurs : ajoute une tuile « Multijoueur » à l'accueil du quiz. */
   onOpenMultiplayer?: () => void;
 }
 
@@ -106,49 +102,16 @@ const HomeTile: React.FC<{
 );
 
 export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
-  completedQuizIds = [],
-  onCompleteQuiz,
-  onWaswasMistake,
   onClose,
-  initialCategory,
-  storyQuizzes,
-  standalone = false,
+  initialTab = 'home',
   onOpenMultiplayer
 }) => {
   const { language, isRtl } = useLanguage();
 
-  // Build full localized pool (18 standalone + story quizzes)
+  // Pool complet de questions localisées (thème Adab en tête, puis les 8 thèmes sourcés)
   const quizzes = useMemo(() => {
-    const baseQuizzes = getLocalizedIslamicQuizzes(language);
-    if (!storyQuizzes) return baseQuizzes;
-
-    const existingIds = new Set(baseQuizzes.map((q) => q.id));
-    const convertedStoryQuizzes: LocalizedIslamicQuizQuestion[] = (Object.values(storyQuizzes) as Quiz[])
-      .filter((q) => !existingIds.has(q.id))
-      .map((rawQuiz) => {
-        const q = getLocalizedQuiz(rawQuiz, language);
-        const correctIdx = Math.max(
-          0,
-          q.options.findIndex((o) => o.isCorrect || o.id === q.correctOptionId)
-        );
-        return {
-          id: q.id,
-          question: q.question,
-          category: q.topic,
-          difficulty: 'moyen',
-          arabic: q.reference?.arabic,
-          options: q.options.map((o) => o.text),
-          correctIndex: correctIdx,
-          explanation: q.explanation,
-          hadithOrQuranRef: q.reference
-            ? `${q.reference.reference}${q.reference.citationText ? ` — ${q.reference.citationText}` : ''}`
-            : undefined,
-          xpReward: 25
-        };
-      });
-
-    return [...baseQuizzes, ...convertedStoryQuizzes];
-  }, [language, storyQuizzes]);
+    return getLocalizedIslamicQuizzes(language);
+  }, [language]);
 
   const ui = useMemo(() => {
     if (language === 'ar') {
@@ -218,7 +181,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         savePseudoBtn: 'حِفْظٌ',
         proposeTitle: 'اقْتَرِحْ سُؤَالًا أَوْ بَلِّغْ عَنْ خَطَإٍ',
         emptyBoard: 'لَا أَرْقَامَ بَعْدُ. جَرِّبْ تَحَدِّيًا!',
-        backToGame: 'الْعَوْدَةُ إِلَى الْمُغَامَرَةِ'
+        backToGame: 'الْعَوْدَةُ إِلَى الرَّئِيسِيَّةِ'
       };
     }
     if (language === 'en') {
@@ -288,7 +251,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         savePseudoBtn: 'Save',
         proposeTitle: 'Suggest a Question or Report an Issue',
         emptyBoard: 'No record yet. Play a challenge!',
-        backToGame: 'Back to Adventure'
+        backToGame: 'Back to home'
       };
     }
     return {
@@ -357,12 +320,12 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
       savePseudoBtn: 'Enregistrer',
       proposeTitle: 'Proposer une question ou signaler une erreur',
       emptyBoard: 'Pas encore de record. Joue un défi !',
-      backToGame: 'Retour à l’aventure'
+      backToGame: 'Retour au menu'
     };
   }, [language]);
 
-  // Tab navigation (if initialCategory is passed from a chapter gate, jump right into training!)
-  const [activeTab, setActiveTab] = useState<QuizTab>(() => (initialCategory ? 'training' : 'home'));
+  // Navigation par onglets : l'accueil du quiz
+  const [activeTab, setActiveTab] = useState<QuizTab>('home');
 
   // Player stats & pseudo
   const [stats, setStats] = useState<PlayerQuizStats>(() => loadPlayerStats());
@@ -388,7 +351,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   // Persisted completed IDs & daily streak (for retention)
   const [localCompletedIds, setLocalCompletedIds] = useState<string[]>(() => {
     const stored = loadCompletedQuizIds();
-    return Array.from(new Set([...completedQuizIds, ...stored]));
+    return Array.from(new Set(stored));
   });
   const [streak, setStreak] = useState<QuizStreak>(() => loadQuizStreak());
   const masteryRank = useMemo(
@@ -411,14 +374,8 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     }));
   }, [quizzes, localCompletedIds]);
 
-  const [selectedTheme, setSelectedTheme] = useState<string | null>(() => {
-    if (!initialCategory) return null;
-    const match = quizzes.find((q) => q.category.toLowerCase().includes(initialCategory.toLowerCase()));
-    return match ? match.category : '__ALL__';
-  });
-  const [selectedDiff, setSelectedDiff] = useState<'all' | 'facile' | 'moyen' | 'difficile' | null>(() =>
-    initialCategory ? 'all' : null
-  );
+  const [selectedTheme, setSelectedTheme] = useState<string | null>(null);
+  const [selectedDiff, setSelectedDiff] = useState<'all' | 'facile' | 'moyen' | 'difficile' | null>(null);
 
   const themePool = useMemo(() => {
     if (!selectedTheme || selectedTheme === '__ALL__') return quizzes;
@@ -437,6 +394,16 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const [isCorrect, setIsCorrect] = useState(false);
 
+  // ── Jokers (50:50, Temps+) — stock local, gagnés via le bonus quotidien et les succès
+  const [jokers, setJokers] = useState<JokerStock>(() => loadJokers());
+  const [trainHidden, setTrainHidden] = useState<number[]>([]);
+  const [compHidden, setCompHidden] = useState<number[]>([]);
+  const jokerLabels = language === 'ar'
+    ? { fifty: '50:50', fiftyDesc: 'يُزِيلُ جَوَابَيْنِ خَاطِئَيْنِ', timePlus: 'وَقْت+5', timePlusDesc: '5 ثَوَانِي أَضْلِعَة' }
+    : language === 'en'
+      ? { fifty: '50:50', fiftyDesc: 'Removes 2 wrong answers', timePlus: 'Time+5', timePlusDesc: '+5 seconds' }
+      : { fifty: '50:50', fiftyDesc: 'Élimine 2 mauvaises réponses', timePlus: 'Temps+5', timePlusDesc: '+5 secondes' };
+
   const currentTrainQuiz = trainingPool[trainIdx] || trainingPool[0];
   const isAlreadyCompleted = currentTrainQuiz ? localCompletedIds.includes(currentTrainQuiz.id) : false;
 
@@ -445,16 +412,6 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     const indexed = currentTrainQuiz.options.map((text, origIdx) => ({ text, origIdx }));
     return shuffleSeeded(indexed, `${currentTrainQuiz.id}_${SESSION_SHUFFLE_SEED}`);
   }, [currentTrainQuiz]);
-
-  useEffect(() => {
-    if (activeTab === 'training' && selectedTheme && selectedDiff && currentTrainQuiz) {
-      speechManager.speakBeat({
-        speaker: 'narration',
-        text: currentTrainQuiz.question,
-        lang: language
-      });
-    }
-  }, [activeTab, selectedTheme, selectedDiff, trainIdx, language]);
 
   const openTheme = (themeName: string) => {
     soundManager.playSelect();
@@ -483,6 +440,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     setSelectedOption(origIdx);
     setHasSubmitted(true);
     setStreak(touchQuizStreak());
+    recordAnswer(origIdx === currentTrainQuiz.correctIndex);
     if (origIdx === currentTrainQuiz.correctIndex) {
       setIsCorrect(true);
       setTrainScoreCount((c) => c + 1);
@@ -497,8 +455,19 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     }
   };
 
+  /** 50:50 en entraînement : élimine deux mauvaises options de la question courante. */
+  const useFiftyTrain = () => {
+    if (hasSubmitted || trainHidden.length > 0 || jokers.fifty <= 0 || !currentTrainQuiz) return;
+    const wrong = shuffledTrainOptions.map((o) => o.origIdx).filter((i) => i !== currentTrainQuiz.correctIndex);
+    const toHide = wrong.slice(0, 2);
+    setTrainHidden(toHide);
+    setJokers(consumeJoker('fifty')!);
+    soundManager.playSelect();
+  };
+
   const handleTrainNext = () => {
     soundManager.playSelect();
+    setTrainHidden([]);
     if (trainIdx < trainingPool.length - 1) {
       setTrainIdx(trainIdx + 1);
       setSelectedOption(null);
@@ -543,7 +512,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     setStats((prev) => ({ ...prev, pseudo: clean }));
 
     soundManager.playSelect();
-    speechManager.stop();
+    
     const deck = shuffleSeeded(quizzes, `comp_deck_${Date.now()}`);
     setCompDeck(deck);
     setCompCursor(0);
@@ -556,6 +525,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     setTimeLeft(COMPETITION_DURATION_SEC);
     compFinishedRef.current = false;
     questionStartRef.current = Date.now();
+    setCompHidden([]);
     setCompPhase('playing');
   };
 
@@ -574,7 +544,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
   }, [activeTab, compPhase, timeLeft]);
 
   const finishCompetition = async () => {
-    soundManager.playChapterComplete();
+    soundManager.playQuizComplete();
     setCompPhase('finished');
     const finalPseudo = pseudoInput.trim() || stats.pseudo || 'Voyageur';
     const { stats: updatedStats, isNewRecord: rec } = recordPlayerGame(finalPseudo, compScore, compCorrect, compTotal);
@@ -596,6 +566,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     const elapsed = Date.now() - questionStartRef.current;
     const isRight = origIdx === currentCompQuiz.correctIndex;
     setCompTotal((n) => n + 1);
+    recordAnswer(isRight);
 
     if (isRight) {
       soundManager.playQuizSuccess();
@@ -618,13 +589,31 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     setTimeout(() => {
       setCompFeedback(null);
       setCompCursor((c) => c + 1);
+      setCompHidden([]);
       questionStartRef.current = Date.now();
     }, 680);
   };
 
+  /** 50:50 en défi : élimine deux mauvaises options de la question courante. */
+  const useFiftyComp = () => {
+    if (compFeedback || compHidden.length > 0 || jokers.fifty <= 0 || !currentCompQuiz) return;
+    const wrong = shuffledCompOptions.map((o) => o.origIdx).filter((i) => i !== currentCompQuiz.correctIndex);
+    setCompHidden(wrong.slice(0, 2));
+    setJokers(consumeJoker('fifty')!);
+    soundManager.playSelect();
+  };
+
+  /** Temps+ en défi : ajoute 5 secondes au chronomètre. */
+  const useTimePlusComp = () => {
+    if (compFeedback || jokers.timePlus <= 0 || timeLeft <= 0) return;
+    setTimeLeft((t) => t + 5);
+    setJokers(consumeJoker('timePlus')!);
+    soundManager.playSelect();
+  };
+
   const switchTab = (next: QuizTab) => {
     soundManager.playSelect();
-    speechManager.stop();
+    
     if (activeTab === 'competition' && compPhase === 'playing' && next !== 'competition') {
       setCompPhase('setup');
     }
@@ -646,17 +635,12 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
     const next = !isQuizMuted;
     setIsQuizMuted(next);
     soundManager.setMuted(next);
-    if (next) speechManager.stop();
   };
 
   const timerRatio = Math.max(0, Math.min(1, timeLeft / COMPETITION_DURATION_SEC));
   const circleRadius = 22;
   const circleCircumference = 2 * Math.PI * circleRadius;
   const circleOffset = circleCircumference * (1 - timerRatio);
-  const activeBgImage =
-    activeTab === 'competition'
-      ? '/game-assets/quiz_bg_competition_pixel.jpg'
-      : '/game-assets/quiz_bg_serene_pixel.jpg';
 
   return (
     <div
@@ -703,7 +687,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
             <button
               onClick={() => {
                 soundManager.playSelect();
-                speechManager.stop();
+                
                 onClose();
               }}
               aria-label={ui.close}
@@ -718,12 +702,22 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
         {/* Le décor reste borné à cette zone : en `fixed`, il couvrait tout l'écran et masquait les onglets du bas.
             La zone défilante a une hauteur définie pour que `min-h-full justify-center` centre chaque écran. */}
         <div className="flex-1 min-h-0 relative">
-          {/* Pixel-Art Scenic Background */}
-          <div
-            className="absolute inset-0 bg-cover bg-center pointer-events-none transition-all duration-500"
-            style={{ backgroundImage: `url('${activeBgImage}')` }}
+          {/* Décor : oasis dorée ou cour de mosquée (SVG dessiné, aucun être vivant) + motif géométrique */}
+          <img
+            src={activeTab === 'competition' ? bgCompetition : bgTraining}
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 h-full w-full object-cover pointer-events-none"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#1a1008]/55 via-[#fbf7ee]/45 to-[#1a1008]/65 pointer-events-none" />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(10,20,16,0.5),rgba(10,20,16,0.25)_45%,rgba(10,20,16,0.6))] pointer-events-none" />
+          <div
+            className="absolute inset-0 opacity-[0.08] pointer-events-none"
+            style={{
+              backgroundImage:
+                "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23f4d06f' stroke-width='1.2'%3E%3Cpath d='M48 8 L58 38 L88 48 L58 58 L48 88 L38 58 L8 48 L38 38 Z'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3C/g%3E%3C/svg%3E\")",
+              backgroundSize: '96px 96px'
+            }}
+          />
           <div className="absolute inset-0 overflow-y-auto">
           {/* ===================================================== */}
           {/* TAB 1 : HOME (Apprentissage / Compétition medallions) */}
@@ -754,7 +748,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
 
               {/* Multijoueur (web uniquement) */}
               {onOpenMultiplayer && (
-                <HomeTile tone="cedar" icon={<Users className="w-5 h-5" />} title={ui.homeMultiTitle} desc={ui.homeMultiDesc} onClick={onOpenMultiplayer} />
+                <HomeTile tone="cedar" icon={<House className="w-5 h-5" />} title={ui.homeMultiTitle} desc={ui.homeMultiDesc} onClick={onOpenMultiplayer} />
               )}
 
               {/* Panneau Parchemin Encadré de Bois : Meilleur Score */}
@@ -1014,10 +1008,30 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
                 )}
               </div>
 
+              {/* Jokers (50:50) — entraînement */}
+              {!hasSubmitted && (
+                <div className="flex items-center justify-center gap-2">
+                  <button
+                    onClick={useFiftyTrain}
+                    disabled={jokers.fifty <= 0 || trainHidden.length > 0}
+                    title={jokerLabels.fiftyDesc}
+                    className={`px-3 py-1.5 rounded-xl border-2 text-xs font-black font-cinzel transition-all ${
+                      jokers.fifty > 0 && trainHidden.length === 0
+                        ? 'bg-[#e9a13b] hover:bg-[#f0ad4e] border-[#6e350d] text-[#2b180b] shadow-[0_2px_0_#6e350d] cursor-pointer'
+                        : 'bg-black/25 border-[#3a2312]/50 text-[#9c8a72] cursor-not-allowed'
+                    }`}
+                  >
+                    🪔 {jokerLabels.fifty} · {jokers.fifty}
+                  </button>
+                </div>
+              )}
+
               {/* 2x2 Colored Answer Grid (when unanswered) OR Clean Result Card (when answered) */}
               {!hasSubmitted ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  {shuffledTrainOptions.map(({ text, origIdx }, displayIdx) => {
+                  {shuffledTrainOptions
+                    .filter(({ origIdx }) => !trainHidden.includes(origIdx))
+                    .map(({ text, origIdx }, displayIdx) => {
                     const tileColors = [
                       'bg-[#1e6091] hover:bg-[#184e77] text-white border-[#0c2d48]',
                       'bg-[#d97c27] hover:bg-[#c46a1c] text-white border-[#6e350d]',
@@ -1197,9 +1211,39 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
                 )}
               </div>
 
+              {/* Jokers (50:50 et Temps+) — défi */}
+              <div className="flex items-center justify-center gap-2">
+                <button
+                  onClick={useFiftyComp}
+                  disabled={compFeedback || compHidden.length > 0 || jokers.fifty <= 0}
+                  title={jokerLabels.fiftyDesc}
+                  className={`px-3 py-1.5 rounded-xl border-2 text-xs font-black font-cinzel transition-all ${
+                    !compFeedback && compHidden.length === 0 && jokers.fifty > 0
+                      ? 'bg-[#e9a13b] hover:bg-[#f0ad4e] border-[#6e350d] text-[#2b180b] shadow-[0_2px_0_#6e350d] cursor-pointer'
+                      : 'bg-black/25 border-[#3a2312]/50 text-[#9c8a72] cursor-not-allowed'
+                  }`}
+                >
+                  🪔 {jokerLabels.fifty} · {jokers.fifty}
+                </button>
+                <button
+                  onClick={useTimePlusComp}
+                  disabled={compFeedback || jokers.timePlus <= 0 || timeLeft <= 0}
+                  title={jokerLabels.timePlusDesc}
+                  className={`px-3 py-1.5 rounded-xl border-2 text-xs font-black font-cinzel transition-all ${
+                    !compFeedback && jokers.timePlus > 0 && timeLeft > 0
+                      ? 'bg-[#2d6a4f] hover:bg-[#387f5e] border-[#0f291e] text-white shadow-[0_2px_0_#0f291e] cursor-pointer'
+                      : 'bg-black/25 border-[#3a2312]/50 text-[#9c8a72] cursor-not-allowed'
+                  }`}
+                >
+                  🏮 {jokerLabels.timePlus} · {jokers.timePlus}
+                </button>
+              </div>
+
               {/* 2x2 Colored Quick-Tap Grid (1-tap instant!) */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                {shuffledCompOptions.map(({ text, origIdx }, displayIdx) => {
+                {shuffledCompOptions
+                  .filter(({ origIdx }) => !compHidden.includes(origIdx))
+                  .map(({ text, origIdx }, displayIdx) => {
                   const isCorrectOpt = compFeedback && origIdx === currentCompQuiz.correctIndex;
                   const isWrongChosen = compFeedback && !compFeedback.isRight && compFeedback.chosenOrigIdx === origIdx;
                   const tileColors = [
@@ -1437,7 +1481,7 @@ export const IslamicQuizModal: React.FC<IslamicQuizModalProps> = ({
               <button
                 onClick={() => {
                   soundManager.playSelect();
-                  speechManager.stop();
+                  
                   onClose();
                 }}
                 className="w-full py-3 wood-btn wood-btn-dark wood-btn-rivets font-pixel font-black text-xs uppercase tracking-wider"

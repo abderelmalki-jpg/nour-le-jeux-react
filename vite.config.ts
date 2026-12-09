@@ -99,27 +99,9 @@ export default defineConfig(() => {
             if (id.includes('node_modules/motion') || id.includes('node_modules/lucide-react')) {
               return 'vendor-ui';
             }
-            // Découpage granulaire des chapitres et données volumineuses
-            if (id.includes('src/data/chapter1')) {
-              return 'chapter-1-data';
-            }
-            if (id.includes('src/data/chapter2')) {
-              return 'chapter-2-data';
-            }
-            if (id.includes('src/data/chapter3')) {
-              return 'chapter-3-data';
-            }
-            if (id.includes('src/data/chapter4')) {
-              return 'chapter-4-data';
-            }
-            if (id.includes('src/data/chapter5')) {
-              return 'chapter-5-data';
-            }
-            if (id.includes('src/data/islamicQuizzes') || id.includes('src/data/knowledge')) {
+            // Découpage granulaire des données volumineuses
+            if (id.includes('src/data/')) {
               return 'game-knowledge';
-            }
-            if (id.includes('src/data/locales')) {
-              return 'locales-data';
             }
             if (id.includes('src/i18n/')) {
               return 'i18n-data';

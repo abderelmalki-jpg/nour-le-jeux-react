@@ -1,0 +1,144 @@
+{
+  "status": "À VALIDER — validation religieuse humaine obligatoire avant fusion dans le jeu",
+  "theme": "adab",
+  "generatedAt": "2026-12-09T13:09:08.171Z",
+  "model": "gemini-2.5-flash",
+  "counts": {
+    "requested": 3,
+    "generated": 3,
+    "valid": 3,
+    "rejected": 0
+  },
+  "entries": [
+    {
+      "id": "adab_salam_famille",
+      "difficulty": "moyen",
+      "arabic": "أَفْشُوا السَّلَامَ بَيْنَكُمْ",
+      "correctIndex": 1,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon le Prophète ﷺ, quel acte contribue à répandre l'amour entre les musulmans ?",
+        "options": [
+          "Offrir des cadeaux tous les jours",
+          "Répandre la salutation (le Salam)",
+          "Parler à voix basse en public",
+          "S'asseoir toujours au premier rang"
+        ],
+        "explanation": "Le Prophète ﷺ nous a enseigné que propager le Salam en disant As-salamu 'alaykum favorise l'amour et la fraternité.",
+        "ref": "Sahih Muslim 54"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "عِدَّةُ أُمُورٍ تُحَقِّقُ الْمَحَبَّةَ بَيْنَ الْمُسْلِمِينَ، فَمَا هُوَ الْأَمْرُ الَّذِي ذَكَرَهُ النَّبِيُّ ﷺ فِي الْحَدِيثِ؟",
+        "options": [
+          "تَقْدِيمُ الْهَدَايَا يَوْمِيّاً",
+          "إِفْشَاءُ السَّلَامِ بَيْنَهُمْ",
+          "الْكَلَامُ بِصَوْتٍ هَادِئٍ",
+          "الْجُلُوسُ فِي الصَّفِّ الْأَوَّلِ"
+        ],
+        "explanation": "أَرْشَدَنَا النَّبِيُّ ﷺ إِلَى أَنَّ إِفْشَاءَ السَّلَامِ يُوطِدُ الْمَحَبَّةَ وَالْأُخُوَّةَ بَيْنَ الْمُؤْمِنِينَ.",
+        "ref": "صحيح مسلم 54"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to the Prophet ﷺ, which practice helps spread love among Muslims?",
+        "options": [
+          "Giving gifts every day",
+          "Spreading the greeting of Salam",
+          "Speaking in a whisper in public",
+          "Always sitting in the front row"
+        ],
+        "explanation": "The Prophet ﷺ taught us that spreading the greeting of As-salamu 'alaykum fosters love and brotherhood.",
+        "ref": "Sahih Muslim 54"
+      }
+    },
+    {
+      "id": "adab_voisin_bienfaisance",
+      "difficulty": "moyen",
+      "arabic": "مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ",
+      "correctIndex": 2,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Que disait le Prophète ﷺ concernant l'insistance de l'ange Jibril (Gabriel) au sujet du voisin ?",
+        "options": [
+          "Il m'a ordonné de lui donner la moitié de mes biens",
+          "Il m'a interdit de lui parler",
+          "Il n'a cessé de me le recommander au point que j'ai cru qu'il allait l'hériter",
+          "Il m'a conseillé de l'ignorer s'il est non-musulman"
+        ],
+        "explanation": "L'ange Jibril a insisté à maintes reprises sur la bienfaisance envers le voisin, montrant l'importance majeure de son droit en Islam.",
+        "ref": "Sahih al-Bukhari 6014"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "مَاذَا قَالَ النَّبِيُّ ﷺ عَنْ تَوَاتُرِ وَصِيَّةِ جِبْرِيلَ عَلَيْهِ السَّلَامُ بِالْجَارِ؟",
+        "options": [
+          "أَمَرَنِي أَنْ أُعْطِيَهُ نِصْفَ مَالِي",
+          "نَهَانِي عَنْ مَُكَلَمَتِهِ",
+          "مَا زَالَ يُوصِينِي بِهِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ",
+          "نَصَحَنِي بِتَرْكِهِ إِنْ كَانَ غَيْرَ مُسْلِمٍ"
+        ],
+        "explanation": "كَانَ جِبْرِيلُ يُكَرِّرُ الْوَصِيَّةَ بِالْجَارِ، مِمَّا يَدُلُّ عَلَى عِظَمِ حَقِّهِ فِي الْإِسْلَامِ.",
+        "ref": "صحيح البخاري 6014"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "What did the Prophet ﷺ say regarding the angel Jibril's insistence concerning the neighbor?",
+        "options": [
+          "He ordered me to give him half my wealth",
+          "He forbade me from speaking to him",
+          "He kept recommending him to me until I thought he would make him an heir",
+          "He advised me to ignore him if he is non-Muslim"
+        ],
+        "explanation": "The angel Jibril repeatedly emphasized kindness toward the neighbor, highlighting the immense importance of his rights in Islam.",
+        "ref": "Sahih al-Bukhari 6014"
+      }
+    },
+    {
+      "id": "adab_parole_bien",
+      "difficulty": "moyen",
+      "arabic": "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      "correctIndex": 0,
+      "needsVerification": false,
+      "fr": {
+        "category": "Adab & Bonnes Manières",
+        "question": "Selon un hadith authentique, que doit faire celui qui croit en Allah et au Jour Dernier lorsqu'il veut s'exprimer ?",
+        "options": [
+          "Dire une bonne parole ou se taire",
+          "Parler fort pour convaincre",
+          "Donner son avis sur tout",
+          "Attendre que les autres finissent pour contredire"
+        ],
+        "explanation": "Le Prophète ﷺ nous enseigne la maîtrise de la langue : soit on émet une parole utile et pieuse, soit on garde le silence.",
+        "ref": "Sahih al-Bukhari 6018"
+      },
+      "ar": {
+        "category": "الْأَدَبُ وَالْحِلْمُ",
+        "question": "بَحَسَبِ الْحَدِيثِ الشَّرِيفِ، مَاذَا يَنْبَغِي لِمَنْ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ أَنْ يَفْعَلَ إِذَا أَرَادَ الْكَلَامَ؟",
+        "options": [
+          "فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+          "فَلْيَرْفَعْ صَوْتَهُ لِيُسْمَعَ",
+          "فَلْيُبْدِ رَأْيَهُ فِي كُلِّ شَيْءٍ",
+          "فَلْيَنْتَظِرْ حَتَّى يُخَالِفَ غَيْرَهُ"
+        ],
+        "explanation": "أَرْشَدَنَا النَّبِيُّ ﷺ إِلَى حِفْظِ اللِّسَانِ: إِمَّا نُطْقٌ بِخَيْرٍ وَفَائِدَةٍ، أَوْ سُكُوتٌ سَالِمٌ.",
+        "ref": "صحيح البخاري 6018"
+      },
+      "en": {
+        "category": "Adab & Good Manners",
+        "question": "According to an authentic hadith, what should a person who believes in Allah and the Last Day do when they wish to speak?",
+        "options": [
+          "Speak what is good or remain silent",
+          "Speak loudly to convince others",
+          "Give their opinion on everything",
+          "Wait for others to finish so they can contradict them"
+        ],
+        "explanation": "The Prophet ﷺ taught us the etiquette of controlling the tongue: either speak something good and beneficial, or remain silent.",
+        "ref": "Sahih al-Bukhari 6018"
+      }
+    }
+  ],
+  "rejected": []
+}

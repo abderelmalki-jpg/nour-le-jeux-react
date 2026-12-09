@@ -10,14 +10,14 @@ const LAST_SESSION_HOUR_KEY = 'nour_last_session_hour';
 const REMINDER_ID = 1001;
 
 const REMINDER_TITLES = [
-  'L’histoire d’Othmân continue 🌙',
-  'Une page de lumière ✨',
-  'Le village t’attend, Othmân 🌾'
+  'Le quiz de l’Adab t’attend 🌙',
+  'Une question de lumière ✨',
+  'Un quiz en famille ? 📖'
 ];
 const REMINDER_BODIES = [
-  'Quelques minutes suffisent pour lire la suite.',
-  'Que va choisir Othmân aujourd’hui ?',
-  'Un moment calme en famille : une scène à lire ensemble.'
+  'Quelques questions suffisent pour progresser.',
+  'Défie ta famille avec un code de partie !',
+  'Un moment calme : quelques questions d’Adab ensemble.'
 ];
 
 export const isNotificationsSupported = (): boolean =>

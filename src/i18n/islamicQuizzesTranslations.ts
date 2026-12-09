@@ -2,6 +2,7 @@ import { IslamicQuizQuestion } from '../types';
 import { ISLAMIC_QUIZZES } from '../data/islamicQuizzes';
 import { QUIZ_BANK_PART_1, TrilingualQuizEntry } from '../data/quizBank/bankPart1';
 import { QUIZ_BANK_PART_2 } from '../data/quizBank/bankPart2';
+import { QUIZ_BANK_ADAB } from '../data/quizBank/adabBank';
 
 interface QuizLocalePatch {
   question: string;
@@ -410,12 +411,13 @@ export type LocalizedIslamicQuizQuestion = Omit<IslamicQuizQuestion, 'category'>
   category: string;
 };
 
-const ALL_BANK_ENTRIES: TrilingualQuizEntry[] = [...QUIZ_BANK_PART_1, ...QUIZ_BANK_PART_2];
+const ALL_BANK_ENTRIES: TrilingualQuizEntry[] = [...QUIZ_BANK_ADAB, ...QUIZ_BANK_PART_1, ...QUIZ_BANK_PART_2];
 
 // Normalise les anciens thèmes des 18 questions historiques dans les 8 grands thèmes unifiés
 function normalizeLegacyCategory(cat: string, language: string): string {
   const c = cat.toLowerCase();
   if (language === 'ar') {
+    if (c.includes('أدب') || c.includes('حلم') || c.includes('سلوك') || c.includes('معاشر')) return 'الْأَدَبُ وَالْحِلْمُ';
     if (c.includes('صلاة') || c.includes('عباد')) return 'الصَّلَاةُ وَالطَّهَارَةُ';
     if (c.includes('إيمان') || c.includes('أركان') || c.includes('عقيد')) return 'الْعَقِيدَةُ وَالتَّوْحِيدُ';
     if (c.includes('قرآن') || c.includes('سور')) return 'الْقُرْآنُ وَالسُّوَرُ';
@@ -425,6 +427,7 @@ function normalizeLegacyCategory(cat: string, language: string): string {
     return 'الْأَخْلَاقُ وَالْأَذْكَارُ';
   }
   if (language === 'en') {
+    if (c.includes('adab') || c.includes('behaviour') || c.includes('conduct') || c.includes('hilm') || c.includes('self') || c.includes('manners')) return 'Adab & Good Manners';
     if (c.includes('prayer') || c.includes('worship')) return 'Prayer & Purification';
     if (c.includes('pillar') || c.includes('faith') || c.includes('creed')) return 'Creed & Tawhīd';
     if (c.includes('quran') || c.includes('surah')) return 'Quran & Surahs';
@@ -433,6 +436,7 @@ function normalizeLegacyCategory(cat: string, language: string): string {
     if (c.includes('prophet') || c.includes('history')) return 'Prophets & Messengers';
     return 'Manners & Adhkār';
   }
+  if (c.includes('adab') || c.includes('comportement') || c.includes('hilm') || c.includes('maîtrise')) return 'Adab & Bonnes Manières';
   if (c.includes('prière') || c.includes('adoration')) return 'Prière & Purification';
   if (c.includes('pilier') || c.includes('foi') || c.includes('croyance')) return 'Croyance & Tawhîd';
   if (c.includes('coran') || c.includes('sourate')) return 'Coran & Sourates';

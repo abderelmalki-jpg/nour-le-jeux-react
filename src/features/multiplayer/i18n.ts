@@ -1,10 +1,10 @@
 import type { QuizLang } from './questions';
 
 const fr = {
-  title: 'Jouer à plusieurs',
-  subtitle: 'Défie ta famille et tes amis sur les questions de Nour.',
+  title: 'Le Quiz sur l’Adab',
+  subtitle: 'Joue en famille : 2 à 10 joueurs dans un salon privé, avec un code de partie.',
   yourName: 'Ton pseudo',
-  namePlaceholder: 'Ex. Othmân',
+  namePlaceholder: 'Ex. Amine',
   chooseAvatar: 'Ton avatar',
   create: 'Créer une partie',
   orJoin: 'ou rejoins une partie',
@@ -63,10 +63,10 @@ const fr = {
 export type MpTexts = typeof fr;
 
 const en: MpTexts = {
-  title: 'Play together',
-  subtitle: 'Challenge your family and friends on Nour’s questions.',
+  title: 'The Adab Quiz',
+  subtitle: 'Play as a family: 2 to 10 players in a private room with a game code.',
   yourName: 'Your nickname',
-  namePlaceholder: 'e.g. Othman',
+  namePlaceholder: 'e.g. Amine',
   chooseAvatar: 'Your avatar',
   create: 'Create a game',
   orJoin: 'or join a game',
@@ -123,10 +123,10 @@ const en: MpTexts = {
 };
 
 const ar: MpTexts = {
-  title: 'اللعب مع الآخرين',
-  subtitle: 'تحدَّ عائلتك وأصدقاءك في أسئلة «نور».',
+  title: 'لُعْبَةُ الْأَدَبِ',
+  subtitle: 'الْعَبْ مَعَ الْعَائِلَةِ : مِنْ 2 إِلَى 10 لَاعِبِينَ فِي غُرْفَةٍ خُصُوصِيَّةٍ بِرَمْزِ لُعْبَةٍ.',
   yourName: 'اسمك المستعار',
-  namePlaceholder: 'مثال: عثمان',
+  namePlaceholder: 'مثال: أمين',
   chooseAvatar: 'صورتك الرمزية',
   create: 'إنشاء لعبة',
   orJoin: 'أو انضمّ إلى لعبة',

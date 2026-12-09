@@ -1,116 +1,86 @@
 import React, { useState } from 'react';
 import Navbar from './Navbar';
 import HeroSection from './HeroSection';
-import { GameplayVideoSection } from './GameplayVideoSection';
-import ChaptersRoadmap from './ChaptersRoadmap';
+import HowToPlaySection from './HowToPlaySection';
+import ThemesSection from './ThemesSection';
 import FamilySection from './FamilySection';
 import CreatorLetterSection from './CreatorLetterSection';
-import GameplayMechanics from './GameplayMechanics';
 import FaqSection from './FaqSection';
-import MobileStickyBar from './MobileStickyBar';
 import Footer from './Footer';
-import GameViewerModal from './GameViewerModal';
+import MobileStickyBar from './MobileStickyBar';
 import { TesterFeedbackForm } from './TesterFeedbackForm';
-import { MessageSquare, Play, Sparkles, Download } from 'lucide-react';
-import { APK_DOWNLOAD_URL } from '../../data/gameData';
-import { trackPlayGameClick, trackApkDownloadClick } from '../../utils/analytics';
+import { MessageSquare, Play, Sparkles } from 'lucide-react';
+import { trackPlayGameClick } from '../../utils/analytics';
 import { useLanguage } from '../../context/LanguageContext';
-import { useTheme } from '../../context/ThemeContext';
 
 interface LandingPageProps {
   onLaunchGame: () => void;
 }
 
 const LandingPageContent: React.FC<LandingPageProps> = ({ onLaunchGame }) => {
-  const [isGameModalOpen, setIsGameModalOpen] = useState(false);
   const [showFeedback, setShowFeedback] = useState(false);
   const { t } = useLanguage();
-  const { isParchment } = useTheme();
 
-  // Directly launch the interactive book
   const handleOpenGame = () => {
     onLaunchGame();
   };
 
-  const handleScrollToVideo = () => {
-    const el = document.getElementById('gameplay-video');
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
-    <div id="landing-page-root" className={`landing-page-root min-h-screen font-sans selection:bg-[#d4af37]/30 selection:text-[#ffd700] transition-colors duration-300 ${
-      isParchment ? 'bg-[#f6ebd7] text-[#2b2118]' : 'bg-[#0a080e] text-[#f5efe6]'
-    }`}>
-      
-      {/* 1. Top Unified Navigation (AC Mirage Inspired Gilded Border) */}
+    <div id="landing-page-root" className="landing-page-root min-h-screen font-sans selection:bg-[#d4af37]/30 selection:text-[#ffd700] bg-[#0a080e] text-[#f5efe6]">
+
+      {/* Navigation */}
       <Navbar onOpenGame={handleOpenGame} />
 
-      {/* Main Content Sections */}
       <main>
-        {/* 1. Hero Section */}
-        <HeroSection 
-          onOpenGame={handleOpenGame} 
-          onScrollToVideo={handleScrollToVideo}
-        />
+        {/* 1. Hero : promesse quiz familial multijoueur */}
+        <HeroSection onOpenGame={handleOpenGame} />
 
-        <GameplayVideoSection onOpenGame={handleOpenGame} />
+        {/* 2. Comment jouer (salon privé, code, 2-10 joueurs) */}
+        <HowToPlaySection onOpenGame={handleOpenGame} />
 
-        <GameplayMechanics />
+        {/* 3. Les thèmes : Adab en tête, 8 grands thèmes sourcés */}
+        <ThemesSection onOpenGame={handleOpenGame} />
 
-        <ChaptersRoadmap onOpenGame={handleOpenGame} />
-
+        {/* 4. Pour les familles */}
         <FamilySection onOpenGame={handleOpenGame} />
 
+        {/* 5. Mot du concepteur : la réorientation expliquée */}
         <CreatorLetterSection onOpenGame={handleOpenGame} />
 
+        {/* 6. FAQ */}
         <FaqSection />
 
-        {/* 12. Pre-Footer Closing Call To Action */}
-        <section className="py-12 bg-gradient-to-b from-[#150f1b] via-[#100b16] to-[#0a080e] border-t border-[#d4af37]/30 relative overflow-hidden text-center">
-          <div className="absolute inset-0 bg-radial-[circle_at_50%_50%] from-[#e5c158]/10 via-transparent to-transparent pointer-events-none" />
-          
+        {/* 7. Dernier appel */}
+        <section className="py-12 bg-gradient-to-b from-[#0d2129] via-[#0a1a20] to-[#0a080e] border-t border-[#d4af37]/30 relative overflow-hidden text-center">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(244,208,111,0.08),transparent_60%)] pointer-events-none" />
+
           <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10 space-y-7">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1b1510] border border-[#d4af37]/50 text-[#ffd700] text-xs font-cinzel font-bold tracking-wider shadow-[0_0_20px_rgba(212,175,55,0.2)]">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0d2b33] border border-[#d4af37]/50 text-[#ffd700] text-xs font-cinzel font-bold tracking-wider shadow-[0_0_20px_rgba(212,175,55,0.2)]">
               <Sparkles className="w-4 h-4 text-[#ffd700]" />
               {t.preFooter.badge}
             </span>
-            
+
             <h2 className="font-cinzel text-3xl sm:text-5xl font-black text-[#fbf6ec] tracking-wide">
               {t.preFooter.title}
             </h2>
-            
+
             <p className="text-[#d8c29d] text-base sm:text-lg max-w-2xl mx-auto font-sans leading-relaxed">
               {t.preFooter.description}
             </p>
-            
-            {/* CTA Buttons */}
-            <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+
+            <div className="pt-2">
               <button
                 onClick={() => {
                   trackPlayGameClick('pre_footer_cta');
                   handleOpenGame();
                 }}
-                className="w-full sm:w-auto px-8 py-4.5 rounded-2xl bg-gradient-to-r from-[#e5c158] via-[#ffd700] to-[#c59b27] text-stone-950 font-cinzel font-black text-base sm:text-lg tracking-wider shadow-[0_0_35px_rgba(229,193,88,0.5)] hover:shadow-[0_0_55px_rgba(229,193,88,0.85)] hover:scale-105 active:scale-95 transition-all cursor-pointer flex items-center justify-center gap-3 ring-2 ring-[#ffd700]/70"
+                className="px-8 py-4.5 rounded-2xl bg-gradient-to-r from-[#e5c158] via-[#ffd700] to-[#c59b27] text-stone-950 font-cinzel font-black text-base sm:text-lg tracking-wider shadow-[0_0_35px_rgba(229,193,88,0.5)] hover:shadow-[0_0_55px_rgba(229,193,88,0.85)] hover:scale-105 active:scale-95 transition-all cursor-pointer inline-flex items-center justify-center gap-3 ring-2 ring-[#ffd700]/70"
               >
                 <Play className="w-5 h-5 sm:w-6 sm:h-6 fill-stone-950" />
                 <span>{t.preFooter.ctaPlay}</span>
               </button>
-
-              <a
-                href={APK_DOWNLOAD_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackApkDownloadClick('pre_footer')}
-                className="w-full sm:w-auto px-6 py-4 rounded-2xl bg-[#13221b] hover:bg-[#1b3227] border border-emerald-400/60 text-emerald-200 font-cinzel font-bold text-sm tracking-wide shadow-[0_0_20px_rgba(16,185,129,0.25)] hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2.5 cursor-pointer"
-              >
-                <Download className="w-4 h-4 text-emerald-400" />
-                <span>{t.preFooter.downloadApk}</span>
-              </a>
             </div>
 
-            {/* Reassuring micro-copy */}
             <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-[#d8c29d]/80 pt-2 font-cinzel">
               <span>{t.preFooter.benefit1}</span>
               <span>{t.preFooter.benefit2}</span>
@@ -141,18 +111,11 @@ const LandingPageContent: React.FC<LandingPageProps> = ({ onLaunchGame }) => {
         </section>
       </main>
 
-      {/* 15. Footer */}
+      {/* Pied de page */}
       <Footer onOpenGame={handleOpenGame} />
 
-      {/* 16. Mobile Sticky Floating CTA Bar */}
+      {/* Barre collante mobile */}
       <MobileStickyBar onOpenGame={handleOpenGame} />
-
-      {/* 17. Live Playable Game Modal (Fallback or Standalone preview) */}
-      <GameViewerModal
-        isOpen={isGameModalOpen}
-        onClose={() => setIsGameModalOpen(false)}
-      />
-
     </div>
   );
 };
