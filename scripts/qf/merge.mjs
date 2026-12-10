@@ -82,6 +82,7 @@ if (!lotFiles.length) {
 
 const accepted = [];
 const rejected = [];
+function remember(q) { if (q) existingQuestions.push(q); }
 for (const f of lotFiles) {
   let lot;
   try { lot = JSON.parse(readFileSync(path.join(VALIDATED, f), 'utf8')); }
@@ -96,6 +97,7 @@ for (const f of lotFiles) {
     const dup = duplicateOf(e.fr?.question || '');
     if (dup.r > 0.82) errs.push(`doublon (${Math.round(dup.r * 100)}%) avec une question existante`);
     if (errs.length) { rejected.push({ file: f, id: e.id, reason: errs.join(' ; ') }); continue; }
+    remember(e.fr?.question);
     accepted.push(e);
   }
 }
@@ -115,14 +117,22 @@ for (const e of accepted) {
   const prefix = Object.keys(PREFIX_LABEL).find((p) => e.id?.startsWith(p)) || 'mn';
   idCounter[prefix] = (idCounter[prefix] || themeCounters[prefix] || 0) + 1;
   const id = `${prefix}_g${idCounter[prefix]}`;
-  finalEntries.push({ ...e, id });
+  finalEntries.push({
+    id,
+    difficulty: e.difficulty,
+    arabic: e.arabic || undefined,
+    correctIndex: e.correctIndex,
+    fr: { category: e.fr.category, question: e.fr.question, options: e.fr.options, explanation: e.fr.explanation, ref: e.fr.ref },
+    ar: { category: e.ar.category, question: e.ar.question, options: e.ar.options, explanation: e.ar.explanation, ref: e.ar.ref },
+    en: { category: e.en.category, question: e.en.question, options: e.en.options, explanation: e.en.explanation, ref: e.en.ref },
+  });
 }
 
 console.log(`Lots validés : ${lotFiles.length} · questions acceptées : ${accepted.length} · rejetées : ${rejected.length}`);
 for (const r of rejected) console.log(`  ⛔ ${r.file}${r.id ? ` [${r.id}]` : ''} : ${r.reason}`);
 if (!accepted.length) process.exit(0);
 
-const tsBody = finalEntries.map((e) => JSON.stringify(e, null, 2).replace(/"([^"]+)":/g, '$1:').replace(/'/g, "\\'")).join(',\n');
+const tsBody = finalEntries.map((e) => JSON.stringify(e, null, 2).replace(/"([^"]+)":/g, '$1:')).join(',\n');
 const bank3Content = `// ═══════════════════════════════════════════════════════════════════════
 // Banque PART 3 — questions générées par la NOUR Question Factory puis
 // VALIDÉES religieusement par le propriétaire (scratch/qf/validated/).

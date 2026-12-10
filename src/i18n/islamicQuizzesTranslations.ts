@@ -2,6 +2,7 @@ import { IslamicQuizQuestion } from '../types';
 import { ISLAMIC_QUIZZES } from '../data/islamicQuizzes';
 import { QUIZ_BANK_PART_1, TrilingualQuizEntry } from '../data/quizBank/bankPart1';
 import { QUIZ_BANK_PART_2 } from '../data/quizBank/bankPart2';
+import { QUIZ_BANK_PART_3 } from '../data/quizBank/bankPart3';
 import { QUIZ_BANK_ADAB } from '../data/quizBank/adabBank';
 
 interface QuizLocalePatch {
@@ -411,7 +412,7 @@ export type LocalizedIslamicQuizQuestion = Omit<IslamicQuizQuestion, 'category'>
   category: string;
 };
 
-const ALL_BANK_ENTRIES: TrilingualQuizEntry[] = [...QUIZ_BANK_ADAB, ...QUIZ_BANK_PART_1, ...QUIZ_BANK_PART_2];
+const ALL_BANK_ENTRIES: TrilingualQuizEntry[] = [...QUIZ_BANK_ADAB, ...QUIZ_BANK_PART_1, ...QUIZ_BANK_PART_2, ...QUIZ_BANK_PART_3];
 
 // Normalise les anciens thèmes des 18 questions historiques dans les 8 grands thèmes unifiés
 function normalizeLegacyCategory(cat: string, language: string): string {

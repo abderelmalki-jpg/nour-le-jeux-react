@@ -81,7 +81,7 @@ NOUR est un quiz islamique éducatif destiné aux enfants dès 7 ans, aux parent
 • Monte en niveau : de Curieux à Gardien du savoir.
 • Débloque des succès et profite du bonus quotidien.
 
-🌙 PLUS DE 150 QUESTIONS SUR L'ISLAM
+🌙 PLUS DE 1000 QUESTIONS SUR L'ISLAM
 Adab et bonnes manières, croyance et Tawhîd, Coran et sourates, prière et purification, jeûne, Zakât et Hajj, vie du Prophète ﷺ, prophètes et messagers, compagnons, éthique et invocations.
 
 L'adab occupe une place centrale dans NOUR : respecter ses parents, maîtriser sa colère, être patient et agir avec bonté. Chaque réponse est accompagnée d'explications et de références pour apprendre au-delà du jeu.
@@ -169,7 +169,7 @@ quiz,islam,adab,coran,hadith,famille,musulman,educatif,enfant,arabe,ramadan,prie
 • ارتقِ بالمستويات: من المبتدئ إلى حافظ العلم.
 • افتح النجاحات واستفد من مكافأة اليوم.
 
-🌙 أكثر من 150 سؤالًا عن الإسلام
+🌙 أكثر من 1000 سؤالًا عن الإسلام
 الأدب وحسن الخلق، العقيدة والتوحيد، القرآن والسور، الصلاة والطهارة، الصيام والزكاة والحج، السيرة النبوية، الأنبياء والرسل، الصحابة، الأخلاق والأذكار.
 
 الأدب في قلب نُور: بر الوالدين، ضبط الغضب، الصبر، والإحسان. كل إجابة معها شرح ومصدر لتتعلم أكثر من مجرد لعبة.
@@ -251,7 +251,7 @@ NOUR is an educational Islamic quiz for children aged 7+, parents and the whole 
 • Level up: from Curious to Guardian of Knowledge.
 • Unlock achievements and enjoy the daily bonus.
 
-🌙 OVER 150 QUESTIONS ABOUT ISLAM
+🌙 OVER 1000 QUESTIONS ABOUT ISLAM
 Adab & good manners, creed & Tawhīd, Quran & surahs, prayer & purification, fasting, Zakāt & Hajj, life of the Prophet ﷺ, prophets & messengers, companions, ethics & supplications.
 
 The adab is at the heart of NOUR: honouring your parents, controlling your anger, being patient and kind. Every answer comes with an explanation and a reference, so you learn beyond the game.

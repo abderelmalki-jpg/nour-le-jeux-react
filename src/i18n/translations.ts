@@ -143,11 +143,11 @@ export const translations: Record<Language, Translations> = {
       title: 'NOUR — Le Quiz sur l’Adab',
       titleLine: 'Les bonnes manières de l’islam, en question',
       description:
-        'Un quiz familial multijoueur : 2 à 10 joueurs dans un salon privé avec un code de partie. Plus de 150 questions trilingues sur l’adab et les connaissances islamiques, avec les références du Coran et de la Sunnah citées à chaque réponse.',
+        'Un quiz familial multijoueur : 2 à 10 joueurs dans un salon privé avec un code de partie. Plus de 1000 questions trilingues sur l’adab et les connaissances islamiques, avec les références du Coran et de la Sunnah citées à chaque réponse.',
       ctaPlay: 'Jouer en famille',
       ctaMulti: 'Créer un salon privé',
       feature1: 'Multijoueur 2–10 joueurs',
-      feature2: '150+ questions sourcées',
+      feature2: '1000+ questions sourcées',
       feature3: 'Français · العربية · English',
       downloadApk: 'Application Android (APK)',
       playOnline: 'Jouer dans le navigateur',
@@ -210,7 +210,7 @@ export const translations: Record<Language, Translations> = {
         },
         {
           q: 'Combien de questions contient le jeu ?',
-          a: 'Plus de 150 questions trilingues (français, arabe, anglais) : le thème « Adab & Bonnes Manières » avec 30 questions dédiées, puis 8 grands thèmes (Croyance, Coran, Prière, Piliers, Vie du Prophète ﷺ, Prophètes, Compagnons, Éthique).'
+          a: 'Plus de 1000 questions trilingues (français, arabe, anglais) : le thème « Adab & Bonnes Manières » avec 30 questions dédiées, puis 8 grands thèmes (Croyance, Coran, Prière, Piliers, Vie du Prophète ﷺ, Prophètes, Compagnons, Éthique).'
         },
         {
           q: 'Les réponses sont-elles fiables ?',
@@ -274,7 +274,7 @@ export const translations: Record<Language, Translations> = {
     },
     mobileSticky: {
       title: 'NOUR — Le Quiz sur l’Adab',
-      subtitle: 'Multijoueur familial · 150+ questions · 3 langues',
+      subtitle: 'Multijoueur familial · 1000+ questions · 3 langues',
       cta: 'Jouer'
     }
   },
@@ -298,11 +298,11 @@ export const translations: Record<Language, Translations> = {
       title: 'NOUR — The Adab Quiz',
       titleLine: 'Islamic good manners, one question at a time',
       description:
-        'A family multiplayer quiz: 2 to 10 players in a private room with a game code. 150+ trilingual questions on adab and Islamic knowledge, with Quran and Sunnah references cited for every answer.',
+        'A family multiplayer quiz: 2 to 10 players in a private room with a game code. 1000+ trilingual questions on adab and Islamic knowledge, with Quran and Sunnah references cited for every answer.',
       ctaPlay: 'Play as a family',
       ctaMulti: 'Create a private room',
       feature1: 'Multiplayer 2–10 players',
-      feature2: '150+ sourced questions',
+      feature2: '1000+ sourced questions',
       feature3: 'Français · العربية · English',
       downloadApk: 'Android app (APK)',
       playOnline: 'Play in the browser',
@@ -365,7 +365,7 @@ export const translations: Record<Language, Translations> = {
         },
         {
           q: 'How many questions does the game contain?',
-          a: 'Over 150 trilingual questions (French, Arabic, English): the “Adab & Good Manners” theme with 30 dedicated questions, then 8 major themes (Creed, Quran, Prayer, Pillars, Life of the Prophet ﷺ, Prophets, Companions, Ethics).'
+          a: 'Over 1000 trilingual questions (French, Arabic, English): the “Adab & Good Manners” theme with 30 dedicated questions, then 8 major themes (Creed, Quran, Prayer, Pillars, Life of the Prophet ﷺ, Prophets, Companions, Ethics).'
         },
         {
           q: 'Are the answers reliable?',
@@ -429,7 +429,7 @@ export const translations: Record<Language, Translations> = {
     },
     mobileSticky: {
       title: 'NOUR — The Adab Quiz',
-      subtitle: 'Family multiplayer · 150+ questions · 3 languages',
+      subtitle: 'Family multiplayer · 1000+ questions · 3 languages',
       cta: 'Play'
     }
   },

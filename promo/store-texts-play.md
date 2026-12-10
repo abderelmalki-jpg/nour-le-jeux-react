@@ -48,7 +48,7 @@ DÉFIS RAPIDES : 2 MINUTES
 - Monte en niveau : de Curieux à Gardien du savoir.
 - Débloque des succès et profite du bonus quotidien.
 
-PLUS DE 150 QUESTIONS SUR L'ISLAM
+PLUS DE 1000 QUESTIONS SUR L'ISLAM
 Neuf grands thèmes pour apprendre et réviser :
 - Adab et bonnes manières : respect, patience, douceur, bonté et comportement envers les autres.
 - Croyance et Tawhîd.
@@ -137,7 +137,7 @@ Joue, apprends et partage tes connaissances en famille !
 - ارتقِ بالمستويات: من المبتدئ إلى حافظ العلم.
 - افتح النجاحات واستفد من مكافأة اليوم.
 
-أكثر من 150 سؤالًا عن الإسلام
+أكثر من 1000 سؤالًا عن الإسلام
 تسعة مواضيع كبرى للتعلّم والمراجعة:
 - الأدب وحسن الخلق: الاحترام، الصبر، الرفق، الإحسان والسلوك مع الآخرين.
 - العقيدة والتوحيد.
@@ -220,7 +220,7 @@ STARS, LEVELS AND ACHIEVEMENTS
 - Level up: from Curious to Guardian of Knowledge.
 - Unlock achievements and enjoy the daily bonus.
 
-OVER 150 QUESTIONS ABOUT ISLAM
+OVER 1000 QUESTIONS ABOUT ISLAM
 Nine major themes to learn and revise:
 - Adab & good manners: respect, patience, gentleness, kindness and behaviour towards others.
 - Creed & Tawhid.
