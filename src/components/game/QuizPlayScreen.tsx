@@ -207,7 +207,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
             <Home className="h-5 w-5" />
           </button>
           <Bar pct={((idx + (revealed ? 1 : 0)) / questions.length) * 100} className="flex-1" />
-          <span className="n-pill !px-3 tabular-nums">{idx + 1} / {questions.length}</span>
+          <span className="n-pill !px-3 tabular-nums" dir="ltr">{idx + 1} / {questions.length}</span>
         </div>
         <p className="mt-1 shrink-0 text-center text-[11px] font-bold text-[#ffe9a8] drop-shadow">{heading}</p>
 
