@@ -9,6 +9,7 @@ import { addStars, consumeJoker, loadJokers, recordAnswer, recordGame } from '..
 import { recordPlayerGame, saveCompletedQuizId, submitLeaderboardScore, touchQuizStreak } from '../../utils/quizLeaderboard';
 import { loadPseudo, savePseudoName } from '../../utils/settings';
 import { useT, DecorBackdrop, TopBar, StarsPill, Bar, Medal } from './ui';
+import { Confetti, StarBurst, TreasureChest } from './celebrate';
 
 type Phase = 'setup' | 'playing' | 'finished';
 
@@ -43,6 +44,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
   const [correct, setCorrect] = useState(0);
   const [total, setTotal] = useState(0);
   const [combo, setCombo] = useState(0);
+  const [burst, setBurst] = useState(0);
   const [deck, setDeck] = useState<LocalizedIslamicQuizQuestion[]>([]);
   const [cursor, setCursor] = useState(0);
   const [feedback, setFeedback] = useState<{ delta: number; isRight: boolean; chosen: number } | null>(null);
@@ -105,6 +107,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
     recordAnswer(right);
     if (right) {
       soundManager.playQuizSuccess();
+      setBurst((b) => b + 1);
       saveCompletedQuizId(q.id);
       const ratio = Math.max(0, 1 - elapsed / SPEED_WINDOW_MS);
       const base = Math.round(MIN_PTS + ratio * (MAX_PTS - MIN_PTS));
@@ -158,6 +161,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
         <div className="relative mx-auto flex min-h-full w-full max-w-md flex-col items-center justify-center gap-4 px-5 py-6 text-center">
           <span className="n-glow"><Medal tone="gold" size="h-24 w-24"><Trophy className="h-12 w-12" /></Medal></span>
           <span className="n-ribbon n-rise">{t.timeUp}</span>
+          <TreasureChest points={summary.score} label={t.score} />
           <div className="grid w-full max-w-xs grid-cols-2 gap-3 n-rise [animation-delay:100ms]">
             <div className="n-card p-3">
               <p className="text-xs font-extrabold uppercase tracking-wide text-[#a2762c]">{t.score}</p>
@@ -192,6 +196,8 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
   return (
     <div dir={dir} className="n-screen n-root select-none">
       <DecorBackdrop name="arche-parchemin" pos="50% 40%" />
+      <Confetti burst={burst} count={40} />
+      <StarBurst burst={burst} />
 
       {/* ── Avant le défi : règles ── */}
       {phase === 'setup' && (

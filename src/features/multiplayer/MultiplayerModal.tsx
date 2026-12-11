@@ -12,6 +12,7 @@ import { QUESTION_BY_ID, pickQuestionIds, toQuizLang } from './questions';
 import { createRoom, joinRoom, leaveRoom, normalizeCode, rematch, sanitizePseudo, setReady, setRoomSettings, startGame, submitAnswer } from './roomService';
 import { MpError, PlayerDoc, type RoomDoc } from './types';
 import { DecorBackdrop, Medal, useT, type DecorName } from '../../components/game/ui';
+import { Confetti, PodiumReveal, StarBurst, TreasureChest } from '../../components/game/celebrate';
 
 interface Props {
   onClose: () => void;
@@ -538,6 +539,15 @@ function Game({ code, L, lang, session, me, activeUids }: {
   const reveal = isReveal ? room.reveal : null;
   const timeUp = room.status === 'question' && remaining <= 0;
   const gain = reveal ? reveal.gains[uid] ?? 0 : 0;
+  const [burst, setBurst] = useState(0);
+  const lastBurstKey = useRef('');
+  useEffect(() => {
+    if (!reveal || gain <= 0) return;
+    const key = `${room.round}-${room.qIndex}`;
+    if (lastBurstKey.current === key) return;
+    lastBurstKey.current = key;
+    setBurst((b) => b + 1);
+  }, [reveal, gain, room.round, room.qIndex]);
 
   const answer = async (choice: number) => {
     if (myChoice !== null || room.status !== 'question' || timeUp) return;
@@ -554,6 +564,8 @@ function Game({ code, L, lang, session, me, activeUids }: {
 
   return (
     <>
+      <Confetti burst={burst} count={40} />
+      <StarBurst burst={burst} />
       <div className="flex items-center gap-3">
         <span className="n-pill flex-1 justify-center text-sm sm:text-base">
           {L.question} {room.qIndex + 1} {L.of} {room.questionIds.length}
@@ -675,6 +687,7 @@ function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
 
   return (
     <>
+      <Confetti burst={1} count={90} />
       <div className="n-card n-rise flex flex-col items-center gap-3 p-4">
         <Medal tone="gold" size="h-16 w-16"><Trophy className="h-8 w-8" /></Medal>
         {ranked[0] && (
@@ -682,20 +695,9 @@ function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
             {L.winner} : {ranked[0].avatar} {ranked[0].pseudo}
           </p>
         )}
-        <div className="flex w-full items-end justify-center gap-2 pt-1">
-          {order.map((idx) => {
-            const p = podium[idx];
-            return (
-              <div key={p.uid} className="flex w-1/3 max-w-[8rem] flex-col items-center gap-1">
-                <span className="grid h-12 w-12 place-items-center rounded-full bg-white text-2xl shadow-[0_2px_6px_rgba(60,35,5,0.3)]">{p.avatar}</span>
-                <span className="w-full truncate text-center text-sm font-extrabold">{p.pseudo}</span>
-                <span className="text-xs font-bold text-[#8a6d45] tabular-nums">{p.score} {L.pts}</span>
-                <div className={`flex w-full items-start justify-center rounded-t-xl border-2 border-white/70 bg-gradient-to-b pt-1 text-xl font-extrabold text-[#3b2a14] shadow-[0_4px_10px_rgba(60,35,5,0.3)] ${PODIUM[idx]} ${heights[idx]}`}>
-                  {idx + 1}
-                </div>
-              </div>
-            );
-          })}
+        <PodiumReveal rows={podium.map((p) => ({ pseudo: p.pseudo, symbol: p.avatar, score: p.score }))} />
+        <div className="flex flex-col items-center gap-1 pt-2">
+          <TreasureChest points={players.find((p) => p.uid === uid)?.score ?? 0} label={L.pts} />
         </div>
       </div>
 

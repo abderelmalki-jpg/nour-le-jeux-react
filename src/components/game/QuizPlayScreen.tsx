@@ -10,6 +10,7 @@ import {
 import { saveCompletedQuizId, touchQuizStreak } from '../../utils/quizLeaderboard';
 import { levelQuestions, themePool, thematicQuestions, ADVENTURES, type PlayConfig } from '../../data/adventures';
 import { useT, DecorBackdrop, Bar } from './ui';
+import { Confetti, StarBurst, TreasureChest } from './celebrate';
 
 interface QuizPlayScreenProps {
   config: PlayConfig;
@@ -49,6 +50,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [revealed, setRevealed] = useState(false);
+  const [burst, setBurst] = useState(0);
   const [correctCount, setCorrectCount] = useState(0);
   const [hidden, setHidden] = useState<number[]>([]);
   const [jokers, setJokers] = useState(loadJokers);
@@ -72,6 +74,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
       setCorrectCount(correctRef.current);
       saveCompletedQuizId(q.id);
       soundManager.playQuizSuccess();
+      setBurst((b) => b + 1);
     } else {
       soundManager.playSelect();
     }
@@ -132,9 +135,11 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
       <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
         <DecorBackdrop name="esplanade-podium" pos="50% 74%" />
         <div className="n-scrim" />
+        <Confetti burst={passed ? 1 : 0} count={90} />
         <div className="relative mx-auto flex min-h-full w-full max-w-md flex-col items-center justify-center gap-4 px-5 py-6 text-center">
           <Star className="n-glow h-28 w-28 fill-[#ffd23f] text-[#fff3b0] [stroke-width:1.5]" />
           <span className="n-ribbon n-rise">{passed ? t.bravo : t.retryTitle}</span>
+          <TreasureChest points={result.stars} label={t.totalStars} />
           <p className="max-w-xs text-lg font-bold leading-snug n-on-bg">
             {(passed ? t.bravoSub : t.retrySub)(result.correct, result.total)}
           </p>
@@ -199,6 +204,8 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
   return (
     <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
       <DecorBackdrop name="salle-lecture" pos="50% 58%" />
+      <Confetti burst={burst} count={40} />
+      <StarBurst burst={burst} />
 
       <div className="relative mx-auto flex h-full w-full max-w-xl flex-col px-4 pb-3 pt-3">
         {/* Barre du haut : accueil, progression, compteur */}
