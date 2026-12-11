@@ -109,7 +109,7 @@ const fr: LandingTexts = {
       { title: 'Vraiment gratuit', text: 'Pas de publicité, pas d’achat dans le jeu, pas d’abonnement. Rien.' },
       { title: 'Sans compte', text: 'Pas d’inscription, pas d’e-mail, pas de messagerie entre joueurs.' },
       { title: 'Des sources citées', text: 'Coran et hadiths authentiques, indiqués après chaque réponse.' },
-      { title: 'Une progression qui motive', text: 'Étoiles, niveaux de Curieux à Étoile de la lumière, succès et bonus du jour.' }
+      { title: 'Une progression qui motive', text: 'Étoiles, niveaux de Curieux à Toujours étudiant, succès et bonus du jour.' }
     ],
     faqTitle: 'Encore des questions ?',
     faq: [
@@ -192,7 +192,7 @@ const en: LandingTexts = {
       { title: 'Truly free', text: 'No ads, no in-app purchases, no subscription. Nothing.' },
       { title: 'No account', text: 'No sign-up, no e-mail, no chat between players.' },
       { title: 'Sources cited', text: 'Quran and authentic hadiths, shown after every answer.' },
-      { title: 'Progress that motivates', text: 'Stars, levels from Curious to Star of Light, achievements and a daily bonus.' }
+      { title: 'Progress that motivates', text: 'Stars, levels from Curious to Forever a Student, achievements and a daily bonus.' }
     ],
     faqTitle: 'Still have questions?',
     faq: [
@@ -275,7 +275,7 @@ const ar: LandingTexts = {
       { title: 'مجاني فعلًا', text: 'بلا إعلانات، بلا مشتريات داخل اللعبة، بلا اشتراك.' },
       { title: 'بلا حساب', text: 'بلا تسجيل، بلا بريد إلكتروني، بلا محادثة بين اللاعبين.' },
       { title: 'مصادر موثّقة', text: 'القرآن والأحاديث الصحيحة، تظهر بعد كل إجابة.' },
-      { title: 'تقدّم يحفّز', text: 'نجوم، ومستويات من مبتدئ إلى نجم النور، وإنجازات ومكافأة يومية.' }
+      { title: 'تقدّم يحفّز', text: 'نجوم، ومستويات من مبتدئ إلى طالب علم دائمًا، وإنجازات ومكافأة يومية.' }
     ],
     faqTitle: 'هل لديكم أسئلة أخرى؟',
     faq: [

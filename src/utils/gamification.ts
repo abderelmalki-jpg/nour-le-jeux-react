@@ -107,14 +107,14 @@ const LEVEL_STEP_AFTER = 400;
 export const LEVEL_TITLES: Array<{ fr: string; ar: string; en: string }> = [
   { fr: 'Curieux', ar: 'مُبْتَدِئٌ', en: 'Curious' },
   { fr: 'Apprenti', ar: 'مُتَعَلِّمٌ', en: 'Apprentice' },
-  { fr: 'Petit Savant', ar: 'الطَّالِبُ الصَّغِيرُ', en: 'Little Scholar' },
-  { fr: 'Mémorisateur', ar: 'حَافِظٌ', en: 'Memorizer' },
+  { fr: 'Étudiant en herbe', ar: 'طَالِبٌ نَاشِئٌ', en: 'Budding Student' },
+  { fr: 'Assidu', ar: 'مُوَاظِبٌ', en: 'Diligent' },
   { fr: 'Chercheur', ar: 'بَاحِثٌ', en: 'Seeker' },
   { fr: 'Étudiant en science', ar: 'طَالِبُ الْعِلْمِ', en: 'Student of Knowledge' },
-  { fr: 'Sage', ar: 'حَكِيمٌ', en: 'Wise' },
-  { fr: 'Enseignant', ar: 'مُعَلِّمٌ', en: 'Teacher' },
-  { fr: 'Gardien du savoir', ar: 'حَافِظُ الْعِلْمِ', en: 'Guardian of Knowledge' },
-  { fr: 'Étoile de la lumière', ar: 'نَجْمُ النُّورِ', en: 'Star of Light' },
+  { fr: 'Persévérant', ar: 'مُثَابِرٌ', en: 'Persevering' },
+  { fr: 'Transmetteur', ar: 'نَاقِلُ الْخَيْرِ', en: 'Sharer of Knowledge' },
+  { fr: 'Passionné de savoir', ar: 'مُحِبُّ الْعِلْمِ', en: 'Lover of Knowledge' },
+  { fr: 'Toujours étudiant', ar: 'طَالِبُ عِلْمٍ دَائِمًا', en: 'Forever a Student' },
 ];
 
 export interface PlayerLevel {
@@ -402,9 +402,9 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   A('adv_steps_15', '🕌', 15, (s) => s.adventureSteps, ['15 étapes', 'Réussis 15 étapes en Mode Aventure'], ['15 steps', 'Pass 15 Adventure Mode steps'], ['15 مرحلة', 'أَجِزْ 15 مَرْحَلَةً فِي نَمَطِ الرِّحْلَةِ']),
   A('adv_done_1', '🎓', 1, (s) => s.adventuresDone, ['Première aventure', 'Termine une aventure entière (5 étapes)'], ['First adventure', 'Finish a whole adventure (5 steps)'], ['أول رحلة', 'أَكْمِلْ رِحْلَةً كَامِلَةً (5 مَرَاحِلَ)']),
   A('adv_done_3', '👑', 3, (s) => s.adventuresDone, ['3 aventures', 'Termine 3 aventures entières'], ['3 adventures', 'Finish 3 whole adventures'], ['3 رحلات', 'أَكْمِلْ 3 رِحْلَاتٍ كَامِلَةٍ']),
-  A('level_3', '🥇', 3, (s) => s.level, ['Petit Savant', 'Atteins le niveau 3'], ['Little Scholar', 'Reach level 3'], ['الطَّالِبُ الصَّغِيرُ', 'اِبْلُغِ الْمُسْتَوَى الثَّالِثَ']),
+  A('level_3', '🥇', 3, (s) => s.level, ['Étudiant en herbe', 'Atteins le niveau 3'], ['Budding Student', 'Reach level 3'], ['طَالِبٌ نَاشِئٌ', 'اِبْلُغِ الْمُسْتَوَى الثَّالِثَ']),
   A('level_5', '🎖️', 5, (s) => s.level, ['Niveau 5', 'Atteins le niveau 5'], ['Level 5', 'Reach level 5'], ['الْمُسْتَوَى الْخَامِسُ', 'اِبْلُغِ الْمُسْتَوَى الْخَامِسَ']),
-  A('level_7', '⚜️', 7, (s) => s.level, ['Sage', 'Atteins le niveau 7'], ['Wise', 'Reach level 7'], ['الْحَكِيمُ', 'اِبْلُغِ الْمُسْتَوَى السَّابِعَ']),
+  A('level_7', '⚜️', 7, (s) => s.level, ['Persévérant', 'Atteins le niveau 7'], ['Persevering', 'Reach level 7'], ['الْمُثَابِرُ', 'اِبْلُغِ الْمُسْتَوَى السَّابِعَ']),
   A('stars_100', '💫', 100, (s) => s.stars, ['100 étoiles', 'Gagne 100 étoiles au total'], ['100 stars', 'Earn 100 stars in total'], ['100 نجمة', 'اِكْسِبْ 100 نَجْمَةٍ فِي الْمَجْمُوعِ']),
   A('stars_500', '💠', 500, (s) => s.stars, ['500 étoiles', 'Gagne 500 étoiles au total'], ['500 stars', 'Earn 500 stars in total'], ['500 نجمة', 'اِكْسِبْ 500 نَجْمَةٍ فِي الْمَجْمُوعِ']),
 ];

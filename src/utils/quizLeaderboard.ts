@@ -210,7 +210,7 @@ export function getPlayerMasteryRank(completedCount: number, lang: string): Mast
     { min: 10, nextAt: 30, badge: '📖', fr: 'Apprenti', ar: 'مُتَعَلِّمٌ', en: 'Apprentice' },
     { min: 30, nextAt: 60, badge: '🏮', fr: 'Chercheur', ar: 'بَاحِثٌ عَنِ الْحَقِّ', en: 'Researcher' },
     { min: 60, nextAt: 100, badge: '🎓', fr: 'Étudiant en Science', ar: 'طَالِبُ عِلْمٍ', en: 'Student of Knowledge' },
-    { min: 100, nextAt: null, badge: '👑', fr: 'Gardien du Savoir', ar: 'حَافِظُ الْعِلْمِ', en: 'Guardian of Knowledge' },
+    { min: 100, nextAt: null, badge: '👑', fr: 'Toujours étudiant', ar: 'طَالِبُ عِلْمٍ دَائِمًا', en: 'Forever a Student' },
   ];
   let chosen = tiers[0];
   for (const t of tiers) {

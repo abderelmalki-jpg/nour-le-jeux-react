@@ -49,6 +49,27 @@ But : donner envie de revenir chaque jour (rétention), par un défi ou une invi
 | Ramadan approche : révise le jeûne et ses règles en famille. | Ramadan is near: revise fasting and its rules as a family. | رَمَضَانُ يَقْتَرِبُ: رَاجِعُوا الصِّيَامَ وَأَحْكَامَهُ مَعَ الْعَائِلَةِ. |
 | Les dix jours de Dhoul-Hijja : un quiz sur le Hajj ? | The ten days of Dhul-Hijjah: a quiz on Hajj? | الْعَشْرُ مِنْ ذِي الْحِجَّةِ: مُسَابَقَةٌ عَنِ الْحَجِّ؟ |
 
+## Questions d'accroche par période (curiosité)
+
+Principe : une vraie question liée au moment de l'année, un léger doute (« Tu hésites ? »), et la notification **ouvre directement le quiz sur ce thème**. La réponse doit exister dans la banque de questions (à vérifier pour chaque formule avant de l'activer).
+
+Les dates sont calculées sur l'appareil avec le calendrier hégirien (`Intl` avec `islamic-umalqura`) ; comme le début des mois dépend de l'observation de la lune, on envoie « … approche » quelques jours avant, jamais une date affirmée.
+
+| Période | Quand l'envoyer | Exemple (FR) |
+|---|---|---|
+| Avant Ramadan | 7 à 3 jours avant | Ramadan dure 29 ou 30 jours : sais-tu pourquoi ? Révise le jeûne avant qu'il commence. |
+| Ramadan | pendant | Qui doit jeûner, et qui en est dispensé ? 10 questions pour ne plus hésiter. |
+| 10 dernières nuits | à partir du 20 Ramadan | Laylat al-Qadr est « meilleure que mille mois » : dans quelle sourate est-ce dit ? |
+| Avant l'Aïd al-Fitr | 2 jours avant | La zakât al-fitr se donne quand, et pour qui ? La réponse t'attend. |
+| 10 jours de Dhoul-Hijja | 1er Dhoul-Hijja | Quels sont les piliers du Hajj ? Tu hésites ? Un quiz pour les revoir. |
+| Jour de 'Arafa | 9 Dhoul-Hijja | Pourquoi le jeûne du jour de 'Arafa est-il si recommandé ? |
+| Nouvel an de l'hégire | 1er Muharram | Pourquoi le calendrier musulman commence-t-il avec l'hégire ? |
+| 'Âchoûrâ' | 9-10 Muharram | Que s'est-il passé le jour de 'Âchoûrâ' avec Moussa (Moïse) ? |
+| Chaque vendredi | vendredi matin | Quelle sourate est-il recommandé de lire le vendredi ? |
+| Jours blancs | 13 au 15 de chaque mois hégirien | Les « jours blancs » : sais-tu lesquels et pourquoi ce nom ? |
+
+À éviter dans ces questions : les sujets où les avis divergent fortement (dates exactes d'événements contestés, célébrations sur lesquelles les savants ne s'accordent pas). On reste sur ce qui fait consensus et qui est sourcé dans la banque.
+
 ## À éviter
 
 - La culpabilité (« Tu nous manques », « Tu n'as pas joué depuis… »).
