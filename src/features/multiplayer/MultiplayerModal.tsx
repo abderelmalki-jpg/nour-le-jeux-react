@@ -176,7 +176,7 @@ export default function MultiplayerModal({ onClose, initialCode }: Props) {
   }
 
   return (
-    <Shell decor="terrasse-croissant" pos="50% 38%" title={t.playFamily} onClose={onClose}>
+    <Shell decor="arche-parchemin" pos="50% 38%" title={t.playFamily} onClose={onClose}>
       <div className="n-card n-rise flex flex-col gap-4 p-4">
         <p className="text-sm font-semibold leading-snug">{L.subtitle}</p>
 
@@ -314,7 +314,7 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
 
   if (error && !room) {
     return (
-      <Shell decor="terrasse-croissant" title={t.playFamily} onClose={() => onLeft()}>
+      <Shell decor="arche-parchemin" title={t.playFamily} onClose={() => onLeft()}>
         <p className={`${ERROR_BOX} font-extrabold`}>{error === 'auth' ? L.errAuth : L.errNetwork}</p>
         <button type="button" onClick={() => onLeft()} className="n-btn n-btn-gold">{L.leave}</button>
       </Shell>
@@ -322,14 +322,14 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
   }
   if (!room || !uid) {
     return (
-      <Shell decor="terrasse-croissant" title={t.playFamily} onClose={() => onLeft()}>
+      <Shell decor="arche-parchemin" title={t.playFamily} onClose={() => onLeft()}>
         <p className="n-card p-4 text-center text-base font-extrabold">{L.loading}</p>
       </Shell>
     );
   }
 
   const title = room.status === 'lobby' ? L.lobby : room.status === 'finished' ? L.results : t.playFamily;
-  const decor: DecorName = room.status === 'finished' ? 'esplanade-podium' : room.status === 'lobby' ? 'terrasse-croissant' : 'salle-lecture';
+  const decor: DecorName = room.status === 'finished' ? 'esplanade-podium' : room.status === 'lobby' ? 'arche-parchemin' : 'salle-lecture';
   const pos = room.status === 'finished' ? '50% 70%' : room.status === 'lobby' ? '50% 38%' : '50% 58%';
   return (
     <Shell decor={decor} pos={pos} title={title} onClose={leave} closeLabel={L.leave}>

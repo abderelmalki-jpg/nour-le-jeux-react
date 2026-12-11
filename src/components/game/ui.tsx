@@ -11,6 +11,7 @@ import decorEsplanadePodium from '../../assets/decors/esplanade-podium.webp';
 import decorArcheTapis from '../../assets/decors/arche-tapis.webp';
 import decorEtoilePedestale from '../../assets/decors/etoile-pedestale.webp';
 import decorTerrasseCroissant from '../../assets/decors/terrasse-croissant.webp';
+import decorBibliotheque from '../../assets/decors/bibliotheque.webp';
 
 /** Les huit décors du jeu : lieux sans âme (mosquées, jardins, objets), aucun être vivant. */
 export const DECORS = {
@@ -22,6 +23,7 @@ export const DECORS = {
   'arche-tapis': decorArcheTapis,
   'etoile-pedestale': decorEtoilePedestale,
   'terrasse-croissant': decorTerrasseCroissant,
+  bibliotheque: decorBibliotheque,
 } as const;
 export type DecorName = keyof typeof DECORS;
 

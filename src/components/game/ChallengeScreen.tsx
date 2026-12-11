@@ -175,7 +175,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
           {summary.record && (
             <p className="rounded-full bg-[#1f7a2b] px-4 py-1.5 text-sm font-extrabold text-white n-rise [animation-delay:220ms]">🏆 {t.newRecord}</p>
           )}
-          <p className="text-sm font-bold text-[#ffeccb] drop-shadow">{t.best} : {summary.best.toLocaleString(language)}</p>
+          <p className="text-sm font-bold n-on-bg">{t.best} : {summary.best.toLocaleString(language)}</p>
           <div className="mt-1 flex w-full max-w-xs flex-col gap-3 n-rise [animation-delay:260ms]">
             <button type="button" onClick={start} className="n-btn n-btn-green w-full"><RotateCcw className="h-5 w-5" />{t.replay}</button>
             <button type="button" onClick={() => { soundManager.playSelect(); onExit(); }} className="n-btn n-btn-gold w-full"><House className="h-5 w-5" />{t.menu}</button>
@@ -191,7 +191,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
 
   return (
     <div dir={dir} className="n-screen n-root select-none">
-      <DecorBackdrop name="terrasse-croissant" pos={phase === 'playing' ? '50% 40%' : '50% 50%'} />
+      <DecorBackdrop name="arche-parchemin" pos="50% 40%" />
 
       {/* ── Avant le défi : règles ── */}
       {phase === 'setup' && (

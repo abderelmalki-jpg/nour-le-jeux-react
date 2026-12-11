@@ -4,13 +4,12 @@ import { useLanguage } from '../../context/LanguageContext';
 import { runStartup, type StartupStepId } from '../../utils/startup';
 import { useT, DecorBackdrop } from './ui';
 import logoNour from '../../assets/images/logo_nour_quiz_adab.png';
-import decorMosqueeNuit from '../../assets/decors/mosquee-nuit.webp';
 import decorArcheParchemin from '../../assets/decors/arche-parchemin.webp';
 import decorCheminMosquee from '../../assets/decors/chemin-mosquee.webp';
 
 /** Durée minimale d'affichage : le logo reste lisible même quand tout est déjà en cache. */
 const MIN_DURATION_MS = 1300;
-const FIRST_DECORS = [decorMosqueeNuit, decorArcheParchemin, decorCheminMosquee];
+const FIRST_DECORS = [decorCheminMosquee, decorArcheParchemin];
 
 const STEP_ICON: Record<StartupStepId, React.ReactNode> = {
   ui: <BookOpen className="h-5 w-5" />,
@@ -87,7 +86,7 @@ export const SplashScreen: React.FC<{ onReady: () => void }> = ({ onReady }) => 
 
   return (
     <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
-      <DecorBackdrop name="mosquee-nuit" pos="50% 42%" />
+      <DecorBackdrop name="chemin-mosquee" pos="50% 45%" />
 
       <div className="relative mx-auto flex min-h-full w-full max-w-md flex-col items-center justify-between px-6 pb-8 pt-10 text-center">
         {/* Logo et signature */}
@@ -98,11 +97,11 @@ export const SplashScreen: React.FC<{ onReady: () => void }> = ({ onReady }) => 
             draggable={false}
             className="h-28 w-28 rounded-[2rem] ring-4 ring-[#f6c85a] shadow-[0_12px_34px_rgba(0,0,0,0.5)] n-glow"
           />
-          <h1 className="text-4xl font-extrabold leading-none drop-shadow-[0_3px_6px_rgba(2,22,36,0.8)]">{t.appName}</h1>
-          <p className="text-lg font-extrabold text-[#ffe9a8] drop-shadow-[0_2px_4px_rgba(2,22,36,0.9)]">{t.appSub}</p>
+          <h1 className="text-4xl font-extrabold leading-none n-on-bg">{t.appName}</h1>
+          <p className="text-lg font-extrabold n-on-bg-gold">{t.appSub}</p>
         </div>
 
-        <p className="max-w-xs text-base font-bold leading-snug text-[#fff6dd] drop-shadow-[0_2px_5px_rgba(2,22,36,0.9)]">{t.tagline}</p>
+        <p className="max-w-xs text-base font-bold leading-snug n-on-bg">{t.tagline}</p>
 
         {/* Chargement réel */}
         <div className="w-full max-w-xs rounded-2xl border-2 border-[#f6c85a]/80 bg-[#0a3d56]/90 p-4 shadow-[0_8px_24px_rgba(2,22,36,0.45)] n-rise [animation-delay:120ms]">

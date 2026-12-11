@@ -36,7 +36,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
 
   return (
     <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
-      <DecorBackdrop name="mosquee-nuit" pos="50% 40%" />
+      <DecorBackdrop name="chemin-mosquee" pos="50% 45%" />
 
       <div className="relative mx-auto flex min-h-full w-full max-w-5xl flex-col px-4 pb-5 pt-4 sm:px-6">
         {/* Barre du haut : retour au site (web) et compteur d'étoiles */}
@@ -62,8 +62,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
               draggable={false}
               className="h-24 w-24 rounded-[2rem] ring-4 ring-[#f6c85a] shadow-[0_10px_30px_rgba(0,0,0,0.45)] sm:h-28 sm:w-28"
             />
-            <h1 className="text-4xl font-extrabold leading-tight drop-shadow-[0_3px_6px_rgba(2,22,36,0.8)] sm:text-5xl">{t.welcome}</h1>
-            <p className="max-w-xs text-base font-bold text-[#ffeccb] drop-shadow-[0_2px_4px_rgba(2,22,36,0.9)] sm:max-w-sm sm:text-lg">{t.chooseMode}</p>
+            <h1 className="text-4xl font-extrabold leading-tight n-on-bg sm:text-5xl">{t.welcome}</h1>
+            <p className="max-w-xs text-base font-bold n-on-bg sm:max-w-sm sm:text-lg">{t.chooseMode}</p>
 
             <button
               type="button"

@@ -38,16 +38,26 @@
   position: fixed;
   inset: 0;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(4, 30, 46, 0.66) 0%, rgba(4, 30, 46, 0.3) 20%, rgba(4, 30, 46, 0.16) 52%, rgba(3, 24, 38, 0.8) 100%);
+  /* Voile crème lumineux (comme l'en-tête du site) : le décor reste visible, les textes restent lisibles */
+  background: linear-gradient(180deg, rgba(251, 243, 226, 0.72) 0%, rgba(251, 243, 226, 0.32) 22%, rgba(251, 243, 226, 0.12) 50%, rgba(251, 243, 226, 0.55) 100%);
 }
 .n-veil-soft {
-  background: linear-gradient(180deg, rgba(4, 30, 46, 0.2) 0%, rgba(4, 30, 46, 0.04) 30%, rgba(3, 24, 38, 0.34) 100%);
+  background: linear-gradient(180deg, rgba(251, 243, 226, 0.3) 0%, rgba(251, 243, 226, 0.05) 30%, rgba(251, 243, 226, 0.3) 100%);
 }
 .n-scrim {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(ellipse 70% 62% at 50% 50%, rgba(4, 26, 42, 0.84) 0%, rgba(4, 26, 42, 0.6) 55%, rgba(4, 26, 42, 0) 100%);
+  background: radial-gradient(ellipse 72% 64% at 50% 50%, rgba(251, 243, 226, 0.9) 0%, rgba(251, 243, 226, 0.7) 55%, rgba(251, 243, 226, 0) 100%);
+}
+/* Textes posés directement sur le décor : encre bleu pétrole, halo crème */
+.n-on-bg {
+  color: #0a3d56 !important;
+  text-shadow: 0 1px 0 rgba(255, 251, 240, 0.95), 0 0 12px rgba(255, 248, 232, 0.95), 0 0 24px rgba(255, 248, 232, 0.7);
+}
+.n-on-bg-gold {
+  color: #a35a06 !important;
+  text-shadow: 0 1px 0 rgba(255, 251, 240, 0.95), 0 0 12px rgba(255, 248, 232, 0.95), 0 0 24px rgba(255, 248, 232, 0.7);
 }
 .n-sparkle {
   position: fixed;
@@ -390,7 +400,8 @@
   background-position: center 32%;
 }
 .n-adv[data-locked='true'] .n-adv-art {
-  filter: saturate(0.2) brightness(0.55);
+  filter: saturate(0.35) brightness(1.05) contrast(0.85);
+  opacity: 0.8;
 }
 
 /* Étapes d'une aventure */

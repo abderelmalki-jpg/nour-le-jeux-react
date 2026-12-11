@@ -135,7 +135,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
         <div className="relative mx-auto flex min-h-full w-full max-w-md flex-col items-center justify-center gap-4 px-5 py-6 text-center">
           <Star className="n-glow h-28 w-28 fill-[#ffd23f] text-[#fff3b0] [stroke-width:1.5]" />
           <span className="n-ribbon n-rise">{passed ? t.bravo : t.retryTitle}</span>
-          <p className="max-w-xs text-lg font-bold leading-snug text-[#fff6dd] drop-shadow-[0_2px_5px_rgba(2,22,36,0.9)]">
+          <p className="max-w-xs text-lg font-bold leading-snug n-on-bg">
             {(passed ? t.bravoSub : t.retrySub)(result.correct, result.total)}
           </p>
 
@@ -154,14 +154,14 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
                   />
                 ))}
               </div>
-              <p className="mt-1 text-sm font-bold text-[#ffe9a8] drop-shadow">
+              <p className="mt-1 text-sm font-bold n-on-bg-gold">
                 {result.firstPass ? t.newBest : `${t.step(config.levelIndex + 1)} · ${t.stepStars} ${result.stepStars}/3`}
               </p>
             </div>
           )}
 
           {!passed && (
-            <p className="max-w-xs text-sm font-bold text-[#ffeccb] drop-shadow">{t.needHint(Math.ceil(result.total / 2))}</p>
+            <p className="max-w-xs text-sm font-bold n-on-bg">{t.needHint(Math.ceil(result.total / 2))}</p>
           )}
 
           <div className="mt-2 flex w-full max-w-xs flex-col gap-3 n-rise [animation-delay:240ms]">
@@ -209,7 +209,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
           <Bar pct={((idx + (revealed ? 1 : 0)) / questions.length) * 100} className="flex-1" />
           <span className="n-pill !px-3 tabular-nums" dir="ltr">{idx + 1} / {questions.length}</span>
         </div>
-        <p className="mt-1 shrink-0 text-center text-[11px] font-bold text-[#ffe9a8] drop-shadow">{heading}</p>
+        <p className="mt-1 shrink-0 text-center text-[11px] font-bold n-on-bg-gold">{heading}</p>
 
         {/* Carte de la question : la barre du bas reste visible, la carte défile à l'intérieur si besoin */}
         <div className="n-card relative mt-7 flex min-h-0 flex-1 flex-col">

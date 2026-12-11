@@ -51,7 +51,7 @@ export const AdventureScreen: React.FC<AdventureScreenProps> = ({ stars, initial
           title={<><BookOpen className="h-5 w-5" />{t.modeAdventure}</>}
           right={<StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />}
         />
-        <p className="mt-auto pt-3 text-center text-base font-bold text-[#fff6dd] drop-shadow-[0_2px_5px_rgba(2,22,36,0.9)]">{t.chooseAdventure}</p>
+        <p className="mt-auto pt-3 text-center text-base font-bold n-on-bg">{t.chooseAdventure}</p>
 
         {/* Cartes des aventures */}
         <div className="mt-3 grid grid-cols-3 gap-3 sm:gap-4">

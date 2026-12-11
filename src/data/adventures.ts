@@ -29,13 +29,13 @@ export const ADVENTURES: AdventureDef[] = [
     id: 'adab', prefix: 'adab_',
     title: { fr: 'Al-Adab', ar: 'الْأَدَبُ', en: 'Al-Adab' },
     gloss: { fr: 'Les bonnes manières', ar: 'حُسْنُ الْخُلُقِ', en: 'Good manners' },
-    decor: 'mosquee-nuit', icon: '🌿',
+    decor: 'bibliotheque', icon: '🌿',
   },
   {
     id: 'aq', prefix: 'aq_',
     title: { fr: 'At-Tawhîd', ar: 'التَّوْحِيدُ', en: 'At-Tawhīd' },
     gloss: { fr: 'La foi en Allah', ar: 'الْإِيمَانُ بِاللَّهِ', en: 'Faith in Allah' },
-    decor: 'arche-tapis', icon: '💠',
+    decor: 'chemin-mosquee', icon: '💠',
   },
   {
     id: 'qr', prefix: 'qr_',
@@ -53,7 +53,7 @@ export const ADVENTURES: AdventureDef[] = [
     id: 'pl', prefix: 'pl_',
     title: { fr: 'Al-Arkân', ar: 'الْأَرْكَانُ', en: 'Al-Arkān' },
     gloss: { fr: 'Jeûne, zakât et hajj', ar: 'الصِّيَامُ وَالزَّكَاةُ وَالْحَجُّ', en: 'Fasting, zakāt & hajj' },
-    decor: 'terrasse-croissant', icon: '🌙',
+    decor: 'salle-lecture', icon: '🌙',
   },
   {
     id: 'sr', prefix: 'sr_',
@@ -77,7 +77,7 @@ export const ADVENTURES: AdventureDef[] = [
     id: 'mn', prefix: 'mn_',
     title: { fr: 'Al-Akhlâq', ar: 'الْأَخْلَاقُ', en: 'Al-Akhlāq' },
     gloss: { fr: 'L’éthique et les invocations', ar: 'الْأَخْلَاقُ وَالْأَذْكَارُ', en: 'Ethics & invocations' },
-    decor: 'arche-tapis', icon: '🪔',
+    decor: 'arche-parchemin', icon: '🪔',
   },
 ];
 

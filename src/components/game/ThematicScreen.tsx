@@ -51,11 +51,11 @@ export const ThematicScreen: React.FC<ThematicScreenProps> = ({ stars, onBack, o
   ].filter((lvl) => lvl.id === 'all' || lvl.list.length > 0);
 
   const title = <><BookOpen className="h-5 w-5" />{t.modeThematic}</>;
-  const subCls = 'mt-auto pt-3 text-center text-base font-bold text-[#fff6dd] drop-shadow-[0_2px_5px_rgba(2,22,36,0.9)]';
+  const subCls = 'mt-auto pt-3 text-center text-base font-bold n-on-bg';
 
   return (
     <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
-      <DecorBackdrop name="arche-tapis" pos="50% 45%" />
+      <DecorBackdrop name="bibliotheque" pos="50% 55%" />
       <div className="relative mx-auto flex min-h-full w-full max-w-3xl flex-col px-4 pb-6 pt-4">
 
         {/* Étape 1 : le thème */}
@@ -99,7 +99,7 @@ export const ThematicScreen: React.FC<ThematicScreenProps> = ({ stars, onBack, o
           <>
             <TopBar onBack={() => { soundManager.playSelect(); setPrefix(null); }} title={title} right={<StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />} />
             <p className={subCls}>{t.chooseLevel}</p>
-            <p className="mt-1 text-center text-sm font-bold text-[#ffe9a8] drop-shadow">{prefix === ALL_THEMES ? t.allThemes : themes.find((th) => th.prefix === prefix)?.label}</p>
+            <p className="mt-1 text-center text-sm font-bold n-on-bg-gold">{prefix === ALL_THEMES ? t.allThemes : themes.find((th) => th.prefix === prefix)?.label}</p>
             <div className="mx-auto mb-auto mt-4 flex w-full max-w-md flex-col gap-3">
               {levels.map((lvl) => {
                 const done = doneOf(lvl.list);
