@@ -1,10 +1,12 @@
 // Succès débloqués pendant le jeu : on les vérifie après chaque partie et on prévient l'écran de célébration.
 import { REWARD_EVENT, buildSnapshot, evaluateAchievements, loadUnlocked, type AchievementDef } from './gamification';
 import { loadCompletedQuizIds, loadPlayerStats, loadQuizStreak } from './quizLeaderboard';
+import { recordRun, type RunMode, type RunRank } from './ranking';
 
 export type RewardEvent =
   | { kind: 'level'; level: number; title: { fr: string; ar: string; en: string } }
-  | { kind: 'achievement'; def: AchievementDef };
+  | { kind: 'achievement'; def: AchievementDef }
+  | { kind: 'rank'; run: RunRank; room?: { position: number; players: number } };
 
 const SEEDED_KEY = 'nour_rewards_seeded_v1';
 
@@ -27,5 +29,15 @@ export function checkAchievementsNow(): void {
     }
   } catch {
     /* la vérification ne doit jamais bloquer le jeu */
+  }
+}
+
+/** Enregistre la partie et annonce le classement (à appeler AVANT d'ajouter les étoiles, pour l'ordre d'affichage). */
+export function announceRank(mode: RunMode, score: number, room?: { position: number; players: number }): void {
+  try {
+    const run = recordRun(mode, score);
+    window.dispatchEvent(new CustomEvent(REWARD_EVENT, { detail: { kind: 'rank', run, room } satisfies RewardEvent }));
+  } catch {
+    /* le classement ne doit jamais bloquer le jeu */
   }
 }

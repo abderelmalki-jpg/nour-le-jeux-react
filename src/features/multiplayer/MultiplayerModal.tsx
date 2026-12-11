@@ -13,7 +13,7 @@ import { createRoom, joinRoom, leaveRoom, normalizeCode, rematch, sanitizePseudo
 import { MpError, PlayerDoc, type RoomDoc } from './types';
 import { DecorBackdrop, Medal, useT, type DecorName } from '../../components/game/ui';
 import { Confetti, PodiumReveal, StarBurst, TreasureChest } from '../../components/game/celebrate';
-import { checkAchievementsNow } from '../../utils/rewards';
+import { announceRank, checkAchievementsNow } from '../../utils/rewards';
 
 interface Props {
   onClose: () => void;
@@ -294,12 +294,17 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
   // Compteur local de parties terminées (pour les succès « en famille »)
   const mpCountedRef = useRef<string | null>(null);
   useEffect(() => {
-    if (room?.status === 'finished' && mpCountedRef.current !== code) {
-      mpCountedRef.current = code;
+    // Une fois par manche (la revanche relance une manche dans la même salle)
+    const key = `${code}-${room?.round ?? 0}`;
+    if (room?.status === 'finished' && mpCountedRef.current !== key) {
+      mpCountedRef.current = key;
+      const ranked = rankPlayers(players);
+      const position = Math.max(1, ranked.findIndex((p) => p.uid === uid) + 1);
+      announceRank('famille', me?.score ?? 0, { position, players: ranked.length });
       recordMpGame();
       checkAchievementsNow();
     }
-  }, [room?.status, code]);
+  }, [room?.status, room?.round, code, players, uid, me?.score]);
 
   // La salle a disparu, ou on n'en fait plus partie.
   const gone = room === null || (room && players.length > 0 && !!uid && !me);

@@ -10,7 +10,7 @@ import { recordPlayerGame, saveCompletedQuizId, submitLeaderboardScore, touchQui
 import { loadPseudo, savePseudoName } from '../../utils/settings';
 import { useT, DecorBackdrop, TopBar, StarsPill, Bar, Medal } from './ui';
 import { Confetti, StarBurst, TreasureChest } from './celebrate';
-import { checkAchievementsNow } from '../../utils/rewards';
+import { announceRank, checkAchievementsNow } from '../../utils/rewards';
 
 type Phase = 'setup' | 'playing' | 'finished';
 
@@ -80,6 +80,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
     const name = pseudo.trim();
     const res = recordPlayerGame(name, score, correct, total);
     const earned = Math.floor(score / 200);
+    announceRank('defi', score);
     addStars(earned);
     checkAchievementsNow();
     recordGame();
