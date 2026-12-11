@@ -1,125 +1,301 @@
 import React, { useState } from 'react';
-import Navbar from './Navbar';
-import HeroSection from './HeroSection';
-import HowToPlaySection from './HowToPlaySection';
-import ThemesSection from './ThemesSection';
-import FamilySection from './FamilySection';
-import CreatorLetterSection from './CreatorLetterSection';
-import FaqSection from './FaqSection';
-import Footer from './Footer';
-import MobileStickyBar from './MobileStickyBar';
+import { House, Signpost, BookOpen, Timer, Check, Lock, Star, Play, Download } from 'lucide-react';
+import './landing.css';
 import { TesterFeedbackForm } from './TesterFeedbackForm';
-import { MessageSquare, Play, Sparkles } from 'lucide-react';
-import { trackPlayGameClick } from '../../utils/analytics';
+import { APK_DOWNLOAD_URL } from '../../data/gameData';
+import { trackApkDownloadClick, trackPlayGameClick } from '../../utils/analytics';
 import { useLanguage } from '../../context/LanguageContext';
+import type { Language } from '../../i18n/translations';
+import { landingTexts } from '../../i18n/landingTexts';
+import logoNour from '../../assets/images/logo_nour_quiz_adab.png';
+import decorJour from '../../assets/decors/chemin-mosquee.webp';
+import decorSoir from '../../assets/decors/terrasse-croissant.webp';
+import decorLecture from '../../assets/decors/salle-lecture.webp';
+import homeFr from '../../assets/landing/home-fr.webp';
+import homeAr from '../../assets/landing/home-ar.webp';
+import homeEn from '../../assets/landing/home-en.webp';
+import mpFr from '../../assets/landing/mp-fr.webp';
+import mpAr from '../../assets/landing/mp-ar.webp';
+import mpEn from '../../assets/landing/mp-en.webp';
+import questionFr from '../../assets/landing/question-fr.webp';
+import questionAr from '../../assets/landing/question-ar.webp';
+import questionEn from '../../assets/landing/question-en.webp';
+
+const APP_STORE_URL = 'https://apps.apple.com/app/id6839761923';
+
+const SHOTS: Record<Language, { home: string; mp: string; question: string }> = {
+  fr: { home: homeFr, mp: mpFr, question: questionFr },
+  ar: { home: homeAr, mp: mpAr, question: questionAr },
+  en: { home: homeEn, mp: mpEn, question: questionEn }
+};
+
+const LANGS: { code: Language; label: string }[] = [
+  { code: 'fr', label: 'FR' },
+  { code: 'ar', label: 'عربي' },
+  { code: 'en', label: 'EN' }
+];
+
+const MODE_STYLES = ['lp-m-gold', 'lp-m-green', 'lp-m-purple', 'lp-m-blue'];
+const MODE_ICONS = [House, Signpost, BookOpen, Timer];
+const THEME_COLORS = ['#f5a623', '#4caf50', '#22a6dd', '#8b5ce0', '#ef8f12', '#2c7a36', '#0e8cc4', '#7746cf', '#c9790a'];
+const TRUST = [
+  { Icon: Check, bg: '#4caf50' },
+  { Icon: Lock, bg: '#22a6dd' },
+  { Icon: BookOpen, bg: '#f5a623' },
+  { Icon: Star, bg: '#8b5ce0' }
+];
 
 interface LandingPageProps {
   onLaunchGame: () => void;
 }
 
-const LandingPageContent: React.FC<LandingPageProps> = ({ onLaunchGame }) => {
-  const [showFeedback, setShowFeedback] = useState(false);
-  const { t } = useLanguage();
-
-  const handleOpenGame = () => {
-    onLaunchGame();
-  };
-
+const StoreButtons: React.FC<{ where: string; play: string; onPlay: () => void }> = ({ where, play, onPlay }) => {
+  const { language } = useLanguage();
+  const t = landingTexts[language] || landingTexts.fr;
   return (
-    <div id="landing-page-root" className="landing-page-root min-h-screen font-sans selection:bg-[#d4af37]/30 selection:text-[#ffd700] bg-[#0a080e] text-[#f5efe6]">
-
-      {/* Navigation */}
-      <Navbar onOpenGame={handleOpenGame} />
-
-      <main>
-        {/* 1. Hero : promesse quiz familial multijoueur */}
-        <HeroSection onOpenGame={handleOpenGame} />
-
-        {/* 2. Comment jouer (salon privé, code, 2-10 joueurs) */}
-        <HowToPlaySection onOpenGame={handleOpenGame} />
-
-        {/* 3. Les thèmes : Adab en tête, 8 grands thèmes sourcés */}
-        <ThemesSection onOpenGame={handleOpenGame} />
-
-        {/* 4. Pour les familles */}
-        <FamilySection onOpenGame={handleOpenGame} />
-
-        {/* 5. Mot du concepteur : la réorientation expliquée */}
-        <CreatorLetterSection onOpenGame={handleOpenGame} />
-
-        {/* 6. FAQ */}
-        <FaqSection />
-
-        {/* 7. Dernier appel */}
-        <section className="py-12 bg-gradient-to-b from-[#0d2129] via-[#0a1a20] to-[#0a080e] border-t border-[#d4af37]/30 relative overflow-hidden text-center">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(244,208,111,0.08),transparent_60%)] pointer-events-none" />
-
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10 space-y-7">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0d2b33] border border-[#d4af37]/50 text-[#ffd700] text-xs font-cinzel font-bold tracking-wider shadow-[0_0_20px_rgba(212,175,55,0.2)]">
-              <Sparkles className="w-4 h-4 text-[#ffd700]" />
-              {t.preFooter.badge}
-            </span>
-
-            <h2 className="font-cinzel text-3xl sm:text-5xl font-black text-[#fbf6ec] tracking-wide">
-              {t.preFooter.title}
-            </h2>
-
-            <p className="text-[#d8c29d] text-base sm:text-lg max-w-2xl mx-auto font-sans leading-relaxed">
-              {t.preFooter.description}
-            </p>
-
-            <div className="pt-2">
-              <button
-                onClick={() => {
-                  trackPlayGameClick('pre_footer_cta');
-                  handleOpenGame();
-                }}
-                className="px-8 py-4.5 rounded-2xl bg-gradient-to-r from-[#e5c158] via-[#ffd700] to-[#c59b27] text-stone-950 font-cinzel font-black text-base sm:text-lg tracking-wider shadow-[0_0_35px_rgba(229,193,88,0.5)] hover:shadow-[0_0_55px_rgba(229,193,88,0.85)] hover:scale-105 active:scale-95 transition-all cursor-pointer inline-flex items-center justify-center gap-3 ring-2 ring-[#ffd700]/70"
-              >
-                <Play className="w-5 h-5 sm:w-6 sm:h-6 fill-stone-950" />
-                <span>{t.preFooter.ctaPlay}</span>
-              </button>
-            </div>
-
-            <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-[#d8c29d]/80 pt-2 font-cinzel">
-              <span>{t.preFooter.benefit1}</span>
-              <span>{t.preFooter.benefit2}</span>
-              <span>{t.preFooter.benefit3}</span>
-            </div>
-          </div>
-        </section>
-
-        {/* Avis des testeurs : replié tant qu'on ne le demande pas */}
-        <section id="tester-questionnaire" className="py-10 bg-[#0c0912] border-t border-[#d4af37]/25">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-            <button
-              type="button"
-              onClick={() => setShowFeedback((v) => !v)}
-              aria-expanded={showFeedback}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#1b1510] border border-[#d4af37]/50 text-[#f5efe6] text-sm font-cinzel font-bold cursor-pointer"
-            >
-              <MessageSquare className="w-4 h-4 text-[#e5c158]" />
-              {t.tester.title}
-            </button>
-
-            {showFeedback && (
-              <div className="text-start rounded-2xl bg-gradient-to-b from-[#18131e] via-[#120f18] to-[#0c0a10] border-2 border-[#d4af37]/35 p-4 sm:p-8 gilded-relic-frame">
-                <TesterFeedbackForm onBackToGame={handleOpenGame} />
-              </div>
-            )}
-          </div>
-        </section>
-      </main>
-
-      {/* Pied de page */}
-      <Footer onOpenGame={handleOpenGame} />
-
-      {/* Barre collante mobile */}
-      <MobileStickyBar onOpenGame={handleOpenGame} />
+    <div className="lp-ctas">
+      <button
+        type="button"
+        className="lp-btn"
+        onClick={() => {
+          trackPlayGameClick(`${where}_play`);
+          onPlay();
+        }}
+      >
+        <Play fill="currentColor" />
+        {play}
+      </button>
+      <a className="lp-btn lp-btn-teal" href={APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+        <span className="lp-two">
+          <small>{t.hero.appStoreSmall}</small>
+          {t.hero.appStore}
+        </span>
+      </a>
+      <a
+        className="lp-btn lp-btn-ghost"
+        href={APK_DOWNLOAD_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => trackApkDownloadClick(where)}
+      >
+        <Download />
+        <span className="lp-two">
+          <small>{t.hero.androidSmall}</small>
+          {t.hero.android}
+        </span>
+      </a>
     </div>
   );
 };
 
-export const LandingPage: React.FC<LandingPageProps> = (props) => {
-  return <LandingPageContent {...props} />;
+export const LandingPage: React.FC<LandingPageProps> = ({ onLaunchGame }) => {
+  const { language, setLanguage } = useLanguage();
+  const [showFeedback, setShowFeedback] = useState(false);
+  const t = landingTexts[language] || landingTexts.fr;
+  const shots = SHOTS[language] || SHOTS.fr;
+
+  return (
+    <div id="landing-page-root" className="lp">
+      <nav className="lp-nav" aria-label="NOUR">
+        <div className="lp-wrap">
+          <a className="lp-brand" href="#top">
+            <img src={logoNour} alt="" width={44} height={44} />
+            <span>NOUR</span>
+          </a>
+          <div className="lp-links">
+            <a href="#comment-jouer">{t.nav.how}</a>
+            <a href="#themes">{t.nav.themes}</a>
+            <a href="#parents">{t.nav.parents}</a>
+            <a href="#faq">{t.nav.faq}</a>
+          </div>
+          <div className="lp-lang" role="group" aria-label="Langue / اللغة / Language">
+            {LANGS.map((l) => (
+              <button key={l.code} type="button" aria-pressed={language === l.code} onClick={() => setLanguage(l.code)}>
+                {l.label}
+              </button>
+            ))}
+          </div>
+          <button
+            type="button"
+            className="lp-btn"
+            onClick={() => {
+              trackPlayGameClick('navbar_play');
+              onLaunchGame();
+            }}
+          >
+            {t.nav.play}
+          </button>
+        </div>
+      </nav>
+
+      <main>
+        {/* En-tête */}
+        <header id="top" className="lp-hero">
+          <div className="lp-hero-bg" style={{ backgroundImage: `url(${decorJour})` }} />
+          <div className="lp-wrap">
+            <div>
+              <span className="lp-tag">{t.hero.tag}</span>
+              <h1>
+                {t.hero.titleA}
+                <span>{t.hero.titleB}</span>
+              </h1>
+              <p className="lp-lead">{t.hero.lead}</p>
+              <StoreButtons where="hero" play={t.hero.play} onPlay={onLaunchGame} />
+              <ul className="lp-facts">
+                {t.hero.facts.map((f) => (
+                  <li key={f} dir="auto">{f}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="lp-phone lp-tilt-r">
+              <img src={shots.home} alt={t.hero.shotAlt} width={600} height={1300} />
+            </div>
+          </div>
+        </header>
+
+        {/* Quatre façons de jouer */}
+        <section id="comment-jouer" className="lp-block">
+          <div className="lp-wrap">
+            <div className="lp-head">
+              <h2>{t.modes.title}</h2>
+              <p className="lp-lead">{t.modes.lead}</p>
+            </div>
+            <div className="lp-modes">
+              {t.modes.items.map((m, i) => {
+                const Icon = MODE_ICONS[i];
+                return (
+                  <div key={m.title} className={`lp-mode ${MODE_STYLES[i]}`}>
+                    <div className="lp-ico">
+                      <Icon strokeWidth={2.2} />
+                    </div>
+                    <h3>{m.title}</h3>
+                    <p>{m.text}</p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* En famille */}
+        <section className="lp-block lp-family">
+          <div className="lp-family-bg" style={{ backgroundImage: `url(${decorSoir})` }} />
+          <div className="lp-wrap">
+            <div className="lp-phone sm lp-tilt-l">
+              <img src={shots.mp} alt={t.family.shotAlt} width={600} height={1300} loading="lazy" />
+            </div>
+            <div>
+              <h2>{t.family.title}</h2>
+              <p className="lp-lead">{t.family.lead}</p>
+              <div className="lp-steps">
+                {t.family.steps.map((s, i) => (
+                  <div key={s.title} className="lp-step">
+                    <span className="lp-num">{i + 1}</span>
+                    <div>
+                      <b>{s.title}</b>
+                      <span>{s.text}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Thèmes */}
+        <section id="themes" className="lp-block">
+          <div className="lp-wrap lp-themes">
+            <div>
+              <div className="lp-big" dir="ltr" style={{ textAlign: 'start' }}>{t.themes.big}</div>
+              <h2 style={{ marginTop: 6 }}>{t.themes.title}</h2>
+              <p className="lp-lead" style={{ marginTop: 12 }}>{t.themes.lead}</p>
+              <ul className="lp-chips">
+                {t.themes.list.map((name, i) => (
+                  <li key={name} className="lp-chip">
+                    <i style={{ background: THEME_COLORS[i] }} />
+                    {name}
+                  </li>
+                ))}
+              </ul>
+              <p className="lp-source">
+                <b>{t.themes.sourceBold}</b>
+                {t.themes.source}
+              </p>
+            </div>
+            <div className="lp-phone">
+              <img src={shots.question} alt={t.themes.shotAlt} width={600} height={1300} loading="lazy" />
+            </div>
+          </div>
+        </section>
+
+        {/* Parents */}
+        <section id="parents" className="lp-block lp-parents">
+          <div className="lp-wrap">
+            <div className="lp-head lp-center">
+              <h2>{t.parents.title}</h2>
+              <p className="lp-lead">{t.parents.lead}</p>
+            </div>
+            <div className="lp-trust">
+              {t.parents.items.map((it, i) => {
+                const { Icon, bg } = TRUST[i];
+                return (
+                  <div key={it.title} className="lp-t">
+                    <div className="lp-dot" style={{ background: bg }}>
+                      <Icon color="#fff" strokeWidth={2.6} />
+                    </div>
+                    <h3>{it.title}</h3>
+                    <p>{it.text}</p>
+                  </div>
+                );
+              })}
+            </div>
+            <h2 id="faq" className="lp-faq-title">{t.parents.faqTitle}</h2>
+            <div className="lp-faq">
+              {t.parents.faq.map((f) => (
+                <div key={f.q} className="lp-q">
+                  <b>{f.q}</b>
+                  <p>{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Dernier appel */}
+        <section className="lp-final">
+          <div className="lp-final-bg" style={{ backgroundImage: `url(${decorLecture})` }} />
+          <div className="lp-wrap">
+            <h2>{t.final.title}</h2>
+            <p className="lp-lead" style={{ marginTop: 10 }}>{t.final.lead}</p>
+            <StoreButtons where="pre_footer" play={t.final.play} onPlay={onLaunchGame} />
+          </div>
+        </section>
+
+        {showFeedback && (
+          <section id="tester-questionnaire" className="lp-feedback">
+            <div className="lp-wrap">
+              <div className="lp-feedback-box">
+                <TesterFeedbackForm onBackToGame={onLaunchGame} />
+              </div>
+            </div>
+          </section>
+        )}
+      </main>
+
+      <div className="lp-footer" role="contentinfo">
+        <div className="lp-wrap">
+          <a className="lp-brand" href="#top">
+            <img src={logoNour} alt="" width={40} height={40} />
+            <span>NOUR</span>
+          </a>
+          <span>{t.footer.tagline}</span>
+          <a href="/privacy.html">{t.footer.privacy}</a>
+          <button type="button" onClick={() => setShowFeedback((v) => !v)} aria-expanded={showFeedback}>
+            {t.footer.testers}
+          </button>
+          <span className="lp-end" dir="ltr">{t.footer.rights}</span>
+        </div>
+      </div>
+    </div>
+  );
 };

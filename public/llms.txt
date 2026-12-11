@@ -1,6 +1,6 @@
 # NOUR : Le Quiz sur l'Adab (نور - لعبة الأدب)
 
-> Quiz islamique éducatif et familial, multijoueur. 2 à 10 joueurs dans un salon privé avec un code de partie. Plus de 150 questions trilingues (français, arabe, anglais) sur l'adab et les connaissances islamiques, avec les références du Coran et de la Sunnah citées à chaque réponse. Gratuit, sans publicité, sans achat intégré, sans inscription.
+> Quiz islamique éducatif et familial, multijoueur. 2 à 10 joueurs dans un salon privé avec un code de partie. Plus de 1 000 questions trilingues (français, arabe, anglais) sur l'adab et les connaissances islamiques, avec les références du Coran et de la Sunnah citées à chaque réponse. Gratuit, sans publicité, sans achat intégré, sans inscription.
 
 ## Fiche d'Identité & Entités Clés
 - **Nom officiel** : NOUR — Le Quiz sur l'Adab (نور — لعبة الأدب)
