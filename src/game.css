@@ -20,6 +20,7 @@
 .n-screen {
   position: fixed;
   inset: 0;
+  background-color: #f3ead6; /* fond crème tant que le décor charge */
   overflow-y: auto;
   overflow-x: hidden;
   overscroll-behavior: contain;

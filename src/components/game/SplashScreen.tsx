@@ -101,7 +101,7 @@ export const SplashScreen: React.FC<{ onReady: () => void }> = ({ onReady }) => 
           <p className="text-lg font-extrabold n-on-bg-gold">{t.appSub}</p>
         </div>
 
-        <p className="max-w-xs text-base font-bold leading-snug n-on-bg">{t.tagline}</p>
+        <p className="max-w-xs rounded-2xl border-2 border-[#f6c85a] bg-[#0a3d56]/92 px-4 py-2 text-base font-bold leading-snug text-[#ffd75e] shadow-[0_6px_16px_rgba(2,22,36,0.28)]">{t.tagline}</p>
 
         {/* Chargement réel */}
         <div className="w-full max-w-xs rounded-2xl border-2 border-[#f6c85a]/80 bg-[#0a3d56]/90 p-4 shadow-[0_8px_24px_rgba(2,22,36,0.45)] n-rise [animation-delay:120ms]">
