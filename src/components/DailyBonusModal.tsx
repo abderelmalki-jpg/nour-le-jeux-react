@@ -9,6 +9,7 @@ import {
   loadJokers,
 } from '../utils/gamification';
 import { ModalShell, useT } from './game/ui';
+import { checkAchievementsNow } from '../utils/rewards';
 
 /** Bonus quotidien : calendrier de 7 jours, récompenses en étoiles et en jokers (sans publicité). */
 export const DailyBonusModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
@@ -29,6 +30,7 @@ export const DailyBonusModal: React.FC<{ onClose: () => void }> = ({ onClose }) 
   const handleClaim = () => {
     const res = claimDailyBonus();
     if (!res) return;
+    checkAchievementsNow();
     setState(loadDailyBonus());
     setStock(loadJokers());
     setJustClaimed(res.day);

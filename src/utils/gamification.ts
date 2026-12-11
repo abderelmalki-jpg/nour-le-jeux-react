@@ -75,9 +75,23 @@ export function loadStars(): number {
   return read<number>(STARS_KEY, 0);
 }
 
+/** Événement de récompense (passage de niveau, succès) écouté par l'écran de célébration. */
+export const REWARD_EVENT = 'nour:reward';
+
 export function addStars(gain: number): number {
-  const next = Math.max(0, loadStars() + Math.max(0, Math.round(gain)));
+  const before = loadStars();
+  const next = Math.max(0, before + Math.max(0, Math.round(gain)));
   write(STARS_KEY, next);
+  // Passage de niveau : on prévient l'écran de célébration
+  const was = getLevel(before).level;
+  const now = getLevel(next);
+  if (now.level > was && typeof window !== 'undefined') {
+    try {
+      window.dispatchEvent(new CustomEvent(REWARD_EVENT, { detail: { kind: 'level', level: now.level, title: now.title } }));
+    } catch {
+      /* la récompense ne doit jamais bloquer le jeu */
+    }
+  }
   return next;
 }
 

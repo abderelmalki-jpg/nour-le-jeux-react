@@ -619,7 +619,8 @@
   86% { transform: scaleY(1.05); }
   100% { transform: scaleY(1); opacity: 1; }
 }
-.n-rw-drop { display: block; animation: n-rw-drop 0.7s cubic-bezier(0.3, 1.7, 0.5, 1) both; filter: drop-shadow(0 4px 4px rgba(60, 35, 5, 0.35)); }
+.n-rw-drop:not(.grid) { display: block; }
+.n-rw-drop { animation: n-rw-drop 0.7s cubic-bezier(0.3, 1.7, 0.5, 1) both; filter: drop-shadow(0 4px 4px rgba(60, 35, 5, 0.35)); }
 @keyframes n-rw-drop { from { transform: translateY(-260px) scale(0.6) rotate(-25deg); opacity: 0; } 30% { opacity: 1; } to { transform: none; opacity: 1; } }
 .n-rw-fade { animation: n-rw-fadein 0.4s ease-out both; opacity: 0; }
 

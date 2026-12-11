@@ -19,6 +19,7 @@ import { resetProgression, loadStars, hasSeenOnboarding } from './utils/gamifica
 import { refreshDailyReminder } from './utils/notifications';
 import { WEB_ONLY_FEATURES_ENABLED } from './utils/platform';
 import { DOCUMENT_TITLES } from './i18n/uiExtras';
+import { RewardOverlay } from './components/game/RewardOverlay';
 import { trackScreenView, trackGameStarted, trackEvent } from './utils/analytics';
 import type { PlayConfig, ThematicChoice } from './data/adventures';
 // Chargée à la demande : les joueurs qui arrivent sur /play ne téléchargent pas le site
@@ -274,6 +275,7 @@ export default function App() {
             </Suspense>
           )}
 
+          <RewardOverlay />
           {showAbout && <SupportModal onClose={() => setShowAbout(false)} />}
         </>
       )}

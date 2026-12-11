@@ -13,6 +13,7 @@ import { createRoom, joinRoom, leaveRoom, normalizeCode, rematch, sanitizePseudo
 import { MpError, PlayerDoc, type RoomDoc } from './types';
 import { DecorBackdrop, Medal, useT, type DecorName } from '../../components/game/ui';
 import { Confetti, PodiumReveal, StarBurst, TreasureChest } from '../../components/game/celebrate';
+import { checkAchievementsNow } from '../../utils/rewards';
 
 interface Props {
   onClose: () => void;
@@ -296,6 +297,7 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
     if (room?.status === 'finished' && mpCountedRef.current !== code) {
       mpCountedRef.current = code;
       recordMpGame();
+      checkAchievementsNow();
     }
   }, [room?.status, code]);
 

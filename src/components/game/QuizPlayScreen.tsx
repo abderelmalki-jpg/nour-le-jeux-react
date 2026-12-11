@@ -11,6 +11,7 @@ import { saveCompletedQuizId, touchQuizStreak } from '../../utils/quizLeaderboar
 import { levelQuestions, themePool, thematicQuestions, ADVENTURES, type PlayConfig } from '../../data/adventures';
 import { useT, DecorBackdrop, Bar } from './ui';
 import { Confetti, StarBurst, TreasureChest } from './celebrate';
+import { checkAchievementsNow } from '../../utils/rewards';
 
 interface QuizPlayScreenProps {
   config: PlayConfig;
@@ -93,6 +94,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
       if (stepStars > 0) saveLevelStars(config.adventureId, config.levelIndex, stepStars);
     }
     addStars(stars);
+    checkAchievementsNow();
     recordGame();
     if (correct * 2 >= total) soundManager.playQuizComplete();
     setResult({ correct, total, stars, stepStars, firstPass });
