@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { Language, Translations, translations } from '../i18n/translations';
+import { isNativeApp } from '../utils/platform';
 
 interface LanguageContextType {
   language: Language;
@@ -11,11 +12,11 @@ interface LanguageContextType {
 const STORAGE_KEY = 'nour_preferred_lang';
 
 /**
- * Default language: Arabic ('ar').
- * Priority:
- * 1. Explicit URL parameter (?lang=ar|fr|en)
- * 2. Saved localStorage preference (manual user selection)
- * 3. Default to Arabic ('ar') for all new visitors
+ * Langue par défaut : français sur le site web, arabe dans l'application native.
+ * Priorité :
+ * 1. Paramètre d'URL explicite (?lang=ar|fr|en)
+ * 2. Choix enregistré (localStorage)
+ * 3. Défaut : 'fr' sur le web, 'ar' dans l'app
  */
 function detectInitialLanguage(): Language {
   if (typeof window !== 'undefined') {
@@ -38,7 +39,7 @@ function detectInitialLanguage(): Language {
     // localStorage might be unavailable in some private browsing modes
   }
 
-  return 'ar';
+  return isNativeApp ? 'ar' : 'fr';
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
