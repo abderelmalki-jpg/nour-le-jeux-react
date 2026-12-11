@@ -18,6 +18,7 @@ import {
   where,
   writeBatch,
 } from 'firebase/firestore';
+import type { RoomLevel } from './constants';
 import { connectAuthEmulator, getAuth, signInAnonymously, type User } from 'firebase/auth';
 import { app, db } from '../../firebase';
 import {
@@ -91,6 +92,8 @@ export async function createRoom(pseudo: string, avatar: string): Promise<string
         qIndex: 0,
         qStartedAt: null,
         qSeconds: QUESTION_SECONDS,
+        untimed: false,
+        level: 'mixte',
         playerCount: 1,
         maxPlayers: MAX_PLAYERS,
         round: 0,
@@ -228,6 +231,11 @@ export async function calibrateServerOffset(code: string): Promise<number> {
   return ts ? ts.toMillis() - (t0 + t1) / 2 : 0;
 }
 
+/** Réglages choisis par l'hôte dans le salon : niveau et minuteur. Ne fonctionne que dans le salon (avant le départ). */
+export async function setRoomSettings(code: string, level: RoomLevel, timer: { seconds: number; untimed: boolean }): Promise<void> {
+  await updateDoc(roomRef(code), { level, qSeconds: timer.seconds, untimed: timer.untimed });
+}
+
 export async function setReady(code: string, ready: boolean): Promise<void> {
   const user = await ensureUser();
   await updateDoc(playerRef(code, user.uid), { ready });
@@ -286,7 +294,7 @@ export async function scoreQuestion(code: string, round: number, qIndex: number)
       const answer = answers.get(snap.id);
       const answeredMs = answer?.answeredAt ? answer.answeredAt.toMillis() : null;
       const elapsed = answeredMs === null ? room.qSeconds * 1000 : Math.max(0, answeredMs - startMs);
-      const gain = answer ? computeGain(answer.choice === entry.correctIndex, elapsed, room.qSeconds) : 0;
+      const gain = answer ? computeGain(answer.choice === entry.correctIndex, elapsed, room.qSeconds, room.untimed === true) : 0;
       gains[snap.id] = gain;
       tx.update(snap.ref, { score: (p.score ?? 0) + gain, totalMs: (p.totalMs ?? 0) + Math.min(elapsed, room.qSeconds * 1000) });
     }

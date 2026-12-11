@@ -1,4 +1,5 @@
 import type { Timestamp } from 'firebase/firestore';
+import type { RoomLevel } from './constants';
 
 export type RoomStatus = 'lobby' | 'question' | 'reveal' | 'finished';
 
@@ -18,6 +19,10 @@ export interface RoomDoc {
   qIndex: number;
   qStartedAt: Timestamp | null;
   qSeconds: number;
+  /** Sans minuteur : pas de bonus de rapidité. Absent pour les salles créées avant cette option. */
+  untimed?: boolean;
+  /** Niveau de la salle (absent = mixte). */
+  level?: RoomLevel;
   playerCount: number;
   maxPlayers: number;
   /** Augmente à chaque revanche pour séparer les réponses d'une manche à l'autre. */

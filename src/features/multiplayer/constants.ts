@@ -9,6 +9,18 @@ export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 10;
 export const QUESTIONS_PER_GAME = 10;
 export const QUESTION_SECONDS = 20;
+
+/** Niveau de la salle : « mixte » = toutes les questions ; sinon le niveau de la banque (facile, moyen, difficile). */
+export const LEVEL_CHOICES = ['petits', 'facile', 'moyen', 'difficile', 'mixte'] as const;
+export type RoomLevel = (typeof LEVEL_CHOICES)[number];
+
+/** Minuteur de la salle : 20 s, 45 s, ou sans minuteur (pas de bonus de rapidité, on attend tout le monde). */
+export const TIMER_CHOICES = [
+  { id: '20', seconds: 20, untimed: false },
+  { id: '45', seconds: 45, untimed: false },
+  { id: 'none', seconds: 300, untimed: true },
+] as const;
+export type TimerChoiceId = (typeof TIMER_CHOICES)[number]['id'];
 export const REVEAL_SECONDS = 6;
 /** Marge accordée à une réponse qui arrive juste après la fin du temps (latence réseau). */
 export const ANSWER_GRACE_MS = 1000;

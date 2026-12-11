@@ -4,13 +4,13 @@ import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
 import { isNativeApp } from '../../utils/platform';
 import { loadSavedPseudo, savePseudo } from '../../utils/quizLeaderboard';
-import { AVATARS, MIN_PLAYERS, NATIVE_NAMES, PSEUDO_MAX_LENGTH, QUESTIONS_PER_GAME, REVEAL_SECONDS, ROOM_CODE_LENGTH, STORAGE_KEYS } from './constants';
+import { AVATARS, LEVEL_CHOICES, MIN_PLAYERS, NATIVE_NAMES, PSEUDO_MAX_LENGTH, QUESTIONS_PER_GAME, REVEAL_SECONDS, ROOM_CODE_LENGTH, STORAGE_KEYS, TIMER_CHOICES, type RoomLevel, type TimerChoiceId } from './constants';
 import { isPlayerActive, rankPlayers, useCountdown, useGameEngine, useNow, useRoomSession, type RoomSession } from './hooks';
 import { recordMpGame } from '../../utils/gamification';
 import { MP_TEXTS, type MpTexts } from './i18n';
 import { QUESTION_BY_ID, pickQuestionIds, toQuizLang } from './questions';
-import { createRoom, joinRoom, leaveRoom, normalizeCode, rematch, sanitizePseudo, setReady, startGame, submitAnswer } from './roomService';
-import { MpError, PlayerDoc } from './types';
+import { createRoom, joinRoom, leaveRoom, normalizeCode, rematch, sanitizePseudo, setReady, setRoomSettings, startGame, submitAnswer } from './roomService';
+import { MpError, PlayerDoc, type RoomDoc } from './types';
 import { DecorBackdrop, Medal, useT, type DecorName } from '../../components/game/ui';
 
 interface Props {
@@ -334,7 +334,7 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
   return (
     <Shell decor={decor} pos={pos} title={title} onClose={leave} closeLabel={L.leave}>
       <div className="contents" data-mp-phase={room.status} data-mp-q={room.qIndex} data-mp-round={room.round} data-mp-host={isHost ? '1' : '0'}>
-        {room.status === 'lobby' && <Lobby code={code} L={L} players={players} uid={uid} hostUid={room.hostUid} isHost={isHost} activeUids={activeUids} onLeave={leave} />}
+        {room.status === 'lobby' && <Lobby code={code} L={L} room={room} players={players} uid={uid} hostUid={room.hostUid} isHost={isHost} activeUids={activeUids} onLeave={leave} />}
         {(room.status === 'question' || room.status === 'reveal') && (
           <Game code={code} L={L} lang={lang} session={session} me={me} activeUids={activeUids} />
         )}
@@ -359,9 +359,10 @@ const PlayerRow: React.FC<{ p: PlayerDoc; L: MpTexts; isMe: boolean; isHost: boo
   );
 };
 
-function Lobby({ code, L, players, uid, hostUid, isHost, activeUids, onLeave }: {
+function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLeave }: {
   code: string;
   L: MpTexts;
+  room: RoomDoc;
   players: PlayerDoc[];
   uid: string;
   hostUid: string;
@@ -375,6 +376,11 @@ function Lobby({ code, L, players, uid, hostUid, isHost, activeUids, onLeave }: 
   const others = players.filter((p) => p.uid !== hostUid);
   const allReady = others.every((p) => p.ready);
   const canStart = players.length >= MIN_PLAYERS && allReady;
+  const level: RoomLevel = room.level ?? 'mixte';
+  const timerId: TimerChoiceId = room.untimed ? 'none' : room.qSeconds >= 45 ? '45' : '20';
+  const LEVEL_LABEL: Record<RoomLevel, string> = { petits: L.levelPetits, facile: L.levelFacile, moyen: L.levelMoyen, difficile: L.levelDifficile, mixte: L.levelMixte };
+  const TIMER_LABEL: Record<TimerChoiceId, string> = { '20': L.timer20, '45': L.timer45, none: L.timerNone };
+  const chip = (active: boolean) => `rounded-full border-2 px-3 py-1.5 text-sm font-extrabold transition-colors ${active ? 'border-[#f6c85a] bg-[#0a3d56] text-[#ffe9a8]' : 'border-[#e6d3ac] bg-[#fffaf0] text-[#0a3d56]'}`;
   // Dans l'application, l'adresse locale n'est pas partageable : le lien ouvre la version web (ou on donne le code)
   const link = `${isNativeApp ? 'https://playnour.online' : window.location.origin}/play?salle=${code}`;
 
@@ -412,6 +418,36 @@ function Lobby({ code, L, players, uid, hostUid, isHost, activeUids, onLeave }: 
         <h3 className={LABEL}>
           {L.players} ({players.length})
         </h3>
+        {isHost ? (
+          <div className="flex flex-col gap-2 rounded-2xl border-2 border-[#e6d3ac] bg-[#fdf7ea] p-3">
+            <span className={LABEL}>{L.settingsLevel}</span>
+            <div className="flex flex-wrap gap-2">
+              {LEVEL_CHOICES.map((lv) => (
+                <button key={lv} type="button" disabled={busy} className={chip(level === lv)}
+                  onClick={async () => { soundManager.playSelect(); setBusy(true); try { await setRoomSettings(code, lv, { seconds: room.qSeconds, untimed: !!room.untimed }); } finally { setBusy(false); } }}>
+                  {LEVEL_LABEL[lv]}
+                </button>
+              ))}
+            </div>
+            <span className={LABEL}>{L.settingsTimer}</span>
+            <div className="flex flex-wrap gap-2">
+              {TIMER_CHOICES.map((t) => (
+                <button key={t.id} type="button" disabled={busy} className={chip(timerId === t.id)}
+                  onClick={async () => { soundManager.playSelect(); setBusy(true); try { await setRoomSettings(code, level, { seconds: t.seconds, untimed: t.untimed }); } finally { setBusy(false); } }}>
+                  {TIMER_LABEL[t.id]}
+                </button>
+              ))}
+            </div>
+            {timerId === 'none' && <p className="text-xs font-bold text-[#8a6d45]">{L.settingsNote}</p>}
+          </div>
+        ) : (
+          <p className="rounded-2xl border-2 border-[#e6d3ac] bg-[#fdf7ea] p-3 text-sm font-bold text-[#6b5230]">
+            {LEVEL_LABEL[level]} · {TIMER_LABEL[timerId]}
+            <br />
+            <span className="text-xs">{L.settingsHostOnly}</span>
+          </p>
+        )}
+
         <ul className="flex flex-col gap-2">
           {players.map((p) => (
             <PlayerRow
@@ -441,7 +477,7 @@ function Lobby({ code, L, players, uid, hostUid, isHost, activeUids, onLeave }: 
                 setBusy(true);
                 soundManager.playSelect();
                 try {
-                  await startGame(code, pickQuestionIds(QUESTIONS_PER_GAME));
+                  await startGame(code, pickQuestionIds(QUESTIONS_PER_GAME, room.level ?? 'mixte'));
                 } finally {
                   setBusy(false);
                 }
@@ -525,9 +561,9 @@ function Game({ code, L, lang, session, me, activeUids }: {
         <span className={`relative grid h-14 w-14 shrink-0 place-items-center rounded-full border-2 border-[#f6c85a]/80 bg-[#0a3d56]/95 ${urgent ? 'animate-pulse' : ''}`}>
           <svg className="absolute inset-0 h-full w-full -rotate-90" viewBox="0 0 56 56">
             <circle cx="28" cy="28" r="24" fill="none" stroke="rgba(255,255,255,0.18)" strokeWidth="5" />
-            <circle cx="28" cy="28" r="24" fill="none" stroke={urgent ? '#ef4444' : '#7bd06f'} strokeWidth="5" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - Math.max(0, Math.min(1, secondsLeft / total)))} />
+            <circle cx="28" cy="28" r="24" fill="none" stroke={urgent ? '#ef4444' : '#7bd06f'} strokeWidth="5" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={room.untimed ? 0 : C * (1 - Math.max(0, Math.min(1, secondsLeft / total)))} />
           </svg>
-          <span dir="ltr" className={`text-lg font-extrabold tabular-nums ${urgent ? 'text-red-300' : 'text-[#ffe9a8]'}`}>{secondsLeft}{L.seconds}</span>
+          <span dir="ltr" className={`text-lg font-extrabold tabular-nums ${urgent ? 'text-red-300' : 'text-[#ffe9a8]'}`}>{room.untimed ? '∞' : `${secondsLeft}${L.seconds}`}</span>
         </span>
         <span className="n-pill tabular-nums text-sm sm:text-base">
           <Star className="h-4 w-4 fill-[#ffd23f] text-[#b86f0c]" />
