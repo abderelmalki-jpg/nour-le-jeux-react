@@ -564,7 +564,7 @@ function Game({ code, L, lang, session, me, activeUids }: {
 
   return (
     <>
-      <Confetti burst={burst} count={40} />
+      <Confetti burst={burst} count={36} mode="center" />
       <StarBurst burst={burst} />
       <div className="flex items-center gap-3">
         <span className="n-pill flex-1 justify-center text-sm sm:text-base">
@@ -687,7 +687,6 @@ function Finished({ code, L, players, uid, isHost, round, hostUid, onLeave }: {
 
   return (
     <>
-      <Confetti burst={1} count={90} />
       <div className="n-card n-rise flex flex-col items-center gap-3 p-4">
         <Medal tone="gold" size="h-16 w-16"><Trophy className="h-8 w-8" /></Medal>
         {ranked[0] && (

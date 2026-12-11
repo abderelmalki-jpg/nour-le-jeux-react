@@ -7,7 +7,7 @@ import { loadSoundEnabled, saveSoundEnabled, loadPseudo, savePseudoName } from '
 import { ModalShell, useT } from './ui';
 import { PixelFlag } from '../PixelFlag';
 
-const APP_VERSION = 'v1.3.1';
+const APP_VERSION = 'v1.3.2';
 const LANGS: Array<{ code: Language; name: string }> = [
   { code: 'fr', name: 'Français' },
   { code: 'ar', name: 'العربية' },

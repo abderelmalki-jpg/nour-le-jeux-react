@@ -204,7 +204,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
   return (
     <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
       <DecorBackdrop name="salle-lecture" pos="50% 58%" />
-      <Confetti burst={burst} count={40} />
+      <Confetti burst={burst} count={36} mode="center" />
       <StarBurst burst={burst} />
 
       <div className="relative mx-auto flex h-full w-full max-w-xl flex-col px-4 pb-3 pt-3">

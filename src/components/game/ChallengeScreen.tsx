@@ -196,7 +196,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
   return (
     <div dir={dir} className="n-screen n-root select-none">
       <DecorBackdrop name="arche-parchemin" pos="50% 40%" />
-      <Confetti burst={burst} count={40} />
+      <Confetti burst={burst} count={36} mode="center" />
       <StarBurst burst={burst} />
 
       {/* ── Avant le défi : règles ── */}

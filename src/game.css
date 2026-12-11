@@ -544,56 +544,86 @@
 }
 }
 
-/* ===== Récompenses (confettis, étoiles, coffre, podium) ===== */
-.n-confetti-piece {
-  position: absolute;
-  top: 38%;
-  border-radius: 3px;
-  opacity: 0;
-  animation: n-confetti 1.9s cubic-bezier(0.2, 0.7, 0.4, 1) forwards;
+/* ===== Récompenses façon jeu de console (classes n-rw-*) ===== */
+/* Confettis tirés par des canons : X linéaire, Y en arc (montée puis gravité), rotation 3D. */
+.n-rw-cf { position: absolute; bottom: 6%; animation: n-rw-x var(--dur) linear both; }
+.n-rw-cf-l { left: -12px; }
+.n-rw-cf-r { right: -12px; }
+.n-rw-cf-c { left: 50%; top: 46%; bottom: auto; }
+.n-rw-cf-y { display: block; animation: n-rw-y var(--dur) both; }
+.n-rw-cf-p { display: block; animation: n-rw-flip var(--spin) linear infinite; box-shadow: inset 0 -2px 0 rgba(0,0,0,0.15); }
+.n-rw-shape-rect { border-radius: 2px; }
+.n-rw-shape-disc { border-radius: 50%; }
+.n-rw-shape-ribbon { border-radius: 3px; }
+@keyframes n-rw-x { from { transform: translateX(0); } to { transform: translateX(var(--x)); } }
+@keyframes n-rw-y {
+  0% { transform: translateY(0); opacity: 0; animation-timing-function: cubic-bezier(0.15, 0.7, 0.35, 1); }
+  2% { opacity: 1; }
+  34% { transform: translateY(var(--h)); animation-timing-function: cubic-bezier(0.55, 0, 0.85, 0.4); }
+  88% { opacity: 1; }
+  100% { transform: translateY(calc(var(--h) + var(--fall))); opacity: 0; }
 }
-@keyframes n-confetti {
-  0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
-  60% { opacity: 1; }
-  100% { transform: translate(var(--dx), var(--dy)) rotate(var(--rot)); opacity: 0; }
+@keyframes n-rw-flip { to { transform: rotate3d(1, 0.6, 0.2, 360deg); } }
+
+/* Arcs génériques (étoiles, pièces) : départ au centre de leur conteneur. */
+.n-rw-arc { position: absolute; left: 50%; top: 50%; animation: n-rw-x var(--dur) cubic-bezier(0.2, 0.6, 0.4, 1) both; }
+.n-rw-arc-y { display: block; animation: n-rw-y var(--dur) both; }
+.n-rw-spin-star { display: block; margin: -13px 0 0 -13px; animation: n-rw-spin 0.9s linear infinite; filter: drop-shadow(0 0 6px rgba(255, 210, 63, 0.95)); }
+@keyframes n-rw-spin { to { transform: rotate(360deg); } }
+
+/* Onde de choc + étiquette « +points » */
+.n-rw-ring { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; border: 6px solid #ffd23f; opacity: 0; animation: n-rw-ring 0.7s ease-out both; }
+.n-rw-ring-2 { border-color: #ffffff; border-width: 4px; animation-delay: 0.12s; }
+@keyframes n-rw-ring { 0% { transform: scale(0.2); opacity: 1; } 100% { transform: scale(7); opacity: 0; } }
+.n-rw-pop-label { position: absolute; left: 50%; top: 42%; transform: translateX(-50%); font-weight: 800; font-size: 44px; color: #ffd23f; -webkit-text-stroke: 2px #7a4416; paint-order: stroke fill; animation: n-rw-label 1.1s cubic-bezier(0.2, 1.6, 0.4, 1) both; }
+@keyframes n-rw-label { 0% { transform: translate(-50%, 20px) scale(0.2); opacity: 0; } 25% { transform: translate(-50%, 0) scale(1.35); opacity: 1; } 45% { transform: translate(-50%, 0) scale(1); } 80% { opacity: 1; } 100% { transform: translate(-50%, -40px) scale(1); opacity: 0; } }
+
+/* Coffre : tremblements (anticipation), écrasement à l'ouverture, couvercle qui saute, lumière. */
+.n-rw-chest { transform-origin: 50% 100%; animation: n-rw-chest 1.6s ease-in-out both; overflow: visible; }
+@keyframes n-rw-chest {
+  0% { transform: scale(0.6); opacity: 0; }
+  12% { transform: scale(1.06); opacity: 1; }
+  18% { transform: scale(1); }
+  26% { transform: rotate(-6deg); } 34% { transform: rotate(6deg); }
+  42% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); }
+  56% { transform: rotate(0deg) scale(1.08, 0.88); }
+  66% { transform: scale(0.94, 1.08); }
+  78% { transform: scale(1.03, 0.97); }
+  100% { transform: scale(1); }
 }
-.n-star-burst {
-  position: absolute;
-  opacity: 0;
-  animation: n-star-burst 1.1s ease-out forwards;
-  filter: drop-shadow(0 0 6px rgba(255, 215, 94, 0.9));
+.n-rw-lid { transform-box: fill-box; transform-origin: 8% 100%; animation: n-rw-lid 0.6s cubic-bezier(0.2, 1.7, 0.4, 1) both; }
+@keyframes n-rw-lid { from { transform: translate(0, 0) rotate(0deg); } to { transform: translate(-4px, -30px) rotate(-24deg); } }
+.n-rw-inner { opacity: 0; animation: n-rw-fadein 0.35s ease-out both; }
+@keyframes n-rw-fadein { to { opacity: 1; } }
+.n-rw-rays { position: absolute; left: 50%; top: 48%; width: 340px; height: 340px; margin: -170px 0 0 -170px; border-radius: 50%; z-index: 0; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 210, 63, 0.6) 0deg 9deg, rgba(255, 210, 63, 0) 9deg 22deg);
+  -webkit-mask: radial-gradient(circle, #000 18%, transparent 68%); mask: radial-gradient(circle, #000 18%, transparent 68%);
+  opacity: 0; animation: n-rw-rays-in 0.6s ease-out both, n-rw-spin 12s linear infinite; }
+.n-rw-rays-podium { top: 42%; width: 520px; height: 520px; margin: -260px 0 0 -260px; }
+@keyframes n-rw-rays-in { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+.n-rw-flash { position: absolute; inset: -30px; z-index: 4; pointer-events: none; border-radius: 50%; background: radial-gradient(circle at 50% 55%, rgba(255, 255, 240, 0.95), rgba(255, 230, 140, 0.4) 35%, transparent 65%); opacity: 0; animation: n-rw-flash 0.6s ease-out both; }
+@keyframes n-rw-flash { 0% { opacity: 0; } 18% { opacity: 1; } 100% { opacity: 0; } }
+.n-rw-total { color: #ffb020; -webkit-text-stroke: 2px #7a4416; paint-order: stroke fill; text-shadow: 0 4px 0 rgba(122, 68, 22, 0.35); animation: n-rw-total 0.5s cubic-bezier(0.2, 1.8, 0.4, 1) both; }
+@keyframes n-rw-total { 0% { transform: scale(1); } 45% { transform: scale(1.35); } 100% { transform: scale(1); } }
+
+/* Podium : marches qui surgissent avec rebond, symboles qui tombent dessus. */
+.n-rw-step { transform-origin: 50% 100%; border: 3px solid rgba(255, 255, 255, 0.7); box-shadow: 0 8px 0 rgba(60, 35, 5, 0.25), 0 14px 26px rgba(60, 35, 5, 0.3), inset 0 -10px 0 rgba(0, 0, 0, 0.08); animation: n-rw-slam 0.7s both; }
+.n-rw-step-gold { background: linear-gradient(180deg, #ffe17a, #e39a12); }
+.n-rw-step-silver { background: linear-gradient(180deg, #f4f6f9, #a3afbf); }
+.n-rw-step-bronze { background: linear-gradient(180deg, #f5b98a, #b0602a); }
+@keyframes n-rw-slam {
+  0% { transform: scaleY(0); opacity: 0; animation-timing-function: cubic-bezier(0.3, 0.9, 0.5, 1); }
+  1% { opacity: 1; }
+  55% { transform: scaleY(1.2); }
+  72% { transform: scaleY(0.88); }
+  86% { transform: scaleY(1.05); }
+  100% { transform: scaleY(1); opacity: 1; }
 }
-@keyframes n-star-burst {
-  0% { transform: translate(0, 0) scale(0.2) rotate(0deg); opacity: 1; }
-  70% { opacity: 1; }
-  100% { transform: translate(var(--dx), var(--dy)) scale(1.1) rotate(var(--rot)); opacity: 0; }
-}
-.n-chest-lid {
-  transform-origin: 50% 100%;
-  transition: transform 0.9s cubic-bezier(0.3, 1.4, 0.5, 1);
-}
-.n-chest-open {
-  transform: perspective(300px) rotateX(-115deg);
-}
-.n-pts-rise {
-  opacity: 0;
-  animation: n-pts-rise 1.4s ease-out forwards;
-  --sx: 0px;
-}
-@keyframes n-pts-rise {
-  0% { transform: translate(-50%, 0) scale(0.5); opacity: 0; }
-  20% { opacity: 1; }
-  100% { transform: translate(calc(-50% + var(--sx)), -130px) scale(1.15); opacity: 0; }
-}
-.n-podium-step {
-  transform-origin: bottom center;
-  animation: n-podium-rise 0.7s cubic-bezier(0.2, 1.2, 0.4, 1) both;
-}
-@keyframes n-podium-rise {
-  from { transform: scaleY(0.05); opacity: 0; }
-  to { transform: scaleY(1); opacity: 1; }
-}
+.n-rw-drop { display: block; animation: n-rw-drop 0.7s cubic-bezier(0.3, 1.7, 0.5, 1) both; filter: drop-shadow(0 4px 4px rgba(60, 35, 5, 0.35)); }
+@keyframes n-rw-drop { from { transform: translateY(-260px) scale(0.6) rotate(-25deg); opacity: 0; } 30% { opacity: 1; } to { transform: none; opacity: 1; } }
+.n-rw-fade { animation: n-rw-fadein 0.4s ease-out both; opacity: 0; }
+
 @media (prefers-reduced-motion: reduce) {
-  .n-confetti-piece, .n-star-burst, .n-pts-rise, .n-podium-step { animation-duration: 0.01ms; animation-iteration-count: 1; }
-  .n-chest-lid { transition: none; }
+  .n-rw-cf, .n-rw-cf-y, .n-rw-cf-p, .n-rw-arc, .n-rw-arc-y, .n-rw-spin-star, .n-rw-ring, .n-rw-pop-label,
+  .n-rw-chest, .n-rw-lid, .n-rw-rays, .n-rw-flash, .n-rw-total, .n-rw-step, .n-rw-drop { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
 }
