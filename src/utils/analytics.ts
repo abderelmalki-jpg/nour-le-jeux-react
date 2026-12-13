@@ -289,3 +289,37 @@ export function trackStreakUpdated(streakDays: number) {
     streak_days: streakDays
   });
 }
+
+/**
+ * Mesure des récompenses du quiz (fin de partie avec classement, passage de niveau, succès).
+ * Écoute l'événement de récompense une seule fois pour toute l'appli ; retourne la fonction de désinscription.
+ */
+export function listenRewardAnalytics(): () => void {
+  if (typeof window === 'undefined') return () => {};
+  const onReward = (e: Event) => {
+    const ev = (e as CustomEvent).detail as
+      | { kind: 'rank'; run: { mode: string; score: number; rank: number; total: number; isRecord: boolean }; room?: { position: number; players: number } }
+      | { kind: 'level'; level: number }
+      | { kind: 'achievement'; def: { id: string } }
+      | undefined;
+    if (!ev) return;
+    if (ev.kind === 'rank') {
+      trackEvent('game_finished', {
+        game_mode: ev.run.mode,
+        score: ev.run.score,
+        personal_rank: ev.run.rank,
+        games_played: ev.run.total,
+        is_record: ev.run.isRecord ? 1 : 0,
+        ...(ev.room ? { room_position: ev.room.position, room_players: ev.room.players } : {}),
+      });
+      // Événement standard GA4 des jeux
+      trackEvent('post_score', { score: ev.run.score, character: ev.run.mode });
+    } else if (ev.kind === 'level') {
+      trackEvent('level_up', { level: ev.level });
+    } else if (ev.kind === 'achievement') {
+      trackEvent('unlock_achievement', { achievement_id: ev.def.id });
+    }
+  };
+  window.addEventListener('nour:reward', onReward);
+  return () => window.removeEventListener('nour:reward', onReward);
+}

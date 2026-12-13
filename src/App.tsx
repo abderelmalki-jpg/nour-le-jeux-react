@@ -20,7 +20,7 @@ import { refreshDailyReminder } from './utils/notifications';
 import { WEB_ONLY_FEATURES_ENABLED } from './utils/platform';
 import { DOCUMENT_TITLES } from './i18n/uiExtras';
 import { RewardOverlay } from './components/game/RewardOverlay';
-import { trackScreenView, trackGameStarted, trackEvent } from './utils/analytics';
+import { trackScreenView, trackGameStarted, trackEvent, listenRewardAnalytics } from './utils/analytics';
 import type { PlayConfig, ThematicChoice } from './data/adventures';
 // Chargée à la demande : les joueurs qui arrivent sur /play ne téléchargent pas le site
 const LandingPage = lazy(() => import('./components/landing/LandingPage').then((m) => ({ default: m.LandingPage })));
@@ -97,6 +97,9 @@ export default function App() {
   useEffect(() => {
     applySoundPreference();
   }, []);
+
+  // Mesure des fins de partie, niveaux et succès (événement de récompense)
+  useEffect(() => listenRewardAnalytics(), []);
 
   // Compteur de visites anonyme et sans cookie (Firestore site_stats)
   useEffect(() => {

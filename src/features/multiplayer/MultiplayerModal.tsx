@@ -14,6 +14,7 @@ import { MpError, PlayerDoc, type RoomDoc } from './types';
 import { DecorBackdrop, Medal, useT, type DecorName } from '../../components/game/ui';
 import { Confetti, PodiumReveal, StarBurst, TreasureChest } from '../../components/game/celebrate';
 import { announceRank, checkAchievementsNow } from '../../utils/rewards';
+import { trackEvent } from '../../utils/analytics';
 
 interface Props {
   onClose: () => void;
@@ -486,6 +487,7 @@ function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLea
                 soundManager.playSelect();
                 try {
                   await startGame(code, pickQuestionIds(QUESTIONS_PER_GAME, room.level ?? 'mixte'));
+                  trackEvent('mp_game_started', { room_level: room.level ?? 'mixte', untimed: room.untimed ? 1 : 0, seconds: room.untimed ? 0 : room.qSeconds, players: players.length });
                 } finally {
                   setBusy(false);
                 }
