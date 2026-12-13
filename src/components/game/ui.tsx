@@ -3,6 +3,7 @@ import { ChevronLeft, Star, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { gameT } from '../../i18n/game';
 import { soundManager } from '../../utils/audio';
+import { PLAYER_LEVELS, usePlayerLevel } from '../../utils/playerLevel';
 import decorMosqueeNuit from '../../assets/decors/mosquee-nuit.webp';
 import decorArcheParchemin from '../../assets/decors/arche-parchemin.webp';
 import decorSalleLecture from '../../assets/decors/salle-lecture.webp';
@@ -135,5 +136,36 @@ export const Medal: React.FC<{ tone: 'gold' | 'green' | 'blue' | 'purple' | 'ora
     <span className={`grid ${size} shrink-0 place-items-center rounded-full bg-gradient-to-b shadow-[0_3px_8px_rgba(60,35,5,0.3)] ${tones[tone]}`}>
       {children}
     </span>
+  );
+};
+
+/** Choix du niveau du joueur (Enfant, Adulte, Étudiant, Tout), le même dans chaque mode solo. */
+export const LevelPicker: React.FC<{ className?: string; compact?: boolean }> = ({ className = '', compact }) => {
+  const t = useT();
+  const [level, setLevel] = usePlayerLevel();
+  return (
+    <div className={`n-card p-2.5 ${className}`} role="radiogroup" aria-label={t.yourLevel}>
+      {!compact && <p className="mb-1.5 text-center text-sm font-extrabold text-[#0a3d56]">{t.yourLevel}</p>}
+      <div className="grid grid-cols-4 gap-1.5">
+        {PLAYER_LEVELS.map((lvl) => {
+          const on = lvl === level;
+          return (
+            <button
+              key={lvl}
+              type="button"
+              role="radio"
+              aria-checked={on}
+              onClick={() => { if (!on) { soundManager.playSelect(); setLevel(lvl); } }}
+              className={`rounded-xl border-2 px-1 py-2 text-center text-sm font-extrabold leading-tight transition-colors cursor-pointer ${
+                on ? 'border-[#d9a032] bg-gradient-to-b from-[#ffe08a] to-[#f3a91f] text-[#4a2c05] shadow-sm' : 'border-[#e6d9bd] bg-white/80 text-[#0a3d56] hover:bg-white'
+              }`}
+            >
+              {t.playerLevels[lvl]}
+            </button>
+          );
+        })}
+      </div>
+      <p className="mt-1.5 text-center text-xs font-bold text-[#8a6d45]">{t.playerLevelHints[level]}</p>
+    </div>
   );
 };

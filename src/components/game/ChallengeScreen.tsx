@@ -2,13 +2,14 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Home, Trophy, RotateCcw, House, Flame, Lock } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import type { LocalizedIslamicQuizQuestion } from '../../i18n/islamicQuizzesTranslations';
-import { useQuizzes } from '../../utils/startup';
+import { usePetitsQuizzes, useQuizzes } from '../../utils/startup';
+import { levelPool, loadPlayerLevel } from '../../utils/playerLevel';
 import { shuffleSeeded, SESSION_SHUFFLE_SEED } from '../../utils/quizShuffle';
 import { soundManager } from '../../utils/audio';
 import { addStars, consumeJoker, loadJokers, recordAnswer, recordGame } from '../../utils/gamification';
 import { recordPlayerGame, saveCompletedQuizId, submitLeaderboardScore, touchQuizStreak } from '../../utils/quizLeaderboard';
 import { loadPseudo, savePseudoName } from '../../utils/settings';
-import { useT, DecorBackdrop, TopBar, StarsPill, Bar, Medal } from './ui';
+import { useT, DecorBackdrop, TopBar, StarsPill, Bar, Medal, LevelPicker } from './ui';
 import { Confetti, StarBurst, TreasureChest } from './celebrate';
 import { announceRank, checkAchievementsNow } from '../../utils/rewards';
 
@@ -38,6 +39,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
   const { language, isRtl } = useLanguage();
   const t = useT();
   const quizzes = useQuizzes(language);
+  const petits = usePetitsQuizzes(language);
   const [phase, setPhase] = useState<Phase>('setup');
   const [pseudo, setPseudo] = useState<string>(loadPseudo);
   const [timeLeft, setTimeLeft] = useState(DURATION_SEC);
@@ -64,7 +66,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
   const start = () => {
     soundManager.playSelect();
     savePseudoName(pseudo);
-    setDeck(shuffleSeeded(quizzes, `defi_deck_${Date.now()}`));
+    setDeck(shuffleSeeded(levelPool([...quizzes, ...petits], loadPlayerLevel()), `defi_deck_${Date.now()}`));
     setCursor(0); setScore(0); setCorrect(0); setTotal(0); setCombo(0);
     setFeedback(null); setHidden([]); setSummary(null);
     setTimeLeft(DURATION_SEC);
@@ -215,6 +217,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
                 </li>
               ))}
             </ul>
+            <LevelPicker className="mt-4 !bg-[#fffaf0]" />
             <label className="mt-4 block">
               <span className="text-xs font-bold text-[#8a6d45]">{t.pseudo}</span>
               <input

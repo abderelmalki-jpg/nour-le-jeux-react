@@ -5,7 +5,7 @@
 import type { LocalizedIslamicQuizQuestion } from '../i18n/islamicQuizzesTranslations';
 import { QUESTIONS_PER_LEVEL } from '../utils/gamification';
 import { shuffleSeeded } from '../utils/quizShuffle';
-import type { QuizDifficulty } from '../types';
+import { levelPool, type PlayerLevel } from '../utils/playerLevel';
 
 export interface AdventureDef {
   /** Identifiant stable (clé de la progression enregistrée sur l'appareil). */
@@ -112,16 +112,15 @@ export function levelQuestions(
   return shuffleSeeded(picked, `etape_${adventureId}_${levelIndex}`);
 }
 
-/** Tirage d’un quiz thématique : 10 questions du thème et du niveau choisis. */
+/** Tirage d’un quiz thématique : 10 questions du thème, au niveau choisi par le joueur. */
 export function thematicQuestions(
   pool: LocalizedIslamicQuizQuestion[],
   prefix: string,
-  difficulty: QuizDifficulty | 'all',
+  level: PlayerLevel,
   seed: string
 ): LocalizedIslamicQuizQuestion[] {
-  const filtered = difficulty === 'all' ? pool : pool.filter((q) => q.difficulty === difficulty);
-  const source = filtered.length ? filtered : pool;
-  return shuffleSeeded(source, `theme_${prefix}_${seed}`).slice(0, QUESTIONS_PER_LEVEL);
+  const source = levelPool(pool, level, 1);
+  return shuffleSeeded(source, `theme_${prefix}_${level}_${seed}`).slice(0, QUESTIONS_PER_LEVEL);
 }
 
 /** Une aventure est terminée quand chacune de ses étapes est réussie (au moins une étoile). */
@@ -140,7 +139,7 @@ export function nextLevelIndex(levels: number[] | undefined): number {
   return 0;
 }
 
-export type ThematicChoice = { prefix: string; difficulty: QuizDifficulty | 'all' };
+export type ThematicChoice = { prefix: string; level: PlayerLevel };
 export type PlayConfig =
   | { mode: 'adventure'; adventureId: string; levelIndex: number }
   | ({ mode: 'thematic' } & ThematicChoice);

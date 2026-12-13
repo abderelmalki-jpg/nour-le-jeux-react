@@ -3,7 +3,8 @@ import { Home, BookOpen, Check, X, Star, RotateCcw, House } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { shuffleSeeded, SESSION_SHUFFLE_SEED } from '../../utils/quizShuffle';
 import { soundManager } from '../../utils/audio';
-import { useQuizzes } from '../../utils/startup';
+import { usePetitsQuizzes, useQuizzes } from '../../utils/startup';
+import { levelPool, loadPlayerLevel } from '../../utils/playerLevel';
 import {
   addStars, consumeJoker, levelStars, loadAdventureProgress, loadJokers, quizStars, recordAnswer, recordGame, saveLevelStars,
 } from '../../utils/gamification';
@@ -39,14 +40,17 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
   const t = useT();
   const [seed] = useState(() => Math.random().toString(36).slice(2));
   const quizzes = useQuizzes(language);
+  const petits = usePetitsQuizzes(language);
 
   const questions = useMemo(() => {
     if (config.mode === 'adventure') {
       const adventure = ADVENTURES.find((a) => a.id === config.adventureId);
-      return adventure ? levelQuestions(themePool(adventure.prefix, quizzes), adventure.id, config.levelIndex) : [];
+      if (!adventure) return [];
+      const level = loadPlayerLevel();
+      return levelQuestions(levelPool(themePool(adventure.prefix, quizzes), level), `${adventure.id}_${level}`, config.levelIndex);
     }
-    return thematicQuestions(themePool(config.prefix, quizzes), config.prefix, config.difficulty, seed);
-  }, [config, quizzes, seed]);
+    return thematicQuestions(themePool(config.prefix, [...quizzes, ...petits]), config.prefix, config.level, seed);
+  }, [config, quizzes, petits, seed]);
 
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);

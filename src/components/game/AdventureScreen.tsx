@@ -6,7 +6,7 @@ import { adventureStars, loadAdventureProgress } from '../../utils/gamification'
 import {
   ADVENTURES, ADVENTURE_MAX_STARS, LEVELS_PER_ADVENTURE, isAdventureComplete, nextLevelIndex,
 } from '../../data/adventures';
-import { useT, DecorBackdrop, TopBar, StarsPill, DECORS, Medal } from './ui';
+import { useT, DecorBackdrop, TopBar, StarsPill, DECORS, Medal, LevelPicker } from './ui';
 
 interface AdventureScreenProps {
   stars: number;
@@ -51,7 +51,8 @@ export const AdventureScreen: React.FC<AdventureScreenProps> = ({ stars, initial
           title={<><BookOpen className="h-5 w-5" />{t.modeAdventure}</>}
           right={<StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />}
         />
-        <p className="mt-auto pt-3 text-center text-base font-bold n-on-bg">{t.chooseAdventure}</p>
+        <LevelPicker className="mx-auto mt-auto w-full max-w-md" />
+        <p className="pt-3 text-center text-base font-bold n-on-bg">{t.chooseAdventure}</p>
 
         {/* Cartes des aventures */}
         <div className="mt-3 grid grid-cols-3 gap-3 sm:gap-4">

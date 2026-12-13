@@ -17,9 +17,12 @@
   font-family: inherit;
 }
 
+/* Zones sûres : sur Android 15+ l'app passe sous les barres système (barre des tâches des tablettes,
+   barre de navigation, encoche). Capacitor fournit leur taille dans --safe-area-inset-* ; ailleurs, 0. */
 .n-screen {
   position: fixed;
   inset: 0;
+  padding: var(--safe-area-inset-top, 0px) var(--safe-area-inset-right, 0px) var(--safe-area-inset-bottom, 0px) var(--safe-area-inset-left, 0px);
   background-color: #f3ead6; /* fond crème tant que le décor charge */
   overflow-y: auto;
   overflow-x: hidden;
@@ -443,7 +446,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1rem;
+  padding: calc(1rem + var(--safe-area-inset-top, 0px)) calc(1rem + var(--safe-area-inset-right, 0px)) calc(1rem + var(--safe-area-inset-bottom, 0px)) calc(1rem + var(--safe-area-inset-left, 0px));
   background: rgba(3, 20, 32, 0.74);
   backdrop-filter: blur(3px);
   animation: n-fade 0.18s ease-out both;

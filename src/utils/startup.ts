@@ -82,6 +82,12 @@ export function useQuizzes(language: string): LocalizedQuiz[] {
   return useMemo(() => (quizApi ? quizApi.getLocalizedIslamicQuizzes(language) : []), [language, loaded]);
 }
 
+/** Questions « Petits » de la langue en cours (niveau Enfant des modes solo). */
+export function usePetitsQuizzes(language: string): LocalizedQuiz[] {
+  const all = useQuizzes(language);
+  return useMemo(() => (quizApi && all.length ? quizApi.getLocalizedPetitsQuizzes(language) : []), [language, all]);
+}
+
 /** Prépare la connexion anonyme à Firebase utilisée par les parties en famille. */
 export function connectFirebase(): Promise<void> {
   if (!firebasePromise) {

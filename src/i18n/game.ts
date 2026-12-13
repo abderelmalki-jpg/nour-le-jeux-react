@@ -93,6 +93,9 @@ export const gameT = {
     diffMedium: 'Intermédiaire',
     diffHard: 'Étudiant',
     diffAll: 'Toutes les questions',
+    yourLevel: 'Ton niveau',
+    playerLevels: { enfant: 'Enfant', adulte: 'Adulte', etudiant: 'Étudiant', tout: 'Tout' },
+    playerLevelHints: { enfant: 'Questions simples', adulte: 'Faciles et moyennes', etudiant: 'Moyennes et difficiles', tout: 'Tous les niveaux mélangés' },
     startQuiz: 'Lancer le quiz',
     unlockHint: (rem: number, label: string, done: number, needed: number) =>
       `Encore ${rem} bonne${rem > 1 ? 's' : ''} réponse${rem > 1 ? 's' : ''} en ${label} pour le débloquer (${done}/${needed})`,
@@ -241,6 +244,9 @@ export const gameT = {
     diffMedium: 'مُتَوَسِّطٌ',
     diffHard: 'طَالِبُ عِلْمٍ',
     diffAll: 'كُلُّ الْأَسْئِلَةِ',
+    yourLevel: 'مُسْتَوَاكَ',
+    playerLevels: { enfant: 'طِفْلٌ', adulte: 'رَاشِدٌ', etudiant: 'طَالِبُ عِلْمٍ', tout: 'الْكُلُّ' },
+    playerLevelHints: { enfant: 'أَسْئِلَةٌ بَسِيطَةٌ', adulte: 'سَهْلَةٌ وَمُتَوَسِّطَةٌ', etudiant: 'مُتَوَسِّطَةٌ وَصَعْبَةٌ', tout: 'كُلُّ الْمُسْتَوَيَاتِ مَعًا' },
     startQuiz: 'ابْدَأِ الاِخْتِبَارَ',
     unlockHint: (rem: number, label: string, done: number, needed: number) =>
       `أَجِبْ إِجَابَةً صَحِيحَةً عَنْ ${rem} أَسْئِلَةٍ أُخْرَى فِي «${label}» لِفَتْحِهِ (${done}/${needed})`,
@@ -384,6 +390,9 @@ export const gameT = {
     diffMedium: 'Intermediate',
     diffHard: 'Student',
     diffAll: 'All questions',
+    yourLevel: 'Your level',
+    playerLevels: { enfant: 'Child', adulte: 'Adult', etudiant: 'Student', tout: 'All' },
+    playerLevelHints: { enfant: 'Simple questions', adulte: 'Easy and medium', etudiant: 'Medium and hard', tout: 'All levels mixed' },
     startQuiz: 'Start the quiz',
     unlockHint: (rem: number, label: string, done: number, needed: number) =>
       `${rem} more correct ${rem > 1 ? 'answers' : 'answer'} in ${label} to unlock (${done}/${needed})`,

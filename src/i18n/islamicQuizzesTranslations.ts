@@ -4,6 +4,7 @@ import { QUIZ_BANK_PART_1, TrilingualQuizEntry } from '../data/quizBank/bankPart
 import { QUIZ_BANK_PART_2 } from '../data/quizBank/bankPart2';
 import { QUIZ_BANK_PART_3 } from '../data/quizBank/bankPart3';
 import { QUIZ_BANK_ADAB } from '../data/quizBank/adabBank';
+import { QUIZ_BANK_PETITS } from '../data/quizBank/bankPetits';
 
 interface QuizLocalePatch {
   question: string;
@@ -486,4 +487,27 @@ export function getLocalizedIslamicQuizzes(language: string): LocalizedIslamicQu
   });
 
   return [...bankQuizzes, ...legacyQuizzes];
+}
+
+/**
+ * Questions « Petits » (niveau Enfant des modes solo). Rangées en « facile » pour le reste du jeu ;
+ * leur identifiant petits_* les distingue (voir utils/playerLevel).
+ */
+export function getLocalizedPetitsQuizzes(language: string): LocalizedIslamicQuizQuestion[] {
+  const langKey: 'fr' | 'ar' | 'en' = language === 'ar' ? 'ar' : language === 'en' ? 'en' : 'fr';
+  return QUIZ_BANK_PETITS.map((entry) => {
+    const loc = entry[langKey];
+    return {
+      id: entry.id,
+      question: loc.question,
+      category: loc.category,
+      difficulty: 'facile' as const,
+      arabic: entry.arabic,
+      options: [...loc.options],
+      correctIndex: entry.correctIndex,
+      explanation: loc.explanation,
+      hadithOrQuranRef: loc.ref,
+      xpReward: 20,
+    };
+  });
 }
