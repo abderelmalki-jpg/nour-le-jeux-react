@@ -3,6 +3,7 @@ import { House, Signpost, Trophy, BookOpen, ChartColumn, Settings, ChevronLeft, 
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
 import { useT, DecorBackdrop, StarsPill } from './ui';
+import { PlusInterestCard, showPlusInterest } from './PlusInterestCard';
 import logoNour from '../../assets/images/logo_nour_quiz_adab.png';
 
 export type GameMode = 'adventure' | 'challenge' | 'thematic' | 'path';
@@ -98,6 +99,12 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
             ))}
           </div>
         </div>
+
+        {showPlusInterest() && (
+          <div className="mb-3 flex justify-center">
+            <PlusInterestCard className="[animation-delay:180ms]" />
+          </div>
+        )}
 
         <div className="flex justify-center">
           <button
