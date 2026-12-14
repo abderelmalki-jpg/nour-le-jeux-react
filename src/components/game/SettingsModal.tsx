@@ -1,10 +1,12 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Languages, Volume2, VolumeX, Vibrate, VibrateOff, Info, RotateCcw, Globe, Trash2, Eye } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import type { Language } from '../../i18n/translations';
 import { soundManager } from '../../utils/audio';
 import { loadSoundEnabled, saveSoundEnabled, loadPseudo, savePseudoName } from '../../utils/settings';
 import { haptics, hapticsAvailable, loadHapticsEnabled, saveHapticsEnabled } from '../../utils/haptics';
+import { billingAvailable } from '../../utils/billing';
+import { PlusPaywall } from './PlusPaywall';
 import { ModalShell, useT } from './ui';
 import { PixelFlag } from '../PixelFlag';
 
@@ -29,6 +31,14 @@ export const SettingsModal: React.FC<{
   const [hapticsOn, setHapticsOn] = useState<boolean>(loadHapticsEnabled);
   const [pseudo, setPseudo] = useState<string>(loadPseudo);
   const [askReset, setAskReset] = useState(false);
+  // Accès testeur à NOUR Plus (Android) : 7 appuis sur le numéro de version.
+  const versionTaps = useRef(0);
+  const [showPlus, setShowPlus] = useState(false);
+  const tapVersion = () => {
+    if (!billingAvailable() && !import.meta.env.DEV) return;
+    versionTaps.current += 1;
+    if (versionTaps.current >= 7) { versionTaps.current = 0; haptics.tap(); setShowPlus(true); }
+  };
 
   const rowBtn = 'n-btn n-btn-teal n-btn-sm';
 
@@ -157,10 +167,11 @@ export const SettingsModal: React.FC<{
           )}
         </div>
 
-        <p className="mt-3 text-center text-xs font-bold text-[#8a6d45]">
+        <p className="mt-3 text-center text-xs font-bold text-[#8a6d45]" onClick={tapVersion}>
           {t.version} {APP_VERSION} · playnour.online
         </p>
       </ModalShell>
+      {showPlus && <PlusPaywall onClose={() => setShowPlus(false)} />}
     </div>
   );
 };

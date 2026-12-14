@@ -15,6 +15,7 @@ import { DailyBonusModal } from './components/DailyBonusModal';
 import { SupportModal } from './components/SupportModal';
 import { soundManager } from './utils/audio';
 import { applySoundPreference } from './utils/settings';
+import { refreshPlusStatus } from './utils/billing';
 import { resetProgression, loadStars, hasSeenOnboarding } from './utils/gamification';
 import { refreshDailyReminder } from './utils/notifications';
 import { WEB_ONLY_FEATURES_ENABLED } from './utils/platform';
@@ -96,6 +97,8 @@ export default function App() {
 
   useEffect(() => {
     applySoundPreference();
+    // NOUR Plus (Android) : relit l’état de l’abonnement auprès de Google Play.
+    void refreshPlusStatus();
   }, []);
 
   // Mesure des fins de partie, niveaux et succès (événement de récompense)
