@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Check, ChevronLeft, Copy, Crown, House, LogOut, Play, RotateCcw, Share2, Star, Trophy, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
+import { haptics } from '../../utils/haptics';
 import { isNativeApp } from '../../utils/platform';
 import { loadSavedPseudo, savePseudo } from '../../utils/quizLeaderboard';
 import { AVATARS, LEVEL_CHOICES, MIN_PLAYERS, NATIVE_NAMES, PSEUDO_MAX_LENGTH, QUESTIONS_PER_GAME, REVEAL_SECONDS, ROOM_CODE_LENGTH, STORAGE_KEYS, TIMER_CHOICES, type RoomLevel, type TimerChoiceId } from './constants';
@@ -557,10 +558,19 @@ function Game({ code, L, lang, session, me, activeUids }: {
     lastBurstKey.current = key;
     setBurst((b) => b + 1);
   }, [reveal, gain, room.round, room.qIndex]);
+  const lastHapticKey = useRef('');
+  useEffect(() => {
+    if (!reveal || myChoice === null) return;
+    const key = `${room.round}-${room.qIndex}`;
+    if (lastHapticKey.current === key) return;
+    lastHapticKey.current = key;
+    if (myChoice === reveal.correctIndex) haptics.success(); else haptics.wrong();
+  }, [reveal, myChoice, room.round, room.qIndex]);
 
   const answer = async (choice: number) => {
     if (myChoice !== null || room.status !== 'question' || timeUp) return;
     soundManager.playSelect();
+    haptics.tap();
     setPicked({ key, choice });
     await submitAnswer(code, room.round, room.qIndex, choice);
   };

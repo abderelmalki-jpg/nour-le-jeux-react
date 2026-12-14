@@ -6,6 +6,7 @@ import { usePetitsQuizzes, useQuizzes } from '../../utils/startup';
 import { levelPool, loadPlayerLevel } from '../../utils/playerLevel';
 import { shuffleSeeded, SESSION_SHUFFLE_SEED } from '../../utils/quizShuffle';
 import { soundManager } from '../../utils/audio';
+import { haptics } from '../../utils/haptics';
 import { addStars, consumeJoker, loadJokers, recordAnswer, recordGame } from '../../utils/gamification';
 import { recordPlayerGame, saveCompletedQuizId, submitLeaderboardScore, touchQuizStreak } from '../../utils/quizLeaderboard';
 import { loadPseudo, savePseudoName } from '../../utils/settings';
@@ -112,6 +113,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
     recordAnswer(right);
     if (right) {
       soundManager.playQuizSuccess();
+      haptics.success();
       setBurst((b) => b + 1);
       saveCompletedQuizId(q.id);
       const ratio = Math.max(0, 1 - elapsed / SPEED_WINDOW_MS);
@@ -124,6 +126,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
       setFeedback({ delta: gained, isRight: true, chosen: origIdx });
     } else {
       soundManager.playSelect();
+      haptics.wrong();
       setScore((s) => Math.max(0, s - WRONG_PTS));
       setCombo(0);
       setFeedback({ delta: -WRONG_PTS, isRight: false, chosen: origIdx });

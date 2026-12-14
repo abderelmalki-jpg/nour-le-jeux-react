@@ -127,6 +127,7 @@ export const gameT = {
     // Paramètres
     language: 'Langue',
     sound: 'Son',
+    vibrations: 'Vibrations',
     on: 'Activé',
     off: 'Coupé',
     pseudo: 'Pseudo pour les records (facultatif)',
@@ -275,6 +276,7 @@ export const gameT = {
 
     language: 'اللُّغَةُ',
     sound: 'الصَّوْتُ',
+    vibrations: 'الاهْتِزَازُ',
     on: 'مُفَعَّلٌ',
     off: 'مَقْطُوعٌ',
     pseudo: 'اسْمُكَ لِلْأَرْقَامِ (اخْتِيَارِيٌّ)',
@@ -421,6 +423,7 @@ export const gameT = {
 
     language: 'Language',
     sound: 'Sound',
+    vibrations: 'Vibration',
     on: 'On',
     off: 'Off',
     pseudo: 'Name for records (optional)',

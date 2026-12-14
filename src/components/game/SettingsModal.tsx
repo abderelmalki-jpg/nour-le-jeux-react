@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import { Languages, Volume2, VolumeX, Info, RotateCcw, Globe, Trash2, Eye } from 'lucide-react';
+import { Languages, Volume2, VolumeX, Vibrate, VibrateOff, Info, RotateCcw, Globe, Trash2, Eye } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import type { Language } from '../../i18n/translations';
 import { soundManager } from '../../utils/audio';
 import { loadSoundEnabled, saveSoundEnabled, loadPseudo, savePseudoName } from '../../utils/settings';
+import { haptics, hapticsAvailable, loadHapticsEnabled, saveHapticsEnabled } from '../../utils/haptics';
 import { ModalShell, useT } from './ui';
 import { PixelFlag } from '../PixelFlag';
 
@@ -25,6 +26,7 @@ export const SettingsModal: React.FC<{
   const { language, setLanguage, isRtl } = useLanguage();
   const t = useT();
   const [soundOn, setSoundOn] = useState<boolean>(loadSoundEnabled);
+  const [hapticsOn, setHapticsOn] = useState<boolean>(loadHapticsEnabled);
   const [pseudo, setPseudo] = useState<string>(loadPseudo);
   const [askReset, setAskReset] = useState(false);
 
@@ -73,6 +75,27 @@ export const SettingsModal: React.FC<{
             {soundOn ? t.on : t.off}
           </button>
         </div>
+
+        {/* Vibrations (application seulement) */}
+        {hapticsAvailable() && (
+          <div className="n-card-inset mt-2.5 flex items-center justify-between gap-2 p-3">
+            <span className="n-card-title">{t.vibrations}</span>
+            <button
+              type="button"
+              aria-pressed={hapticsOn}
+              onClick={() => {
+                soundManager.playSelect();
+                saveHapticsEnabled(!hapticsOn);
+                setHapticsOn(!hapticsOn);
+                if (!hapticsOn) haptics.tap();
+              }}
+              className={rowBtn}
+            >
+              {hapticsOn ? <Vibrate className="h-4 w-4" /> : <VibrateOff className="h-4 w-4" />}
+              {hapticsOn ? t.on : t.off}
+            </button>
+          </div>
+        )}
 
         {/* Pseudo des records */}
         <label className="n-card-inset mt-2.5 block p-3">

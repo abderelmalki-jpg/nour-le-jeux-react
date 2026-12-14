@@ -3,6 +3,7 @@ import { Home, BookOpen, Check, X, Star, RotateCcw, House } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { shuffleSeeded, SESSION_SHUFFLE_SEED } from '../../utils/quizShuffle';
 import { soundManager } from '../../utils/audio';
+import { haptics } from '../../utils/haptics';
 import { usePetitsQuizzes, useQuizzes } from '../../utils/startup';
 import { levelPool, loadPlayerLevel } from '../../utils/playerLevel';
 import {
@@ -79,9 +80,11 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
       setCorrectCount(correctRef.current);
       saveCompletedQuizId(q.id);
       soundManager.playQuizSuccess();
+      haptics.success();
       setBurst((b) => b + 1);
     } else {
       soundManager.playSelect();
+      haptics.wrong();
     }
   };
 
@@ -267,7 +270,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
                         data-selected={picked === origIdx && !revealed}
                         data-state={state}
                         disabled={revealed}
-                        onClick={() => { soundManager.playSelect(); setPicked(origIdx); }}
+                        onClick={() => { soundManager.playSelect(); haptics.tap(); setPicked(origIdx); }}
                         className="n-option"
                       >
                         <span className="n-option-radio">

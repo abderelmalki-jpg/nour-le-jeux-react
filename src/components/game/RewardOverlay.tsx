@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
+import { haptics } from '../../utils/haptics';
 import { REWARD_EVENT } from '../../utils/gamification';
 import { checkAchievementsNow, type RewardEvent } from '../../utils/rewards';
 import { levelProgress } from '../../utils/ranking';
@@ -79,6 +80,7 @@ export const RewardOverlay: React.FC = () => {
     if (!current) return;
     setShown((n) => n + 1);
     soundManager.playQuizComplete();
+    haptics.reward();
   }, [current]);
 
   if (!current) return null;
