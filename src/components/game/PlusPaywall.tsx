@@ -7,8 +7,8 @@ import { soundManager } from '../../utils/audio';
 // début au jour 7, annulable avant. Le paiement Google Play n'est PAS branché :
 // cet écran n'est visible qu'en développement (?paywall=1) tant que ce n'est pas fait.
 
-/** Prix annuel affiché sous la frise. À fixer avant la sortie. */
-const PRICE_PER_YEAR: Record<'fr' | 'ar' | 'en', string> = { fr: '… €', ar: '… €', en: '€…' };
+/** Prix annuel (17,99 € / an, soit environ 1,50 € par mois). En production, prendre le prix renvoyé par Google Play. */
+const PRICE_PER_YEAR: Record<'fr' | 'ar' | 'en', string> = { fr: '17,99 €', ar: '17,99 €', en: '€17.99' };
 
 const TEXTS = {
   fr: {
@@ -22,6 +22,7 @@ const TEXTS = {
       ['Jour 7', 'Début de l’abonnement. Annulable avant, depuis Google Play.'],
     ],
     price: (p: string) => `0 € aujourd’hui, puis ${p} par an`,
+    perMonth: 'soit environ 1,50 € par mois',
     cta: 'Commencer l’essai gratuit',
     later: 'Plus tard',
     free: 'Le jeu actuel reste gratuit, avec ou sans NOUR Plus.',
@@ -37,6 +38,7 @@ const TEXTS = {
       ['اليَوْمُ السَّابِعُ', 'بِدَايَةُ الاشْتِرَاكِ. يُمْكِنُ إِلْغَاؤُهُ قَبْلَ ذَلِكَ مِنْ Google Play.'],
     ],
     price: (p: string) => `0 € اليَوْمَ، ثُمَّ ${p} فِي السَّنَةِ`,
+    perMonth: 'أَيْ حَوَالَيْ 1,50 € فِي الشَّهْرِ',
     cta: 'ابْدَأِ التَّجْرِبَةَ المَجَّانِيَّةَ',
     later: 'لَاحِقًا',
     free: 'تَبْقَى اللُّعْبَةُ الحَالِيَّةُ مَجَّانِيَّةً، مَعَ NOUR Plus أَوْ بِدُونِهِ.',
@@ -52,6 +54,7 @@ const TEXTS = {
       ['Day 7', 'Your subscription starts. Cancel before, from Google Play.'],
     ],
     price: (p: string) => `€0 today, then ${p} per year`,
+    perMonth: 'about €1.50 a month',
     cta: 'Start the free trial',
     later: 'Not now',
     free: 'The current game stays free, with or without NOUR Plus.',
@@ -110,7 +113,8 @@ export const PlusPaywall: React.FC<{ onClose: () => void; onStartTrial?: () => v
           })}
         </ol>
 
-        <p className="mt-3 text-center text-xs font-bold text-[#6b5230]">{L.price(PRICE_PER_YEAR[lang])}</p>
+        <p className="mt-3 text-center text-sm font-extrabold text-[#0a3d56]">{L.price(PRICE_PER_YEAR[lang])}</p>
+        <p className="text-center text-xs font-bold text-[#1f7a2b]">{L.perMonth}</p>
         <button
           type="button"
           onClick={() => { soundManager.playSelect(); onStartTrial?.(); }}
