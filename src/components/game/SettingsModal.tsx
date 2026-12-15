@@ -10,7 +10,7 @@ import { PlusPaywall } from './PlusPaywall';
 import { ModalShell, useT } from './ui';
 import { PixelFlag } from '../PixelFlag';
 
-const APP_VERSION = 'v1.3.3';
+const APP_VERSION = 'v1.3.4';
 const LANGS: Array<{ code: Language; name: string }> = [
   { code: 'fr', name: 'Français' },
   { code: 'ar', name: 'العربية' },
