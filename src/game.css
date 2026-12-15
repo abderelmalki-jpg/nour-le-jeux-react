@@ -640,3 +640,51 @@
 .n-rw-bar { transform-origin: 0 50%; animation: n-rw-bar 1.1s cubic-bezier(0.2, 0.8, 0.3, 1) 0.4s both; }
 [dir='rtl'] .n-rw-bar { transform-origin: 100% 50%; }
 @keyframes n-rw-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* ========================================================
+   Couche « console kawaii » : reflet brillant, appui élastique,
+   icônes qui respirent, zones de toucher de 48 px.
+   Uniquement des formes et des objets (aucun être vivant).
+   ======================================================== */
+@layer components {
+  .n-tile,
+  .n-btn {
+    overflow: hidden;
+    transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1); /* petit rebond */
+  }
+  /* reflet brillant en haut de chaque tuile et bouton */
+  .n-tile::before,
+  .n-btn::before {
+    content: '';
+    position: absolute;
+    inset: 3px 6px auto 6px;
+    height: 38%;
+    border-radius: 999px 999px 60% 60% / 999px 999px 40% 40%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0));
+    pointer-events: none;
+  }
+  .n-btn { position: relative; }
+
+  /* les icônes des tuiles respirent doucement, en décalé */
+  .n-tile-icon { animation: n-bob 3.2s ease-in-out infinite; }
+  .n-tile:nth-child(2n) .n-tile-icon { animation-delay: -0.8s; }
+  .n-tile:nth-child(3n) .n-tile-icon { animation-delay: -1.6s; }
+  @keyframes n-bob {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-2px) rotate(-3deg); }
+  }
+
+  /* appui : la tuile s'enfonce puis rebondit */
+  .n-tile:active,
+  .n-btn:active:not(:disabled) { transform: translateY(3px) scale(0.98); }
+
+  /* repères clairs : zones de toucher confortables sur téléphone */
+  @media (pointer: coarse) {
+    .n-icon-btn { width: 48px; height: 48px; }
+    .n-pill { min-height: 40px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .n-tile-icon { animation: none; }
+  }
+}
