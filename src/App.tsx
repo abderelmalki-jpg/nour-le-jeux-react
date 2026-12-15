@@ -122,7 +122,7 @@ export default function App() {
   useEffect(() => {
     if (viewMode === 'game') {
       recordGameStart();
-      trackGameStarted(true, 0, 0);
+      trackGameStarted();
       // Rappel quotidien local (Android uniquement, silencieux sur web)
       refreshDailyReminder();
     }

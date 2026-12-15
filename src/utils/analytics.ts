@@ -128,102 +128,6 @@ export function trackScreenView(
 }
 
 /**
- * Track la complétion d'un quiz interactif de savoir.
- */
-export function trackQuizCompleted(quizId: string, isCorrect: boolean, category?: string) {
-  trackEvent('quiz_completed', {
-    quiz_id: quizId,
-    success: isCorrect ? 1 : 0,
-    category: category || 'Général',
-    value: isCorrect ? 1 : 0,
-    currency: 'USD'
-  });
-}
-
-/**
- * Track la validation d'une action prophétique ou défi dans le monde réel (ex: verre d'eau).
- */
-export function trackRealActionValidated(actionId: string, actionTitle: string, xpReward: number) {
-  trackEvent('adab_action_validated', {
-    action_id: actionId,
-    action_title: actionTitle,
-    xp_reward: xpReward,
-    value: 1,
-    currency: 'USD'
-  });
-}
-
-/**
- * Track l'entrée dans une scène d'aventure (ex: Chambre = 1, Poteau = 2).
- */
-export function trackSceneView(sceneId: number, sceneTitle: string) {
-  trackEvent('scene_view', {
-    scene_id: sceneId,
-    scene_title: sceneTitle
-  });
-  try {
-    if (typeof window !== 'undefined') {
-      getPostHog().capture(`scene_${sceneId}_view`, {
-        scene_id: sceneId,
-        scene_title: sceneTitle
-      });
-    }
-  } catch {}
-}
-
-/**
- * Track la validation et fin d'une scène d'aventure.
- */
-export function trackSceneCompleted(sceneId: number, sceneTitle: string) {
-  trackEvent('scene_completed', {
-    scene_id: sceneId,
-    scene_title: sceneTitle,
-    value: 1,
-    currency: 'USD'
-  });
-  try {
-    if (typeof window !== 'undefined') {
-      getPostHog().capture(`scene_${sceneId}_completed`, {
-        scene_id: sceneId,
-        scene_title: sceneTitle
-      });
-    }
-  } catch {}
-}
-
-/**
- * Track la fin complète du Chapitre 1.
- */
-export function trackChapterCompleted(chapterId: number, xpTotal: number, level: number) {
-  trackEvent('chapter_completed', {
-    chapter_id: chapterId,
-    xp_total: xpTotal,
-    player_level: level,
-    value: 5,
-    currency: 'USD'
-  });
-  // Événements standards GA4 pour jeux
-  trackEvent('level_end', {
-    level_name: `Chapitre ${chapterId}`,
-    success: 1
-  });
-  trackEvent('unlock_achievement', {
-    achievement_id: `chapter_${chapterId}_completed`
-  });
-}
-
-/**
- * Track le basculement d'une quête quotidienne ou de vie.
- */
-export function trackQuestToggled(questId: string, title: string, completed: boolean) {
-  trackEvent('quest_toggled', {
-    quest_id: questId,
-    quest_title: title,
-    completed: completed ? 1 : 0
-  });
-}
-
-/**
  * Track le clic sur le bouton de téléchargement de l'APK Android (Google Drive).
  */
 export function trackApkDownloadClick(sourceLocation: string = 'hero') {
@@ -255,38 +159,11 @@ export function trackPlayGameClick(sourceLocation: string = 'hero_primary') {
 }
 
 /**
- * Track le lancement ou reprise du jeu depuis le SplashScreen ou la Landing Page.
+ * Track l'ouverture du jeu (quiz) : une fois par visite de l'écran de jeu.
  */
-export function trackGameStarted(isNewGame: boolean, level: number, xp: number) {
+export function trackGameStarted() {
   trackEvent('game_started', {
-    is_new_game: isNewGame ? 1 : 0,
-    player_level: level,
-    player_xp: xp,
-    value: 1,
-    currency: 'USD',
     platform: Capacitor.isNativePlatform() ? 'android_apk' : 'web_pwa'
-  });
-  trackEvent('tutorial_begin', {
-    tutorial_name: 'Chapitre 1 : Le chemin commence'
-  });
-}
-
-/**
- * Track le combat ou la dissipation du Waswâs.
- */
-export function trackWaswasCombatCompleted(victory: boolean, waswasXp: number) {
-  trackEvent('waswas_combat_completed', {
-    victory: victory ? 1 : 0,
-    waswas_xp: waswasXp
-  });
-}
-
-/**
- * Track le maintien ou la mise à jour de la série de jours consécutifs (streak).
- */
-export function trackStreakUpdated(streakDays: number) {
-  trackEvent('streak_updated', {
-    streak_days: streakDays
   });
 }
 
