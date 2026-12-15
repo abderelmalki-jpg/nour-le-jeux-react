@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useMemo } from 'react';
 import { BookOpen, ChevronRight, Play } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
@@ -10,20 +10,22 @@ import { useT, DecorBackdrop, TopBar, StarsPill } from './ui';
 
 interface ThematicScreenProps {
   stars: number;
+  /** Thème choisi (étape 2) : géré par l'application, pour que le retour revienne à la liste des thèmes. */
+  prefix: string | null;
+  onPrefix: (prefix: string | null) => void;
   onBack: () => void;
   onOpenBonus: () => void;
   onStart: (choice: ThematicChoice) => void;
 }
 
 /** Quiz Thématique : on choisit un thème, puis son niveau (Enfant, Adulte, Étudiant ou Tout). */
-export const ThematicScreen: React.FC<ThematicScreenProps> = ({ stars, onBack, onOpenBonus, onStart }) => {
+export const ThematicScreen: React.FC<ThematicScreenProps> = ({ stars, prefix, onPrefix, onBack, onOpenBonus, onStart }) => {
   const { language, isRtl } = useLanguage();
   const t = useT();
   const quizzes = useQuizzes(language);
   const petits = usePetitsQuizzes(language);
   const [current, setLevel] = usePlayerLevel();
   const completed = useMemo(() => new Set(loadCompletedQuizIds()), []);
-  const [prefix, setPrefix] = useState<string | null>(null);
 
   const themes = useMemo(
     () => ADVENTURES.map((a) => {
@@ -51,11 +53,11 @@ export const ThematicScreen: React.FC<ThematicScreenProps> = ({ stars, onBack, o
           <>
             <TopBar onBack={onBack} title={title} right={<StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />} />
             <p className={subCls}>{t.chooseTheme}</p>
-            <div className="mb-auto mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <div className="mb-auto mt-3 grid grid-cols-2 gap-2 sm:mt-4 sm:grid-cols-3 sm:gap-3">
               <button
                 type="button"
-                onClick={() => { soundManager.playSelect(); setPrefix(ALL_THEMES); }}
-                className="n-card n-rise flex items-center gap-3 p-3 text-start cursor-pointer transition-transform hover:-translate-y-0.5 active:translate-y-px"
+                onClick={() => { soundManager.playSelect(); onPrefix(ALL_THEMES); }}
+                className="n-card n-rise flex items-center gap-2 p-2 text-start cursor-pointer sm:gap-3 sm:p-3 transition-transform hover:-translate-y-0.5 active:translate-y-px"
               >
                 <MedalBook />
                 <span className="min-w-0">
@@ -67,11 +69,11 @@ export const ThematicScreen: React.FC<ThematicScreenProps> = ({ stars, onBack, o
                 <button
                   key={th.prefix}
                   type="button"
-                  onClick={() => { soundManager.playSelect(); setPrefix(th.prefix); }}
-                  className="n-card n-rise flex items-center gap-3 p-3 text-start cursor-pointer transition-transform hover:-translate-y-0.5 active:translate-y-px [animation-delay:60ms]"
+                  onClick={() => { soundManager.playSelect(); onPrefix(th.prefix); }}
+                  className="n-card n-rise flex items-center gap-2 p-2 text-start cursor-pointer sm:gap-3 sm:p-3 transition-transform hover:-translate-y-0.5 active:translate-y-px [animation-delay:60ms]"
                   style={{ animationDelay: `${i * 30}ms` }}
                 >
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#fff3cf] to-[#f6d58a] text-2xl">{th.icon}</span>
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-gradient-to-b from-[#fff3cf] to-[#f6d58a] text-xl sm:h-11 sm:w-11 sm:text-2xl">{th.icon}</span>
                   <span className="min-w-0">
                     <span className="block text-sm font-extrabold leading-tight sm:text-base">{th.label}</span>
                     <span className="n-muted block text-xs font-bold tabular-nums">{t.learned(th.done, th.count)}</span>
@@ -85,7 +87,7 @@ export const ThematicScreen: React.FC<ThematicScreenProps> = ({ stars, onBack, o
         {/* Étape 2 : le niveau */}
         {prefix && (
           <>
-            <TopBar onBack={() => { soundManager.playSelect(); setPrefix(null); }} title={title} right={<StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />} />
+            <TopBar onBack={() => { soundManager.playSelect(); onPrefix(null); }} title={title} right={<StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />} />
             <p className={subCls}>{t.chooseLevel}</p>
             <p className="mt-1 text-center text-sm font-bold n-on-bg-gold">{prefix === ALL_THEMES ? t.allThemes : themes.find((th) => th.prefix === prefix)?.label}</p>
             <div className="mx-auto mb-auto mt-4 flex w-full max-w-md flex-col gap-3">

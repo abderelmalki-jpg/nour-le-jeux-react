@@ -16,6 +16,7 @@ import { DecorBackdrop, Medal, useT, type DecorName } from '../../components/gam
 import { Confetti, PodiumReveal, StarBurst, TreasureChest } from '../../components/game/celebrate';
 import { announceRank, checkAchievementsNow } from '../../utils/rewards';
 import { trackEvent } from '../../utils/analytics';
+import { setTopBack } from '../../utils/backStack';
 
 interface Props {
   onClose: () => void;
@@ -321,6 +322,14 @@ function RoomScreen({ code, L, lang, onLeft }: RoomScreenProps) {
     await leaveRoom(code, room ?? null, players, activeUids);
     onLeft();
   };
+
+  // Bouton retour du téléphone : dans une salle, il quitte la salle (avec confirmation en pleine question)
+  const leaveRef = useRef(leave);
+  leaveRef.current = leave;
+  useEffect(() => {
+    setTopBack(() => { void leaveRef.current(); });
+    return () => setTopBack(null);
+  }, []);
 
   if (error && !room) {
     return (

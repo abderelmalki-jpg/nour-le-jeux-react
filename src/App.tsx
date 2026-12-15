@@ -11,6 +11,8 @@ import { PathScreen } from './components/game/PathScreen';
 import { SettingsModal } from './components/game/SettingsModal';
 import { SplashScreen } from './components/game/SplashScreen';
 import { Onboarding } from './components/game/Onboarding';
+import { QuitConfirmModal } from './components/game/QuitConfirmModal';
+import { SaveLoadModal } from './components/game/SaveLoadModal';
 import { DailyBonusModal } from './components/DailyBonusModal';
 import { SupportModal } from './components/SupportModal';
 import { soundManager } from './utils/audio';
@@ -22,6 +24,7 @@ import { WEB_ONLY_FEATURES_ENABLED } from './utils/platform';
 import { DOCUMENT_TITLES } from './i18n/uiExtras';
 import { RewardOverlay } from './components/game/RewardOverlay';
 import { trackScreenView, trackGameStarted, trackEvent, listenRewardAnalytics } from './utils/analytics';
+import { pushStep, popStep, setTopGuard, handleHistoryPop, hasSteps, clearSteps } from './utils/backStack';
 import type { PlayConfig, ThematicChoice } from './data/adventures';
 // Chargée à la demande : les joueurs qui arrivent sur /play ne téléchargent pas le site
 const LandingPage = lazy(() => import('./components/landing/LandingPage').then((m) => ({ default: m.LandingPage })));
@@ -70,11 +73,16 @@ export default function App() {
   const [screen, setScreen] = useState<'home' | GameMode>('home');
   const [play, setPlay] = useState<PlayConfig | null>(null);
   const [playKey, setPlayKey] = useState(0);
+  // Quiz Thématique : thème choisi (le retour revient à la liste des thèmes, même après une partie)
+  const [thematicPrefix, setThematicPrefix] = useState<string | null>(null);
   const [focusAdventure, setFocusAdventure] = useState<string | null>(null);
   const [stars, setStars] = useState<number>(() => loadStars());
   const [showSettings, setShowSettings] = useState(false);
   const [showAbout, setShowAbout] = useState(false);
   const [showBonus, setShowBonus] = useState(false);
+  const [saveLoad, setSaveLoad] = useState<'save' | 'load' | null>(null);
+  // Retour pendant une partie en cours : demande de confirmation
+  const [askQuit, setAskQuit] = useState(false);
 
   // Multijoueur : ouvert par le bouton du menu, ou par un lien d'invitation (?salle=ABCDE)
   const [mpOpen, setMpOpen] = useState(false);
@@ -86,6 +94,8 @@ export default function App() {
       if (salle) {
         setMpInitialCode(salle.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5));
         setMpOpen(true);
+        // La fenêtre est une étape : le bouton retour la ferme (avant le nettoyage de l'adresse)
+        pushStep(() => setMpOpen(false));
         params.delete('salle');
         const rest = params.toString();
         window.history.replaceState(null, '', window.location.pathname + (rest ? `?${rest}` : '') + window.location.hash);
@@ -123,12 +133,15 @@ export default function App() {
       setPlay(null);
       setScreen('home');
       setBoot('splash');
+      clearSteps();
     }
   }, [viewMode]);
 
-  // Synchronisation avec la navigation du navigateur (Boutons Retour / Avant)
+  // Bouton retour (téléphone ou navigateur) : revient à l'étape précédente du jeu.
+  // Hors du jeu (ou à l'accueil du jeu), il retrouve le comportement d'origine.
   useEffect(() => {
     const handlePopState = () => {
+      if (handleHistoryPop(() => setAskQuit(true))) return;
       setViewMode(getInitialViewMode());
     };
     window.addEventListener('popstate', handlePopState);
@@ -167,6 +180,7 @@ export default function App() {
   };
 
   const handleOpenLanding = () => {
+    clearSteps();
     setViewMode('landing');
 
     if (typeof window !== 'undefined' && !Capacitor.isNativePlatform()) {
@@ -179,20 +193,39 @@ export default function App() {
   /** Étoiles, niveaux et progression viennent de changer : on relit l'appareil. */
   const refreshProgress = () => setStars(loadStars());
 
+  /** Ouvre une fenêtre (réglages, bonus, multijoueur…) : le bouton retour la referme. */
+  const openWindow = (set: (open: boolean) => void) => {
+    pushStep(() => set(false));
+    set(true);
+  };
+
   const openMode = (mode: GameMode) => {
+    setThematicPrefix(null);
+    pushStep(() => setScreen('home'));
     setScreen(mode);
     trackScreenView(mode === 'adventure' ? 'Mode Aventure' : mode === 'challenge' ? 'Défis Rapides' : mode === 'thematic' ? 'Quiz Thématique' : 'Mon Parcours', 'GameMode');
   };
 
+  /** Lance une partie : tant qu'elle n'est pas terminée, le retour demande confirmation. */
+  const startPlay = (config: PlayConfig) => {
+    pushStep(() => setPlay(null), true);
+    setPlay(config);
+  };
+
   const startAdventureLevel = (adventureId: string, levelIndex: number) => {
     setFocusAdventure(adventureId);
-    setPlay({ mode: 'adventure', adventureId, levelIndex });
+    startPlay({ mode: 'adventure', adventureId, levelIndex });
     trackEvent('adventure_level_start');
   };
 
+  /** Accueil : revient d'une étape (même effet que le bouton retour). */
   const goHome = () => {
-    setPlay(null);
-    setScreen('home');
+    if (hasSteps()) {
+      popStep();
+    } else {
+      setPlay(null);
+      setScreen('home');
+    }
     refreshProgress();
   };
 
@@ -212,9 +245,10 @@ export default function App() {
             <HomeScreen
               stars={stars}
               onMode={openMode}
-              onOpenMultiplayer={() => setMpOpen(true)}
-              onOpenSettings={() => setShowSettings(true)}
-              onOpenBonus={() => setShowBonus(true)}
+              onOpenMultiplayer={() => openWindow(setMpOpen)}
+              onOpenSettings={() => openWindow(setShowSettings)}
+              onOpenBonus={() => openWindow(setShowBonus)}
+              onOpenSaveLoad={(mode) => { pushStep(() => setSaveLoad(null)); setSaveLoad(mode); }}
               onOpenLanding={WEB_ONLY_FEATURES_ENABLED ? handleOpenLanding : undefined}
             />
           )}
@@ -224,7 +258,7 @@ export default function App() {
               stars={stars}
               initialSelected={focusAdventure}
               onBack={() => { setFocusAdventure(null); goHome(); }}
-              onOpenBonus={() => setShowBonus(true)}
+              onOpenBonus={() => openWindow(setShowBonus)}
               onPlay={startAdventureLevel}
             />
           )}
@@ -232,18 +266,23 @@ export default function App() {
           {screen === 'thematic' && !play && (
             <ThematicScreen
               stars={stars}
+              prefix={thematicPrefix}
+              onPrefix={(prefix) => {
+                if (prefix) { pushStep(() => setThematicPrefix(null)); setThematicPrefix(prefix); }
+                else popStep();
+              }}
               onBack={goHome}
-              onOpenBonus={() => setShowBonus(true)}
-              onStart={(choice: ThematicChoice) => setPlay({ mode: 'thematic', ...choice })}
+              onOpenBonus={() => openWindow(setShowBonus)}
+              onStart={(choice: ThematicChoice) => startPlay({ mode: 'thematic', ...choice })}
             />
           )}
 
           {screen === 'challenge' && (
-            <ChallengeScreen stars={stars} onExit={goHome} onOpenBonus={() => setShowBonus(true)} onProgress={refreshProgress} />
+            <ChallengeScreen stars={stars} onExit={goHome} onOpenBonus={() => openWindow(setShowBonus)} onProgress={refreshProgress} />
           )}
 
           {screen === 'path' && (
-            <PathScreen stars={stars} onBack={goHome} onOpenBonus={() => setShowBonus(true)} onProgress={refreshProgress} />
+            <PathScreen stars={stars} onBack={goHome} onOpenBonus={() => openWindow(setShowBonus)} onProgress={refreshProgress} />
           )}
 
           {play && (
@@ -251,29 +290,39 @@ export default function App() {
               key={playKey}
               config={play}
               onProgress={refreshProgress}
-              onExit={() => setPlay(null)}
-              onReplay={() => setPlayKey((k) => k + 1)}
+              onExit={() => popStep()}
+              onFinish={() => setTopGuard(false)}
+              onReplay={() => { setTopGuard(true); setPlayKey((k) => k + 1); }}
             />
           )}
 
           {showSettings && (
             <SettingsModal
-              onClose={() => setShowSettings(false)}
-              onOpenAbout={() => setShowAbout(true)}
-              onShowIntro={() => { setShowSettings(false); setBoot('onboarding'); }}
+              onClose={() => popStep()}
+              onOpenAbout={() => openWindow(setShowAbout)}
+              onShowIntro={() => { popStep(); setBoot('onboarding'); }}
               onReset={() => { resetProgression(); setStars(loadStars()); }}
               onOpenLanding={WEB_ONLY_FEATURES_ENABLED ? handleOpenLanding : undefined}
             />
           )}
 
-          {showBonus && <DailyBonusModal onClose={() => { setShowBonus(false); refreshProgress(); }} />}
+          {showBonus && <DailyBonusModal onClose={() => { popStep(); refreshProgress(); }} />}
+
+          {saveLoad && <SaveLoadModal mode={saveLoad} onClose={() => popStep()} />}
+
+          {askQuit && (
+            <QuitConfirmModal
+              onStay={() => setAskQuit(false)}
+              onLeave={() => { setAskQuit(false); setTopGuard(false); popStep(); }}
+            />
+          )}
 
           {mpOpen && (
             <Suspense fallback={<div className="fixed inset-0 z-[250] bg-[#0a3d56]" />}>
               <MultiplayerModal
                 initialCode={mpInitialCode}
                 onClose={() => {
-                  setMpOpen(false);
+                  popStep();
                   setMpInitialCode('');
                   refreshProgress();
                 }}
@@ -282,7 +331,7 @@ export default function App() {
           )}
 
           <RewardOverlay />
-          {showAbout && <SupportModal onClose={() => setShowAbout(false)} />}
+          {showAbout && <SupportModal onClose={() => popStep()} />}
         </>
       )}
     </div>

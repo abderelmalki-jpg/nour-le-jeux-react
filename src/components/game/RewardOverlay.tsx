@@ -65,7 +65,9 @@ export const RewardOverlay: React.FC = () => {
     const onReward = (e: Event) => {
       const detail = (e as CustomEvent<RewardEvent>).detail;
       if (!detail) return;
-      const id = window.setTimeout(() => setQueue((q) => [...q, detail]), SHOW_DELAY_MS);
+      // Classement réaffiché depuis l'écran de fin : affichage immédiat
+      const delay = detail.kind === 'rank' && detail.replay ? 0 : SHOW_DELAY_MS;
+      const id = window.setTimeout(() => setQueue((q) => [...q, detail]), delay);
       timers.current.push(id);
     };
     window.addEventListener(REWARD_EVENT, onReward);

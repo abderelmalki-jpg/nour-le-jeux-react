@@ -545,6 +545,12 @@
     display: grid;
   }
 }
+
+/* Petits téléphones : tuiles plus serrées pour que l'accueil tienne sans défiler */
+@media (max-width: 639px) {
+  .n-tile { padding: 0.6rem 0.6rem; gap: 0.5rem; }
+  .n-tile-icon { width: 38px; height: 38px; border-radius: 11px; }
+}
 }
 
 /* ===== Récompenses façon jeu de console (classes n-rw-*) ===== */

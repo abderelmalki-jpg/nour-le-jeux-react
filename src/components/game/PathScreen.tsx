@@ -9,6 +9,7 @@ import { loadCompletedQuizIds, loadPlayerStats, loadQuizStreak } from '../../uti
 import { useT, DecorBackdrop, TopBar, StarsPill, Bar, Medal } from './ui';
 import { AchievementsModal } from '../AchievementsModal';
 import { DailyBonusModal } from '../DailyBonusModal';
+import { pushStep, popStep } from '../../utils/backStack';
 
 const TONES = ['gold', 'green', 'blue', 'purple', 'orange'] as const;
 
@@ -28,6 +29,9 @@ export const PathScreen: React.FC<{ stars: number; onBack: () => void; onOpenBon
   );
   const [showAll, setShowAll] = useState(false);
   const [showBonus, setShowBonus] = useState(false);
+  // Les fenêtres sont des étapes : le bouton retour les referme
+  const openBonus = () => { pushStep(() => setShowBonus(false)); setShowBonus(true); };
+  const openAll = () => { pushStep(() => setShowAll(false)); setShowAll(true); };
   const accuracy = totals.answered ? Math.round((totals.correct / totals.answered) * 100) : 0;
   const unlocked = rows.filter((r) => r.unlocked).length;
   // Les succès déblocqués d’abord, puis les plus proches de l’être, jusqu’à 12
@@ -77,7 +81,7 @@ export const PathScreen: React.FC<{ stars: number; onBack: () => void; onOpenBon
             </div>
             <button
               type="button"
-              onClick={() => { soundManager.playSelect(); setShowBonus(true); }}
+              onClick={() => { soundManager.playSelect(); openBonus(); }}
               className="n-btn n-btn-green n-btn-sm mt-3 w-full"
             >
               <Gift className="h-4 w-4" />
@@ -91,7 +95,7 @@ export const PathScreen: React.FC<{ stars: number; onBack: () => void; onOpenBon
               <h2 className="n-card-title">{t.mySuccess}</h2>
               <button
                 type="button"
-                onClick={() => { soundManager.playSelect(); setShowAll(true); }}
+                onClick={() => { soundManager.playSelect(); openAll(); }}
                 className="cursor-pointer rounded-full border-2 border-[#d9c397] bg-white px-3 py-1 text-xs font-extrabold text-[#6b5230] transition-colors hover:bg-[#fff3cf]"
               >
                 {t.seeAllSuccess}
@@ -105,7 +109,7 @@ export const PathScreen: React.FC<{ stars: number; onBack: () => void; onOpenBon
                   <button
                     key={r.id}
                     type="button"
-                    onClick={() => { soundManager.playSelect(); setShowAll(true); }}
+                    onClick={() => { soundManager.playSelect(); openAll(); }}
                     className={`flex flex-col items-center gap-1 cursor-pointer${r.unlocked ? '' : ' opacity-45 grayscale'}`}
                     title={r.desc[language]}
                   >
@@ -123,8 +127,8 @@ export const PathScreen: React.FC<{ stars: number; onBack: () => void; onOpenBon
         </div>
       </div>
 
-      {showBonus && <DailyBonusModal onClose={() => { setShowBonus(false); onProgress(); }} />}
-      {showAll && <AchievementsModal rows={rows} onClose={() => setShowAll(false)} />}
+      {showBonus && <DailyBonusModal onClose={() => { popStep(); onProgress(); }} />}
+      {showAll && <AchievementsModal rows={rows} onClose={() => popStep()} />}
     </div>
   );
 };

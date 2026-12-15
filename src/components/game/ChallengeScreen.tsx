@@ -13,6 +13,7 @@ import { loadPseudo, savePseudoName } from '../../utils/settings';
 import { useT, DecorBackdrop, TopBar, StarsPill, Bar, Medal, LevelPicker } from './ui';
 import { Confetti, StarBurst, TreasureChest } from './celebrate';
 import { announceRank, checkAchievementsNow } from '../../utils/rewards';
+import { setTopGuard } from '../../utils/backStack';
 
 type Phase = 'setup' | 'playing' | 'finished';
 
@@ -73,12 +74,14 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
     setTimeLeft(DURATION_SEC);
     finishedRef.current = false;
     questionStart.current = Date.now();
+    setTopGuard(true); // défi en cours : le retour demande confirmation
     setPhase('playing');
   };
 
   const finish = () => {
     if (finishedRef.current) return;
     finishedRef.current = true;
+    setTopGuard(false);
     soundManager.playQuizComplete();
     const name = pseudo.trim();
     const res = recordPlayerGame(name, score, correct, total);
@@ -209,19 +212,19 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
 
       {/* ── Avant le défi : règles ── */}
       {phase === 'setup' && (
-        <div className="relative mx-auto flex min-h-full w-full max-w-xl flex-col px-4 pb-6 pt-4">
+        <div className="relative mx-auto flex min-h-full w-full max-w-xl flex-col px-4 pb-4 pt-3 sm:pb-6 sm:pt-4">
           <TopBar onBack={onExit} title={<><Trophy className="h-5 w-5" />{t.modeChallenge}</>} right={<StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />} />
-          <div className="n-card n-rise my-auto p-5">
-            <h2 className="text-center text-2xl font-extrabold">{t.challengeRules}</h2>
-            <ul className="mt-4 flex flex-col gap-2.5">
+          <div className="n-card n-rise my-auto p-4 sm:p-5">
+            <h2 className="text-center text-xl font-extrabold sm:text-2xl">{t.challengeRules}</h2>
+            <ul className="mt-3 flex flex-col gap-1.5 sm:mt-4 sm:gap-2.5">
               {rules.map((rule, i) => (
-                <li key={i} className={`n-card-inset px-3.5 py-2.5 text-sm font-bold leading-snug ${i === 1 ? '!bg-[#e6f7e4] !border-[#9bd9a0] text-[#1f7a2b]' : i === 2 ? '!bg-[#ffe3e0] !border-[#f3b4aa] text-[#a12a16]' : ''}`}>
+                <li key={i} className={`n-card-inset px-3 py-1.5 text-[13px] font-bold leading-snug sm:px-3.5 sm:py-2.5 sm:text-sm ${i === 1 ? '!bg-[#e6f7e4] !border-[#9bd9a0] text-[#1f7a2b]' : i === 2 ? '!bg-[#ffe3e0] !border-[#f3b4aa] text-[#a12a16]' : ''}`}>
                   {rule}
                 </li>
               ))}
             </ul>
-            <LevelPicker className="mt-4 !bg-[#fffaf0]" />
-            <label className="mt-4 block">
+            <LevelPicker className="mt-3 !bg-[#fffaf0] sm:mt-4" />
+            <label className="mt-3 block sm:mt-4">
               <span className="text-xs font-bold text-[#8a6d45]">{t.pseudo}</span>
               <input
                 type="text"
@@ -232,7 +235,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
                 className="n-field mt-1"
               />
             </label>
-            <button type="button" onClick={start} className="n-btn n-btn-gold mt-5 w-full text-lg">⏱ {t.startChallenge}</button>
+            <button type="button" onClick={start} className="n-btn n-btn-gold mt-4 w-full text-lg sm:mt-5">⏱ {t.startChallenge}</button>
           </div>
         </div>
       )}

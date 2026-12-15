@@ -1,5 +1,5 @@
 import React, { useMemo, useRef, useState } from 'react';
-import { Home, BookOpen, Check, X, Star, RotateCcw, House } from 'lucide-react';
+import { Home, BookOpen, Check, X, Star, RotateCcw, House, Trophy } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { shuffleSeeded, SESSION_SHUFFLE_SEED } from '../../utils/quizShuffle';
 import { soundManager } from '../../utils/audio';
@@ -13,7 +13,9 @@ import { saveCompletedQuizId, touchQuizStreak } from '../../utils/quizLeaderboar
 import { levelQuestions, themePool, thematicQuestions, ADVENTURES, type PlayConfig } from '../../data/adventures';
 import { useT, DecorBackdrop, Bar } from './ui';
 import { Confetti, StarBurst, TreasureChest } from './celebrate';
-import { announceRank, checkAchievementsNow } from '../../utils/rewards';
+import { announceRank, checkAchievementsNow, type RewardEvent } from '../../utils/rewards';
+import { REWARD_EVENT } from '../../utils/gamification';
+import type { RunRank } from '../../utils/ranking';
 
 interface QuizPlayScreenProps {
   config: PlayConfig;
@@ -21,6 +23,8 @@ interface QuizPlayScreenProps {
   onProgress: () => void;
   onExit: () => void;
   onReplay: () => void;
+  /** La partie est terminée : elle ne demande plus de confirmation pour quitter. */
+  onFinish?: () => void;
 }
 
 interface RunResult {
@@ -29,6 +33,7 @@ interface RunResult {
   stars: number;
   stepStars: number;
   firstPass: boolean;
+  rank: RunRank | null;
 }
 
 /**
@@ -36,7 +41,7 @@ interface RunResult {
  * On choisit sa réponse puis on confirme : la bonne réponse, l'explication et la source s'affichent
  * avant de passer à la suite. La partie se termine par l'écran « Bravo ! ».
  */
-export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgress, onExit, onReplay }) => {
+export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgress, onExit, onReplay, onFinish }) => {
   const { language, isRtl } = useLanguage();
   const t = useT();
   const [seed] = useState(() => Math.random().toString(36).slice(2));
@@ -100,13 +105,21 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
       firstPass = stepStars > 0 && before === 0;
       if (stepStars > 0) saveLevelStars(config.adventureId, config.levelIndex, stepStars);
     }
-    announceRank('quiz', correct);
+    const rank = announceRank('quiz', correct);
     addStars(stars);
     checkAchievementsNow();
     recordGame();
     if (correct * 2 >= total) soundManager.playQuizComplete();
-    setResult({ correct, total, stars, stepStars, firstPass });
+    setResult({ correct, total, stars, stepStars, firstPass, rank });
+    onFinish?.();
     onProgress();
+  };
+
+  /** Réaffiche le classement de cette partie (sans l'enregistrer une seconde fois). */
+  const showRanking = () => {
+    if (!result?.rank) return;
+    soundManager.playSelect();
+    window.dispatchEvent(new CustomEvent(REWARD_EVENT, { detail: { kind: 'rank', run: result.rank, replay: true } satisfies RewardEvent }));
   };
 
   const next = () => {
@@ -180,6 +193,12 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
           )}
 
           <div className="mt-2 flex w-full max-w-xs flex-col gap-3 n-rise [animation-delay:240ms]">
+            {result.rank && (
+              <button type="button" onClick={showRanking} className="n-btn n-btn-gold w-full">
+                <Trophy className="h-5 w-5" />
+                {t.seeRanking}
+              </button>
+            )}
             <button type="button" onClick={() => { soundManager.playSelect(); onReplay(); }} className="n-btn n-btn-green w-full">
               <RotateCcw className="h-5 w-5" />
               {t.replay}

@@ -6,7 +6,8 @@ import { recordRun, type RunMode, type RunRank } from './ranking';
 export type RewardEvent =
   | { kind: 'level'; level: number; title: { fr: string; ar: string; en: string } }
   | { kind: 'achievement'; def: AchievementDef }
-  | { kind: 'rank'; run: RunRank; room?: { position: number; players: number } };
+  /** `replay` : réaffiché depuis l'écran de fin (pas d'enregistrement ni d'attente). */
+  | { kind: 'rank'; run: RunRank; room?: { position: number; players: number }; replay?: boolean };
 
 const SEEDED_KEY = 'nour_rewards_seeded_v1';
 
@@ -32,12 +33,17 @@ export function checkAchievementsNow(): void {
   }
 }
 
-/** Enregistre la partie et annonce le classement (à appeler AVANT d'ajouter les étoiles, pour l'ordre d'affichage). */
-export function announceRank(mode: RunMode, score: number, room?: { position: number; players: number }): void {
+/**
+ * Enregistre la partie et annonce le classement (à appeler AVANT d'ajouter les étoiles, pour l'ordre d'affichage).
+ * Renvoie le rang obtenu, pour pouvoir le réafficher depuis l'écran de fin.
+ */
+export function announceRank(mode: RunMode, score: number, room?: { position: number; players: number }): RunRank | null {
   try {
     const run = recordRun(mode, score);
     window.dispatchEvent(new CustomEvent(REWARD_EVENT, { detail: { kind: 'rank', run, room } satisfies RewardEvent }));
+    return run;
   } catch {
     /* le classement ne doit jamais bloquer le jeu */
+    return null;
   }
 }

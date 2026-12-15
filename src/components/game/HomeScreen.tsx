@@ -1,5 +1,5 @@
 import React from 'react';
-import { House, Signpost, Trophy, BookOpen, ChartColumn, Settings, ChevronLeft, ChevronRight } from 'lucide-react';
+import { House, Signpost, Trophy, BookOpen, ChartColumn, Settings, ChevronLeft, ChevronRight, Download, Upload } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
 import { useT, DecorBackdrop, StarsPill } from './ui';
@@ -14,6 +14,7 @@ interface HomeScreenProps {
   onOpenMultiplayer: () => void;
   onOpenSettings: () => void;
   onOpenBonus: () => void;
+  onOpenSaveLoad: (mode: 'save' | 'load') => void;
   onOpenLanding?: () => void;
 }
 
@@ -25,7 +26,7 @@ const MODES: Array<{ id: GameMode; tile: string; icon: React.ReactNode }> = [
 ];
 
 /** Accueil du jeu : « Bienvenue ! » et ses quatre modes, plus la partie en famille. */
-export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMultiplayer, onOpenSettings, onOpenBonus, onOpenLanding }) => {
+export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMultiplayer, onOpenSettings, onOpenBonus, onOpenSaveLoad, onOpenLanding }) => {
   const { isRtl } = useLanguage();
   const t = useT();
   const labels: Record<GameMode, [string, string]> = {
@@ -39,7 +40,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
     <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
       <DecorBackdrop name="chemin-mosquee" pos="50% 45%" />
 
-      <div className="relative mx-auto flex min-h-full w-full max-w-5xl flex-col px-4 pb-5 pt-4 sm:px-6">
+      <div className="relative mx-auto flex min-h-full w-full max-w-5xl flex-col px-4 pb-4 pt-3 sm:px-6 sm:pb-5 sm:pt-4">
         {/* Barre du haut : retour au site (web) et compteur d'étoiles */}
         <div className="flex items-center justify-between gap-3">
           {onOpenLanding ? (
@@ -54,22 +55,26 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
           <StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />
         </div>
 
-        <div className="flex flex-1 flex-col items-center justify-center gap-5 py-4 lg:grid lg:grid-cols-2 lg:gap-12">
+        <div className="flex flex-1 flex-col items-center justify-center gap-3 py-2 sm:gap-5 sm:py-4 lg:grid lg:grid-cols-2 lg:gap-12">
           {/* Marque et partie en famille */}
-          <div className="flex flex-col items-center gap-3 text-center n-rise">
+          <div className="flex w-full flex-col items-center gap-3 n-rise">
+            <div className="flex w-full max-w-sm items-center gap-3 sm:max-w-none sm:flex-col sm:text-center">
             <img
               src={logoNour}
               alt={`${t.appName} — ${t.appSub}`}
               draggable={false}
-              className="h-24 w-24 rounded-[2rem] ring-4 ring-[#f6c85a] shadow-[0_10px_30px_rgba(0,0,0,0.45)] sm:h-28 sm:w-28"
+              className="h-16 w-16 shrink-0 rounded-[1.4rem] ring-4 ring-[#f6c85a] shadow-[0_10px_30px_rgba(0,0,0,0.45)] sm:h-28 sm:w-28 sm:rounded-[2rem]"
             />
-            <h1 className="text-4xl font-extrabold leading-tight n-on-bg sm:text-5xl">{t.welcome}</h1>
-            <p className="max-w-xs text-base font-bold n-on-bg sm:max-w-sm sm:text-lg">{t.chooseMode}</p>
+            <div className="min-w-0 flex-1 sm:flex-none">
+            <h1 className="text-3xl font-extrabold leading-tight n-on-bg sm:text-5xl">{t.welcome}</h1>
+            <p className="text-sm font-bold leading-snug n-on-bg sm:mx-auto sm:max-w-sm sm:text-lg">{t.chooseMode}</p>
+            </div>
+            </div>
 
             <button
               type="button"
               onClick={() => { soundManager.playSelect(); onOpenMultiplayer(); }}
-              className="n-tile n-tile-gold mt-2 !max-w-sm"
+              className="n-tile n-tile-gold !max-w-sm"
             >
               <span className="n-tile-icon"><House className="h-6 w-6" /></span>
               <span className="min-w-0 flex-1">
@@ -81,7 +86,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
           </div>
 
           {/* Les quatre modes */}
-          <div className="grid w-full max-w-2xl grid-cols-2 gap-3 n-rise [animation-delay:90ms]">
+          <div className="grid w-full max-w-2xl grid-cols-2 gap-2.5 sm:gap-3 n-rise [animation-delay:90ms]">
             {MODES.map(({ id, tile, icon }) => (
               <button
                 key={id}
@@ -106,13 +111,29 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
           </div>
         )}
 
-        <div className="flex justify-center">
+        <div className="flex flex-wrap justify-center gap-1.5 sm:gap-2">
+          <button
+            type="button"
+            onClick={() => { soundManager.playSelect(); onOpenSaveLoad('save'); }}
+            className="n-pill !px-3 !py-1.5 cursor-pointer text-sm transition-transform hover:scale-105 active:translate-y-px sm:!px-4 sm:!py-2 sm:text-base"
+          >
+            <Download className="h-4 w-4 sm:h-5 sm:w-5" />
+            {t.saveProgress}
+          </button>
+          <button
+            type="button"
+            onClick={() => { soundManager.playSelect(); onOpenSaveLoad('load'); }}
+            className="n-pill !px-3 !py-1.5 cursor-pointer text-sm transition-transform hover:scale-105 active:translate-y-px sm:!px-4 sm:!py-2 sm:text-base"
+          >
+            <Upload className="h-4 w-4 sm:h-5 sm:w-5" />
+            {t.loadProgress}
+          </button>
           <button
             type="button"
             onClick={() => { soundManager.playSelect(); onOpenSettings(); }}
-            className="n-pill !px-5 !py-2 cursor-pointer text-base transition-transform hover:scale-105 active:translate-y-px"
+            className="n-pill !px-3 !py-1.5 cursor-pointer text-sm transition-transform hover:scale-105 active:translate-y-px sm:!px-5 sm:!py-2 sm:text-base"
           >
-            <Settings className="h-5 w-5" />
+            <Settings className="h-4 w-4 sm:h-5 sm:w-5" />
             {t.settings}
           </button>
         </div>
