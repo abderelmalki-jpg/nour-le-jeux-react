@@ -9,6 +9,7 @@ import { levelPool, loadPlayerLevel } from '../../utils/playerLevel';
 import {
   addStars, consumeJoker, levelStars, loadAdventureProgress, loadJokers, quizStars, recordAnswer, recordGame, saveLevelStars,
 } from '../../utils/gamification';
+import { refreshDailyReminder } from '../../utils/notifications';
 import { saveCompletedQuizId, touchQuizStreak } from '../../utils/quizLeaderboard';
 import { levelQuestions, themePool, thematicQuestions, ADVENTURES, type PlayConfig } from '../../data/adventures';
 import { useT, DecorBackdrop, Bar } from './ui';
@@ -79,6 +80,7 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
     const ok = picked === q.correctIndex;
     setRevealed(true);
     touchQuizStreak();
+    void refreshDailyReminder();
     recordAnswer(ok);
     if (ok) {
       correctRef.current += 1;

@@ -2,7 +2,8 @@ import React from 'react';
 import { House, Signpost, Trophy, BookOpen, ChartColumn, Settings, ChevronLeft, ChevronRight, Download, Upload } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
-import { useT, DecorBackdrop, StarsPill } from './ui';
+import { useT, DecorBackdrop, StarsPill, StreakPill } from './ui';
+import { loadQuizStreak } from '../../utils/quizLeaderboard';
 import { PlusInterestCard, showPlusInterest } from './PlusInterestCard';
 import logoNour from '../../assets/images/logo_nour_quiz_adab.png';
 
@@ -29,6 +30,12 @@ const MODES: Array<{ id: GameMode; tile: string; icon: React.ReactNode }> = [
 export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMultiplayer, onOpenSettings, onOpenBonus, onOpenSaveLoad, onOpenLanding }) => {
   const { isRtl } = useLanguage();
   const t = useT();
+  const streak = React.useMemo(() => {
+    const s = loadQuizStreak();
+    const d = new Date();
+    const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    return { current: s.current, playedToday: s.lastDate === today };
+  }, [stars]);
   const labels: Record<GameMode, [string, string]> = {
     adventure: [t.modeAdventure, t.modeAdventureSub],
     challenge: [t.modeChallenge, t.modeChallengeSub],
@@ -52,7 +59,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
               <Settings className="h-5 w-5" />
             </button>
           )}
-          <StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />
+          <div className="flex items-center gap-2">
+            <StreakPill days={streak.current} playedToday={streak.playedToday} />
+            <StarsPill stars={stars} onMore={onOpenBonus} label={t.bonus} />
+          </div>
         </div>
 
         <div className="flex flex-1 flex-col items-center justify-center gap-3 py-2 sm:gap-5 sm:py-4 lg:grid lg:grid-cols-2 lg:gap-12">

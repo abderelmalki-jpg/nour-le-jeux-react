@@ -1,5 +1,5 @@
 import React from 'react';
-import { ChevronLeft, Star, X } from 'lucide-react';
+import { ChevronLeft, Flame, Star, X } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { gameT } from '../../i18n/game';
 import { soundManager } from '../../utils/audio';
@@ -84,6 +84,18 @@ export const StarsPill: React.FC<{ stars: number; onMore?: () => void; label: st
     )}
   </span>
 );
+
+/** Série de jours : flamme allumée si on a déjà joué aujourd'hui, éteinte (à garder) sinon. Cachée à 0. */
+export const StreakPill: React.FC<{ days: number; playedToday: boolean }> = ({ days, playedToday }) => {
+  const t = useT();
+  if (days < 1) return null;
+  return (
+    <span className="n-pill !py-1 gap-1.5" title={playedToday ? t.streakLabel(days) : t.streakAtRisk} aria-label={t.streakLabel(days)}>
+      <Flame className={`h-5 w-5 ${playedToday ? 'fill-[#ff8a1f] text-[#ff5a1f]' : 'text-[#ffb98a] opacity-80'}`} />
+      <span className="tabular-nums text-base">{days}</span>
+    </span>
+  );
+};
 
 export const Bar: React.FC<{ pct: number; className?: string; green?: boolean }> = ({ pct, className = '', green }) => (
   <div className={`n-bar${green ? ' n-bar-green' : ''} ${className}`}>

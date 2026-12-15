@@ -13,6 +13,7 @@ import { loadPseudo, savePseudoName } from '../../utils/settings';
 import { useT, DecorBackdrop, TopBar, StarsPill, Bar, Medal, LevelPicker } from './ui';
 import { Confetti, StarBurst, TreasureChest } from './celebrate';
 import { announceRank, checkAchievementsNow } from '../../utils/rewards';
+import { refreshDailyReminder } from '../../utils/notifications';
 import { setTopGuard } from '../../utils/backStack';
 
 type Phase = 'setup' | 'playing' | 'finished';
@@ -91,6 +92,7 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
     checkAchievementsNow();
     recordGame();
     touchQuizStreak();
+    void refreshDailyReminder();
     setSummary({ score, correct, total, stars: earned, record: res.isNewRecord && score > 0, best: res.stats.bestScore });
     setPhase('finished');
     void submitLeaderboardScore({ pseudo: name, score, correct, total, lang: language });
