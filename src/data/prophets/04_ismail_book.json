@@ -1,0 +1,391 @@
+{
+  "book": {
+    "id": "book-ismail",
+    "slug": "ismail",
+    "sortOrder": 4,
+    "status": "review",
+    "coverThemeIndex": 3,
+    "titles": {
+      "fr": {
+        "text": "Le récit d’Ismā‘īl (Ismaël)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Fidélité aux promesses et patience — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète Ismā‘īl fondé exclusivement sur les passages coraniques vérifiés. En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-saffat-37-100-101",
+        "type": "quran",
+        "exactReference": "Sourate Aṣ-Ṣāffāt (37:100–101)"
+      },
+      {
+        "id": "src-maryam-19-54-55",
+        "type": "quran",
+        "exactReference": "Sourate Maryam (19:54–55)"
+      },
+      {
+        "id": "src-saffat-37-102-107",
+        "type": "quran",
+        "exactReference": "Sourate Aṣ-Ṣāffāt (37:102–107)"
+      },
+      {
+        "id": "src-baqara-2-125-129",
+        "type": "quran",
+        "exactReference": "Sourate Al-Baqara (2:125–129)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ismail-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. Un fils annoncé plein de douceur et fidèle",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "ismail-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-saffat-37-100-101"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Lorsque le prophète Ibrāhīm invoqua son Seigneur en demandant un enfant vertueux, Allah lui fit la bonne annonce d'un garçon plein de douceur et d'endurance : Ismā‘īl.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "ismail-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-maryam-19-54-55"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Le Coran mentionne Ismā‘īl parmi les élus en soulignant une qualité précieuse : il était fidèle à ses promesses, et il était à la fois un Messager et un Prophète.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "ismail-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-maryam-19-54-55"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Tout au long de sa vie, Ismā‘īl fut agréé auprès de son Seigneur par sa sincérité, sa douceur et son attachement à la droiture.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "ismail-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. La patience dans la grande épreuve",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "ismail-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-saffat-37-102-107"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Parvenu à l'âge d'accompagner son père, Ismā‘īl fut associé à l'épreuve manifeste lorsque Ibrāhīm lui confia sa vision nocturne d'immolation.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "ismail-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-saffat-37-102-107"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Sans hésitation ni révolte, Ismā‘īl répondit à son père : « Ô mon père, fais ce qui t'est ordonné : tu me trouveras, s'il plaît à Allah, du nombre des endurants. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "ismail-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-saffat-37-102-107"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Face à leur soumission sincère à tous deux, Allah racheta Ismā‘īl par un sacrifice magnifique et fit de cette épreuve un exemple mémorable pour les générations suivantes.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "ismail-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. La Maison Sacrée et le souci de sa famille",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "ismail-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-baqara-2-125-129"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah confia à Ibrāhīm et à Ismā‘īl la mission de purifier Sa Maison pour ceux qui y tournent autour, y font retraite pieuse, s'y inclinent et s'y prosternent.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "ismail-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-baqara-2-125-129"
+            ],
+            "variants": {
+              "fr": {
+                "text": "En élevant ensemble les fondations de la Kaaba, ils prièrent Allah d'accepter leur œuvre, de faire de leur descendance une communauté soumise et de leur enseigner les rites.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "ismail-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-maryam-19-54-55"
+            ],
+            "variants": {
+              "fr": {
+                "text": "En tant que prophète attentif aux siens, Ismā‘īl recommandait constamment à sa famille d'accomplir la prière (Ṣalāt) et d'acquitter la Zakāt.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "ismail-q-1",
+      "bookId": "book-ismail",
+      "chapterId": "ismail-ch-1",
+      "passageId": "ismail-c1-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-maryam-19-54-55",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle qualité morale particulière d’Ismā‘īl est soulignée dans la sourate Maryam ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Il était fidèle à ses promesses"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il connaissait le langage des fourmis"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il construisit une arche"
+            }
+          ],
+          "explanation": "La sourate Maryam précise qu'Ismā‘īl était fidèle à ses promesses (Maryam 19:54).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "ismail-q-2",
+      "bookId": "book-ismail",
+      "chapterId": "ismail-ch-1",
+      "passageId": "ismail-c1-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-saffat-37-100-101",
+      "translations": {
+        "fr": {
+          "prompt": "Comment le Coran qualifie-t-il le garçon annoncé à Ibrāhīm ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Un garçon plein de douceur"
+            },
+            {
+              "id": "opt-b",
+              "label": "Un roi guerrier"
+            },
+            {
+              "id": "opt-c",
+              "label": "Un voyageur solitaire"
+            }
+          ],
+          "explanation": "Allah lui fit la bonne annonce d'un garçon plein de douceur (Aṣ-Ṣāffāt 37:101).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "ismail-q-3",
+      "bookId": "book-ismail",
+      "chapterId": "ismail-ch-2",
+      "passageId": "ismail-c2-p2",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-saffat-37-102-107",
+      "translations": {
+        "fr": {
+          "prompt": "Que demanda Ismā‘īl à son père lors de l'épreuve ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "D'attendre plusieurs années"
+            },
+            {
+              "id": "opt-b",
+              "label": "De faire ce qui lui était ordonné"
+            },
+            {
+              "id": "opt-c",
+              "label": "De garder la vision secrète"
+            }
+          ],
+          "explanation": "Ismā‘īl lui dit : « Ô mon père, fais ce qui t'est ordonné » (Aṣ-Ṣāffāt 37:102).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "ismail-q-4",
+      "bookId": "book-ismail",
+      "chapterId": "ismail-ch-2",
+      "passageId": "ismail-c2-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-saffat-37-102-107",
+      "translations": {
+        "fr": {
+          "prompt": "Comment se conclut cette épreuve par la miséricorde d'Allah ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Ismā‘īl fut racheté par un sacrifice magnifique"
+            },
+            {
+              "id": "opt-b",
+              "label": "Ils partirent immédiatement en Égypte"
+            },
+            {
+              "id": "opt-c",
+              "label": "La pluie tomba pendant quarante jours"
+            }
+          ],
+          "explanation": "Allah racheta l'enfant par un sacrifice magnifique (Aṣ-Ṣāffāt 37:107).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "ismail-q-5",
+      "bookId": "book-ismail",
+      "chapterId": "ismail-ch-3",
+      "passageId": "ismail-c3-p1",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-baqara-2-125-129",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle tâche fut confiée à Ibrāhīm et Ismā‘īl au sujet de la Maison Sacrée ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "De la fermer au public"
+            },
+            {
+              "id": "opt-b",
+              "label": "De la purifier pour les adorateurs"
+            },
+            {
+              "id": "opt-c",
+              "label": "De la déplacer vers une montagne"
+            }
+          ],
+          "explanation": "Allah leur confia la mission de purifier Sa Maison pour ceux qui y prient et y font retraite (Al-Baqara 2:125).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "ismail-q-6",
+      "bookId": "book-ismail",
+      "chapterId": "ismail-ch-3",
+      "passageId": "ismail-c3-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-maryam-19-54-55",
+      "translations": {
+        "fr": {
+          "prompt": "Que recommandait Ismā‘īl à sa famille ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "La prière (Ṣalāt) et la Zakāt"
+            },
+            {
+              "id": "opt-b",
+              "label": "Le commerce lointain"
+            },
+            {
+              "id": "opt-c",
+              "label": "La construction de forteresses"
+            }
+          ],
+          "explanation": "Ismā‘īl commandait à sa famille la prière et la Zakāt (Maryam 19:55).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

@@ -9,9 +9,8 @@ const STORAGE_KEY = 'nour_player_level_v1';
 const EVENT = 'nour:player-level';
 const DEFAULT_LEVEL: PlayerLevel = 'adulte';
 
-/** Difficultés de la banque retenues pour chaque niveau. */
-const LEVEL_DIFFICULTIES: Record<Exclude<PlayerLevel, 'tout'>, string[]> = {
-  enfant: ['facile'],
+/** Difficultés de la banque retenues pour chaque niveau (hors Enfant, qui a sa propre banque). */
+const LEVEL_DIFFICULTIES: Record<Exclude<PlayerLevel, 'tout' | 'enfant'>, string[]> = {
   adulte: ['facile', 'moyen'],
   etudiant: ['moyen', 'difficile'],
 };
@@ -42,18 +41,21 @@ export function usePlayerLevel(): [PlayerLevel, (level: PlayerLevel) => void] {
   return [level, savePlayerLevel];
 }
 
-/** Questions d'un niveau, sans repli. */
+/** Questions d'un niveau, sans repli. Le niveau Enfant est strictement isolé (questions petits_* uniquement). */
 export function strictLevelPool<T extends { id: string; difficulty: string }>(pool: T[], level: PlayerLevel): T[] {
+  if (level === 'enfant') return pool.filter((q) => isPetits(q.id));
   if (level === 'tout') return pool.filter((q) => !isPetits(q.id));
   const keep = LEVEL_DIFFICULTIES[level];
-  return pool.filter((q) => (isPetits(q.id) ? level === 'enfant' : keep.includes(q.difficulty)));
+  return pool.filter((q) => !isPetits(q.id) && keep.includes(q.difficulty));
 }
 
 /**
  * Questions d'un niveau. Si le thème en a trop peu pour une partie (`min`),
- * on reprend tout le thème (sans les questions Petits) plutôt que de répéter les mêmes.
+ * on reprend tout le thème (sans les questions Petits) pour Adulte/Étudiant,
+ * mais on ne mélange jamais le niveau Enfant avec les autres niveaux.
  */
 export function levelPool<T extends { id: string; difficulty: string }>(pool: T[], level: PlayerLevel, min = 10): T[] {
   const picked = strictLevelPool(pool, level);
+  if (level === 'enfant') return picked;
   return picked.length >= min ? picked : pool.filter((q) => !isPetits(q.id));
 }

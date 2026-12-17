@@ -19,8 +19,8 @@ interface HomeScreenProps {
   onOpenLanding?: () => void;
 }
 
-const MODES: Array<{ id: GameMode; tile: string; icon: React.ReactNode }> = [
-  { id: 'adventure', tile: 'n-tile-green', icon: <Signpost className="h-6 w-6" /> },
+const MODES: Array<{ id: GameMode | 'multiplayer'; tile: string; icon: React.ReactNode }> = [
+  { id: 'multiplayer', tile: 'n-tile-green', icon: <House className="h-6 w-6" /> },
   { id: 'challenge', tile: 'n-tile-orange', icon: <Trophy className="h-6 w-6" /> },
   { id: 'thematic', tile: 'n-tile-purple', icon: <BookOpen className="h-6 w-6" /> },
   { id: 'path', tile: 'n-tile-blue', icon: <ChartColumn className="h-6 w-6" /> },
@@ -36,7 +36,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
     const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     return { current: s.current, playedToday: s.lastDate === today };
   }, [stars]);
-  const labels: Record<GameMode, [string, string]> = {
+  const labels: Record<GameMode | 'multiplayer', [string, string]> = {
+    multiplayer: [t.playFamily, t.playFamilySub],
     adventure: [t.modeAdventure, t.modeAdventureSub],
     challenge: [t.modeChallenge, t.modeChallengeSub],
     thematic: [t.modeThematic, t.modeThematicSub],
@@ -46,6 +47,22 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
   return (
     <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
       <DecorBackdrop name="chemin-mosquee" pos="50% 45%" />
+
+      {/* Bandeau défilant de rétention */}
+      <div className="relative z-20 w-full overflow-hidden border-b-2 border-[#f6c85a] bg-[#fff8e3]/95 py-2 text-xs font-extrabold text-[#0a3d56] shadow-sm backdrop-blur-sm">
+        <div
+          className="flex w-max gap-12 whitespace-nowrap"
+          style={{ animation: 'nour-marquee 24s linear infinite' }}
+        >
+          <span>⭐ Reviens chaque jour pour réclamer ton Bonus du jour</span>
+          <span>📖 Découvre les 10 récits des prophètes en Mode Aventure</span>
+          <span>🏠 Défie ta famille ou un ami en partie locale</span>
+          <span>⭐ Reviens chaque jour pour réclamer ton Bonus du jour</span>
+          <span>📖 Découvre les 10 récits des prophètes en Mode Aventure</span>
+          <span>🏠 Défie ta famille ou un ami en partie locale</span>
+        </div>
+        <style>{`@keyframes nour-marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }`}</style>
+      </div>
 
       <div className="relative mx-auto flex min-h-full w-full max-w-5xl flex-col px-4 pb-4 pt-3 sm:px-6 sm:pb-5 sm:pt-4">
         {/* Barre du haut : retour au site (web) et compteur d'étoiles */}
@@ -83,13 +100,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
 
             <button
               type="button"
-              onClick={() => { soundManager.playSelect(); onOpenMultiplayer(); }}
+              onClick={() => { soundManager.playSelect(); onMode('adventure'); }}
               className="n-tile n-tile-gold !max-w-sm"
             >
-              <span className="n-tile-icon"><House className="h-6 w-6" /></span>
+              <span className="n-tile-icon"><Signpost className="h-6 w-6" /></span>
               <span className="min-w-0 flex-1">
-                <span className="block text-base leading-tight sm:text-lg">{t.playFamily}</span>
-                <span className="block text-xs leading-snug opacity-85">{t.playFamilySub}</span>
+                <span className="block text-base leading-tight sm:text-lg">{t.modeAdventure}</span>
+                <span className="block text-xs leading-snug opacity-85">{t.modeAdventureSub}</span>
               </span>
               <span className="n-tile-go"><ChevronRight className="h-4 w-4 rtl:-scale-x-100" /></span>
             </button>
@@ -101,7 +118,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
               <button
                 key={id}
                 type="button"
-                onClick={() => { soundManager.playSelect(); onMode(id); }}
+                onClick={() => {
+                  soundManager.playSelect();
+                  if (id === 'multiplayer') onOpenMultiplayer();
+                  else onMode(id);
+                }}
                 className={`n-tile ${tile}`}
               >
                 <span className="n-tile-icon">{icon}</span>

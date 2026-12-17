@@ -1,0 +1,417 @@
+{
+  "book": {
+    "id": "book-nuh",
+    "slug": "nuh",
+    "sortOrder": 1,
+    "status": "review",
+    "coverThemeIndex": 0,
+    "titles": {
+      "fr": {
+        "text": "Le récit de Nūḥ (Noé)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Patience, appel et arche — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète Nūḥ fondé exclusivement sur les versets coraniques vérifiés. En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-nuh-71-1-4",
+        "type": "quran",
+        "exactReference": "Sourate Nūḥ (71:1–4)"
+      },
+      {
+        "id": "src-hud-11-25-26",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:25–26)"
+      },
+      {
+        "id": "src-muminun-23-23",
+        "type": "quran",
+        "exactReference": "Sourate Al-Mu’minūn (23:23)"
+      },
+      {
+        "id": "src-nuh-71-5-20",
+        "type": "quran",
+        "exactReference": "Sourate Nūḥ (71:5–20)"
+      },
+      {
+        "id": "src-ankabut-29-14",
+        "type": "quran",
+        "exactReference": "Sourate Al-‘Ankabūt (29:14)"
+      },
+      {
+        "id": "src-hud-11-27-31",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:27–31)"
+      },
+      {
+        "id": "src-muminun-23-24-25",
+        "type": "quran",
+        "exactReference": "Sourate Al-Mu’minūn (23:24–25)"
+      },
+      {
+        "id": "src-nuh-71-7-21-23",
+        "type": "quran",
+        "exactReference": "Sourate Nūḥ (71:7, 21–23)"
+      },
+      {
+        "id": "src-hud-11-36-39",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:36–39)"
+      },
+      {
+        "id": "src-muminun-23-26-27",
+        "type": "quran",
+        "exactReference": "Sourate Al-Mu’minūn (23:26–27)"
+      },
+      {
+        "id": "src-hud-11-40-41",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:40–41)"
+      },
+      {
+        "id": "src-muminun-23-27-28",
+        "type": "quran",
+        "exactReference": "Sourate Al-Mu’minūn (23:27–28)"
+      },
+      {
+        "id": "src-hud-11-42-43",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:42–43)"
+      },
+      {
+        "id": "src-hud-11-44",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:44)"
+      },
+      {
+        "id": "src-nuh-71-25",
+        "type": "quran",
+        "exactReference": "Sourate Nūḥ (71:25)"
+      },
+      {
+        "id": "src-hud-11-45-47",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:45–47)"
+      },
+      {
+        "id": "src-hud-11-48-49",
+        "type": "quran",
+        "exactReference": "Sourate Hūd (11:48–49)"
+      },
+      {
+        "id": "src-muminun-23-29-30",
+        "type": "quran",
+        "exactReference": "Sourate Al-Mu’minūn (23:29–30)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "nuh-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. L'appel patient de Nūḥ à son peuple",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "nuh-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-nuh-71-1-4",
+              "src-hud-11-25-26",
+              "src-muminun-23-23"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah envoya Nūḥ (Noé) vers son peuple comme un avertisseur clair. Nūḥ appela les siens à n'adorer qu'Allah, à Le craindre et à lui obéir, afin qu'Allah leur pardonne leurs péchés avant que ne survienne le châtiment d'un jour douloureux.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "nuh-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-nuh-71-5-20",
+              "src-ankabut-29-14"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Nūḥ poursuivit cet appel nuit et jour, ouvertement en public comme en privé, et demeura parmi son peuple neuf cent cinquante ans (« mille ans moins cinquante années »). Il les invita à demander pardon à leur Seigneur, leur rappelant comment Allah a créé les cieux, la lune, le soleil et la terre qui les fait croître.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "nuh-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-hud-11-27-31",
+              "src-muminun-23-24-25",
+              "src-nuh-71-7-21-23"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Les notables qui avaient rejeté la foi se moquèrent de lui, affirmant qu'il n'était qu'un homme comme eux suivi par les plus modestes, et incitèrent les gens à ne pas abandonner leurs idoles (Wadd, Suwā‘, Yaghūth, Ya‘ūq et Nasr). Beaucoup se bouchaient les oreilles pour ne pas l'entendre. Nūḥ leur répondit avec calme qu'il ne leur demandait aucun bien matériel en retour, que sa récompense n'incombait qu'à Allah, et qu'il ne repousserait jamais les croyants que les notables méprisaient.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "nuh-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. La construction de l'arche et l'épreuve du déluge",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "nuh-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-hud-11-36-39",
+              "src-muminun-23-26-27"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Après des siècles d'appels persistants, Allah révéla à Nūḥ que nul autre parmi son peuple ne croirait, hormis ceux qui avaient déjà cru. Il lui ordonna alors de ne plus s'affliger ni plaider pour les injustes, et de construire une arche sous Sa garde et selon Sa révélation. Chaque fois que des notables passaient près de lui, ils se moquaient de son travail.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "nuh-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-hud-11-40-41",
+              "src-muminun-23-27-28"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Lorsque vint l'ordre d'Allah et que le four se mit à bouillonner d'eau, Allah ordonna à Nūḥ de faire monter dans l'arche un couple de chaque espèce, sa famille — excepté celui contre qui le décret divin avait déjà été prononcé — ainsi que les croyants, qui étaient peu nombreux. En embarquant, Nūḥ prononça l'invocation : « Montez dedans. Que sa course et son mouillage soient au nom d'Allah », et loua Allah qui les avait sauvés des injustes.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "nuh-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-hud-11-42-43"
+            ],
+            "variants": {
+              "fr": {
+                "text": "L'arche vogua au milieu de vagues semblables à des montagnes. Voyant l'un de ses fils resté à l'écart, Nūḥ l'appela avec tendresse : « Ô mon enfant ! Monte avec nous et ne reste pas avec les mécréants ! » Mais son fils répondit qu'il allait se réfugier sur une montagne pour se protéger de l'eau. Nūḥ lui rappela que nul ne pouvait protéger contre l'ordre d'Allah sinon celui à qui Il fait miséricorde. Les vagues s'interposèrent alors entre eux, et le fils fut parmi les noyés.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "nuh-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. La fin du déluge et l'enseignement de constance",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "nuh-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-hud-11-44",
+              "src-ankabut-29-14",
+              "src-nuh-71-25"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Puis Allah ordonna à la terre d'absorber son eau et au ciel de cesser de pleuvoir. L'eau baissa, l'ordre fut accompli et l'arche se posa sur le mont Jūdī, tandis que ceux qui avaient persisté dans l'injustice et l'incrédulité avaient péri dans le déluge.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "nuh-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-hud-11-45-47"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Ému par la perte de son fils, Nūḥ invoqua son Seigneur en rappelant qu'il faisait partie de sa famille et que la promesse d'Allah est vérité. Allah lui expliqua qu'il n'était pas de sa véritable famille en raison de son acte infâme, et l'exhorta à ne pas demander ce dont il n'avait pas connaissance. Aussitôt, Nūḥ chercha refuge auprès d'Allah et Lui demanda pardon et miséricorde.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "nuh-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-hud-11-48-49",
+              "src-muminun-23-29-30"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah dit alors à Nūḥ de débarquer avec Sa paix et Ses bénédictions sur lui et sur des communautés issues de ceux qui étaient avec lui dans l'arche. Nūḥ avait demandé à son Seigneur de lui accorder un débarquement béni, et ce récit demeure un signe et un appel à la patience pour les croyants.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "nuh-q-1",
+      "bookId": "book-nuh",
+      "chapterId": "nuh-ch-1",
+      "passageId": "nuh-c1-p2",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-ankabut-29-14",
+      "translations": {
+        "fr": {
+          "prompt": "Combien de temps Nūḥ demeura-t-il parmi son peuple selon le récit ?",
+          "options": [
+            { "id": "opt-a", "label": "Cent ans" },
+            { "id": "opt-b", "label": "Neuf cent cinquante ans (« mille ans moins cinquante années »)" },
+            { "id": "opt-c", "label": "Quarante ans" }
+          ],
+          "explanation": "Le paragraphe précise que Nūḥ demeura parmi son peuple neuf cent cinquante ans (Al-‘Ankabūt 29:14).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "nuh-q-2",
+      "bookId": "book-nuh",
+      "chapterId": "nuh-ch-1",
+      "passageId": "nuh-c1-p3",
+      "correctOptionId": "opt-c",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-hud-11-27-31",
+      "translations": {
+        "fr": {
+          "prompt": "Que répondit Nūḥ lorsque les notables méprisaient les croyants modestes ?",
+          "options": [
+            { "id": "opt-a", "label": "Qu'il allait les éloigner pour plaire aux notables" },
+            { "id": "opt-b", "label": "Qu'il demandait des richesses en échange de son message" },
+            { "id": "opt-c", "label": "Qu'il ne repousserait jamais les croyants et que sa récompense n'incombait qu'à Allah" }
+          ],
+          "explanation": "Nūḥ affirma qu'il ne demandait aucun bien en retour et refusait de repousser les croyants (Hūd 11:29–30).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "nuh-q-3",
+      "bookId": "book-nuh",
+      "chapterId": "nuh-ch-2",
+      "passageId": "nuh-c2-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-hud-11-40-41",
+      "translations": {
+        "fr": {
+          "prompt": "Quel signe annonça le moment de monter dans l'arche ?",
+          "options": [
+            { "id": "opt-a", "label": "Le moment où l'ordre d'Allah vint et où le four se mit à bouillonner d'eau" },
+            { "id": "opt-b", "label": "La construction d'un pont par les notables" },
+            { "id": "opt-c", "label": "L'apparition d'une nouvelle étoile" }
+          ],
+          "explanation": "Le signal indiqué est la venue de l'ordre d'Allah et le bouillonnement d'eau dans le four (Hūd 11:40 ; Al-Mu’minūn 23:27).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "nuh-q-4",
+      "bookId": "book-nuh",
+      "chapterId": "nuh-ch-2",
+      "passageId": "nuh-c2-p3",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-hud-11-42-43",
+      "translations": {
+        "fr": {
+          "prompt": "Pourquoi le fils de Nūḥ refusa-t-il de monter dans l'arche ?",
+          "options": [
+            { "id": "opt-a", "label": "Parce que l'arche était déjà trop loin" },
+            { "id": "opt-b", "label": "Parce qu'il pensait pouvoir se protéger sur une montagne" },
+            { "id": "opt-c", "label": "Parce qu'il voulait aider d'autres passagers" }
+          ],
+          "explanation": "Il répondit à son père qu'il allait se réfugier vers un mont pour se protéger de l'eau (Hūd 11:43).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "nuh-q-5",
+      "bookId": "book-nuh",
+      "chapterId": "nuh-ch-3",
+      "passageId": "nuh-c3-p1",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-hud-11-44",
+      "translations": {
+        "fr": {
+          "prompt": "Où l'arche s'est-elle posée lorsque l'eau a baissé ?",
+          "options": [
+            { "id": "opt-a", "label": "Au milieu d'une plaine désertique" },
+            { "id": "opt-b", "label": "Sur le mont Jūdī" },
+            { "id": "opt-c", "label": "Près d'un grand fleuve" }
+          ],
+          "explanation": "Le verset indique que l'arche s'installa sur le mont Jūdī (Hūd 11:44).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "nuh-q-6",
+      "bookId": "book-nuh",
+      "chapterId": "nuh-ch-3",
+      "passageId": "nuh-c3-p2",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-hud-11-45-47",
+      "translations": {
+        "fr": {
+          "prompt": "Comment Nūḥ réagit-il après que son Seigneur l'eut exhorté au sujet de son fils ?",
+          "options": [
+            { "id": "opt-a", "label": "Il insista encore pour obtenir une exception" },
+            { "id": "opt-b", "label": "Il chercha refuge auprès d'Allah et implora Son pardon et Sa miséricorde" },
+            { "id": "opt-c", "label": "Il garda le silence sans rien dire" }
+          ],
+          "explanation": "Nūḥ répondit aussitôt en cherchant refuge auprès d'Allah et en Lui demandant pardon et miséricorde (Hūd 11:47).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

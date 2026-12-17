@@ -1,0 +1,398 @@
+{
+  "book": {
+    "id": "book-sulayman",
+    "slug": "sulayman",
+    "sortOrder": 8,
+    "status": "review",
+    "coverThemeIndex": 3,
+    "titles": {
+      "fr": {
+        "text": "Le récit de Sulaymān (Salomon)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Science, gratitude et royaume unique — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète Sulaymān fondé exclusivement sur les passages coraniques vérifiés. En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-naml-27-15-19",
+        "type": "quran",
+        "exactReference": "Sourate An-Naml (27:15–19)"
+      },
+      {
+        "id": "src-sad-38-30-40",
+        "type": "quran",
+        "exactReference": "Sourate Ṣād (38:30–40)"
+      },
+      {
+        "id": "src-anbiya-21-81-82",
+        "type": "quran",
+        "exactReference": "Sourate Al-Anbiyā’ (21:81–82)"
+      },
+      {
+        "id": "src-naml-27-20-37",
+        "type": "quran",
+        "exactReference": "Sourate An-Naml (27:20–37)"
+      },
+      {
+        "id": "src-naml-27-38-44",
+        "type": "quran",
+        "exactReference": "Sourate An-Naml (27:38–44)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "sulayman-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. Science, gratitude et la vallée des fourmis",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "sulayman-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-naml-27-15-19",
+              "src-sad-38-30-40"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Sulaymān, fils de Dāwūd, reçut d'Allah une grande science, le langage des oiseaux et une part abondante de bienfaits. Comme son père, il rendit louange à Allah et se tournait sans cesse vers Lui.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "sulayman-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-sad-38-30-40",
+              "src-anbiya-21-81-82"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Après s'être repenti et avoir demandé un royaume sans égal après lui, Sulaymān vit le vent se soumettre à son ordre, ainsi que des djinns constructeurs et plongeurs.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "sulayman-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-naml-27-15-19"
+            ],
+            "variants": {
+              "fr": {
+                "text": "En passant par la Vallée des fourmis avec ses armées d'hommes, de djinns et d'oiseaux, il entendit une fourmi avertir les siennes de rentrer chez elles. Sulaymān sourit et pria Allah de lui inspirer la gratitude et d'accomplir le bien.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "sulayman-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. La huppe et la lettre au peuple de Saba’",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "sulayman-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-naml-27-20-37"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Passant ses oiseaux en revue, Sulaymān remarqua l'absence de la huppe. Celle-ci revint peu après avec une nouvelle sûre de Saba’ : une reine y gouvernait un peuple qui se prosternait devant le soleil au lieu d'Allah.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "sulayman-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-naml-27-20-37"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Pour vérifier ce récit, Sulaymān confia à la huppe une lettre commençant par « Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux », les appelant à ne pas s'enorgueillir et à venir soumis.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "sulayman-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-naml-27-20-37"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Après avoir consulté ses notables, la reine de Saba’ voulut envoyer un présent à Sulaymān. Celui-ci le refusa en rappelant que ce qu'Allah lui avait accordé était bien meilleur que leurs richesses.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "sulayman-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. L’épreuve de la grâce et la soumission de la reine",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "sulayman-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-naml-27-38-44"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Avant l'arrivée de la reine, quelqu'un qui possédait une science du Livre apporta son trône auprès de Sulaymān en un clin d'œil. Voyant cela, Sulaymān déclara que cette faveur était une grâce de son Seigneur pour éprouver s'il était reconnaissant ou ingrat.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "sulayman-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-naml-27-38-44"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Lorsque la reine entra dans le palais pavé de cristal, elle crut voir une eau profonde. Comprenant la réalité, elle reconnut s'être fait tort à elle-même par son adoration passée.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "sulayman-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-naml-27-38-44"
+            ],
+            "variants": {
+              "fr": {
+                "text": "La reine déclara alors avec sincérité : « Je me soumets avec Sulaymān à Allah, Seigneur de l'univers. »",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "sulayman-q-1",
+      "bookId": "book-sulayman",
+      "chapterId": "sulayman-ch-1",
+      "passageId": "sulayman-c1-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-naml-27-15-19",
+      "translations": {
+        "fr": {
+          "prompt": "Comment réagit Sulaymān en entendant la fourmi avertir les siennes ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Il sourit et pria Allah de lui inspirer la gratitude et les bonnes œuvres"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il ordonna de poursuivre plus vite"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il ne prêta pas attention"
+            }
+          ],
+          "explanation": "Sulaymān sourit et pria Allah de lui inspirer de rendre grâce pour Ses bienfaits (An-Naml 27:19).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "sulayman-q-2",
+      "bookId": "book-sulayman",
+      "chapterId": "sulayman-ch-1",
+      "passageId": "sulayman-c1-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-sad-38-30-40",
+      "translations": {
+        "fr": {
+          "prompt": "Qu'est-ce qu'Allah soumit à l'ordre de Sulaymān ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Le vent ainsi que des djinns constructeurs et plongeurs"
+            },
+            {
+              "id": "opt-b",
+              "label": "Uniquement les chevaux"
+            },
+            {
+              "id": "opt-c",
+              "label": "Uniquement les navires marchands"
+            }
+          ],
+          "explanation": "Allah lui assujettit le vent ainsi que les djinns constructeurs et plongeurs (Ṣād 38:36–37).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "sulayman-q-3",
+      "bookId": "book-sulayman",
+      "chapterId": "sulayman-ch-2",
+      "passageId": "sulayman-c2-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-naml-27-20-37",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle nouvelle la huppe rapporta-t-elle au sujet du peuple de Saba’ ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Qu'une reine les gouvernait et qu'ils se prosternaient devant le soleil"
+            },
+            {
+              "id": "opt-b",
+              "label": "Qu'ils souffraient d'une longue famine"
+            },
+            {
+              "id": "opt-c",
+              "label": "Qu'ils avaient quitté leur cité"
+            }
+          ],
+          "explanation": "La huppe rapporta qu'une femme régnait sur Saba’ et qu'ils se prosternaient devant le soleil (An-Naml 27:23–24).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "sulayman-q-4",
+      "bookId": "book-sulayman",
+      "chapterId": "sulayman-ch-2",
+      "passageId": "sulayman-c2-p3",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-naml-27-20-37",
+      "translations": {
+        "fr": {
+          "prompt": "Que fit Sulaymān du présent envoyé par la reine de Saba’ ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Il l'accepta en signe d'alliance"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il le refusa, rappelant que ce qu'Allah lui avait donné était meilleur"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il le partagea entre les oiseaux"
+            }
+          ],
+          "explanation": "Sulaymān refusa le cadeau en rappelant que les dons d'Allah sont meilleurs (An-Naml 27:36).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "sulayman-q-5",
+      "bookId": "book-sulayman",
+      "chapterId": "sulayman-ch-3",
+      "passageId": "sulayman-c3-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-naml-27-38-44",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle réflexion fit Sulaymān en voyant le trône apporté auprès de lui ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Que c'était une grâce de son Seigneur pour éprouver sa reconnaissance"
+            },
+            {
+              "id": "opt-b",
+              "label": "Que c'était le fruit de sa seule force"
+            },
+            {
+              "id": "opt-c",
+              "label": "Qu'il fallait le renvoyer aussitôt"
+            }
+          ],
+          "explanation": "Il dit : « Cela est de la grâce de mon Seigneur, pour m'éprouver si je suis reconnaissant ou ingrat » (An-Naml 27:40).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "sulayman-q-6",
+      "bookId": "book-sulayman",
+      "chapterId": "sulayman-ch-3",
+      "passageId": "sulayman-c3-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-naml-27-38-44",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle décision prit la reine de Saba’ à la fin du récit ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Elle se soumit avec Sulaymān à Allah, Seigneur de l'univers"
+            },
+            {
+              "id": "opt-b",
+              "label": "Elle déclara la guerre"
+            },
+            {
+              "id": "opt-c",
+              "label": "Elle repartit sans répondre"
+            }
+          ],
+          "explanation": "Elle déclara : « Je me soumets avec Salomon à Allah, Seigneur de l'univers » (An-Naml 27:44).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

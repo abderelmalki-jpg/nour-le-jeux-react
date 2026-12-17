@@ -1,0 +1,400 @@
+{
+  "book": {
+    "id": "book-isa",
+    "slug": "isa",
+    "sortOrder": 9,
+    "status": "review",
+    "coverThemeIndex": 0,
+    "titles": {
+      "fr": {
+        "text": "Le récit de ‘Īsā (Jésus)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Naissance miraculeuse, signes et élévation — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète ‘Īsā fondé exclusivement sur les passages coraniques vérifiés. En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-imran-3-45-51",
+        "type": "quran",
+        "exactReference": "Sourate Āl ‘Imrān (3:45–51)"
+      },
+      {
+        "id": "src-maryam-19-16-26",
+        "type": "quran",
+        "exactReference": "Sourate Maryam (19:16–26)"
+      },
+      {
+        "id": "src-maryam-19-27-36",
+        "type": "quran",
+        "exactReference": "Sourate Maryam (19:27–36)"
+      },
+      {
+        "id": "src-imran-3-52-55",
+        "type": "quran",
+        "exactReference": "Sourate Āl ‘Imrān (3:52–55)"
+      },
+      {
+        "id": "src-nisa-4-157-158",
+        "type": "quran",
+        "exactReference": "Sourate An-Nisā’ (4:157–158)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "isa-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. L’annonce à Maryam et la naissance miraculeuse",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "isa-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-maryam-19-16-26",
+              "src-imran-3-45-51"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Maryam (Marie) s'était retirée de sa famille en un lieu paisible lorsque l'Esprit (Jibrīl) se présenta à elle pour lui annoncer le don d'un garçon pur : le Messie ‘Īsā, fils de Maryam.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "isa-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-maryam-19-16-26",
+              "src-imran-3-45-51"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Étonnée puisqu'aucun homme ne l'avait touchée, Maryam entendit que cela était facile pour Allah : quand Il décide d'une chose, Il dit seulement « Sois ! » et elle est.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "isa-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-maryam-19-16-26"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Lors de l'accouchement près d'un tronc de palmier, Allah apaisa Maryam en faisant couler une source à ses pieds et en faisant tomber des dattes fraîches du palmier pour la nourrir.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "isa-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. La parole au berceau et la mission prophétique",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "isa-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-maryam-19-27-36"
+            ],
+            "variants": {
+              "fr": {
+                "text": "De retour auprès des siens qui l'interrogeaient avec stupeur, Maryam fit signe vers le nouveau-né. Par miracle d'Allah, l'enfant parla depuis son berceau : « Je suis vraiment le serviteur d'Allah. Il m'a donné le Livre et m'a désigné prophète. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "isa-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-maryam-19-27-36"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Il ajouta qu'Allah l'avait rendu béni où qu'il soit, lui avait recommandé la prière, la Zakāt et la piété envers sa mère, et rappela la vérité fondamentale : « Certes, Allah est mon Seigneur et votre Seigneur. Adorez-Le donc : voilà le chemin droit. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "isa-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-imran-3-45-51"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah enseigna à ‘Īsā l'écriture, la sagesse, la Thora et l'Évangile, et lui accorda des signes clairs par Sa permission : guérir l'aveugle-né et le lépreux, et ressusciter des morts avec la permission d'Allah.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "isa-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. Les disciples et l’élévation auprès d’Allah",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "isa-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-imran-3-52-55"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Face au rejet de ceux qui refusaient de croire, ‘Īsā demanda : « Qui sont mes alliés vers Allah ? » Ses disciples répondirent avec foi : « Nous sommes les alliés d'Allah. Nous croyons en Allah. Et sois témoin que nous Lui sommes soumis. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "isa-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-imran-3-52-55",
+              "src-nisa-4-157-158"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Lorsque ses ennemis complotèrent contre lui, Allah fit échouer leurs stratagèmes. Le Coran précise clairement qu'ils ne l'ont ni tué ni crucifié, mais que cela ne fut qu'un faux semblant.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "isa-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-imran-3-52-55",
+              "src-nisa-4-157-158"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah éleva ‘Īsā vers Lui, le préservant de ceux qui avaient mécru, car Allah est Puissant et Sage.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "isa-q-1",
+      "bookId": "book-isa",
+      "chapterId": "isa-ch-1",
+      "passageId": "isa-c1-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-maryam-19-16-26",
+      "translations": {
+        "fr": {
+          "prompt": "Comment Allah soutint-Il Maryam lors de la naissance de ‘Īsā près du palmier ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Par une source d'eau à ses pieds et des dattes fraîches du palmier"
+            },
+            {
+              "id": "opt-b",
+              "label": "Par l'arrivée d'une caravane"
+            },
+            {
+              "id": "opt-c",
+              "label": "Par un abri en pierre"
+            }
+          ],
+          "explanation": "Allah plaça à ses pieds une source et fit tomber sur elle des dattes fraîches et mûres (Maryam 19:24–25).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "isa-q-2",
+      "bookId": "book-isa",
+      "chapterId": "isa-ch-1",
+      "passageId": "isa-c1-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-imran-3-45-51",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle réponse fut donnée à Maryam lorsqu'elle s'étonna d'avoir un enfant sans qu'aucun homme ne l'ait touchée ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Quand Allah décide d'une chose, Il dit seulement : « Sois ! » et elle est"
+            },
+            {
+              "id": "opt-b",
+              "label": "Elle devait attendre dix ans"
+            },
+            {
+              "id": "opt-c",
+              "label": "Elle devait quitter le pays"
+            }
+          ],
+          "explanation": "Il lui fut rappelé que lorsque Allah décide d'une chose, Il dit seulement « Sois ! » et elle est (Āl ‘Imrān 3:47).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "isa-q-3",
+      "bookId": "book-isa",
+      "chapterId": "isa-ch-2",
+      "passageId": "isa-c2-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-maryam-19-27-36",
+      "translations": {
+        "fr": {
+          "prompt": "Quelles furent les premières paroles de ‘Īsā au berceau selon le récit ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "« Je suis vraiment le serviteur d'Allah. Il m'a donné le Livre et m'a désigné prophète. »"
+            },
+            {
+              "id": "opt-b",
+              "label": "« Construisez une cité nouvelle. »"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il garda le silence jusqu'à l'âge adulte"
+            }
+          ],
+          "explanation": "Dans le berceau, ‘Īsā dit : « Je suis vraiment le serviteur d'Allah. Il m'a donné le Livre et m'a désigné prophète » (Maryam 19:30).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "isa-q-4",
+      "bookId": "book-isa",
+      "chapterId": "isa-ch-2",
+      "passageId": "isa-c2-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-imran-3-45-51",
+      "translations": {
+        "fr": {
+          "prompt": "Par quelle autorisation ‘Īsā accomplissait-il des signes comme la guérison des malades ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Par la permission d'Allah"
+            },
+            {
+              "id": "opt-b",
+              "label": "Par sa seule médecine"
+            },
+            {
+              "id": "opt-c",
+              "label": "Avec l'aide des notables"
+            }
+          ],
+          "explanation": "Le passage souligne à chaque signe que cela s'accomplit « par la permission d'Allah » (Āl ‘Imrān 3:49).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "isa-q-5",
+      "bookId": "book-isa",
+      "chapterId": "isa-ch-3",
+      "passageId": "isa-c3-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-imran-3-52-55",
+      "translations": {
+        "fr": {
+          "prompt": "Que déclarèrent les disciples à ‘Īsā lorsqu'il demanda qui étaient ses alliés vers Allah ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "« Nous sommes les alliés d'Allah. Nous croyons en Allah. »"
+            },
+            {
+              "id": "opt-b",
+              "label": "« Nous préférons attendre. »"
+            },
+            {
+              "id": "opt-c",
+              "label": "« Nous retournons chez nous. »"
+            }
+          ],
+          "explanation": "Les disciples répondirent : « Nous sommes les alliés d'Allah. Nous croyons en Allah » (Āl ‘Imrān 3:52).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "isa-q-6",
+      "bookId": "book-isa",
+      "chapterId": "isa-ch-3",
+      "passageId": "isa-c3-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-nisa-4-157-158",
+      "translations": {
+        "fr": {
+          "prompt": "Qu'affirme le Coran au sujet de la crucifixion de ‘Īsā ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Ils ne l'ont ni tué ni crucifié, mais Allah l'a élevé vers Lui"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il fut exilé en Égypte"
+            },
+            {
+              "id": "opt-c",
+              "label": "Le récit n'en parle pas"
+            }
+          ],
+          "explanation": "Le Coran affirme qu'ils ne l'ont ni tué ni crucifié, mais qu'Allah l'a élevé vers Lui (An-Nisā’ 4:157–158).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

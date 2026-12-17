@@ -111,11 +111,11 @@
   gap: 0.45rem;
   padding: 0.28rem 1rem;
   border-radius: 999px;
-  background: rgba(8, 52, 72, 0.95);
-  border: 2px solid rgba(246, 200, 90, 0.88);
-  color: #ffe9a8;
-  font-weight: 700;
-  box-shadow: 0 4px 12px rgba(2, 22, 36, 0.35);
+  background: rgba(255, 248, 227, 0.96);
+  border: 2px solid #f6c85a;
+  color: #0a3d56;
+  font-weight: 800;
+  box-shadow: 0 4px 12px rgba(60, 35, 5, 0.16);
   white-space: nowrap;
 }
 .n-icon-btn {
@@ -126,11 +126,11 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(8, 52, 72, 0.95);
-  border: 2px solid rgba(246, 200, 90, 0.88);
-  color: #ffe9a8;
+  background: rgba(255, 248, 227, 0.96);
+  border: 2px solid #f6c85a;
+  color: #0a3d56;
   cursor: pointer;
-  box-shadow: 0 4px 10px rgba(2, 22, 36, 0.35);
+  box-shadow: 0 4px 10px rgba(60, 35, 5, 0.16);
   transition: transform 0.12s ease, filter 0.15s ease;
 }
 .n-icon-btn:hover:not(:disabled) {

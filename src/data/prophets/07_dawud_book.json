@@ -1,0 +1,392 @@
+{
+  "book": {
+    "id": "book-dawud",
+    "slug": "dawud",
+    "sortOrder": 7,
+    "status": "review",
+    "coverThemeIndex": 2,
+    "titles": {
+      "fr": {
+        "text": "Le récit de Dāwūd (David)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Sagesse, louange et justice — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète Dāwūd fondé exclusivement sur les passages coraniques vérifiés. En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-baqara-2-251",
+        "type": "quran",
+        "exactReference": "Sourate Al-Baqara (2:251)"
+      },
+      {
+        "id": "src-sad-38-17-20",
+        "type": "quran",
+        "exactReference": "Sourate Ṣād (38:17–20)"
+      },
+      {
+        "id": "src-anbiya-21-78-80",
+        "type": "quran",
+        "exactReference": "Sourate Al-Anbiyā’ (21:78–80)"
+      },
+      {
+        "id": "src-sad-38-21-26",
+        "type": "quran",
+        "exactReference": "Sourate Ṣād (38:21–26)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "dawud-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. La victoire sur Jālūt et la louange assidue",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "dawud-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-baqara-2-251"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Par la permission d'Allah, Dāwūd tua Jālūt (Goliath) lors du combat. Allah lui donna ensuite la royauté et la sagesse, et lui enseigna ce qu'Il voulut.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "dawud-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-sad-38-17-20"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Le Coran décrit Dāwūd comme un serviteur doué de force dans l'adoration et plein de repentir vers Allah.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "dawud-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-sad-38-17-20",
+              "src-anbiya-21-78-80"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah assujettit les montagnes et les oiseaux rassemblés à glorifier Sa louange en compagnie de Dāwūd, matin et soir.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "dawud-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. La sagesse du jugement et l’art du fer",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "dawud-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-sad-38-17-20"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah fortifia le royaume de Dāwūd et lui accorda la sagesse ainsi que la faculté de trancher avec justesse dans les affaires.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "dawud-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-anbiya-21-78-80"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Dāwūd et son fils Sulaymān eurent un jour à juger une affaire concernant un champ cultivé où des moutons avaient brouté la nuit. Allah fit comprendre le jugement le plus adapté à Sulaymān, et accorda à chacun d'eux savoir et jugement.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "dawud-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-anbiya-21-78-80"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah enseigna également à Dāwūd la fabrication des cottes de mailles afin de protéger les hommes lors des conflits, rappelant l'importance de la reconnaissance envers Ses bienfaits.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "dawud-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. L’épreuve des deux disputeurs et l’équité",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "dawud-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-sad-38-21-26"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Deux disputeurs escaladèrent le mur du sanctuaire pour venir demander à Dāwūd de juger entre eux : l'un reprochait à son frère, qui possédait quatre-vingt-dix-neuf brebis, de lui réclamer son unique brebis.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "dawud-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-sad-38-21-26"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Dāwūd jugea qu'il avait été injuste envers lui, puis comprit qu'Allah l'avait éprouvé. Il demanda aussitôt pardon à son Seigneur, tomba prosterné et se repentit, et Allah lui pardonna.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "dawud-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-sad-38-21-26"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah rappela alors à Dāwūd : « Ô Dāwūd, Nous avons fait de toi un calife sur la terre. Juge donc entre les gens en toute justice et ne suis pas la passion : elle t'égarera loin du chemin d'Allah. »",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "dawud-q-1",
+      "bookId": "book-dawud",
+      "chapterId": "dawud-ch-1",
+      "passageId": "dawud-c1-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-baqara-2-251",
+      "translations": {
+        "fr": {
+          "prompt": "Que reçut Dāwūd après avoir vaincu Jālūt par la permission d'Allah ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "La royauté et la sagesse"
+            },
+            {
+              "id": "opt-b",
+              "label": "Le commandement des vents"
+            },
+            {
+              "id": "opt-c",
+              "label": "La traversée d'un désert"
+            }
+          ],
+          "explanation": "Après la victoire sur Jālūt, Allah donna à Dāwūd la royauté et la sagesse (Al-Baqara 2:251).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "dawud-q-2",
+      "bookId": "book-dawud",
+      "chapterId": "dawud-ch-1",
+      "passageId": "dawud-c1-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-sad-38-17-20",
+      "translations": {
+        "fr": {
+          "prompt": "Quels éléments de la création glorifiaient Allah avec Dāwūd ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Les montagnes et les oiseaux"
+            },
+            {
+              "id": "opt-b",
+              "label": "Les étoiles et les nuages"
+            },
+            {
+              "id": "opt-c",
+              "label": "Les fleuves et les arbres"
+            }
+          ],
+          "explanation": "Allah assujettit les montagnes et les oiseaux à glorifier Sa louange avec Dāwūd (Ṣād 38:18–19).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "dawud-q-3",
+      "bookId": "book-dawud",
+      "chapterId": "dawud-ch-2",
+      "passageId": "dawud-c2-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-anbiya-21-78-80",
+      "translations": {
+        "fr": {
+          "prompt": "Quel bien était au centre du jugement examiné par Dāwūd et Sulaymān ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Un champ cultivé où des moutons avaient brouté"
+            },
+            {
+              "id": "opt-b",
+              "label": "Un navire échoué"
+            },
+            {
+              "id": "opt-c",
+              "label": "Un puits dans le désert"
+            }
+          ],
+          "explanation": "Ils eurent à juger au sujet d'un champ cultivé où des moutons étaient allés paître la nuit (Al-Anbiyā’ 21:78).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "dawud-q-4",
+      "bookId": "book-dawud",
+      "chapterId": "dawud-ch-2",
+      "passageId": "dawud-c2-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-anbiya-21-78-80",
+      "translations": {
+        "fr": {
+          "prompt": "Quel savoir-faire Allah enseigna-t-Il à Dāwūd ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "La fabrication des cottes de mailles"
+            },
+            {
+              "id": "opt-b",
+              "label": "La taille du cristal"
+            },
+            {
+              "id": "opt-c",
+              "label": "La culture de la vigne"
+            }
+          ],
+          "explanation": "Allah lui apprit la fabrication des cottes de mailles pour protéger les hommes (Al-Anbiyā’ 21:80).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "dawud-q-5",
+      "bookId": "book-dawud",
+      "chapterId": "dawud-ch-3",
+      "passageId": "dawud-c3-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-sad-38-21-26",
+      "translations": {
+        "fr": {
+          "prompt": "Comment Dāwūd réagit-il lorsqu'il comprit qu'Allah l'avait éprouvé ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Il demanda pardon, tomba prosterné et se repentit"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il ferma le sanctuaire"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il renvoya les visiteurs"
+            }
+          ],
+          "explanation": "Dāwūd demanda pardon à son Seigneur, tomba prosterné et se repentit (Ṣād 38:24).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "dawud-q-6",
+      "bookId": "book-dawud",
+      "chapterId": "dawud-ch-3",
+      "passageId": "dawud-c3-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-sad-38-21-26",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle recommandation essentielle Allah adressa-t-Il à Dāwūd pour gouverner ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Juger en toute justice et ne pas suivre la passion"
+            },
+            {
+              "id": "opt-b",
+              "label": "S'isoler loin des gens"
+            },
+            {
+              "id": "opt-c",
+              "label": "Écouter uniquement les notables"
+            }
+          ],
+          "explanation": "Allah lui ordonna de juger entre les gens en toute justice et de ne pas suivre la passion (Ṣād 38:26).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

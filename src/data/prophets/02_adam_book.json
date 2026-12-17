@@ -1,0 +1,419 @@
+{
+  "book": {
+    "id": "book-adam",
+    "slug": "adam",
+    "sortOrder": 2,
+    "status": "review",
+    "coverThemeIndex": 1,
+    "titles": {
+      "fr": {
+        "text": "Le récit d’Ādam (Adam)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Création, épreuve et repentir — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète Ādam fondé exclusivement sur les passages coraniques vérifiés. En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-baqara-2-30-34",
+        "type": "quran",
+        "exactReference": "Sourate Al-Baqara (2:30–34)"
+      },
+      {
+        "id": "src-araf-7-11-18",
+        "type": "quran",
+        "exactReference": "Sourate Al-A‘rāf (7:11–18)"
+      },
+      {
+        "id": "src-baqara-2-35-36",
+        "type": "quran",
+        "exactReference": "Sourate Al-Baqara (2:35–36)"
+      },
+      {
+        "id": "src-araf-7-19-22",
+        "type": "quran",
+        "exactReference": "Sourate Al-A‘rāf (7:19–22)"
+      },
+      {
+        "id": "src-taha-20-115-121",
+        "type": "quran",
+        "exactReference": "Sourate Ṭā-Hā (20:115–121)"
+      },
+      {
+        "id": "src-araf-7-23-25",
+        "type": "quran",
+        "exactReference": "Sourate Al-A‘rāf (7:23–25)"
+      },
+      {
+        "id": "src-baqara-2-37-39",
+        "type": "quran",
+        "exactReference": "Sourate Al-Baqara (2:37–39)"
+      },
+      {
+        "id": "src-taha-20-122-124",
+        "type": "quran",
+        "exactReference": "Sourate Ṭā-Hā (20:122–124)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "adam-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. La création d’Ādam et la connaissance des noms",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "adam-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-baqara-2-30-34"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah annonça aux anges qu'Il allait établir sur la terre un vicaire (khalīfa). Lorsque les anges s'interrogèrent sur celui qui pourrait y semer le désordre, Allah leur répondit qu'Il savait ce qu'ils ne savaient pas.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "adam-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-baqara-2-30-34"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah apprit à Ādam les noms de toutes choses, puis demanda aux anges de les nommer. Ils reconnurent qu'ils ne possédaient de savoir que ce qu'Allah leur avait enseigné, et Ādam leur fit connaître ces noms.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "adam-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-baqara-2-30-34",
+              "src-araf-7-11-18"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah ordonna ensuite aux anges de se prosterner devant Ādam. Tous obéirent, excepté Iblīs qui refusa par orgueil, prétendant être meilleur parce qu'il avait été créé de feu et Ādam d'argile. Banni, Iblīs obtint un délai jusqu'au Jour de la Résurrection.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "adam-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. L’épreuve de l’arbre interdit au Paradis",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "adam-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-baqara-2-35-36",
+              "src-taha-20-115-121"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah fit habiter Ādam et son épouse au Paradis en leur permettant d'en manger librement, tout en leur interdisant d'approcher d'un seul arbre afin de ne pas compter parmi les injustes. Il les avertit aussi qu'Iblīs était pour eux un ennemi déclaré.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "adam-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-araf-7-19-22",
+              "src-taha-20-115-121"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Iblīs leur chuchota des suggestions trompeuses et jura être pour eux un conseiller sincère, prétendant que l'arbre interdit leur donnerait l'immortalité ou les rendrait semblables à des anges.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "adam-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-araf-7-19-22",
+              "src-taha-20-115-121"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Trompés par son serment, tous deux goûtèrent à l'arbre. Aussitôt leurs nudités leur apparurent, et ils commencèrent à y attacher des feuilles du Paradis tandis que leur Seigneur leur rappelait Son avertissement.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "adam-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. Le repentir et la descente sur terre",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "adam-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-araf-7-23-25",
+              "src-baqara-2-37-39"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Ādam et son épouse reconnurent aussitôt leur tort en disant : « Ô notre Seigneur ! Nous avons fait du tort à nous-mêmes. Et si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons très certainement du nombre des perdants. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "adam-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-baqara-2-37-39",
+              "src-taha-20-122-124"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Ādam accueillit de son Seigneur des paroles de repentir ; Allah agréa son repentir, l'élut et le guida, car Il est l'Accueillant au repentir et le Miséricordieux.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "adam-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-baqara-2-37-39",
+              "src-araf-7-23-25",
+              "src-taha-20-122-124"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah leur dit alors de descendre sur terre, où ils vivraient et mourraient pour un temps, tout en promettant que quiconque suivra Sa guidée n'aura rien à craindre, ne s'égarera point et ne sera point malheureux.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "adam-q-1",
+      "bookId": "book-adam",
+      "chapterId": "adam-ch-1",
+      "passageId": "adam-c1-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-baqara-2-30-34",
+      "translations": {
+        "fr": {
+          "prompt": "Qu’est-ce qu’Allah enseigna à Ādam avant de le présenter aux anges ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Les noms de toutes choses"
+            },
+            {
+              "id": "opt-b",
+              "label": "La construction des navires"
+            },
+            {
+              "id": "opt-c",
+              "label": "Le tissage des vêtements"
+            }
+          ],
+          "explanation": "Le passage indique qu'Allah apprit à Ādam les noms de toutes choses (Al-Baqara 2:31).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "adam-q-2",
+      "bookId": "book-adam",
+      "chapterId": "adam-ch-1",
+      "passageId": "adam-c1-p3",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-araf-7-11-18",
+      "translations": {
+        "fr": {
+          "prompt": "Pourquoi Iblīs refusa-t-il de se prosterner devant Ādam ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Parce qu'il n'avait pas entendu l'ordre"
+            },
+            {
+              "id": "opt-b",
+              "label": "Par orgueil, affirmant être meilleur car créé de feu"
+            },
+            {
+              "id": "opt-c",
+              "label": "Parce qu'il était absent"
+            }
+          ],
+          "explanation": "Iblīs refusa par orgueil en déclarant être meilleur qu'Ādam car créé de feu et non d'argile (Al-A‘rāf 7:12).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "adam-q-3",
+      "bookId": "book-adam",
+      "chapterId": "adam-ch-2",
+      "passageId": "adam-c2-p1",
+      "correctOptionId": "opt-c",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-baqara-2-35-36",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle limite fut fixée à Ādam et à son épouse au Paradis ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Ne pas sortir le matin"
+            },
+            {
+              "id": "opt-b",
+              "label": "Ne pas parler aux anges"
+            },
+            {
+              "id": "opt-c",
+              "label": "Ne pas approcher d'un seul arbre"
+            }
+          ],
+          "explanation": "Allah leur permit de manger librement au Paradis tout en leur interdisant d'approcher d'un seul arbre (Al-Baqara 2:35).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "adam-q-4",
+      "bookId": "book-adam",
+      "chapterId": "adam-ch-2",
+      "passageId": "adam-c2-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-araf-7-19-22",
+      "translations": {
+        "fr": {
+          "prompt": "Comment Iblīs trompa-t-il Ādam et son épouse ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "En jurant être un conseiller sincère et en parlant d'immortalité"
+            },
+            {
+              "id": "opt-b",
+              "label": "En utilisant la contrainte physique"
+            },
+            {
+              "id": "opt-c",
+              "label": "En leur cachant l'arbre"
+            }
+          ],
+          "explanation": "Iblīs chuchota et jura être un conseiller sincère en évoquant l'immortalité (Al-A‘rāf 7:20–21 ; Ṭā-Hā 20:120).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "adam-q-5",
+      "bookId": "book-adam",
+      "chapterId": "adam-ch-3",
+      "passageId": "adam-c3-p1",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-araf-7-23-25",
+      "translations": {
+        "fr": {
+          "prompt": "Que firent Ādam et son épouse après avoir pris conscience de leur erreur ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Ils nièrent avoir goûté à l'arbre"
+            },
+            {
+              "id": "opt-b",
+              "label": "Ils reconnurent leur tort et implorèrent le pardon et la miséricorde d'Allah"
+            },
+            {
+              "id": "opt-c",
+              "label": "Ils gardèrent le silence"
+            }
+          ],
+          "explanation": "Tous deux reconnurent avoir fait du tort à eux-mêmes et demandèrent pardon et miséricorde (Al-A‘rāf 7:23).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "adam-q-6",
+      "bookId": "book-adam",
+      "chapterId": "adam-ch-3",
+      "passageId": "adam-c3-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-baqara-2-37-39",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle promesse accompagna la descente sur terre ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Quiconque suivra la guidée d'Allah n'aura rien à craindre et ne sera point affligé"
+            },
+            {
+              "id": "opt-b",
+              "label": "Aucun guide ne sera plus envoyé"
+            },
+            {
+              "id": "opt-c",
+              "label": "La vie sur terre serait éternelle"
+            }
+          ],
+          "explanation": "Allah promit que ceux qui suivront Sa guidée n'auront rien à craindre et ne seront point affligés (Al-Baqara 2:38).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

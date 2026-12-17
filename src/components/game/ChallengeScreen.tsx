@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Home, Trophy, RotateCcw, House, Flame, Lock } from 'lucide-react';
+import { Home, Trophy, RotateCcw, House, Flame, Lock, Share2, Users } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import type { LocalizedIslamicQuizQuestion } from '../../i18n/islamicQuizzesTranslations';
 import { usePetitsQuizzes, useQuizzes } from '../../utils/startup';
@@ -164,6 +164,25 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
   const dir = isRtl ? 'rtl' : 'ltr';
   const rules = [t.rule1, t.rule2, t.rule3, t.rule4];
 
+  const [copiedShare, setCopiedShare] = useState(false);
+
+  const shareChallenge = async () => {
+    if (!summary) return;
+    soundManager.playSelect();
+    const text = `🌟 NOUR — Défi Chrono : ${summary.score.toLocaleString(language)} pts (${summary.correct} bonnes réponses en 2 min) ! Essaie de faire mieux sur https://playnour.online/play`;
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: 'NOUR — Défi Chrono', text, url: 'https://playnour.online/play' });
+        return;
+      } catch { /* fallback to clipboard */ }
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedShare(true);
+      setTimeout(() => setCopiedShare(false), 2500);
+    } catch { /* ignore */ }
+  };
+
   /* ── Fin du défi ── */
   if (phase === 'finished' && summary) {
     const pct = summary.total ? Math.round((summary.correct / summary.total) * 100) : 0;
@@ -190,10 +209,17 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
             ⭐ {t.plusStars(summary.stars)}
           </span>
           {summary.record && (
-            <p className="rounded-full bg-[#1f7a2b] px-4 py-1.5 text-sm font-extrabold text-white n-rise [animation-delay:220ms]">🏆 {t.newRecord}</p>
+            <p className="rounded-full bg-[#1f7a2b] px-4 py-1.5 text-sm font-extrabold text-white n-rise [animation-delay:220ms]">
+              🏆 {t.newRecord} · {summary.correct} bonnes réponses en 2 min !
+            </p>
           )}
           <p className="text-sm font-bold n-on-bg">{t.best} : {summary.best.toLocaleString(language)}</p>
           <div className="mt-1 flex w-full max-w-xs flex-col gap-3 n-rise [animation-delay:260ms]">
+            <button type="button" onClick={shareChallenge} className="n-btn n-btn-teal w-full">
+              <Users className="h-5 w-5" />
+              {copiedShare ? 'Résumé copié !' : 'Défier un ami / Partager'}
+              <Share2 className="h-4 w-4 opacity-80" />
+            </button>
             <button type="button" onClick={start} className="n-btn n-btn-green w-full"><RotateCcw className="h-5 w-5" />{t.replay}</button>
             <button type="button" onClick={() => { soundManager.playSelect(); onExit(); }} className="n-btn n-btn-gold w-full"><House className="h-5 w-5" />{t.menu}</button>
           </div>
@@ -283,8 +309,31 @@ export const ChallengeScreen: React.FC<{ stars: number; onExit: () => void; onOp
           </div>
 
           <div className="mt-2.5 flex shrink-0 justify-center gap-2">
-            <button type="button" onClick={useFifty} disabled={Boolean(feedback) || hidden.length > 0 || jokers.fifty <= 0} title={t.joker50Desc} className="n-btn n-btn-teal n-btn-sm !py-1">🪔 {t.joker50} · {jokers.fifty}</button>
-            <button type="button" onClick={useTimePlus} disabled={Boolean(feedback) || jokers.timePlus <= 0 || timeLeft <= 0} className="n-btn n-btn-teal n-btn-sm !py-1">🏮 +5 · {jokers.timePlus}</button>
+            <div className="my-2 flex items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={useFifty}
+                disabled={Boolean(feedback) || hidden.length > 0 || jokers.fifty <= 0}
+                title={t.joker50Desc}
+                className="inline-flex items-center gap-2 rounded-full border-2 border-[#f6c85a] bg-[#0a3d56] px-4 py-1.5 text-sm font-extrabold text-[#ffe9a8] shadow-md transition-transform hover:scale-105 disabled:opacity-40"
+              >
+                <span className="rounded-full bg-[#f6c85a] px-2 py-0.5 text-xs font-black text-[#0a3d56]">
+                  50:50
+                </span>
+                <span>×{jokers.fifty}</span>
+              </button>
+              <button
+                type="button"
+                onClick={useTimePlus}
+                disabled={Boolean(feedback) || jokers.timePlus <= 0 || timeLeft <= 0}
+                className="inline-flex items-center gap-2 rounded-full border-2 border-[#f6c85a] bg-[#0a3d56] px-4 py-1.5 text-sm font-extrabold text-[#ffe9a8] shadow-md transition-transform hover:scale-105 disabled:opacity-40"
+              >
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#f6c85a] px-2.5 py-0.5 text-xs font-black text-[#0a3d56]">
+                  ⏱ +5 sec
+                </span>
+                <span>×{jokers.timePlus}</span>
+              </button>
+            </div>
           </div>
 
           <div className="mt-2.5 grid shrink-0 grid-cols-1 gap-2 sm:grid-cols-2">

@@ -15,7 +15,7 @@ const TEXTS = {
     runOf: (n: number, m: Mode) => `sur ${n} ${m === 'defi' ? (n > 1 ? 'défis' : 'défi') : m === 'famille' ? (n > 1 ? 'parties en famille' : 'partie en famille') : 'quiz'}`,
     roomOf: (n: number) => `sur ${n} joueurs dans la partie`,
     leadSolo: 'Meilleur score… pour l’instant !', beatSolo: (n: number) => `Tu as fait mieux que ${n} de tes parties précédentes`,
-    toBeat: (n: number) => `Record à battre : ${n.toLocaleString('fr')}`, firstGame: 'Première partie : c’est toi qui fixes le record à battre',
+    toBeat: (n: number) => `Record à battre : ${n.toLocaleString('fr')}`, firstGame: 'Premier sur un défi à un ami ou un membre de ta famille dans une partie en local, et vois le score de ta famille pour te situer',
     leadRoom: 'Tu es en tête… jusqu’à la revanche !', beatRoom: (n: number) => `Tu devances ${n} joueur${n > 1 ? 's' : ''}`, lastRoom: 'La revanche t’attend !',
     toNext: (n: number, title: string) => `Plus que ${n} étoiles pour devenir ${title}`, maxLevel: 'Niveau maximum atteint !',
     levelLine: (n: number, title: string) => `Niveau ${n} · ${title}`,

@@ -12,6 +12,7 @@ import {
 import { refreshDailyReminder } from '../../utils/notifications';
 import { saveCompletedQuizId, touchQuizStreak } from '../../utils/quizLeaderboard';
 import { levelQuestions, themePool, thematicQuestions, ADVENTURES, type PlayConfig } from '../../data/adventures';
+import { getProphetStory, PROPHET_STORIES } from '../../data/prophetStories';
 import { useT, DecorBackdrop, Bar } from './ui';
 import { Confetti, StarBurst, TreasureChest } from './celebrate';
 import { announceRank, checkAchievementsNow, type RewardEvent } from '../../utils/rewards';
@@ -51,10 +52,14 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
 
   const questions = useMemo(() => {
     if (config.mode === 'adventure') {
+      const prophet = getProphetStory(config.adventureId);
+      if (prophet) return prophet.questions;
       const adventure = ADVENTURES.find((a) => a.id === config.adventureId);
       if (!adventure) return [];
       const level = loadPlayerLevel();
-      return levelQuestions(levelPool(themePool(adventure.prefix, quizzes), level), `${adventure.id}_${level}`, config.levelIndex);
+      const themed = levelPool(themePool(adventure.prefix, quizzes), level);
+      const source = themed.length > 0 ? themed : levelPool(quizzes, level);
+      return levelQuestions(source, `${adventure.id}_${level}`, config.levelIndex);
     }
     return thematicQuestions(themePool(config.prefix, [...quizzes, ...petits]), config.prefix, config.level, seed);
   }, [config, quizzes, petits, seed]);
@@ -156,6 +161,8 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
   if (result) {
     const passed = result.correct * 2 >= result.total;
     const adventure = config.mode === 'adventure' ? ADVENTURES.find((a) => a.id === config.adventureId) : undefined;
+    const prophetIdx = config.mode === 'adventure' ? PROPHET_STORIES.findIndex((p) => p.id === config.adventureId) : -1;
+    const nextProphet = passed && prophetIdx >= 0 && prophetIdx + 1 < PROPHET_STORIES.length ? PROPHET_STORIES[prophetIdx + 1] : null;
     return (
       <div dir={isRtl ? 'rtl' : 'ltr'} className="n-screen n-root select-none">
         <DecorBackdrop name="esplanade-podium" pos="50% 74%" />
@@ -168,6 +175,21 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
           <p className="max-w-xs text-lg font-bold leading-snug n-on-bg">
             {(passed ? t.bravoSub : t.retrySub)(result.correct, result.total)}
           </p>
+          {nextProphet && (
+            <div className="n-rise flex flex-col items-center gap-2 rounded-2xl border-2 border-[#f6c85a] bg-[#0a3d56]/90 px-4 py-3 text-sm font-extrabold text-[#ffe9a8] shadow-lg">
+              <span>Bravo ! Tu as débloqué {nextProphet.title}</span>
+              <button
+                type="button"
+                onClick={() => {
+                  soundManager.playSelect();
+                  onExit();
+                }}
+                className="n-btn-gold inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-extrabold text-[#0a3d56] shadow transition-transform hover:scale-105"
+              >
+                Lire {nextProphet.title} →
+              </button>
+            </div>
+          )}
 
           <span className="n-pill !px-5 !py-2 text-xl n-rise [animation-delay:120ms]">
             <Star className="h-6 w-6 fill-[#ffd23f] text-[#b86f0c]" />
@@ -264,17 +286,23 @@ export const QuizPlayScreen: React.FC<QuizPlayScreenProps> = ({ config, onProgre
                 </p>
               )}
 
-              {/* Joker 50:50 */}
+              {/* Jokers (style Qui veut gagner des millions) */}
               {!revealed && (
-                <div className="mt-2 flex justify-end">
+                <div className="my-3 flex items-center justify-center gap-3">
                   <button
                     type="button"
                     onClick={useFifty}
                     disabled={hidden.length > 0 || jokers.fifty <= 0}
                     title={t.joker50Desc}
-                    className="n-btn n-btn-teal n-btn-sm !py-1"
+                    className="inline-flex items-center gap-2 rounded-full border-2 border-[#f6c85a] bg-[#0a3d56] px-4 py-1.5 text-sm font-extrabold text-[#ffe9a8] shadow-md transition-transform hover:scale-105 disabled:opacity-40"
                   >
-                    🪔 {t.joker50} · {jokers.fifty}
+                    <span className="rounded-full bg-[#f6c85a] px-2 py-0.5 text-xs font-black text-[#0a3d56]">
+                      50:50
+                    </span>
+                    <span>Aide</span>
+                    <span className="rounded-full bg-white/15 px-2 py-0.5 text-xs tabular-nums">
+                      ×{jokers.fifty}
+                    </span>
                   </button>
                 </div>
               )}

@@ -1,0 +1,403 @@
+{
+  "book": {
+    "id": "book-muhammad",
+    "slug": "muhammad",
+    "sortOrder": 10,
+    "status": "review",
+    "coverThemeIndex": 1,
+    "titles": {
+      "fr": {
+        "text": "Le récit de Muḥammad ﷺ",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Révélation, Hégire et miséricorde — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Introduction structurée aux grandes étapes coraniques de la mission du Prophète Muḥammad ﷺ. En attente de validation et d'enrichissement par le référent religieux avec les hadiths authentifiés de la Sīrah.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-alaq-96-1-5",
+        "type": "quran",
+        "exactReference": "Sourate Al-‘Alaq (96:1–5)"
+      },
+      {
+        "id": "src-muddaththir-74-1-7",
+        "type": "quran",
+        "exactReference": "Sourate Al-Muddaththir (74:1–7)"
+      },
+      {
+        "id": "src-tawba-9-40",
+        "type": "quran",
+        "exactReference": "Sourate At-Tawba (9:40)"
+      },
+      {
+        "id": "src-anbiya-21-107",
+        "type": "quran",
+        "exactReference": "Sourate Al-Anbiyā’ (21:107)"
+      },
+      {
+        "id": "src-ahzab-33-21",
+        "type": "quran",
+        "exactReference": "Sourate Al-Aḥzāb (33:21)"
+      },
+      {
+        "id": "src-fath-48-1-29",
+        "type": "quran",
+        "exactReference": "Sourate Al-Fatḥ (48:1–29)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "muhammad-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. Le début de la Révélation et l’appel à avertir",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "muhammad-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-alaq-96-1-5"
+            ],
+            "variants": {
+              "fr": {
+                "text": "La Révélation du Coran s'ouvrit par les premiers versets de la sourate Al-‘Alaq : « Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis ! Car ton Seigneur est le Très Noble, qui a enseigné par le calame, a enseigné à l'homme ce qu'il ne savait pas. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "muhammad-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-muddaththir-74-1-7"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Puis vint l'ordre d'appeler les gens et de patienter : « Ô, toi le revêtu d'un manteau ! Lève-toi et avertis. Et de ton Seigneur, célèbre la grandeur. Et tes vêtements, purifie-les. Et de tout péché, écarte-toi... Et pour ton Seigneur, endure. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "muhammad-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-anbiya-21-107",
+              "src-ahzab-33-21"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Le Coran résume la portée universelle de sa mission et la beauté de son comportement : Allah ne l'a envoyé qu'en miséricorde pour l'univers, et les croyants ont en lui un excellent modèle à suivre.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "muhammad-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. L’épreuve de l’Hégire et la confiance en Allah",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "muhammad-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-tawba-9-40"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Lorsque les opposants voulurent le chasser de La Mecque, Allah secourut Son Messager alors qu'il n'était que « le deuxième de deux » dans la grotte avec son compagnon.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "muhammad-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-tawba-9-40"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Dans cet instant de danger au cœur de la grotte, le Prophète ﷺ rassura son compagnon par ces paroles gravées dans le Coran : « Ne t'afflige point, car Allah est avec nous. »",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "muhammad-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-tawba-9-40"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah fit alors descendre Sa sérénité sur lui, le soutint par des forces invisibles et éleva Sa parole, car Allah est Puissant et Sage.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "muhammad-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. La trêve, la victoire éclatante et la persévérance",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "muhammad-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-fath-48-1-29"
+            ],
+            "variants": {
+              "fr": {
+                "text": "La sourate Al-Fatḥ annonce au Prophète ﷺ : « Certes, Nous t'avons accordé une victoire éclatante », révélée à la suite d'un pacte de paix qui ouvrit la voie à la sérénité et à la propagation du message.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "muhammad-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-fath-48-1-29"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah y rappelle Sa satisfaction envers les croyants qui prêtèrent serment d'allégeance sous l'arbre et fit descendre la quiétude dans leurs cœurs.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "muhammad-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-anbiya-21-107",
+              "src-ahzab-33-21"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Note éditoriale pour le référent religieux : ce socle coranique pourra être complété dans une phase suivante par les épisodes détaillés de la Sīrah (enfance, Médine, pèlerinage d'adieu) avec leurs références exactes dans Ṣaḥīḥ al-Bukhārī et Ṣaḥīḥ Muslim.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "muhammad-q-1",
+      "bookId": "book-muhammad",
+      "chapterId": "muhammad-ch-1",
+      "passageId": "muhammad-c1-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-alaq-96-1-5",
+      "translations": {
+        "fr": {
+          "prompt": "Quel est le premier verbe révélé dans les versets d'Al-‘Alaq cités ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "« Lis » (au nom de ton Seigneur qui a créé)"
+            },
+            {
+              "id": "opt-b",
+              "label": "« Voyage »"
+            },
+            {
+              "id": "opt-c",
+              "label": "« Construis »"
+            }
+          ],
+          "explanation": "La sourate Al-‘Alaq commence par l'injonction : « Lis, au nom de ton Seigneur qui a créé » (Al-‘Alaq 96:1).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "muhammad-q-2",
+      "bookId": "book-muhammad",
+      "chapterId": "muhammad-ch-1",
+      "passageId": "muhammad-c1-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-anbiya-21-107",
+      "translations": {
+        "fr": {
+          "prompt": "Comment la sourate Al-Anbiyā’ décrit-elle la mission du Prophète ﷺ ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Comme une miséricorde pour l'univers"
+            },
+            {
+              "id": "opt-b",
+              "label": "Pour une seule tribu"
+            },
+            {
+              "id": "opt-c",
+              "label": "Uniquement pour une époque passée"
+            }
+          ],
+          "explanation": "Allah dit : « Et Nous ne t'avons envoyé qu'en miséricorde pour l'univers » (Al-Anbiyā’ 21:107).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "muhammad-q-3",
+      "bookId": "book-muhammad",
+      "chapterId": "muhammad-ch-2",
+      "passageId": "muhammad-c2-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-tawba-9-40",
+      "translations": {
+        "fr": {
+          "prompt": "Que dit le Prophète ﷺ à son compagnon dans la grotte ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "« Ne t'afflige point, car Allah est avec nous. »"
+            },
+            {
+              "id": "opt-b",
+              "label": "« Sortons immédiatement en plein jour. »"
+            },
+            {
+              "id": "opt-c",
+              "label": "« Allumons un grand feu. »"
+            }
+          ],
+          "explanation": "Le verset rapporte : « Ne t'afflige point, car Allah est avec nous » (At-Tawba 9:40).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "muhammad-q-4",
+      "bookId": "book-muhammad",
+      "chapterId": "muhammad-ch-2",
+      "passageId": "muhammad-c2-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-tawba-9-40",
+      "translations": {
+        "fr": {
+          "prompt": "Combien de personnes étaient réfugiées dans la grotte selon le verset d'At-Tawba ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Deux personnes (« le deuxième de deux »)"
+            },
+            {
+              "id": "opt-b",
+              "label": "Dix personnes"
+            },
+            {
+              "id": "opt-c",
+              "label": "Une armée entière"
+            }
+          ],
+          "explanation": "Le verset mentionne qu'il était « le deuxième de deux » dans la grotte (At-Tawba 9:40).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "muhammad-q-5",
+      "bookId": "book-muhammad",
+      "chapterId": "muhammad-ch-3",
+      "passageId": "muhammad-c3-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-fath-48-1-29",
+      "translations": {
+        "fr": {
+          "prompt": "Comment la sourate Al-Fatḥ qualifie-t-elle ce que le pacte de paix apporta ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Une victoire éclatante"
+            },
+            {
+              "id": "opt-b",
+              "label": "Un simple retard"
+            },
+            {
+              "id": "opt-c",
+              "label": "Une défaite"
+            }
+          ],
+          "explanation": "La sourate Al-Fatḥ débute par : « Certes, Nous t'avons accordé une victoire éclatante » (Al-Fatḥ 48:1).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "muhammad-q-6",
+      "bookId": "book-muhammad",
+      "chapterId": "muhammad-ch-3",
+      "passageId": "muhammad-c3-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-fath-48-1-29",
+      "translations": {
+        "fr": {
+          "prompt": "Qu'est-ce qu'Allah fit descendre dans les cœurs des croyants qui prêtèrent serment sous l'arbre ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "La quiétude"
+            },
+            {
+              "id": "opt-b",
+              "label": "L'oubli"
+            },
+            {
+              "id": "opt-c",
+              "label": "La discorde"
+            }
+          ],
+          "explanation": "Allah fit descendre la quiétude dans leurs cœurs (Al-Fatḥ 48:18).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

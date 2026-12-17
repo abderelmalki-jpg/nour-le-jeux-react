@@ -1,0 +1,396 @@
+{
+  "book": {
+    "id": "book-yusuf",
+    "slug": "yusuf",
+    "sortOrder": 5,
+    "status": "review",
+    "coverThemeIndex": 0,
+    "titles": {
+      "fr": {
+        "text": "Le récit de Yūsuf (Joseph)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Patience, droiture et pardon — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète Yūsuf fondé exclusivement sur la sourate Yūsuf (12). En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-yusuf-12-4-20",
+        "type": "quran",
+        "exactReference": "Sourate Yūsuf (12:4–20)"
+      },
+      {
+        "id": "src-yusuf-12-21-42",
+        "type": "quran",
+        "exactReference": "Sourate Yūsuf (12:21–42)"
+      },
+      {
+        "id": "src-yusuf-12-43-57",
+        "type": "quran",
+        "exactReference": "Sourate Yūsuf (12:43–57)"
+      },
+      {
+        "id": "src-yusuf-12-58-92",
+        "type": "quran",
+        "exactReference": "Sourate Yūsuf (12:58–92)"
+      },
+      {
+        "id": "src-yusuf-12-93-111",
+        "type": "quran",
+        "exactReference": "Sourate Yūsuf (12:93–111)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "yusuf-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. Le songe de jeunesse et l’épreuve du puits",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "yusuf-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-yusuf-12-4-20"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Dans sa jeunesse, Yūsuf confia à son père Ya‘qūb : « Ô mon père ! J'ai vu en songe onze étoiles, ainsi que le soleil et la lune ; je les ai vus prosternés devant moi. » Ya‘qūb lui recommanda de ne pas raconter cette vision à ses frères par crainte de leur jalousie.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "yusuf-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-yusuf-12-4-20"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Jaloux de l'affection que leur père portait à Yūsuf et à son frère, ses frères l'emmenèrent avec eux et le jetèrent au fond d'un puits. Ils revinrent le soir avec une chemise tachée d'un faux sang, prétendant qu'un loup l'avait dévoré.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "yusuf-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-yusuf-12-4-20"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Ya‘qūb répondit par une belle patience (ṣabr jamīl), s'en remettant à Allah. Pendant ce temps, une caravane de passage découvrit Yūsuf dans le puits et l'emmena en Égypte où il fut vendu.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "yusuf-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. Droiture dans l’épreuve, prison et sagesse",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "yusuf-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-yusuf-12-21-42"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Recueilli dans la maison d'un haut dignitaire d'Égypte (Al-‘Azīz), Yūsuf grandit en sagesse. Lorsque l'épouse de son maître tenta de le séduire, il refusa avec fermeté en cherchant refuge auprès d'Allah, puis fut injustement jeté en prison malgré des preuves de son innocence.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "yusuf-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-yusuf-12-21-42"
+            ],
+            "variants": {
+              "fr": {
+                "text": "En prison, Yūsuf prêcha l'unicité d'Allah à ses codétenus et interpréta avec exactitude les songes de deux d'entre eux : l'échanson et le serviteur du roi.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "yusuf-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-yusuf-12-43-57"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Des années plus tard, le roi fit un songe de sept vaches maigres dévorant sept vaches grasses, et de sept épis verts et sept secs. Yūsuf expliqua qu'il s'agissait de sept années d'abondance suivies de sept années de disette. Son innocence ayant été publiquement reconnue, le roi le nomma à la gestion des réserves du pays.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "yusuf-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. Les retrouvailles et le pardon",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "yusuf-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-yusuf-12-58-92"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Lorsque la famine s'installa, les frères de Yūsuf vinrent chercher des vivres en Égypte sans le reconnaître. Après les avoir éprouvés avec sagesse et fait venir son frère Benjamin, Yūsuf finit par se révéler à eux.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "yusuf-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-yusuf-12-58-92"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Alors que ses frères reconnaissaient leur faute, Yūsuf ne leur tint pas rigueur : il leur pardonna et rappela que quiconque craint Allah et patiente voit sa récompense préservée.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "yusuf-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-yusuf-12-93-111"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Toute la famille rejoignit Yūsuf en Égypte. Ses parents et ses frères se prosternèrent devant lui en signe d'honneur, réalisant ainsi la vision de sa jeunesse. Yūsuf remercia Allah et pria de mourir en soumis et de rejoindre les gens vertueux.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "yusuf-q-1",
+      "bookId": "book-yusuf",
+      "chapterId": "yusuf-ch-1",
+      "passageId": "yusuf-c1-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-yusuf-12-4-20",
+      "translations": {
+        "fr": {
+          "prompt": "Que vit Yūsuf dans son songe d'enfance ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Onze étoiles, le soleil et la lune prosternés devant lui"
+            },
+            {
+              "id": "opt-b",
+              "label": "Sept navires traversant un fleuve"
+            },
+            {
+              "id": "opt-c",
+              "label": "Une armée d'oiseaux"
+            }
+          ],
+          "explanation": "Yūsuf vit onze étoiles, le soleil et la lune prosternés devant lui (Yūsuf 12:4).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "yusuf-q-2",
+      "bookId": "book-yusuf",
+      "chapterId": "yusuf-ch-1",
+      "passageId": "yusuf-c1-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-yusuf-12-4-20",
+      "translations": {
+        "fr": {
+          "prompt": "Quel prétexte les frères de Yūsuf inventèrent-ils devant leur père ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Qu'un loup l'avait dévoré"
+            },
+            {
+              "id": "opt-b",
+              "label": "Qu'il avait embarqué sur un bateau"
+            },
+            {
+              "id": "opt-c",
+              "label": "Qu'il était resté en ville"
+            }
+          ],
+          "explanation": "Ils revinrent en prétendant qu'un loup avait dévoré Yūsuf (Yūsuf 12:17).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "yusuf-q-3",
+      "bookId": "book-yusuf",
+      "chapterId": "yusuf-ch-2",
+      "passageId": "yusuf-c2-p1",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-yusuf-12-21-42",
+      "translations": {
+        "fr": {
+          "prompt": "Comment réagit Yūsuf face à la tentation au palais ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Il accepta par peur"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il refusa fermement en cherchant refuge auprès d'Allah"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il quitta aussitôt le pays"
+            }
+          ],
+          "explanation": "Yūsuf refusa en disant : « Qu'Allah me protège ! » (Yūsuf 12:23).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "yusuf-q-4",
+      "bookId": "book-yusuf",
+      "chapterId": "yusuf-ch-2",
+      "passageId": "yusuf-c2-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-yusuf-12-43-57",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle fut l'interprétation du songe du roi par Yūsuf ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Sept années d'abondance suivies de sept années de disette"
+            },
+            {
+              "id": "opt-b",
+              "label": "Une guerre imminente"
+            },
+            {
+              "id": "opt-c",
+              "label": "Un voyage de sept mois"
+            }
+          ],
+          "explanation": "Yūsuf annonça sept années de récoltes abondantes suivies de sept années difficiles de disette (Yūsuf 12:47–48).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "yusuf-q-5",
+      "bookId": "book-yusuf",
+      "chapterId": "yusuf-ch-3",
+      "passageId": "yusuf-c3-p2",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-yusuf-12-58-92",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle attitude Yūsuf adopta-t-il envers ses frères après s'être fait reconnaître ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Il les fit emprisonner"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il leur pardonna et rappela la récompense de la crainte d'Allah et de la patience"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il refusa de leur parler"
+            }
+          ],
+          "explanation": "Yūsuf leur pardonna avec générosité et rappela la récompense de ceux qui craignent Allah et patientent (Yūsuf 12:90–92).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "yusuf-q-6",
+      "bookId": "book-yusuf",
+      "chapterId": "yusuf-ch-3",
+      "passageId": "yusuf-c3-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-yusuf-12-93-111",
+      "translations": {
+        "fr": {
+          "prompt": "Qu'accomplit l'arrivée des parents et des frères de Yūsuf en Égypte ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "La réalisation du songe de sa jeunesse"
+            },
+            {
+              "id": "opt-b",
+              "label": "Le début de la famine"
+            },
+            {
+              "id": "opt-c",
+              "label": "La construction d'un puits"
+            }
+          ],
+          "explanation": "Lorsqu'ils se prosternèrent devant lui par respect, la vision de sa jeunesse s'accomplit (Yūsuf 12:100).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "book": {
+    "id": "book-musa",
+    "slug": "musa",
+    "sortOrder": 6,
+    "status": "review",
+    "coverThemeIndex": 1,
+    "titles": {
+      "fr": {
+        "text": "Le récit de Mūsā (Moïse)",
+        "reviewStatus": "review"
+      }
+    },
+    "subtitles": {
+      "fr": {
+        "text": "Délivrance, révélation et confrontation avec Pharaon — brouillon à valider",
+        "reviewStatus": "review"
+      }
+    },
+    "descriptions": {
+      "fr": {
+        "text": "Récit structuré du prophète Mūsā fondé exclusivement sur les passages coraniques vérifiés. En attente de validation du référent religieux et de traduction en tachelhit.",
+        "reviewStatus": "review"
+      }
+    },
+    "provenance": {
+      "author": "Rédaction originale LQISAT (brouillon assisté par IA)",
+      "license": "Propriété du projet LQISAT — en attente de validation humaine",
+      "restrictions": "Ne pas passer status à published avant validation du référent religieux et ajout des traductions tachelhit relues."
+    },
+    "sourceReferences": [
+      {
+        "id": "src-qasas-28-7-13",
+        "type": "quran",
+        "exactReference": "Sourate Al-Qaṣaṣ (28:7–13)"
+      },
+      {
+        "id": "src-qasas-28-20-28",
+        "type": "quran",
+        "exactReference": "Sourate Al-Qaṣaṣ (28:20–28)"
+      },
+      {
+        "id": "src-taha-20-9-48",
+        "type": "quran",
+        "exactReference": "Sourate Ṭā-Hā (20:9–48)"
+      },
+      {
+        "id": "src-taha-20-58-76",
+        "type": "quran",
+        "exactReference": "Sourate Ṭā-Hā (20:58–76)"
+      },
+      {
+        "id": "src-shuara-26-60-68",
+        "type": "quran",
+        "exactReference": "Sourate Ash-Shu‘arā’ (26:60–68)"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "musa-ch-1",
+        "order": 1,
+        "titles": {
+          "fr": {
+            "text": "1. La sauvegarde sur le fleuve et le séjour à Madian",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "musa-c1-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-qasas-28-7-13"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Sous la tyrannie de Pharaon, Allah révéla à la mère de Mūsā de le déposer dans un coffret et de le jeter dans le fleuve, lui promettant de le lui rendre et d'en faire un Messager.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "musa-c1-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-qasas-28-7-13"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Recueilli par les proches de Pharaon, le nourrisson fut épargné sur l'insistance de l'épouse de Pharaon. Il refusa toutes les nourrices jusqu'à ce que sa sœur propose sa propre mère, accomplissant ainsi la promesse d'Allah.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "musa-c1-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-qasas-28-20-28"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Devenu adulte, Mūsā quitta l'Égypte après un incident involontaire et se dirigea vers Madian. Près d'un puits, il aida deux jeunes femmes à abreuver leurs bêtes, puis travailla durant huit ou dix ans pour leur père et se maria.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "musa-ch-2",
+        "order": 2,
+        "titles": {
+          "fr": {
+            "text": "2. L’appel dans la vallée sacrée de Ṭuwā",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "musa-c2-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-taha-20-9-48"
+            ],
+            "variants": {
+              "fr": {
+                "text": "En chemin avec sa famille, Mūsā aperçut un feu au loin. Arrivé dans la vallée sacrée de Ṭuwā, Allah l'appela, se fit connaître à lui et lui ordonna d'enlever ses sandales et d'accomplir la prière.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "musa-c2-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-taha-20-9-48"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Allah lui montra deux grands signes : son bâton jeté à terre se transforma en serpent avant de reprendre sa forme, et sa main sortie de sous son aisselle devint d'une blancheur lumineuse sans aucun mal.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "musa-c2-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-taha-20-9-48"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Mūsā demanda à Allah d'ouvrir sa poitrine, de faciliter sa parole et de lui adjoindre son frère Hārūn comme soutien. Allah exauça sa prière et leur ordonna d'aller parler avec douceur à Pharaon pour libérer les Enfants d'Israël.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "musa-ch-3",
+        "order": 3,
+        "titles": {
+          "fr": {
+            "text": "3. Face aux magiciens et le passage de la mer",
+            "reviewStatus": "review"
+          }
+        },
+        "passages": [
+          {
+            "id": "musa-c3-p1",
+            "order": 1,
+            "sourceReferenceIds": [
+              "src-taha-20-58-76"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Pharaon fixa un rendez-vous public avec ses magiciens. Lorsque leurs cordes et leurs bâtons semblèrent ramper, Allah rassura Mūsā : il jeta son bâton qui dévora leurs illusions.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "musa-c3-p2",
+            "order": 2,
+            "sourceReferenceIds": [
+              "src-taha-20-58-76"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Reconnaissant aussitôt la vérité, les magiciens se jetèrent prosternés et déclarèrent croire au Seigneur d'Hārūn et de Mūsā, restant fermes malgré les menaces terribles de Pharaon.",
+                "reviewStatus": "review"
+              }
+            }
+          },
+          {
+            "id": "musa-c3-p3",
+            "order": 3,
+            "sourceReferenceIds": [
+              "src-shuara-26-60-68"
+            ],
+            "variants": {
+              "fr": {
+                "text": "Poursuivi jusqu'au bord de la mer par l'armée de Pharaon, Mūsā rassura les siens : « Mon Seigneur est avec moi, Il me guidera. » Allah lui révéla de frapper la mer de son bâton ; elle se fendit en deux flancs pareils à des montagnes, sauvant les croyants et engloutissant Pharaon et ses troupes.",
+                "reviewStatus": "review"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "musa-q-1",
+      "bookId": "book-musa",
+      "chapterId": "musa-ch-1",
+      "passageId": "musa-c1-p1",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-qasas-28-7-13",
+      "translations": {
+        "fr": {
+          "prompt": "Quelle promesse Allah fit-Il à la mère de Mūsā lorsqu'elle déposa le coffret sur le fleuve ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "De le lui rendre et d'en faire un Messager"
+            },
+            {
+              "id": "opt-b",
+              "label": "De l'envoyer directement à Madian"
+            },
+            {
+              "id": "opt-c",
+              "label": "De le cacher dans une grotte"
+            }
+          ],
+          "explanation": "Allah lui promit : « Nous te le rendrons et ferons de lui un Messager » (Al-Qaṣaṣ 28:7).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "musa-q-2",
+      "bookId": "book-musa",
+      "chapterId": "musa-ch-1",
+      "passageId": "musa-c1-p3",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-qasas-28-20-28",
+      "translations": {
+        "fr": {
+          "prompt": "Quel service Mūsā rendit-il en arrivant au puits de Madian ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Il construisit une maison"
+            },
+            {
+              "id": "opt-b",
+              "label": "Il aida deux jeunes femmes à abreuver leurs bêtes"
+            },
+            {
+              "id": "opt-c",
+              "label": "Il jugea un différend sur un champ"
+            }
+          ],
+          "explanation": "Arrivé à Madian, Mūsā abreuva les bêtes de deux jeunes femmes avant d'être accueilli par leur père (Al-Qaṣaṣ 28:23–28).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "musa-q-3",
+      "bookId": "book-musa",
+      "chapterId": "musa-ch-2",
+      "passageId": "musa-c2-p2",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-taha-20-9-48",
+      "translations": {
+        "fr": {
+          "prompt": "Quels deux signes furent montrés à Mūsā dans la vallée de Ṭuwā ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Le bâton changé en serpent et la main lumineuse"
+            },
+            {
+              "id": "opt-b",
+              "label": "Un arbre et une source d'eau"
+            },
+            {
+              "id": "opt-c",
+              "label": "Une lettre apportée par un oiseau"
+            }
+          ],
+          "explanation": "Les deux prodiges cités sont le bâton devenu serpent et la main sortie blanche sans aucun mal (Ṭā-Hā 20:19–22).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "musa-q-4",
+      "bookId": "book-musa",
+      "chapterId": "musa-ch-2",
+      "passageId": "musa-c2-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-taha-20-9-48",
+      "translations": {
+        "fr": {
+          "prompt": "Qui Mūsā demanda-t-il comme assistant pour sa mission ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Son frère Hārūn"
+            },
+            {
+              "id": "opt-b",
+              "label": "Un notable d'Égypte"
+            },
+            {
+              "id": "opt-c",
+              "label": "Le roi de Madian"
+            }
+          ],
+          "explanation": "Mūsā demanda à Allah de lui assigner son frère Hārūn comme assistant (Ṭā-Hā 20:29–30).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "musa-q-5",
+      "bookId": "book-musa",
+      "chapterId": "musa-ch-3",
+      "passageId": "musa-c3-p2",
+      "correctOptionId": "opt-b",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-taha-20-58-76",
+      "translations": {
+        "fr": {
+          "prompt": "Comment réagirent les magiciens après que le bâton de Mūsā eut dévoré leurs illusions ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "Ils préparèrent une autre ruse"
+            },
+            {
+              "id": "opt-b",
+              "label": "Ils se prosternèrent et crurent au Seigneur d'Hārūn et de Mūsā"
+            },
+            {
+              "id": "opt-c",
+              "label": "Ils quittèrent la ville en silence"
+            }
+          ],
+          "explanation": "Les magiciens se jetèrent prosternés en affirmant leur foi au Seigneur d'Hārūn et de Mūsā (Ṭā-Hā 20:70).",
+          "reviewStatus": "review"
+        }
+      }
+    },
+    {
+      "id": "musa-q-6",
+      "bookId": "book-musa",
+      "chapterId": "musa-ch-3",
+      "passageId": "musa-c3-p3",
+      "correctOptionId": "opt-a",
+      "reviewStatus": "review",
+      "sourceReferenceId": "src-shuara-26-60-68",
+      "translations": {
+        "fr": {
+          "prompt": "Que se produisit-il lorsque Mūsā frappa la mer de son bâton sur ordre d'Allah ?",
+          "options": [
+            {
+              "id": "opt-a",
+              "label": "La mer se fendit en deux flancs pareils à des montagnes"
+            },
+            {
+              "id": "opt-b",
+              "label": "Une barque apparut sur la rive"
+            },
+            {
+              "id": "opt-c",
+              "label": "L'eau se transforma en sable"
+            }
+          ],
+          "explanation": "La mer se fendit et chaque flanc fut semblable à une énorme montagne, sauvant Mūsā et les siens (Ash-Shu‘arā’ 26:63–65).",
+          "reviewStatus": "review"
+        }
+      }
+    }
+  ]
+}

@@ -32,7 +32,7 @@ function languageAlreadySaved(): boolean {
 export const Onboarding: React.FC<{ onDone: () => void }> = ({ onDone }) => {
   const { language, setLanguage, isRtl } = useLanguage();
   const t = useT();
-  const [step, setStep] = useState<'lang' | 'intro'>('lang');
+  const [step, setStep] = useState<'lang' | 'intro' | 'plus'>('lang');
   const [accepted, setAccepted] = useState<boolean>(() => loadPrivacyAccepted());
   // Une langue déjà enregistrée (lien du site, réglage) compte comme choisie
   const [chosen, setChosen] = useState<boolean>(languageAlreadySaved);
@@ -127,8 +127,8 @@ export const Onboarding: React.FC<{ onDone: () => void }> = ({ onDone }) => {
                 <ArrowRight className="h-5 w-5 rtl:-scale-x-100" />
               </button>
             </div>
-          ) : (
-            <div className="n-card n-rise p-5 text-center">
+          ) : step === 'intro' ? (
+            <div className="n-card n-rise rounded-[2rem] p-6 text-center">
               <Medal tone="blue" size="mx-auto h-20 w-20"><BookOpen className="h-9 w-9" /></Medal>
               <h1 className="mt-3 text-2xl font-extrabold leading-tight">{t.introTitle}</h1>
               <p className="mt-2 text-sm font-semibold leading-snug text-[#6b5230]">{t.introSub}</p>
@@ -142,13 +142,74 @@ export const Onboarding: React.FC<{ onDone: () => void }> = ({ onDone }) => {
                 ))}
               </div>
 
+              <div className="mt-5 rounded-3xl border-2 border-[#e3cd9f] bg-white/95 p-4 text-start text-xs font-semibold text-[#5a4224] space-y-2 shadow-sm">
+                <div className="text-center text-xs font-extrabold uppercase tracking-wide text-[#a2762c]">
+                  Comment jouer & Aides
+                </div>
+                <p>
+                  <strong className="text-[#0a3d56]">Mode Histoire :</strong> Lis le récit d’un prophète puis réussis son quiz pour débloquer le suivant.
+                </p>
+                <div className="flex items-center gap-2">
+                  <span className="rounded-full bg-[#f6c85a] px-2.5 py-0.5 text-[11px] font-black text-[#0a3d56]">50:50</span>
+                  <span>Supprime 2 mauvaises réponses sur une question.</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="rounded-full bg-[#f6c85a] px-2.5 py-0.5 text-[11px] font-black text-[#0a3d56]">⏱ +5 sec</span>
+                  <span>Ajoute 5 secondes au chronomètre en Défi Chrono.</span>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => { soundManager.playSelect(); setStep('plus'); }}
+                className="n-btn n-btn-gold mt-6 w-full rounded-full text-lg"
+              >
+                {t.continueBtn}
+                <ArrowRight className="h-5 w-5 rtl:-scale-x-100" />
+              </button>
+            </div>
+          ) : (
+            <div className="n-card n-rise rounded-[2rem] border-4 border-[#f6c85a] p-6 text-center">
+              <div className="mx-auto inline-flex items-center gap-1.5 rounded-full bg-[#fff1c9] px-3.5 py-1 text-xs font-extrabold text-[#a2762c] ring-1 ring-[#f6c85a]">
+                ✨ Offre Découverte · 7 jours gratuits
+              </div>
+              <h2 className="mt-3 text-2xl font-extrabold text-[#0a3d56]">
+                NOUR Plus
+              </h2>
+              <p className="mt-1.5 text-sm font-semibold text-[#6b5230]">
+                Débloque encore plus de questions, de récits et de modes en famille.
+              </p>
+
+              <div className="mt-4 rounded-3xl bg-white/95 p-4 text-start text-xs font-bold text-[#0a3d56] ring-1 ring-[#e3cd9f] space-y-2">
+                <div className="flex items-center gap-2">
+                  <span className="text-base">🎁</span>
+                  <span><strong>7 jours d’essai gratuit</strong> pour tout tester en famille</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="text-base">🔔</span>
+                  <span><strong>Rappel garanti :</strong> notification à J+2 (« il vous reste 5 jours »)</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="text-base">💎</span>
+                  <span><strong>Achat unique</strong> sans engagement caché</span>
+                </div>
+              </div>
+
               <button
                 type="button"
                 onClick={() => { soundManager.playSelect(); markOnboardingSeen(); onDone(); }}
-                className="n-btn n-btn-gold mt-6 w-full text-lg"
+                className="n-btn n-btn-gold mt-5 w-full rounded-full text-base"
               >
-                {t.letsGo}
+                Essayer 7 jours gratuitement
                 <ArrowRight className="h-5 w-5 rtl:-scale-x-100" />
+              </button>
+
+              <button
+                type="button"
+                onClick={() => { soundManager.playSelect(); markOnboardingSeen(); onDone(); }}
+                className="mt-3 w-full rounded-full py-2 text-xs font-extrabold text-[#6b5230] underline underline-offset-2 hover:text-[#0a3d56]"
+              >
+                Continuer gratuitement sans essai
               </button>
             </div>
           )}
