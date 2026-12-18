@@ -145,7 +145,7 @@ export async function joinRoom(rawCode: string, pseudo: string, avatar: string):
         avatar,
         score: 0,
         totalMs: 0,
-        ready: false,
+        ready: true,
         joinedAt: serverTimestamp(),
         lastSeen: serverTimestamp(),
         expireAt: expireAt(),

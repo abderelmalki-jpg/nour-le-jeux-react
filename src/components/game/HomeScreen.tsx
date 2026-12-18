@@ -54,12 +54,12 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ stars, onMode, onOpenMul
           className="flex w-max gap-12 whitespace-nowrap"
           style={{ animation: 'nour-marquee 24s linear infinite' }}
         >
-          <span>⭐ Reviens chaque jour pour réclamer ton Bonus du jour</span>
-          <span>📖 Découvre les 10 récits des prophètes en Mode Aventure</span>
-          <span>🏠 Défie ta famille ou un ami en partie locale</span>
-          <span>⭐ Reviens chaque jour pour réclamer ton Bonus du jour</span>
-          <span>📖 Découvre les 10 récits des prophètes en Mode Aventure</span>
-          <span>🏠 Défie ta famille ou un ami en partie locale</span>
+          <span>⭐ {t.bannerBonus}</span>
+          <span>📖 {t.bannerAdventure}</span>
+          <span>🏠 {t.bannerFamily}</span>
+          <span>⭐ {t.bannerBonus}</span>
+          <span>📖 {t.bannerAdventure}</span>
+          <span>🏠 {t.bannerFamily}</span>
         </div>
         <style>{`@keyframes nour-marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }`}</style>
       </div>

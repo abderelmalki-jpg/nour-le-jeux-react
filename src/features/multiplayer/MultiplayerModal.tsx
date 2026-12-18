@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Check, ChevronLeft, Copy, Crown, House, LogOut, Play, RotateCcw, Share2, Star, Trophy, X } from 'lucide-react';
+import { Check, ChevronLeft, Copy, Crown, House, LogOut, Play, RotateCcw, Share2, Smartphone, Star, Trophy, X } from 'lucide-react';
+import { LocalDuoScreen } from './LocalDuoScreen';
 import { useLanguage } from '../../context/LanguageContext';
 import { soundManager } from '../../utils/audio';
 import { haptics } from '../../utils/haptics';
@@ -148,7 +149,9 @@ export default function MultiplayerModal({ onClose, initialCode }: Props) {
     setBusy(true);
     setError('');
     try {
-      enter(await createRoom(id.name, id.avatar));
+      const code = await createRoom(id.name, id.avatar);
+      trackEvent('mp_room_created');
+      enter(code);
     } catch (e) {
       setError(errorText(e, L));
     } finally {
@@ -162,7 +165,9 @@ export default function MultiplayerModal({ onClose, initialCode }: Props) {
     setBusy(true);
     setError('');
     try {
-      enter(await joinRoom(codeInput, id.name, id.avatar));
+      const code = await joinRoom(codeInput, id.name, id.avatar);
+      trackEvent('mp_room_joined', { via_link: initialCode ? 1 : 0 });
+      enter(code);
     } catch (e) {
       setError(errorText(e, L));
     } finally {
@@ -176,6 +181,12 @@ export default function MultiplayerModal({ onClose, initialCode }: Props) {
     setError(message);
   };
 
+  const [localDuo, setLocalDuo] = useState(false);
+
+  if (localDuo) {
+    return <LocalDuoScreen lang={lang} onExit={() => setLocalDuo(false)} />;
+  }
+
   if (roomCode) {
     return <RoomScreen code={roomCode} L={L} lang={lang} onLeft={leaveToHome} />;
   }
@@ -183,7 +194,49 @@ export default function MultiplayerModal({ onClose, initialCode }: Props) {
   return (
     <Shell decor="arche-parchemin" pos="50% 38%" title={t.playFamily} onClose={onClose}>
       <div className="n-card n-rise flex flex-col gap-4 p-4">
-        <p className="text-sm font-semibold leading-snug">{L.subtitle}</p>
+        <p className="text-sm font-bold leading-snug text-[#0a3d56]">{L.subtitle}</p>
+
+        {/* Option 1 : Sur le même téléphone (instantané, sans code) */}
+        <div className="n-card-inset flex flex-col gap-2 px-3 py-3">
+          <div className="flex flex-col gap-0.5">
+            <span className={LABEL}>{L.localModeTitle}</span>
+            <p className="text-xs font-semibold leading-snug text-[#4e3819]">{L.localModeSub}</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => { soundManager.playSelect(); trackEvent('mp_local_duo_open'); setLocalDuo(true); }}
+            className="n-btn n-btn-gold w-full"
+          >
+            <Smartphone className="h-5 w-5" />
+            {L.localModeBtn}
+          </button>
+        </div>
+
+        {/* Séparateur clair vers le mode multi-appareils */}
+        <div className="flex items-center gap-3 text-center text-[11px] font-extrabold uppercase tracking-wide text-[#a2762c]">
+          <span className="h-px flex-1 bg-[#e3cd9f]" />
+          <span>{L.onlineDivider}</span>
+          <span className="h-px flex-1 bg-[#e3cd9f]" />
+        </div>
+
+        {/* Option 2 : Salon privé sur plusieurs téléphones */}
+        <div className="n-card-inset flex flex-col gap-1.5 px-3 py-2.5 text-xs">
+          <span className={LABEL}>{L.howTitle}</span>
+          <ol className="flex flex-col gap-1 font-semibold leading-snug text-[#4e3819]">
+            <li className="flex items-start gap-2">
+              <span className="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-[#f6b52e] text-[10px] font-extrabold text-[#0a3d56]">1</span>
+              <span>{L.howStep1}</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-[#f6b52e] text-[10px] font-extrabold text-[#0a3d56]">2</span>
+              <span>{L.howStep2}</span>
+            </li>
+            <li className="flex items-start gap-2">
+              <span className="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-[#f6b52e] text-[10px] font-extrabold text-[#0a3d56]">3</span>
+              <span>{L.howStep3}</span>
+            </li>
+          </ol>
+        </div>
 
         {isNativeApp ? (
           <div className="flex flex-col gap-1.5" data-mp-name-list>
@@ -389,7 +442,7 @@ function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLea
   activeUids: string[];
   onLeave: () => void;
 }) {
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<'link' | 'code' | null>(null);
   const [busy, setBusy] = useState(false);
   const me = players.find((p) => p.uid === uid);
   const others = players.filter((p) => p.uid !== hostUid);
@@ -408,6 +461,7 @@ function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLea
     try {
       if (navigator.share) {
         await navigator.share({ title: 'NOUR', text, url: link });
+        trackEvent('mp_invite_clicked', { method: 'share' });
         return;
       }
     } catch {
@@ -415,8 +469,20 @@ function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLea
     }
     try {
       await navigator.clipboard.writeText(`${text} : ${link}`);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 2000);
+      trackEvent('mp_invite_clicked', { method: 'copy_link' });
+      setCopied('link');
+      window.setTimeout(() => setCopied(null), 2000);
+    } catch {
+      /* presse-papiers indisponible */
+    }
+  };
+
+  const copyCodeOnly = async () => {
+    try {
+      await navigator.clipboard.writeText(code);
+      trackEvent('mp_invite_clicked', { method: 'copy_code' });
+      setCopied('code');
+      window.setTimeout(() => setCopied(null), 2000);
     } catch {
       /* presse-papiers indisponible */
     }
@@ -424,13 +490,20 @@ function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLea
 
   return (
     <>
-      <div className="n-card n-rise flex flex-col items-center gap-2 p-4">
+      <div className="n-card n-rise flex flex-col items-center gap-2 p-4 text-center">
         <span className={LABEL}>{L.codeLabel}</span>
         <span dir="ltr" className="text-5xl font-extrabold tracking-[0.3em] ps-[0.3em] text-[#0a3d56]">{code}</span>
-        <button type="button" onClick={invite} className="n-btn n-btn-teal n-btn-sm mt-1">
-          {copied ? <Check className="h-4 w-4" /> : navigator.share ? <Share2 className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
-          {copied ? L.copied : L.invite}
-        </button>
+        <p className="max-w-xs text-xs font-semibold leading-snug text-[#6b5230]">{L.inviteLinkHint}</p>
+        <div className="mt-1 flex flex-wrap items-center justify-center gap-2">
+          <button type="button" onClick={invite} className="n-btn n-btn-teal n-btn-sm">
+            {copied === 'link' ? <Check className="h-4 w-4" /> : navigator.share ? <Share2 className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+            {copied === 'link' ? L.copied : L.invite}
+          </button>
+          <button type="button" onClick={copyCodeOnly} className="rounded-full border-2 border-[#e3cd9f] bg-[#fffaf0] px-3 py-1.5 text-xs font-extrabold text-[#0a3d56] transition-colors hover:bg-[#fff1c9] cursor-pointer flex items-center gap-1.5">
+            {copied === 'code' ? <Check className="h-3.5 w-3.5 text-[#1f7a2b]" /> : <Copy className="h-3.5 w-3.5" />}
+            {copied === 'code' ? L.copied : L.copyCode}
+          </button>
+        </div>
       </div>
 
       <div className="n-card n-rise flex flex-col gap-3 p-4 [animation-delay:80ms]">
@@ -508,7 +581,7 @@ function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLea
               {L.start}
             </button>
             {!canStart && (
-              <p className="text-center text-xs font-bold text-[#8a6d45]">{players.length < MIN_PLAYERS ? L.needPlayers : L.waitReady}</p>
+              <p className="n-card-inset px-3 py-2 text-center text-xs font-extrabold text-[#7a5214]">{players.length < MIN_PLAYERS ? L.needPlayers : L.waitReady}</p>
             )}
           </>
         ) : (
@@ -516,7 +589,7 @@ function Lobby({ code, L, room, players, uid, hostUid, isHost, activeUids, onLea
             <button type="button" onClick={() => { soundManager.playSelect(); setReady(code, !me?.ready); }} className={`n-btn w-full text-lg ${me?.ready ? 'n-btn-teal' : 'n-btn-gold'}`}>
               {me?.ready ? L.cancelReady : L.imReady}
             </button>
-            <p className="text-center text-xs font-bold text-[#8a6d45]">{L.waitHost}</p>
+            <p className="text-center text-xs font-bold text-[#8a6d45]">{me?.ready ? L.waitHost : L.tapReadyHint}</p>
           </>
         )}
       </div>
